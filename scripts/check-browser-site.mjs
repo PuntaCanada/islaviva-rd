@@ -1,13 +1,14 @@
 // Real-browser regression test of the deployed multilingual portal.
 // Requires Playwright Chromium, installed in the dedicated GitHub workflow.
 import {chromium} from 'playwright';
+import {trackingFreeContext} from './test-analytics-isolation.mjs';
 const BASE='https://islaviva-rd.pages.dev';
 const languages=['es','de','en','fr','ht'];
 const home=lang=>BASE+'/'+(lang==='es'?'':lang+'/');
 let failures=0;
 const browser=await chromium.launch({headless:true});
 async function verify(lang){
- const context=await browser.newContext({locale:lang==='ht'?'fr-FR':lang==='es'?'es-DO':lang==='en'?'en-US':lang==='de'?'de-DE':'fr-FR'});
+ const context=await trackingFreeContext(browser,{locale:lang==='ht'?'fr-FR':lang==='es'?'es-DO':lang==='en'?'en-US':lang==='de'?'de-DE':'fr-FR'});
  const page=await context.newPage();
  page.setDefaultTimeout(8000);
  const errors=[];
@@ -127,7 +128,7 @@ async function verify(lang){
 }
 for(const lang of languages)await verify(lang);
 async function checkHomeLanguage(locale, choice, expected){
- const context=await browser.newContext({locale});
+ const context=await trackingFreeContext(browser,{locale});
  if(choice){
   await context.addInitScript(value=>localStorage.setItem('islaviva-language-choice',value),choice);
  }
@@ -150,7 +151,7 @@ await checkHomeLanguage('de-DE','fr','fr');
 await checkHomeLanguage('en-US','es','es');
 // Explicit locale links must override browser language and saved choices.
 {
- const context=await browser.newContext({locale:'de-DE'});
+ const context=await trackingFreeContext(browser,{locale:'de-DE'});
  await context.addInitScript(()=>localStorage.setItem('islaviva-language-choice','en'));
  const page=await context.newPage();
  page.setDefaultTimeout(8000);
@@ -163,7 +164,7 @@ await checkHomeLanguage('en-US','es','es');
 }
 // Compact mobile navigation must keep flags, language menu and city changer usable.
 for(const width of [375,320]){
- const context=await browser.newContext({locale:'es-DO',viewport:{width,height:740},isMobile:true,hasTouch:true});
+ const context=await trackingFreeContext(browser,{locale:'es-DO',viewport:{width,height:740},isMobile:true,hasTouch:true});
  const page=await context.newPage();
  try{
   await page.goto(BASE+'/',{waitUntil:'domcontentloaded',timeout:35000});
