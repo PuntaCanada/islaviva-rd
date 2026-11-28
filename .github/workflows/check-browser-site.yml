@@ -4,6 +4,12 @@ on:
     branches: [main]
     paths:
       - 'scripts/check-browser-site.mjs'
+      - 'scripts/test-analytics-isolation*'
+      - '.github/workflows/check-browser-site.yml'
+  pull_request:
+    paths:
+      - 'scripts/check-browser-site.mjs'
+      - 'scripts/test-analytics-isolation*'
       - '.github/workflows/check-browser-site.yml'
   schedule:
     - cron: '47 6 * * *'
@@ -22,6 +28,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: node --test scripts/test-analytics-isolation.test.mjs
       - name: Install browser testing tools
         run: |
           npm install --no-save playwright
