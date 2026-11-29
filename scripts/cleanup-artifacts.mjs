@@ -19,7 +19,12 @@ for(const a of all.sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at)
  if(run.status!=="completed"||run.conclusion!=="success"){skip("active_or_unsuccessful");continue}
  let keepPR=false;
  if(run.event==="pull_request"){
-  const prs=run.pull_requests||[];if(prs.length!==1){skip("ambiguous_pr");continue}
+  let prs=run.pull_requests||[];
+  if(prs.length!==1 && /^[a-f0-9]{40}$/.test(run.head_sha||"")){
+   const associated=await api("/commits/"+run.head_sha+"/pulls?per_page=100");
+   prs=associated.filter(p=>p.head?.ref===run.head_branch&&p.head?.repo?.full_name===run.head_repository?.full_name);
+  }
+  if(prs.length!==1){skip("ambiguous_pr");continue}
   const num=prs[0].number;let pr=prCache.get(num);if(!pr){pr=await api("/pulls/"+num);prCache.set(num,pr)}
   const key=a.name+":"+num;keepPR=!protectedPR.has(key);protectedPR.add(key);
   if(!pr.merged_at||pr.state!=="closed"||!Number.isFinite(Date.parse(pr.merged_at))||now-Date.parse(pr.merged_at)<86400000){skip("unmerged_or_recent_pr");continue}
