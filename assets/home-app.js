@@ -768,6 +768,18 @@ const newsCategoryLabels={
  ht:{Salud:'Sante',Ciencia:'Syans',Educación:'Edikasyon',Seguridad:'Sekirite',Tránsito:'Trafik','Gaming y tecnología':'Jwèt videyo & teknoloji',Cultura:'Kilti',Medioambiente:'Anviwònman',Vivienda:'Lojman',Mundo:'Mond',Deportes:'Espò',Actualidad:'Aktyalite',Turismo:'Touris',Economía:'Ekonomi',Regionales:'Rejyonal',Política:'Politik'}
 };
 function newsCategoryLabel(c){return newsCategoryLabels[lang]?.[c]||c}
+
+function islaShareMarkup(title,href,locale,escape){
+ let url;try{url=new URL(href,location.origin);if(url.protocol!=='https:'&&url.origin!==location.origin)return ''}catch{return ''}
+ const labels={es:['Compartir esta noticia','Copiar enlace','Compartir'],de:['Diese Nachricht teilen','Link kopieren','Teilen'],en:['Share this story','Copy link','Share'],fr:['Partager cette actualité','Copier le lien','Partager'],ht:['Pataje nouvèl sa a','Kopye lyen','Pataje']}[locale]||['Compartir esta noticia','Copiar enlace','Compartir'];
+ const q=encodeURIComponent,u=url.href,links=[['WhatsApp','https://wa.me/?text='+q(title+' '+u)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+q(u)],['X','https://twitter.com/intent/tweet?text='+q(title)+'&url='+q(u)],['Telegram','https://t.me/share/url?url='+q(u)+'&text='+q(title)]];
+ return '<div class="isla-share" role="group" aria-label="'+escape(labels[0])+'"><strong>'+escape(labels[0])+'</strong><div class="isla-share-actions">'+links.map(([n,h])=>'<a href="'+escape(h)+'" target="_blank" rel="noopener noreferrer">'+n+'</a>').join('')+'<button type="button" data-share-copy="'+escape(u)+'">'+escape(labels[1])+'</button>'+(navigator.share?'<button type="button" data-share-native="'+escape(u)+'" data-share-title="'+escape(title)+'">'+escape(labels[2])+'</button>':'')+'</div><output aria-live="polite"></output></div>';
+}
+document.getElementById('news-grid').addEventListener('click',async e=>{
+ const b=e.target.closest('button[data-share-copy],button[data-share-native]');if(!b)return;const out=b.closest('.isla-share').querySelector('output');
+ try{if(b.dataset.shareCopy){await navigator.clipboard.writeText(b.dataset.shareCopy);out.textContent='✓ '+b.dataset.shareCopy}else await navigator.share({title:b.dataset.shareTitle,url:b.dataset.shareNative})}catch(err){if(err.name!=='AbortError')out.textContent=b.dataset.shareCopy||b.dataset.shareNative}
+});
+
 function renderNewsPortal(){
  renderNewsFeedHealth();
  if(!liveNews.length){
@@ -899,7 +911,7 @@ function renderNewsPortal(){
    const visualCaption='<span class="news-caption">'+esc(newsVisualLabel())+'</span>';
 
    const teaser=preview?'<div class="news-teaser">'+esc(preview)+'</div>':'';
-   return '<a class="story '+(!i?'featured':'')+'" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer"><div class="news-image">'+art+photoMarkup+visualCaption+(photo?'<span class="news-photo-credit">'+esc(n.source)+'</span>':'')+'</div><div class="story-content"><div class="story-meta"><span class="tag">📰 '+esc(newsCategoryLabel(effectiveNewsCategory(n)))+'</span>'+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><h3>'+esc(title)+'</h3>'+teaser+'<p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><span class="source">'+esc(ui.read)+' <span aria-hidden="true">↗</span></span></div></a>';
+   return '<article class="story '+(!i?'featured':'')+'"><a class="isla-story-link" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer"><div class="news-image">'+art+photoMarkup+visualCaption+(photo?'<span class="news-photo-credit">'+esc(n.source)+'</span>':'')+'</div><div class="story-content"><div class="story-meta"><span class="tag">📰 '+esc(newsCategoryLabel(effectiveNewsCategory(n)))+'</span>'+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><h3>'+esc(title)+'</h3>'+teaser+'<p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><span class="source">'+esc(ui.read)+' <span aria-hidden="true">↗</span></span></div></a>'+islaShareMarkup(title,n.url,lang,esc)+'</article>';
 
  }).join('');
  const notice=document.querySelector('[data-t="newsdisclaimer"]');
