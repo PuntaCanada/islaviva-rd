@@ -7,6 +7,7 @@ async function api(path,method="GET"){const res=await fetch(base+path,{method,he
 const all=[];for(let page=1;;page++){const data=await api("/actions/artifacts?per_page=100&page="+page);all.push(...data.artifacts);if(data.artifacts.length<100)break}
 const screenshots=new Set(["excursion-smartphone-review"]);
 const temporary=new Set(["temporary-test-results","temporary-test-files"]);
+const inventory={};for(const a of all){const g=inventory[a.name]??={count:0,bytes:0,oldest:a.created_at,newest:a.created_at};g.count++;g.bytes+=a.size_in_bytes||0;if(a.created_at<g.oldest)g.oldest=a.created_at;if(a.created_at>g.newest)g.newest=a.created_at}console.log("ARTIFACT_INVENTORY "+JSON.stringify(inventory));
 const seen=new Map();const now=Date.now();
 let count=0,bytes=0;const candidates=[];
 for(const a of all.sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at)||b.id-a.id)){
