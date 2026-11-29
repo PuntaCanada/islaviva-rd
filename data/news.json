@@ -1,326 +1,635 @@
 {
-  "updated": "2026-11-29T07:23:36.788982+00:00",
-  "source_status": "partial",
+  "updated": "2026-11-29T14:12:46.541287+00:00",
+  "source_status": "ok",
   "source_diagnostics": {
-    "feeds_successful": 16,
+    "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
       "AlMomento": 20,
-      "Bávaro Digital": 2,
-      "Diario Libre": 13,
-      "El Día": 10,
-      "El Tiempo": 4,
-      "Hoy": 10,
-      "Noticias SIN": 10,
-      "Punta Cana Post": 3
+      "Bávaro Digital": 7,
+      "Diario Libre": 8,
+      "El Día": 13,
+      "El Tiempo": 1,
+      "Hoy": 11,
+      "Noticia.do": 2,
+      "Noticias SIN": 10
     },
-    "with_image_url": 23,
-    "with_region": 4,
+    "with_image_url": 19,
+    "with_region": 6,
     "by_region": {
-      "Higüey": 2,
-      "La Romana": 1,
-      "Punta Cana": 2
+      "Higüey": 1,
+      "La Romana": 2,
+      "Punta Cana": 2,
+      "Samaná": 1
     },
     "regional_publishers": {
-      "AlMomento": 1,
-      "Hoy": 1,
-      "Punta Cana Post": 2
+      "Bávaro Digital": 5,
+      "Hoy": 1
     }
   },
-  "failed_feeds": [
-    {
-      "source": "Diario 55",
-      "url": "https://diario55.com/feed/",
-      "reason": "HTTPError"
-    },
-    {
-      "source": "Diario Norte RD",
-      "url": "https://diarionorterd.com/feed/",
-      "reason": "HTTPError"
-    }
-  ],
+  "failed_feeds": [],
   "items": [
     {
-      "title": "Entre la deuda china y la inversión japonesa: la disputa por América Latina",
-      "url": "https://hoy.com.do/el-mundo/deuda-china-inversion-japonesa-disputa-america-latina_1110184.html",
-      "source": "Hoy",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Para entender la magnitud de esta dinámica, hay que mirar la vulnerabilidad histórica del liderazgo chino. En su tradición política",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/14/6af8d1a669fc3.webp",
-      "published": "2026-11-29T07:15:00+00:00"
-    },
-    {
-      "title": "FP marchará este domingo contra el alto costo de canasta familiar",
-      "url": "https://almomento.net/fp-marchara-este-domingo-contra-el-alto-costo-de-canasta-familiar/",
-      "source": "AlMomento",
+      "title": "¡Qué Barbaridad! Mujer le prendió fuego a su marido mientras dormía en Sosúa y luego huyó con hijo",
+      "url": "https://eldia.com.do/que-barbaridad-mujer-le-prendio-fuego-a-su-marido-mientras-dormia-en-sosua-y-luego-huyo-con-hijo/",
+      "source": "El Día",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.– La Fuerza del Pueblo (FP) realizará este domingo 29 de noviembre la denominada Marcha del Pueblo, una movilización contra el alto costo de la vida…",
+      "preview": "Este artículo fue publicado originalmente en El Día. Puerto Plata – En una acción con ribetes criminales y muy indignante, una mujer roció con gasolina y luego le…",
       "image": "",
-      "published": "2026-11-29T07:00:56+00:00"
+      "published": "2026-11-29T14:10:50+00:00"
     },
     {
-      "title": "El FMI y los desafíos del modelo de desarrollo de RD",
-      "url": "https://almomento.net/el-fmi-y-los-desafios-del-modelo-de-desarrollo-de-rd/",
-      "source": "AlMomento",
+      "title": "Manny Cruz conmemoró el Día Nacional del Merengue con música, baile y un concierto en Santiago",
+      "url": "https://noticiassin.com/vida-y-estilo/conciertos/2026/11/29/manny-cruz-celebra-el-merengue-con-concierto-gratis-en-santiago-2179004/",
+      "source": "Noticias SIN",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "Manny Cruz celebró el Día Nacional del Merengue con un concierto gratuito en Santiago.",
+      "image": "",
+      "published": "2026-11-29T14:08:52+00:00"
+    },
+    {
+      "title": "El hambre amenaza a 9,2 millones de centroamericanos por el embate prolongado de El Niño",
+      "url": "https://eldia.com.do/el-hambre-amenaza-a-92-millones-de-centroamericanos-por-el-embate-prolongado-de-el-nino/",
+      "source": "El Día",
       "category": "Actualidad",
       "regions": [],
-      "preview": "La declaración final emitida por el personal técnico del Fondo Monetario Internacional (FMI), el martes pasado, al término de la misión de consulta del Artículo IV…",
+      "preview": "Este artículo fue publicado originalmente en El Día. La peor sequía en cuatro décadas registrada durante la primera temporada agrícola de 2026 ya ha arrasado con…",
       "image": "",
-      "published": "2026-11-29T07:00:14+00:00"
+      "published": "2026-11-29T14:05:55+00:00"
     },
     {
-      "title": "Arriésgate sin temor",
-      "url": "https://hoy.com.do/opinion/arriesgate-temor_1110139.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El hombre de doble ánimo es inconstante en todos sus caminos. Santiago 1:8",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/27/6b09841b69e7b.jpeg",
-      "published": "2026-11-29T06:35:00+00:00"
-    },
-    {
-      "title": "Rusia y China amplían su influencia en Nicaragua y respaldan al régimen de Orteg",
-      "url": "https://hoy.com.do/el-mundo/rusia-china-amplian-influencia-nicaragua-respaldan-regimen-orteg_1110181.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Sin embargo, el deterioro democrático de Nicaragua no se produce de manera aislada",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/23/6b044250e3bd2.jpeg",
-      "published": "2026-11-29T06:10:00+00:00"
-    },
-    {
-      "title": "Frente político contra los Vicini",
-      "url": "https://almomento.net/frente-politico-contra-los-vicini/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "Si han salido a luz pública 50 encuestas desde las elecciones de mayo de 2024 a la fecha, posiblemente todas favorecen al actual incumbente del Ministerio de…",
-      "image": "",
-      "published": "2026-11-29T06:00:28+00:00"
-    },
-    {
-      "title": "Reconocen a 25 empresas dominicanas materia ambiental",
-      "url": "https://almomento.net/reconocen-a-25-empresas-dominicanas-materia-ambiental/",
-      "source": "AlMomento",
-      "category": "Economía",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- La publicación Factor de Éxito reconoció a 25 empresas dominicanas por sus iniciativas en materia ambiental, social y de gobernanza, durante la…",
-      "image": "",
-      "published": "2026-11-29T06:00:17+00:00"
-    },
-    {
-      "title": "PLD denuncia plan del Gobierno para desplazar a productores",
-      "url": "https://almomento.net/pld-denuncia-plan-del-gobierno-para-desplazar-a-productores/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El experto agropecuario Carlos Segura Foster denunció que el Gobierno del Partido Revolucionario Moderno (PRM) mantiene un plan que, según afirmó…",
-      "image": "",
-      "published": "2026-11-29T06:00:08+00:00"
-    },
-    {
-      "title": "El Niño amenaza la producción agrícola, el suministro de agua y la energía en América Latina",
-      "url": "https://hoy.com.do/el-mundo/nino-amenaza-produccion-agricola-suministro-agua-energia-america-latina_1110048.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El fenómeno podría alcanzar una intensidad extraordinaria entre finales de 2026 y comienzos de 2027; sequías en Centroamérica e inundaciones en el Cono Sur ponen a…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/09/03/6a99b3f11ba67.jpeg",
-      "published": "2026-11-29T05:40:00+00:00"
-    },
-    {
-      "title": "Cuando el partido está por encima de la conciencia",
-      "url": "https://hoy.com.do/opinion/partido-encima-conciencia_1110154.html",
-      "source": "Hoy",
-      "category": "Política",
-      "regions": [],
-      "preview": "La disonancia cognitiva explica por qué algunos ciudadanos justifican en sus propias organizaciones políticas lo que condenan en sus adversarios",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/27/6b09a134042bc.jpeg",
-      "published": "2026-11-29T05:30:00+00:00"
-    },
-    {
-      "title": "R. Dominicana enfrentará a Mali en el Mundial Sub-17 de Catar",
-      "url": "https://almomento.net/r-dominicana-enfrentara-a-mali-en-el-mundial-sub-17-de-catar/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "DOHA.– La selección de República Dominicana se enfrentará a Mali el próximo martes 1 de diciembre en los dieciseisavos de final del Mundial de fútbol masculino…",
-      "image": "",
-      "published": "2026-11-29T05:00:52+00:00"
-    },
-    {
-      "title": "SEMMA supera 203 mil afiliados e incorpora a 400 prestadores",
-      "url": "https://almomento.net/semma-supera-203-mil-afiliados-e-incorpora-a-400-prestadores/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- La Administradora de Riesgos de Salud para Maestros (ARS SEMMA) superó los 203 mil afiliados y amplió su red con la incorporación de más de 400…",
-      "image": "",
-      "published": "2026-11-29T05:00:48+00:00"
-    },
-    {
-      "title": "La economía crece, pero ¿por qué el dinero no alcanza? (OPINION)",
-      "url": "https://almomento.net/la-economia-crece-pero-por-que-el-dinero-no-alcanza-opinion/",
-      "source": "AlMomento",
-      "category": "Economía",
-      "regions": [],
-      "preview": "La República Dominicana continúa registrando resultados económicos que, vistos desde las estadísticas oficiales, reflejan crecimiento, inversión y dinamismo en…",
-      "image": "",
-      "published": "2026-11-29T05:00:46+00:00"
-    },
-    {
-      "title": "Vacío de poder y falta de liderazgo",
-      "url": "https://almomento.net/vacio-de-poder-y-falta-de-liderazgo/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "“Cuando un pueblo pierde la capacidad de indignarse ante el robo de lo público, deja de ser una nación de ciudadanos para convertirse en un rebaño de cómplices”…",
-      "image": "",
-      "published": "2026-11-29T05:00:38+00:00"
-    },
-    {
-      "title": "Juramentan dirigentes del proyecto Raquel 28 en Valverde",
-      "url": "https://almomento.net/juramentan-dirigentes-del-proyecto-raquel-28-en-valverde/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "MAO.– El coordinador nacional del proyecto Raquel 28, Adolfo Pérez, encabezó este sábado la juramentación de dirigentes en la provincia Valverde, como parte de los…",
-      "image": "",
-      "published": "2026-11-29T05:00:26+00:00"
-    },
-    {
-      "title": "República Dominicana aplasta a Colombia en clasificatorio FIBA",
-      "url": "https://almomento.net/republica-dominicana-aplasta-a-colombia-en-clasificatorio-fiba/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "CALI, Colombia.- La selección de baloncesto de mayores de República Dominicana propinó una contundente derrota 110-68 a Colombia, en su propia casa, para colocarse…",
-      "image": "",
-      "published": "2026-11-29T05:00:17+00:00"
-    },
-    {
-      "title": "Centro y San José se imponen en Basket Superior de Higüey",
-      "url": "https://almomento.net/centro-y-san-jose-se-imponen-en-basket-superior-de-higuey/",
-      "source": "AlMomento",
-      "category": "Deportes",
+      "title": "Reportan fallecimiento de hombre tras sufrir un infarto en Higüey",
+      "url": "https://bavarodigital.net/reportan-fallecimiento-de-hombre-tras-sufrir-un-infarto-en-higuey/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
       "regions": [
         "Higüey"
       ],
-      "preview": "HIGÜEY.- Las escuadras de los clubes Centro y San José se impusieron en la jornada de este viernes en la serie regular del 51 Torneo de Baloncesto Superior de La…",
+      "preview": "HIGÜEY, LA ALTAGRACIA.– Una familia higüeyana está de luto tras reportarse el fallecimiento de un hombre identificado hasta el momento como Johan, quien habría…",
       "image": "",
-      "published": "2026-11-29T05:00:15+00:00"
+      "published": "2026-11-29T14:04:00+00:00"
     },
     {
-      "title": "\"Frankie\" Montás regresa a los Rojos con un contrato de un año",
-      "url": "https://eldia.com.do/frankie-montas-regresa-a-los-rojos-con-un-contrato-de-un-ano/",
-      "source": "El Día",
+      "title": "OMS pide a EE.UU. levantar las sanciones a Cuba por su impacto sanitario",
+      "url": "https://noticiassin.com/mundo/europa/2026/11/29/oms-pide-a-ee-uu-levantar-sanciones-a-cuba-por-su-sanidad-2179003/",
+      "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Los Rojos llegaron a un acuerdo por un año con el derecho dominicano Francelis “Frankie” Montás, le informó una…",
+      "preview": "OMS pide a EE.UU. levantar sanciones a Cuba por su impacto en la salud y la vacunación infantil.",
       "image": "",
-      "published": "2026-11-29T04:57:07+00:00"
+      "published": "2026-11-29T14:03:59+00:00"
     },
     {
-      "title": "Hazaña en el Escogido: Erik González es el cuarto con 400 hits en la historia",
-      "url": "https://eldia.com.do/hazana-en-el-escogido-erik-gonzalez-es-el-cuarto-con-400-hits-en-la-historia/",
-      "source": "El Día",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Un machucón al campocorto se convirtió este sábado en el imparable número 400 en series regulares de la Lidom…",
-      "image": "",
-      "published": "2026-11-29T04:44:31+00:00"
-    },
-    {
-      "title": "La unidad en la diversidad",
-      "url": "https://hoy.com.do/opinion/unidad-diversidad_1110008.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Nuestro partido dispone de organismos y canales institucionales para escuchar inquietudes, conocer planteamientos y procurar soluciones.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/26/6b084446e58fe.png",
-      "published": "2026-11-29T04:40:00+00:00"
-    },
-    {
-      "title": "Ozuna dispara dos jonrones y Luis García Jr. la saca en su debut para conducir a los Gigantes sobre los Tigres",
-      "url": "https://eldia.com.do/ozuna-dispara-dos-jonrones-y-luis-garcia-jr-la-saca-en-su-debut-para-conducir-a-los-gigantes-sobre-los-tigres/",
-      "source": "El Día",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Marcell Ozuna conectó dos cuadrangulares y remolcó cuatro carreras, mientras que Luis García Jr. también se…",
-      "image": "",
-      "published": "2026-11-29T04:30:51+00:00"
-    },
-    {
-      "title": "Joan Adón y el relevo de las Águilas se lucen para vencer a los Leones",
-      "url": "https://eldia.com.do/joan-adon-y-el-relevo-de-las-aguilas-se-lucen-para-vencer-a-los-leones/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Con una sólida apertura de Joan Adón, respaldada por cuatro entradas en blanco y sin hits del relevo y una…",
-      "image": "",
-      "published": "2026-11-29T04:16:25+00:00"
-    },
-    {
-      "title": "Simón y Alcántara lideran remontada de los Toros sobre las Estrellas",
-      "url": "https://eldia.com.do/simon-y-alcantara-lideran-remontada-de-los-toros-sobre-las-estrellas/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Ronny Simón remolcó dos carreras, incluidas las del empate y la ventaja, Ismael Alcántara brilló con el madero…",
-      "image": "",
-      "published": "2026-11-29T04:05:38+00:00"
-    },
-    {
-      "title": "Artes Marciales exaltará a 22 nuevos inmortales en la RD",
-      "url": "https://almomento.net/artes-marciales-exaltara-a-22-nuevos-inmortales-en-la-rd/",
+      "title": "Banreservas celebra primer año de su Centro Cultural en Santiago",
+      "url": "https://almomento.net/banreservas-celebra-primer-ano-de-su-centro-cultural-en-santiago/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.- El Salón de la Fama de las Artes Marciales de la República Dominicana (SAFAMRD) exaltará este domingo 29 de noviembre a 22 nuevos inmortales…",
+      "preview": "SANTIAGO.– El Centro Cultural Banreservas celebró su primer aniversario en Santiago con una actividad encabezada por el presidente ejecutivo de la entidad bancaria…",
       "image": "",
-      "published": "2026-11-29T04:00:26+00:00"
+      "published": "2026-11-29T14:00:49+00:00"
     },
     {
-      "title": "¿No lo leíste? Resumen de las ediciones impresas de la semana del HOY",
-      "url": "https://hoy.com.do/el-pais/leiste-resumen-ediciones-impresas-semana-hoy_1109786.html",
+      "title": "Obesidad y climaterio: cuando el peso también habla de hormonas, músculo y metabolismo",
+      "url": "https://noticiassin.com/salud/2026/11/29/obesidad-en-el-climaterio-hormonas-musculo-y-metabolismo-2178999/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "En el climaterio, el aumento de peso puede señalar cambios hormonales, pérdida muscular y mayor riesgo cardiometabólico.",
+      "image": "",
+      "published": "2026-11-29T13:56:13+00:00"
+    },
+    {
+      "title": "(+VIDEO) Mujeres salen ilesas tras volcarse e incendiarse yipeta en Guaymate, La Romana",
+      "url": "https://bavarodigital.net/video-mujeres-salen-ilesas-tras-volcarse-e-incendiarse-yipeta-en-guaymate-la-romana/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "La Romana"
+      ],
+      "preview": "GUAYMATE, LA ROMANA.– Un gran susto vivieron varias mujeres la noche de este sábado 28 de noviembre de 2026, luego de que la yipeta en la que se desplazaban se…",
+      "image": "",
+      "published": "2026-11-29T13:47:45+00:00"
+    },
+    {
+      "title": "La participación electoral roza el 46% en España y supera en cinco puntos la de 2023",
+      "url": "https://noticiassin.com/mundo/espana/2026/11/29/la-participacion-electoral-roza-el-46-en-espana-y-supera-2023-2178993/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La participación alcanza el 45,54 % y supera en 5,06 puntos la de 2023.",
+      "image": "",
+      "published": "2026-11-29T13:47:08+00:00"
+    },
+    {
+      "title": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas este domingo",
+      "url": "https://eldia.com.do/las-visiones-politicas-contrapuestas-que-reflejan-la-espana-dividida-que-acude-a-las-urnas-este-domingo/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. En un discurso pronunciado en un cuadrilátero de lucha libre en la isla de Tenerife en el marco de su campaña…",
+      "image": "",
+      "published": "2026-11-29T13:47:00+00:00"
+    },
+    {
+      "title": "Video: el ultraderechista Santiago Abascal pide votar en masa para no arrepentirse del resultado",
+      "url": "https://hoy.com.do/el-mundo/europa/video-ultraderechista-santiago-abascal-pide-votar-masa-arrepentirse-resultado_1110273.html",
       "source": "Hoy",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Les traemos un resumen de las principales noticias ocurridas en la semana, empezando por lunes 23 de noviembre de 2026 hasta la edición de ayer sábado 28 de…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/26/6b08c1e92d7ab.jpeg",
-      "published": "2026-11-29T04:00:00+00:00"
+      "preview": "En su opinión, una votación masiva legitima la democracia y es el mayor ejercicio de la soberanía que pueden hacer los españoles, además de negar las tesis de que…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/29/6b0c2b8db8984.jpeg",
+      "published": "2026-11-29T13:41:45+00:00"
     },
     {
-      "title": "Dos jóvenes resultan heridos en accidente de tránsito en carretera El Seibo-Hato Mayor",
-      "url": "https://eltiempo.com.do/en-el-este/dos-jovenes-resultan-heridos-en-accidente-de-transito-en-carretera-el-seibo-hato-mayor/",
+      "title": "“La Brisita ya llegó”: Gobierno inicia este domingo la entrega del bono de RD$1,500",
+      "url": "https://eldia.com.do/la-brisita-ya-llego-gobierno-inicia-este-domingo-la-entrega-del-bono-de-rd1500/",
+      "source": "El Día",
+      "category": "Política",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – El Gobierno dominicano comienza este domingo 29 de noviembre, a partir del mediodía, la…",
+      "image": "",
+      "published": "2026-11-29T13:41:07+00:00"
+    },
+    {
+      "title": "Águilas remontan ante Escogido y ganan 4-2",
+      "url": "https://noticia.do/aguilas-escogido-4-2/",
+      "source": "Noticia.do",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "Noticia.do Águilas remontan ante Escogido y ganan 4-2 Las Águilas Cibaeñas vencieron 4-2 al Escogido, sumaron su cuarto triunfo en cinco juegos y reciben este…",
+      "image": "",
+      "published": "2026-11-29T13:39:08+00:00"
+    },
+    {
+      "title": "Video: la izquierdista Ada Colau dice al votar que las mujeres no estarán \"calladitas\"",
+      "url": "https://hoy.com.do/el-mundo/europa/video-izquierdista-ada-colau-dice-votar-mujeres-estaran-calladitas_1110272.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Aludía a sí a la polémica creada en el último debate electoral, el jueves pasado, entre los cuatro principales candidatos, cuando el líder del PP, Alberto Núñez…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/11/29/6b0c29ba82e89.r_d.960-645-6250.jpeg",
+      "published": "2026-11-29T13:35:58+00:00"
+    },
+    {
+      "title": "MIVED entrega ayudas a familias afectadas y revisa obras de viviendas en Barahona",
+      "url": "https://noticiassin.com/pais/gobierno/2026/11/29/mived-entrega-ayudas-y-supervisa-viviendas-para-afectados-en-barahona-2178986/",
+      "source": "Noticias SIN",
+      "category": "Vivienda",
+      "regions": [],
+      "preview": "MIVED entregó ayudas a familias afectadas en Barahona y supervisó avances de viviendas para su reubicación.",
+      "image": "",
+      "published": "2026-11-29T13:34:28+00:00"
+    },
+    {
+      "title": "Wall Street prevé recuperación de Nvidia tras caída de sus acciones",
+      "url": "https://noticiassin.com/mundo/mundo-general/2026/11/29/wall-street-preve-alza-de-nvidia-hacia-2027-pese-a-su-caida-2178983/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Wall Street ve posible alza de Nvidia hacia 2027, pese a que sus acciones siguen 38% debajo del máximo histórico.",
+      "image": "",
+      "published": "2026-11-29T13:34:10+00:00"
+    },
+    {
+      "title": "OMS ve sanciones EEUU contra Cuba dificulta sistema de salud",
+      "url": "https://almomento.net/oms-ve-sanciones-eeuu-contra-cuba-dificulta-sistema-de-salud/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "LA HABANA 29 Nov.- El director general de la Organización Mundial de la Salud (OMS), Tedros Adhanom Ghebreyesus, ha pedido a Estados Unidos que ponga fin a las…",
+      "image": "",
+      "published": "2026-11-29T13:30:07+00:00"
+    },
+    {
+      "title": "Del aula a las calles: el otoño de protestas que sacude a Europa",
+      "url": "https://hoy.com.do/el-mundo/aula-calles-otono-protestas-sacude-europa_1110186.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Desde septiembre, las movilizaciones estudiantiles se han sucedido en distintos países europeos: en Francia, los alumnos han bloqueado los liceos",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/09/28/6abac579aaa0c.jpeg",
+      "published": "2026-11-29T13:30:00+00:00"
+    },
+    {
+      "title": "El Papa León XIV recuerda a los 11 nuevos beatos españoles asesinados durante la Guerra Civil",
+      "url": "https://eldia.com.do/el-papa-leon-xiv-recuerda-a-los-11-nuevos-beatos-espanoles-asesinados-durante-la-guerra-civil/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Ciudad del Vaticano.- El papa León XIV recordó este domingo a los once nuevos beatos españoles, Ignacio Aláez…",
+      "image": "",
+      "published": "2026-11-29T13:29:05+00:00"
+    },
+    {
+      "title": "ITLA apuesta por la formación en tecnologías cuánticas con nuevo diplomado",
+      "url": "https://noticiassin.com/pais/educacion/2026/11/29/itla-abre-diplomado-en-computacion-cuantica-para-profesionales-2178982/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "ITLA abrió un diplomado en computación cuántica para más de 150 profesionales y fortalecer capacidades científicas del país.",
+      "image": "",
+      "published": "2026-11-29T13:28:46+00:00"
+    },
+    {
+      "title": "Entregan obra de renovación del Monumento a los Restauradores",
+      "url": "https://almomento.net/entregan-obra-de-renovacion-del-monumento-a-los-restauradores/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTIAGO DE LOS CABALLEROS.– El presidente Luis Abinader y el ministro de Turismo, David Collado, entregaron este sábado el remozamiento del Monumento a los Héroes…",
+      "image": "",
+      "published": "2026-11-29T13:25:22+00:00"
+    },
+    {
+      "title": "El líder conservador español Feijóo vota en Madrid con confianza en el sistema electoral",
+      "url": "https://hoy.com.do/el-mundo/europa/lider-conservador-espanol-feijoo-vota-madrid-confianza-sistema-electoral_1110271.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Están convocados 38,6 millones de electores, de los que 35,9 millones residen en España, y que podrán votar hasta las 20.00 horas (19.00 GMT) para elegir a los 350…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/29/6b0c27917b646.jpeg",
+      "published": "2026-11-29T13:24:56+00:00"
+    },
+    {
+      "title": "Sistema anticiclónico favorecerá ambiente soleado y escasas lluvias este domingo",
+      "url": "https://eltiempo.com.do/nacionales/sistema-anticiclonico-favorecera-ambiente-soleado-y-escasas-lluvias-este-domingo/",
       "source": "El Tiempo",
-      "category": "Tránsito",
+      "category": "Medioambiente",
       "regions": [],
-      "preview": "EL SEIBO.– Dos jóvenes resultaron heridos la noche de este sábado tras colisionar la pasola... La entrada Dos jóvenes resultan heridos en accidente de tránsito en…",
+      "preview": "Punta Cana. Este domingo predominarán las condiciones de tiempo mayormente soleado y de escasas lluvias... La entrada Sistema anticiclónico favorecerá ambiente…",
       "image": "",
-      "published": "2026-11-29T03:31:35+00:00"
+      "published": "2026-11-29T13:24:34+00:00"
     },
     {
-      "title": "China advierte que «reunificación» con Taiwán es «inevitable», tras los comicios locales",
-      "url": "https://noticiassin.com/mundo/asia/2026/11/29/china-califica-de-inevitable-la-reunificacion-con-taiwan-tras-los-comicios-locales-2178937/",
+      "title": "El brote de ébola en el Congo deja ya más de 6,000 muertos",
+      "url": "https://noticiassin.com/mundo/africa/2026/11/29/brote-de-ebola-en-la-rdc-deja-mas-de-6-000-muertos-2178978/",
       "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Pekín calificó de inevitable la reunificación con Taiwán tras las locales, pese al avance del PDP.",
+      "preview": "El brote de ébola en la RDC supera ya las 6,000 muertes y acumula 12,254 contagios confirmados.",
       "image": "",
-      "published": "2026-11-29T03:02:02+00:00"
+      "published": "2026-11-29T13:22:57+00:00"
     },
     {
-      "title": "Abel Ferreira tras ganar la Copa Libertadores: «Fue una victoria justa»",
-      "url": "https://noticiassin.com/deportes/futbol/2026/11/29/abel-ferreira-victoria-justa-de-palmeiras-en-la-libertadores-2178934/",
+      "title": "La policía rusa efectúa nuevas redadas para prevenir protestas juveniles contra el Kremlin",
+      "url": "https://noticiassin.com/mundo/europa/2026/11/29/policia-rusa-intensifica-redadas-para-frenar-protestas-juveniles-2178975/",
+      "source": "Noticias SIN",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "La policía rusa redobla redadas y advertencias a jóvenes para frenar posibles protestas contra el Kremlin.",
+      "image": "",
+      "published": "2026-11-29T13:22:39+00:00"
+    },
+    {
+      "title": "Policía ocupa 64 armas de fuego y desmantela taller clandestino de fabricación ilegal",
+      "url": "https://eldia.com.do/policia-ocupa-64-armas-de-fuego-y-desmantela-taller-clandestino-de-fabricacion-ilegal/",
+      "source": "El Día",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.- La Policía Nacional ocupó 64 armas de fuego, entre ellas 37 pistolas, 17 escopetas, nueve…",
+      "image": "",
+      "published": "2026-11-29T13:22:06+00:00"
+    },
+    {
+      "title": "Elecciones en España: qué dominicanos pueden votar",
+      "url": "https://noticia.do/elecciones-espana-dominicanos/",
+      "source": "Noticia.do",
+      "category": "Política",
+      "regions": [],
+      "preview": "Noticia.do Elecciones en España: qué dominicanos pueden votar España, elecciones en España, diáspora dominicana, nacionalidad española, Pedro Sánchez, Alberto Núñez…",
+      "image": "",
+      "published": "2026-11-29T13:20:27+00:00"
+    },
+    {
+      "title": "RD conmemora el Día Internacional para la Eliminación del Matrimonio Infantil",
+      "url": "https://noticiassin.com/pais/nacional/2026/11/29/republica-dominicana-conmemora-dia-contra-el-matrimonio-infantil-2178968/",
       "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Ferreira afirmó que Palmeiras mereció el título tras vencer 1-0 a Estudiantes en la final de la Libertadores.",
+      "preview": "RD conmemora el día contra el matrimonio infantil y reafirma acciones para erradicar uniones tempranas hacia 2030.",
       "image": "",
-      "published": "2026-11-29T02:16:36+00:00"
+      "published": "2026-11-29T13:18:21+00:00"
+    },
+    {
+      "title": "Los españoles votan en una elección marcada por la vivienda y posibles avances ultraderechistas",
+      "url": "https://eldia.com.do/los-espanoles-votan-en-una-eleccion-marcada-por-la-vivienda-y-posibles-avances-ultraderechistas/",
+      "source": "El Día",
+      "category": "Vivienda",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. MADRID (AP) — Millones de españoles acuden el domingo a las urnas para votar en una elección nacional que gira…",
+      "image": "",
+      "published": "2026-11-29T13:18:18+00:00"
+    },
+    {
+      "title": "Joel Santos anuncia inicio de trabajos para fortalecer el suministro eléctrico en Las Terrenas",
+      "url": "https://hoy.com.do/el-pais/joel-santos-anuncia-inicio-trabajos-fortalecer-suministro-electrico-terrenas_1110270.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [
+        "Samaná"
+      ],
+      "preview": "Los trabajos previstos para diciembre incluyen una nueva línea de transmisión de 138 kV para atender el crecimiento de la demanda eléctrica en esa zona turística",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/29/6b0c260d804f0.jpeg",
+      "published": "2026-11-29T13:18:11+00:00"
+    },
+    {
+      "title": "Ecuador elige autoridades locales en elecciones marcadas por pulso entre Noboa y correísmo",
+      "url": "https://hoy.com.do/el-mundo/ecuador-elige-autoridades-locales-elecciones-marcadas-pulso-noboa-correismo_1110269.html",
+      "source": "Hoy",
+      "category": "Política",
+      "regions": [],
+      "preview": "La atención está puesta en las principales ciudades como Quito, Guayaquil, Cuenca y Manta, así como sus respectivas provincias",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/29/6b0c255063794.jpeg",
+      "published": "2026-11-29T13:15:06+00:00"
+    },
+    {
+      "title": "¿Por qué marchará la Fuerza del Pueblo y cuál será su ruta este domingo?",
+      "url": "https://hoy.com.do/el-pais/marchara-fuerza-pueblo-sera-ruta-domingo_1110268.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Los organizadores recorrieron la noche de este sábado la ruta de la movilización para ultimar detalles. La marcha iniciará a las 10:00 de la mañana y concluirá con…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/29/6b0c23e09c723.jpeg",
+      "published": "2026-11-29T13:10:04+00:00"
+    },
+    {
+      "title": "Una jueza mexicana procesa al ‘Chapo Isidro’ y a otros dos de sus principales colaboradores",
+      "url": "https://eldia.com.do/una-jueza-mexicana-procesa-al-chapo-isidro-y-a-otros-dos-de-sus-principales-colaboradores/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Ciudad de México (EFE).- Una jueza mexicana vinculó a proceso este sábado a Fausto Isidro Meza Flores, alias El…",
+      "image": "",
+      "published": "2026-11-29T13:07:26+00:00"
+    },
+    {
+      "title": "Medio Ambiente otorga permisos ambientales para los tres tramos de la Autopista del Ámbar",
+      "url": "https://eldia.com.do/medio-ambiente-otorga-permisos-ambientales-para-los-tres-tramos-de-la-autopista-del-ambar/",
+      "source": "El Día",
+      "category": "Medioambiente",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – El Ministerio de Medio Ambiente y Recursos Naturales otorgó las autorizaciones ambientales…",
+      "image": "",
+      "published": "2026-11-29T13:06:08+00:00"
+    },
+    {
+      "title": "Indomet prevé ambiente caluroso para este domingo",
+      "url": "https://hoy.com.do/el-pais/indomet-preve-ambiente-caluroso-domingo_1110267.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El Indomet señaló que las temperaturas continuarán calurosas durante el día, debido al viento del este, por lo que recomienda ingerir suficientes líquidos, utilizar…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/29/6b0c229403e6d.webp",
+      "published": "2026-11-29T13:04:15+00:00"
+    },
+    {
+      "title": "República Dominicana mantiene una de las tasas de dengue más bajas de América pese a brotes focalizados en el este",
+      "url": "https://eldia.com.do/republica-dominicana-mantiene-una-de-las-tasas-de-dengue-mas-bajas-de-america-pese-a-brotes-focalizados-en-el-este/",
+      "source": "El Día",
+      "category": "Salud",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.- Con un acumulado de 699 casos confirmados en lo que va de 2026, la República Dominicana se…",
+      "image": "",
+      "published": "2026-11-29T13:03:59+00:00"
+    },
+    {
+      "title": "Ayuntamiento de Verón–Punta Cana acoge jornada de formación para líderes comunitarios",
+      "url": "https://bavarodigital.net/ayuntamiento-de-veron-punta-cana-acoge-jornada-de-formacion-para-lideres-comunitarios/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "VERÓN–PUNTA CANA.– Con el propósito de fortalecer el liderazgo comunitario y promover una mayor participación ciudadana, el Ayuntamiento de Verón–Punta Cana fue…",
+      "image": "",
+      "published": "2026-11-29T13:01:52+00:00"
+    },
+    {
+      "title": "Puntacana Resort reúne a aficionados del tenis con el reconocido argentino Tomás Martín Etcheverry",
+      "url": "https://bavarodigital.net/puntacana-resort-reune-a-aficionados-del-tenis-con-el-reconocido-argentino-tomas-martin-etcheverry/",
+      "source": "Bávaro Digital",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "PUNTA CANA, LA ALTAGRACIA.– El tenis internacional tuvo un encuentro especial con la comunidad deportiva de Punta Cana, con la visita del reconocido tenista…",
+      "image": "",
+      "published": "2026-11-29T12:59:37+00:00"
+    },
+    {
+      "title": "Comienza la votación de las elecciones locales en Ecuador, un nuevo pulso entre Noboa y el correísmo",
+      "url": "https://eldia.com.do/comienza-la-votacion-de-las-elecciones-locales-en-ecuador-un-nuevo-pulso-entre-noboa-y-el-correismo/",
+      "source": "El Día",
+      "category": "Política",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Quito.- La votación de las elecciones locales de Ecuador comenzó este domingo para escoger a 24 prefectos…",
+      "image": "",
+      "published": "2026-11-29T12:46:54+00:00"
+    },
+    {
+      "title": "Sistema anticiclónico favorecerá un domingo soleado y caluroso con chubascos aislados",
+      "url": "https://eldia.com.do/sistema-anticiclonico-favorecera-un-domingo-soleado-y-caluroso-con-chubascos-aislados/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – La incidencia de un sistema anticiclónico favorecerá condiciones mayormente soleadas y…",
+      "image": "",
+      "published": "2026-11-29T12:41:51+00:00"
+    },
+    {
+      "title": "Los dedos también hablan: cuatro gestos que debemos evitar en la mesa",
+      "url": "https://hoy.com.do/vivir/dedos-tambien-hablan-cuatro-gestos-debemos-evitar-mesa_1109761.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La buena educación no solo se refleja en el uso correcto de los cubiertos; también se manifiesta en los movimientos de nuestras manos, la forma de conversar y el…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/11/24/6b0603e680b77.r_d.1000-666-6000.jpeg",
+      "published": "2026-11-29T12:40:00+00:00"
+    },
+    {
+      "title": "UFHEC celebra su graduación número 50 e inviste a 440 nuevos profesionales en La Romana",
+      "url": "https://bavarodigital.net/ufhec-celebra-su-graduacion-numero-50-e-inviste-a-440-nuevos-profesionales-en-la-romana/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "La Romana"
+      ],
+      "preview": "LA ROMANA, REPÚBLICA DOMINICANA.– La Universidad Federico Henríquez y Carvajal (UFHEC) celebró su quincuagésima graduación ordinaria, durante la cual fueron…",
+      "image": "",
+      "published": "2026-11-29T12:18:39+00:00"
+    },
+    {
+      "title": "¿Cuáles números salieron este 28 de noviembre de 2026 en la lotería? Aquí están los resultados",
+      "url": "https://eldia.com.do/cuales-numeros-salieron-este-28-de-noviembre-de-2026-en-la-loteria-aqui-estan-los-resultados/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – Resultados de los principales sorteos de loterías nacionales e internacionales…",
+      "image": "",
+      "published": "2026-11-29T12:13:42+00:00"
+    },
+    {
+      "title": "PMA advierte Haití enfrenta niveles récord de hambre",
+      "url": "https://almomento.net/pma-advierte-haiti-enfrenta-niveles-record-de-hambre/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "PANAMÁ.– Haití atraviesa una de las peores crisis alimentarias de su historia reciente, con niveles récord de hambre y una proyección de más de seis millones de…",
+      "image": "",
+      "published": "2026-11-29T12:09:51+00:00"
+    },
+    {
+      "title": "Miles de vuelos retrasados por tormentas y nevadas en EEUU",
+      "url": "https://almomento.net/miles-de-vuelos-retrasados-por-tormentas-y-nevadas-en-eeuu/",
+      "source": "AlMomento",
+      "category": "Medioambiente",
+      "regions": [],
+      "preview": "MIAMI, Florida.- Las tormentas, nevadas y bajas temperaturas continuaban afectando este viernes a distintas regiones de Estados Unidos, luego del Día de Acción de…",
+      "image": "",
+      "published": "2026-11-29T12:04:17+00:00"
+    },
+    {
+      "title": "ESPAÑA: Feijóo, Sánchez y Abascal llama votar «sin miedo»",
+      "url": "https://almomento.net/espana-feijoo-sanchez-y-abascal-llama-votar-sin-miedo/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MADRID.- Los principales candidatos a la Presidencia del Gobierno de España hicieron este domingo un llamado a la ciudadanía para que acuda a las urnas y participe…",
+      "image": "",
+      "published": "2026-11-29T12:00:19+00:00"
+    },
+    {
+      "title": "Haitianos comienzan a regresar a sus hogares tras recuperación de zonas controladas por pandillas",
+      "url": "https://bavarodigital.net/haitianos-comienzan-a-regresar-a-sus-hogares-tras-recuperacion-de-zonas-controladas-por-pandillas/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "HAITÍ.– Miles de ciudadanos haitianos desplazados por la violencia comienzan a retornar a sus comunidades, tras el avance de las operaciones de seguridad destinadas…",
+      "image": "",
+      "published": "2026-11-29T11:40:32+00:00"
+    },
+    {
+      "title": "Inversionistas internacionales ven RD en ruta grado inversión",
+      "url": "https://almomento.net/inversionistas-internacionales-ven-rd-en-ruta-grado-inversion/",
+      "source": "AlMomento",
+      "category": "Economía",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- El gobernador del Banco Central de la República Dominicana (BCRD), Héctor Valdez Albizu, recibió a una delegación de la firma estadounidense…",
+      "image": "",
+      "published": "2026-11-29T11:39:53+00:00"
+    },
+    {
+      "title": "Economista pide prudencia con los subsidios a los combustibles",
+      "url": "https://almomento.net/economista-pide-prudencia-con-los-subsidios-a-los-combustibles/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO. – El director de la Escuela de Economía de la Pontificia Universidad Católica Madre y Maestra (PUCMM), Raúl Ovalle, respaldó el llamado del…",
+      "image": "",
+      "published": "2026-11-29T11:35:57+00:00"
+    },
+    {
+      "title": "La extracción dental terminó, pero el cuidado en casa comienza",
+      "url": "https://hoy.com.do/opinion/extraccion-dental-termino-cuidado-casa-comienza_1110135.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La recuperación no depende exclusivamente de la habilidad del profesional que realiza la extracción.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c109fc9e2d.png",
+      "published": "2026-11-29T11:10:00+00:00"
+    },
+    {
+      "title": "Caso Viettel genera tensiones geopolíticas en R. Dominicana",
+      "url": "https://almomento.net/viettel-tecnologia-y-tensiones-geopoliticas-en-r-dominicana/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO, (Prensa Latina).– La concesión otorgada a la empresa vietnamita Viettel para operar en el mercado de las telecomunicaciones de República Dominicana…",
+      "image": "",
+      "published": "2026-11-29T11:00:09+00:00"
+    },
+    {
+      "title": "PLD denuncia «plan» oficial para desplazar a productores",
+      "url": "https://almomento.net/pld-denuncia-plan-del-gobierno-para-desplazar-a-productores/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El experto agropecuario Carlos Segura Foster denunció que el Gobierno del Partido Revolucionario Moderno (PRM) mantiene un plan que, según afirmó…",
+      "image": "",
+      "published": "2026-11-29T11:00:08+00:00"
+    },
+    {
+      "title": "Ecuador suma 34 fallecidos por fenómeno atmosférico El Niño",
+      "url": "https://almomento.net/ecuador-suma-34-fallecidos-por-fenomeno-atmosferico-el-nino/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MADRID 29 Nov.- Un total de 34 personas han muerto desde el inicio del fenómeno meteorológico El Niño en Ecuador, según ha informado en su último balance el…",
+      "image": "",
+      "published": "2026-11-29T10:44:09+00:00"
+    },
+    {
+      "title": "Dos petroleros incendiados tras chocar contra minas en Ormuz",
+      "url": "https://almomento.net/dos-petroleros-incendiados-tras-chocar-contra-minas-en-ormuz/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "TEHERAN 29 Nov.- Dos buques cisterna, uno de ellos un petrolero cargado con más de dos millones de barriles de crudo, han impactado contra minas navales en el…",
+      "image": "",
+      "published": "2026-11-29T10:30:15+00:00"
+    },
+    {
+      "title": "Rusia dice derriba más de 1.000 drones ucranianos en una noche",
+      "url": "https://almomento.net/rusia-dice-derriba-mas-de-1-000-drones-ucranianos-en-una-noche/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MOSCU 29 Nov.- Las autoridades de Rusia han anunciado este domingo el que han «interceptado y destruido» de 1.017 drones lanzados por el Ejército de Ucrania durante…",
+      "image": "",
+      "published": "2026-11-29T10:24:33+00:00"
+    },
+    {
+      "title": "Rusia toma otra localidad en la provincia de Dnipropetrovsk",
+      "url": "https://almomento.net/rusia-toma-otra-localidad-en-la-provincia-de-dnipropetrovsk/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MOSCU 29 Nov.- El Ministerio de Defensa ruso ha anunciado este domingo que sus tropas han tomado el control de la localidad de Kolomiytsi, en la provincia ucraniana…",
+      "image": "",
+      "published": "2026-11-29T10:20:31+00:00"
+    },
+    {
+      "title": "UCRANIA: 1 muerto y 4 heridos en ataque ruso ciudad Zaporiyia",
+      "url": "https://almomento.net/ucrania-1-muerto-y-4-heridos-en-ataque-ruso-ciudad-zaporiyia/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "KIEV 29 Nov.- Al menos una mujer ha fallecido y cuatro personas más, entre ellas un niño, han resultado heridas como consecuencia de un ataque ruso perpetrado…",
+      "image": "",
+      "published": "2026-11-29T10:18:38+00:00"
+    },
+    {
+      "title": "¡Domingo de playa, descanso y sol! Punta Cana despide noviembre con calor y posibles lluvias",
+      "url": "https://bavarodigital.net/domingo-de-playa-descanso-y-sol-punta-cana-despide-noviembre-con-calor-y-posibles-lluvias/",
+      "source": "Bávaro Digital",
+      "category": "Turismo",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "PUNTA CANA, LA ALTAGRACIA.– ¡Llegó el último domingo de noviembre! Este 29 de noviembre de 2026, Punta Cana amaneció con un cielo mayormente despejado y…",
+      "image": "",
+      "published": "2026-11-29T10:09:04+00:00"
+    },
+    {
+      "title": "Gigantes, Águilas y Toros ganan beisbol profesional dominicano",
+      "url": "https://almomento.net/gigantes-aguilas-y-toros-ganan-beisbol-profesional-dominicano/",
+      "source": "AlMomento",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- Los Gigantes del Cibao, las Águilas Cibaeñas y los Toros del Este consiguieron victorias este sábado en la jornada del campeonato de béisbol…",
+      "image": "",
+      "published": "2026-11-29T10:00:53+00:00"
     },
     {
       "title": "Partidos dominicanos reclaman más fondos para el año 2027",
@@ -330,444 +639,127 @@
       "regions": [],
       "preview": "SANTO DOMINGO.- Los partidos políticos de República Dominicana reclaman casi el doble de los recursos públicos previstos por el Gobierno para financiar sus…",
       "image": "",
-      "published": "2026-11-29T02:00:29+00:00"
+      "published": "2026-11-29T10:00:29+00:00"
     },
     {
-      "title": "Santiago enciende su tradicional espectáculo navideño Encantus",
-      "url": "https://almomento.net/santiago-enciende-su-tradicional-espectaculo-navideno-encantus/",
+      "title": "China cuestiona a EE.UU. por su posición sobre Viettel en la RD",
+      "url": "https://almomento.net/china-cuestiona-a-ee-uu-por-su-posicion-sobre-viettel-en-la-rd/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTIAGO DE LOS CABALLEROS.– El presidente Luis Abinader, el alcalde Ulises Rodríguez y la vicepresidenta Raquel Peña encabezaron la noche del viernes el encendido…",
+      "preview": "SANTO DOMINGO.- La disputa entre Estados Unidos y China por la participación de sus tecnologías en el sector de las telecomunicaciones dominicano sumó un nuevo…",
       "image": "",
-      "published": "2026-11-29T02:00:11+00:00"
+      "published": "2026-11-29T10:00:20+00:00"
     },
     {
-      "title": "Fuerza Aérea EE.UU. sufre un hackeo plataformas digitales",
-      "url": "https://almomento.net/hackeao-fuerza-aerea-ee-uu-expondria-informacion-militar-sensible/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "WASHINGTON.– La Fuerza Aérea de Estados Unidos sufrió una intrusión cibernética en una de sus principales plataformas digitales, un incidente que podría haber…",
-      "image": "",
-      "published": "2026-11-29T02:00:04+00:00"
-    },
-    {
-      "title": "Horror en Afganistán: los talibanes ordenan borrar los nombres de las mujeres de los documentos oficiales",
-      "url": "https://eldia.com.do/horror-en-afganistan-los-talibanes-ordenan-borrar-los-nombres-de-las-mujeres-de-los-documentos-oficiales/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. MADRID.– Los talibanes ordenaron eliminar los nombres propios de las mujeres de los documentos oficiales en la…",
-      "image": "",
-      "published": "2026-11-29T01:46:56+00:00"
-    },
-    {
-      "title": "Águilas Cibaeñas derrotan 4-2 al Escogido en el Estadio Quisqueya Juan Marichal",
-      "url": "https://noticiassin.com/deportes/beisbol/2026/11/29/aguilas-cibaenas-vencen-4-2-al-escogido-en-quisqueya-2178930/",
-      "source": "Noticias SIN",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Las Águilas Cibaeñas vencieron 4-2 al Escogido en la serie regular del béisbol invernal dominicano.",
-      "image": "",
-      "published": "2026-11-29T01:42:17+00:00"
-    },
-    {
-      "title": "Gigantes vencen 6-1 al Licey en el Estadio Julián Javier",
-      "url": "https://noticiassin.com/deportes/beisbol/2026/11/29/gigantes-del-cibao-vencen-6-1-al-licey-en-julian-javier-2178926/",
-      "source": "Noticias SIN",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Gigantes del Cibao dominaron 6-1 al Licey y sumaron otro triunfo en la serie regular.",
-      "image": "",
-      "published": "2026-11-29T01:32:14+00:00"
-    },
-    {
-      "title": "Antibióticos de oro muestran eficacia contra bacterias multirresistentes",
-      "url": "https://eltiempo.com.do/salud/antibioticos-de-oro-muestran-eficacia-contra-bacterias-multirresistentes/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta Cana. Investigadores desarrollan una nueva generación de antibióticos basados en oro, con resultados prometedores... La entrada Antibióticos de oro muestran…",
-      "image": "",
-      "published": "2026-11-29T01:12:34+00:00"
-    },
-    {
-      "title": "El panameño Gabriel gana la Red Bull Batalla Centroamérica",
-      "url": "https://www.diariolibre.com/revista/musica/2026/11/29/el-panameno-gabriel-gana-la-red-bull-batalla-centroamerica/3734594",
+      "title": "Resultados de las elecciones generales España y sus implicaciones",
+      "url": "https://www.diariolibre.com/mundo/espana/2026/11/29/resultados-de-las-elecciones-generales-espana-y-sus-implicaciones/3734741",
       "source": "Diario Libre",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "La emoción de Gabriel al escuchar su nombre como ganador de Red Bull Batalla Centroamérica fue tan genuina como la celebración que protagonizó sobre el escenario…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/crop-w1046-h698-el-panameno-gabriel-gana-la-red-bull-batalla-centroamerica-174be068-focus-0.13-0.37-400-300.jpg",
-      "published": "2026-11-29T01:09:00+00:00"
-    },
-    {
-      "title": "Cuba y Rusia buscan ampliar la producción automotriz en la isla",
-      "url": "https://almomento.net/cuba-y-rusia-buscan-ampliar-la-produccion-automotriz-en-la-isla/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "LA HABANA.- Cuba y Rusia firmaron un memorando de entendimiento para ampliar la producción automotriz en territorio cubano mediante el ensamblaje de vehículos…",
-      "image": "",
-      "published": "2026-11-29T01:00:19+00:00"
-    },
-    {
-      "title": "Condenan a 15 años un hombre que asesinó a un vecino haitiano",
-      "url": "https://almomento.net/condenan-a-15-anos-de-carcel-a-un-hombre-que-asesino-a-un-vecino-haitiano/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Santo Domingo, 28 nov.- Un tribunal de Santo Domingo Este condenó a 15 años de prisión a un hombre que durante una discusión asesinó el año pasado a un vecino de…",
-      "image": "",
-      "published": "2026-11-29T00:45:53+00:00"
-    },
-    {
-      "title": "“Mi padre me disfrazó por 10 años”: la afgana que vivió como niño para tener libertad",
-      "url": "https://eldia.com.do/mi-padre-me-disfrazo-por-10-anos-la-afgana-que-vivio-como-nino-para-tener-libertad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. A los cuatro años, Nilofar Ayoubi recibió una bofetada de un desconocido que la lanzó al suelo mientras jugaba…",
-      "image": "",
-      "published": "2026-11-29T00:36:04+00:00"
-    },
-    {
-      "title": "EEUU: Un terremoto de magnitud 5 sacude Los Ángeles",
-      "url": "https://almomento.net/eeuu-un-terremoto-de-magnitud-5-sacude-los-angeles/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "CALIFORNIA 28 Nov.- Un terremoto de magnitud 5 en la escala de Richter ha sacudido este sábado la costa del sur de California en el que es ya el mayor temblor…",
-      "image": "",
-      "published": "2026-11-29T00:30:54+00:00"
-    },
-    {
-      "title": "Casa del Cordón supera los 120,000 visitantes en dos años",
-      "url": "https://almomento.net/casa-del-cordon-supera-los-120000-visitantes-en-dos-anos/",
-      "source": "AlMomento",
-      "category": "Turismo",
-      "regions": [],
-      "preview": "SANTO DOMINGO. El Centro Cultural Taíno Casa del Cordón celebró su segundo aniversario con un fin de semana de puertas abiertas, tras recibir 120,258 visitantes…",
-      "image": "",
-      "published": "2026-11-29T00:27:33+00:00"
-    },
-    {
-      "title": "Abinader anuncia reconstrucción y entrega de 100 viviendas amuebladas para militares retirados",
-      "url": "https://bavarodigital.net/abinader-anuncia-reconstruccion-y-entrega-de-100-viviendas-amuebladas-para-militares-retirados/",
-      "source": "Bávaro Digital",
-      "category": "Vivienda",
-      "regions": [],
-      "preview": "SANTO DOMINGO, REPÚBLICA DOMINICANA.– El presidente Luis Abinader anunció este sábado 28 de noviembre de 2026 la reconstrucción y entrega de 100 viviendas…",
-      "image": "",
-      "published": "2026-11-28T23:54:45+00:00"
-    },
-    {
-      "title": "Recuperan zonas controladas por pandillas y haitianos regresan a sus hogares",
-      "url": "https://noticiassin.com/videos/noticias-sin-fin-de-semana/2026/11/28/operativos-en-haiti-recuperan-zonas-controladas-por-pandillas-2178911/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Operativos de seguridad permiten recuperar comunidades en Haití y el regreso de miles de desplazados a sus hogares.",
-      "image": "",
-      "published": "2026-11-28T23:52:08+00:00"
-    },
-    {
-      "title": "Familiares exigen justicia por muerte de joven en Villa Francisca",
-      "url": "https://noticiassin.com/videos/noticias-sin-fin-de-semana/2026/11/28/familiares-exigen-justicia-por-muerte-de-joven-en-villa-francisca-2178905/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Familiares de Francis Valenzuela exigen justicia y que el presunto agresor no quede impune tras el ataque mortal.",
-      "image": "",
-      "published": "2026-11-28T23:30:00+00:00"
-    },
-    {
-      "title": "¡Insólito! Embarcación se hunde con turistas a bordo en Playa Bibijagua, Punta Cana",
-      "url": "https://puntacanapost.com/insolito-embarcacion-se-hunde-con-turistas-a-bordo-en-playa-bibijagua-punta-cana/",
-      "source": "Punta Cana Post",
-      "category": "Turismo",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "«Una embarcación comenzó a hundirse mientras transportaba turistas en una de las playas de Punta Cana, obligando a movilizar unidades de emergencia en plena zona…",
-      "image": "",
-      "published": "2026-11-28T23:22:43+00:00"
-    },
-    {
-      "title": "Desmantelan estación clandestina de combustible en Sabana de la Mar",
-      "url": "https://eltiempo.com.do/en-el-este/desmantelan-estacion-clandestina-de-combustible-en-sabana-de-la-mar/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Sabana de la Mar. El Ministerio Público, en coordinación con el Ministerio de Industria, Comercio... La entrada Desmantelan estación clandestina de combustible en…",
-      "image": "",
-      "published": "2026-11-28T23:17:54+00:00"
-    },
-    {
-      "title": "Ascienden a 29 el número de centros de votación reubicados en Ecuador por las lluvias",
-      "url": "https://noticiassin.com/mundo/america/2026/11/28/cne-reubica-29-recintos-electorales-en-ecuador-por-las-lluvias-2178919/",
-      "source": "Noticias SIN",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "CNE reubicó 29 recintos electorales en seis provincias por las lluvias previas a las elecciones locales en Ecuador.",
-      "image": "",
-      "published": "2026-11-28T23:17:26+00:00"
-    },
-    {
-      "title": "Lidom: Toros remontan en el Micheli y barren la miniserie a Estrellas",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/11/28/lidom-toros-remontan-en-el-micheli-y-barren-la-miniserie-a-estrellas/3734602",
-      "source": "Diario Libre",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Ronny Simón remolcó dos carreras, incluyendo la del empate y la de la ventaja, Ismael Alcántara impactó con el bate y el bullpen taurino estuvo impecable para…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/lidom-toros-remontan-en-el-micheli-y-barren-la-miniserie-a-estrellas-b42d1292-focus-0.26-0.26-400-300.jpg",
-      "published": "2026-11-28T23:14:00+00:00"
-    },
-    {
-      "title": "Más de 25,500 españoles votaron en Argentina para las elecciones del domingo",
-      "url": "https://noticiassin.com/mundo/america/2026/11/28/mas-de-25-500-espanoles-votan-en-argentina-para-las-elecciones-espanolas-2178916/",
-      "source": "Noticias SIN",
       "category": "Política",
       "regions": [],
-      "preview": "Más de 25.500 españoles votaron en Argentina, el 5% de los convocados, en un proceso ordenado y transparente.",
-      "image": "",
-      "published": "2026-11-28T23:08:07+00:00"
+      "preview": "Los colegios electorales de España abrieron sus puertas a las 9:00 de la mañana de este domingo (4:00 de la madrugada en República Dominicana), conforme al horario…",
+      "image": "https://resources.diariolibre.com/images/2026/11/29/resultados-de-las-elecciones-generales-espana-y-sus-implicaciones-36663fd3-focus-0-0-400-300.jpg",
+      "published": "2026-11-29T09:01:00+00:00"
     },
     {
-      "title": "México y Canadá dan seguimiento a acuerdos Sheinbaum-Carney y fortalecen diálogo político",
-      "url": "https://noticiassin.com/mundo/america/2026/11/28/mexico-y-canada-refuerzan-dialogo-politico-tras-acuerdos-sheinbaum-carney-2178912/",
-      "source": "Noticias SIN",
-      "category": "Política",
+      "title": "El grifo de Rubio: Cuba aprende a vivir de la gasolina de su enemigo",
+      "url": "https://almomento.net/el-grifo-de-rubio-cuba-aprende-a-vivir-de-la-gasolina-de-su-enemigo/",
+      "source": "AlMomento",
+      "category": "Actualidad",
       "regions": [],
-      "preview": "México y Canadá reforzaron su diálogo político y dieron seguimiento a acuerdos derivados del encuentro Sheinbaum-Carney.",
+      "preview": "Washington amenaza con la fuerza mientras llena los tanques de La Habana. No es una contradicción: es una estrategia, y para el castrismo resulta más peligrosa que…",
       "image": "",
-      "published": "2026-11-28T23:02:35+00:00"
+      "published": "2026-11-29T09:00:33+00:00"
     },
     {
-      "title": "Pandilleros haitianos en Jamaica: alerta por Jimmy Chérizier",
-      "url": "https://www.diariolibre.com/mundo/haiti/2026/11/28/pandilleros-haitianos-en-jamaica-alerta-por-jimmy-cherizier/3734572",
+      "title": "Aunque me duela (OPINION)",
+      "url": "https://almomento.net/aunque-me-duela-opinion/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "En teoría, solo en teoría, se supone, solo se supone, que la República Dominicana es un país libre y soberano, dueño absoluto de su destino; que primero se hunde la…",
+      "image": "",
+      "published": "2026-11-29T09:00:23+00:00"
+    },
+    {
+      "title": "León XIV destaca el legado de los nuevos beatos españoles",
+      "url": "https://www.diariolibre.com/mundo/europa/2026/11/29/leon-xiv-destaca-el-legado-de-los-nuevos-beatos-espanoles/3734729",
       "source": "Diario Libre",
       "category": "Mundo",
       "regions": [],
-      "preview": "La Policía de Jamaica ha realizado operaciones de búsqueda para localizar al jefe pandillero haitiano Jimmy Chérizier, alias “Barbecue”, tras recibir informaciones…",
-      "image": "https://resources.diariolibre.com/images/2025/06/13/india-3-20250612105624600-5b7fc987-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:56:00+00:00"
+      "preview": "El papa León XIV recordó este domingo a los once nuevos beatos españoles, Ignacio Aláez Vaquero y otros diez compañeros asesinados en Madrid durante la Guerra…",
+      "image": "https://resources.diariolibre.com/images/2026/11/29/leon-xiv-destaca-el-legado-de-los-nuevos-beatos-espanoles-592922af-focus-0.08-0.29-400-300.jpg",
+      "published": "2026-11-29T08:46:00+00:00"
     },
     {
-      "title": "Embajada de China lanza contundente respuesta a declaraciones de embajadora de EE.UU. sobre Viettel en RD",
-      "url": "https://eldia.com.do/embajada-de-china-lanza-contundente-respuesta-a-declaraciones-de-embajadora-de-ee-uu-sobre-viettel-en-rd/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.– La Embajada de la República Popular China en República Dominicana manifestó su profundo…",
-      "image": "",
-      "published": "2026-11-28T22:55:51+00:00"
-    },
-    {
-      "title": "¡Peligro! Denuncian Tanque clandestino de gasoil junto a apartamentos en Lotificación Verón",
-      "url": "https://puntacanapost.com/peligro-denuncian-tanque-clandestino-de-gasoil-junto-a-apartamentos-en-lotificacion-veron/",
-      "source": "Punta Cana Post",
-      "category": "Vivienda",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "«Los residentes aseguran que el fuerte olor a gasoil no los deja dormir y cuestionan qué esperan las autoridades para intervenir antes de que ocurra una desgracia»…",
-      "image": "",
-      "published": "2026-11-28T22:53:18+00:00"
-    },
-    {
-      "title": "Las exportaciones de Guyana a Perú superaron los 52 millones de dólares en 2025",
-      "url": "https://noticiassin.com/mundo/america/2026/11/28/exportaciones-de-guyana-a-peru-superan-52-millones-en-2025-2178903/",
-      "source": "Noticias SIN",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Las exportaciones entre Guyana y Perú crecieron con fuerza en 2025, superando los 52 millones de dólares.",
-      "image": "",
-      "published": "2026-11-28T22:41:58+00:00"
-    },
-    {
-      "title": "José del Carmen Montero se une a Carolina Mejía PRM",
-      "url": "https://www.diariolibre.com/politica/general/2026/11/28/jose-del-carmen-montero-se-une-a-carolina-mejia-prm/3734555",
+      "title": "Elecciones locales Ecuador: Noboa y el correísmo en disputa",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/11/29/elecciones-locales-ecuador-noboa-y-el-correismo-en-disputa/3734722",
       "source": "Diario Libre",
       "category": "Política",
       "regions": [],
-      "preview": "La aspirante presidencial del Partido Revolucionario Moderno (PRM), Carolina Mejía, recibió este sábado el respaldo del diputado por Barahona José del Carmen…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/jose-del-carmen-montero-se-une-a-carolina-mejia-prm-264787df-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:35:00+00:00"
+      "preview": "La votación de las elecciones locales de Ecuador comenzó este domingo para escoger a 24 prefectos provinciales y 222 alcaldes, en un proceso marcado por el nuevo…",
+      "image": "https://resources.diariolibre.com/images/2026/11/29/elecciones-locales-ecuador-noboa-y-el-correismo-en-disputa-f63d67f6-focus-min0.05-0.21-400-300.jpg",
+      "published": "2026-11-29T08:36:00+00:00"
     },
     {
-      "title": "Llevaban en maletas casi 700 tarántulas, 166 ciempiés y 112 escorpiones vivos en Perú",
-      "url": "https://hoy.com.do/el-mundo/encuentran-700-tarantulas-escorpiones-vivos-maletas-turistas-chinos-lima_1110266.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "\"Todos los ejemplares estaban acondicionados dentro de bolsas ziploc y organizadas dentro de tápers de plástico\", indicó el Serfor al detallar que el conjunto de…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/28/6b0b55d3acff8.jpeg",
-      "published": "2026-11-28T22:33:49+00:00"
-    },
-    {
-      "title": "Casos de dengue aumentan un 146 &#37; en comparación con 2025",
-      "url": "https://www.diariolibre.com/actualidad/salud/2026/11/28/casos-de-dengue-aumentan-un-146--en-comparacion-con-2025/3734525",
-      "source": "Diario Libre",
-      "category": "Salud",
-      "regions": [],
-      "preview": "El último boletín epidemiológico del Ministerio de Salud Pública reveló un aumento del 146 % en los casos confirmados de dengue en el país hasta el pasado 14 de…",
-      "image": "https://resources.diariolibre.com/images/2026/01/15/perdida-de-biodiversidad-afecta-relacion-entre-humanos-y-mosquitos-c92f14eb-focus-min0.42-0.24-400-300.jpg",
-      "published": "2026-11-28T22:30:00+00:00"
-    },
-    {
-      "title": "Prisión preventiva para extranjeros en delitos graves en Dominicana",
-      "url": "https://www.diariolibre.com/politica/congreso-nacional/2026/11/28/prision-preventiva-para-extranjeros-en-delitos-graves-en-dominicana/3733713",
+      "title": "Elecciones España: Abascal pide voto masivo",
+      "url": "https://www.diariolibre.com/mundo/espana/2026/11/29/elecciones-espana-abascal-pide-voto-masivo/3734712",
       "source": "Diario Libre",
       "category": "Política",
       "regions": [],
-      "preview": "Aunque el sistema de justicia dominicano contempla medidas de coerción para garantizar que los imputados se mantengan sujetos al proceso penal, un proyecto de ley…",
-      "image": "https://resources.diariolibre.com/images/2026/10/31/juzgado-impone-prision-preventiva-a-dos-por-trafico-de-haitianos-2f5a7e09-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:30:00+00:00"
+      "preview": "El candidato de Vox a la Presidencia del Gobierno, Santiago Abascal, ha pedido este domingo a los españoles que acudan de forma masiva a votar para que \"no haya que…",
+      "image": "https://resources.diariolibre.com/images/2026/11/29/elecciones-espana-abascal-pide-voto-masivo-f94e2a4e-focus-0.05-0.19-400-300.jpg",
+      "published": "2026-11-29T08:16:00+00:00"
     },
     {
-      "title": "Luis Abraham: el joven que descubre el mundo con cartografía digital",
-      "url": "https://www.diariolibre.com/actualidad/educacion/2026/11/28/luis-abraham-el-joven-que-descubre-el-mundo-con-cartografia-digital/3734537",
-      "source": "Diario Libre",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La curiosidad por conocer el mundo a través de los mapas despertó en Luis Abraham Taveras García un interés especial por la cartografía digital, una disciplina que…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/luis-abraham-el-joven-que-descubre-el-mundo-con-cartografia-digital-0341d3de-focus-min0.06-0.33-400-300.jpg",
-      "published": "2026-11-28T22:30:00+00:00"
-    },
-    {
-      "title": "Cotorras, pericos e iguanas: víctimas del tráfico ilegal en RD",
-      "url": "https://www.diariolibre.com/planeta/medioambiente/2026/11/28/cotorras-pericos-e-iguanas-victimas-del-trafico-ilegal-en-rd/3733578",
+      "title": "Pronostican domingo soleado y con escasas lluvias en el clima en RD",
+      "url": "https://www.diariolibre.com/planeta/clima/2026/11/29/pronostican-domingo-soleado-y-con-escasas-lluvias-en-el-clima-en-rd/3734713",
       "source": "Diario Libre",
       "category": "Medioambiente",
       "regions": [],
-      "preview": "Además del tráfico de estupefacientes y armas, en República Dominicana opera otro mercado ilegal: el de la captura y comercialización de animales silvestres, entre…",
-      "image": "https://resources.diariolibre.com/images/2026/05/21/dia-de-la-biodiversidad-y-el-llamado-a-acciones-locales-9fdafcca-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:30:00+00:00"
+      "preview": "El Instituto Dominicano de Meteorología (Indomet) informó que este domingo predominará un ambiente mayormente soleado y de escasas lluvias sobre gran parte del…",
+      "image": "https://resources.diariolibre.com/images/2026/06/28/clima-en-rd-vaguada-provocara-lluvias-y-habra-temperatura-calurosa-899ff0fe-focus-0-0-400-300.jpg",
+      "published": "2026-11-29T08:12:00+00:00"
     },
     {
-      "title": "Ciudadano haitiano detenido en La Piña por muerte en su país",
-      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/11/28/ciudadano-haitiano-detenido-en-la-pina-por-muerte-en-su-pais/3734552",
+      "title": "Gabriel Rufián llama a votar conciencia y memoria",
+      "url": "https://www.diariolibre.com/mundo/espana/2026/11/29/gabriel-rufian-llama-a-votar-conciencia-y-memoria/3734707",
       "source": "Diario Libre",
-      "category": "Seguridad",
+      "category": "Mundo",
       "regions": [],
-      "preview": "Las autoridades dominicanas detuvieron y entregaron a la Policía de Haití a un ciudadano haitiano requerido por la justicia de ese país por su presunta vinculación…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/ciudadano-haitiano-detenido-en-la-pina-por-muerte-en-su-pais-be3e441e-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:29:00+00:00"
+      "preview": "El cabeza de lista de ERC al Congreso por Barcelona, Gabriel Rufián, pidió este domingo al electorado votar \"a conciencia y con memoria\" y exhortó al conjunto de…",
+      "image": "https://resources.diariolibre.com/images/2026/11/29/gabriel-rufian-llama-a-votar-conciencia-y-memoria-aaee0f71-focus-0-0-400-300.jpg",
+      "published": "2026-11-29T08:05:00+00:00"
     },
     {
-      "title": "Lidom: Marcell Ozuna conecta dos jonrones y Gigantes vencen",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/11/28/lidom-marcell-ozuna-conecta-dos-jonrones-y-gigantes-vencen/3734551",
-      "source": "Diario Libre",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Marcell Ozuna conectó dos cuadrangulares y remolcó cuatro carreras, mientras Luis García Jr. también se voló la cerca en su debut de temporada, para conducir el…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/lidom-marcell-ozuna-conecta-dos-jonrones-y-gigantes-vencen-7a6309c9-focus-0.09-0.21-400-300.jpg",
-      "published": "2026-11-28T22:27:00+00:00"
-    },
-    {
-      "title": "Denuncian limpiavidrios amenazó conductor por negarse a pagarle 4 mil pesos en Semáforo Domingo Maíz",
-      "url": "https://puntacanapost.com/denuncian-limpiavidrios-amenazo-conductor-por-negarse-a-pagarle-4-mil-pesos-en-semaforo-domingo-maiz/",
-      "source": "Punta Cana Post",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "«Un simple cambio de goma de limpiavidrios habría terminado en una exigencia de RD$4,000 y amenazas contra un conductor que se negó a pagar la suma». VERÓN-PUNTA…",
-      "image": "",
-      "published": "2026-11-28T22:26:33+00:00"
-    },
-    {
-      "title": "La Gran Marcha del Pueblo \"está lista\" para su recorrido",
-      "url": "https://www.diariolibre.com/politica/partidos/2026/11/28/la-gran-marcha-del-pueblo-esta-lista-para-su-recorrido/3734549",
-      "source": "Diario Libre",
-      "category": "Política",
-      "regions": [],
-      "preview": "Los organizadores de la Gran Marcha del Pueblo realizaron la noche de este sábado un último recorrido por la ruta que seguirá la movilización de este domingo 29 de…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/la-gran-marcha-del-pueblo-esta-lista-para-su-recorrido-f5556b06-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:20:00+00:00"
-    },
-    {
-      "title": "Se registran \"aumentos localizados\" de casos de dengue en La Romana y La Altagracia",
-      "url": "https://hoy.com.do/el-pais/registran-aumentos-localizados-casos-dengue-romana-altagracia_1110265.html",
+      "title": "Derechos subjetivos, colectivos y difusos",
+      "url": "https://hoy.com.do/opinion/derechos-subjetivos-colectivos-difusos_1110151.html",
       "source": "Hoy",
-      "category": "Salud",
-      "regions": [
-        "Higüey",
-        "La Romana"
-      ],
-      "preview": "El dengue es una enfermedad propia de las zonas tropicales y subtropicales que es transmitida por picaduras de mosquitos. En su forma leve, puede causar fiebre alta…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b51333899c.r_d.650-365-9230.jpeg",
-      "published": "2026-11-28T22:10:42+00:00"
-    },
-    {
-      "title": "Lidom: Joan Adón y el relevo dominó la ofensiva roja en el Quisqueya",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/11/28/lidom-joan-adon-y-el-relevo-domino-la-ofensiva-roja-en-el-quisqueya/3734541",
-      "source": "Diario Libre",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Con una sólida apertura de Joan Adón, unida a cuatro entradas en blanco y sin hit del relevo y una oportuna reacción ofensiva, las Águilas Cibaeñas vinieron de…",
-      "image": "https://resources.diariolibre.com/images/2026/11/29/lidom-joan-adon-y-el-relevo-domino-la-ofensiva-roja-en-el-quisqueya-42f1cb5e-focus-0.02-0.6-400-300.jpg",
-      "published": "2026-11-28T22:04:00+00:00"
-    },
-    {
-      "title": "¿Cómo puede el Caribe adaptarse al calor?",
-      "url": "https://www.diariolibre.com/planeta/clima/2026/11/28/como-puede-el-caribe-adaptarse-al-calor/3734542",
-      "source": "Diario Libre",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "Meteorólogos del Caribe prevén que para el 2027 se experimenten temperaturas más elevadas y olas de calor que no solo impacten a las poblaciones más vulnerables de…",
-      "image": "https://resources.diariolibre.com/images/2026/07/03/temperaturas-seguiran-calurosas-por-polvo-del-sahara-en-el-clima-en-rd-eaf50ca6-focus-0-0-400-300.jpg",
-      "published": "2026-11-28T22:04:00+00:00"
-    },
-    {
-      "title": "¿Por qué algunas personas sienten culpa cuando descansan y necesitan estar siempre ocupadas?",
-      "url": "https://eldia.com.do/por-que-algunas-personas-sienten-culpa-cuando-descansan-y-necesitan-estar-siempre-ocupadas/",
-      "source": "El Día",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Una agenda llena de actividades, compromisos y responsabilidades puede ser una elección personal y una fuente…",
-      "image": "",
-      "published": "2026-11-28T21:54:09+00:00"
+      "preview": "A menudo se incurre en el error de creer que lo colectivo o lo difuso depende de las características de las personas involucradas.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/11/27/6b099ac0d861b.r_d.313-95-25316.webp",
+      "published": "2026-11-29T08:05:00+00:00"
     },
     {
-      "title": "Abinader nuncia reconstrucción y entrega de 100 viviendas para veteranos y pensionados de FF. AA.",
-      "url": "https://hoy.com.do/el-pais/abinader-nuncia-reconstruccion-entrega-100-viviendas-veteranos-pensionados-ff-aa_1110264.html",
-      "source": "Hoy",
-      "category": "Vivienda",
+      "title": "Usuarios de Netflix pagarán tasa para financiar la BBC en Reino Unido",
+      "url": "https://www.diariolibre.com/revista/cultura/2026/11/29/usuarios-de-netflix-pagaran-tasa-para-financiar-la-bbc-en-reino-unido/3734696",
+      "source": "Diario Libre",
+      "category": "Cultura",
       "regions": [],
-      "preview": "Mandatario entrega cuatro viviendas completamente remozadas y amuebladas a familias de militares pensionados para mejorar las condiciones de vida de los hombres y…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/28/6b0b4ca4e90fa.jpeg",
-      "published": "2026-11-28T21:50:34+00:00"
+      "preview": "Los usuarios de plataformas como Netflix tendrán que pagar una tasa anual obligatoria para financiar la BBC, la radiotelevisión pública británica, aunque no vean…",
+      "image": "https://resources.diariolibre.com/images/2025/03/06/screen-shot-2025-03-06-at-92936-am-fc27e925-focus-0-0-400-300.png",
+      "published": "2026-11-29T07:56:00+00:00"
     },
     {
-      "title": "Más de 300 hondureños denuncian estafas con falsas ofertas de empleo en EE.UU",
-      "url": "https://eldia.com.do/mas-de-300-hondurenos-denuncian-estafas-con-falsas-ofertas-de-empleo-en-ee-uu/",
-      "source": "El Día",
-      "category": "Economía",
+      "title": "Sarkozy y la financiación libia de su campaña presidencial",
+      "url": "https://www.diariolibre.com/mundo/europa/2026/11/29/sarkozy-y-la-financiacion-libia-de-su-campana-presidencial/3734694",
+      "source": "Diario Libre",
+      "category": "Mundo",
       "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Más de 300 casos de estafas relacionadas con falsas ofertas de empleo y visas de trabajo hacia Estados Unidos…",
-      "image": "",
-      "published": "2026-11-28T21:30:59+00:00"
-    },
-    {
-      "title": "Cierran con conos el carril de emergencia en Coco Loco y todavía hay quienes no respetan",
-      "url": "https://bavarodigital.net/cierran-con-conos-el-carril-de-emergencia-en-coco-loco-y-todavia-hay-quienes-no-respetan/",
-      "source": "Bávaro Digital",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "BÁVARO, LA ALTAGRACIA.– Con el propósito de organizar el tránsito y evitar que los conductores se salten las largas filas de vehículos, fueron colocados conos en el…",
-      "image": "",
-      "published": "2026-11-28T21:29:51+00:00"
-    },
-    {
-      "title": "Melissa Núñez será recibida este domingo en la Plaza España tras su participación en Miss Universo 2026",
-      "url": "https://eltiempo.com.do/variedades/melissa-nunez-sera-recibida-este-domingo-en-la-plaza-espana-tras-su-participacion-en-miss-universo-2026/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta Cana. La representante de República Dominicana en Miss Universo 2026, Melissa Núñez, regresará al... La entrada Melissa Núñez será recibida este domingo en la…",
-      "image": "",
-      "published": "2026-11-28T21:16:11+00:00"
+      "preview": "El expresidente francés Nicolas Sarkozy conocerá este lunes 30 de noviembre la decisión de la Corte de Apelación de París sobre las acusaciones de financiación…",
+      "image": "https://resources.diariolibre.com/images/2026/11/29/sarkozy-y-la-financiacion-libia-de-su-campana-presidencial-f78ce85b-focus-min0.08-0.16-400-300.jpg",
+      "published": "2026-11-29T07:44:00+00:00"
     }
   ]
 }
