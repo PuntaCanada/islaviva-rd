@@ -914,11 +914,31 @@ function renderNewsPortal(){
    return '<article class="story '+(!i?'featured':'')+'"><a class="isla-story-link" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer"><div class="news-image">'+art+photoMarkup+visualCaption+(photo?'<span class="news-photo-credit">'+esc(n.source)+'</span>':'')+'</div><div class="story-content"><div class="story-meta"><span class="tag">📰 '+esc(newsCategoryLabel(effectiveNewsCategory(n)))+'</span>'+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><h3>'+esc(title)+'</h3>'+teaser+'<p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><span class="source">'+esc(ui.read)+' <span aria-hidden="true">↗</span></span></div></a>'+islaShareMarkup(title,n.url,lang,esc)+'</article>';
 
  }).join('');
+ void permanentNewsLinks();
  const notice=document.querySelector('[data-t="newsdisclaimer"]');
  if(notice){
   const hasTranslation=picked.some(n=>lang!=='es'&&n.translations?.[lang]);
   notice.textContent=(hasTranslation?ui.translated:ui.original)+(newsScope==='local'?' '+ui.localNote:'');
  }
+}
+async function permanentNewsLinks(){
+ const nodes=[...document.querySelectorAll('#news-grid .isla-share')];
+ if(!globalThis.crypto?.subtle)return;
+ await Promise.all(nodes.map(async box=>{
+ const copy=box.querySelector('[data-share-copy]');if(!copy)return;
+ const original=copy.dataset.shareCopy;
+ const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(original));
+ const id=Array.from(new Uint8Array(bytes),x=>x.toString(16).padStart(2,'0')).join('').slice(0,32);
+ const prefix=lang==='es'?'':'/'+lang;
+ const path=prefix+'/noticias/'+id+'.html';
+ try{const response=await fetch(path,{method:'HEAD'});if(!response.ok||!box.isConnected)return;
+ // Confirm the generated page rather than a generic static hosting fallback.
+ const check=await fetch(path);if(!check.ok||!(await check.text()).includes('data-news-source='))return;
+ const title=box.closest('article').querySelector('h3').textContent;
+ const temp=document.createElement('div');temp.innerHTML=islaShareMarkup(title,new URL(path,location.origin).href,lang,esc);
+ if(box.isConnected)box.replaceWith(temp.firstElementChild);
+ }catch{}
+ }));
 }
 async function loadAutoNews(){
  try{
