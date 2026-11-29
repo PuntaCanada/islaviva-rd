@@ -14,6 +14,7 @@ on:
 permissions:
   contents: read
   actions: write
+  pull-requests: read
 concurrency:
   group: safe-artifact-cleanup
   cancel-in-progress: false
@@ -28,5 +29,5 @@ jobs:
       - name: Inventory and safe cleanup
         env:
           GITHUB_TOKEN: ${{ github.token }}
-          APPLY_CLEANUP: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.apply) }}
+          APPLY_CLEANUP: ${{ github.event_name == 'schedule' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[apply-artifact-cleanup]')) || (github.event_name == 'workflow_dispatch' && inputs.apply) }}
         run: node scripts/cleanup-artifacts.mjs
