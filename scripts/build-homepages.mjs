@@ -28,6 +28,8 @@ function build(language){
   if(!html.match(pattern)||!data.head[key])throw Error('Missing '+language+' metadata: '+key);
   html=html.replace(pattern,data.head[key]);
  }
+ html=html.replace(/<meta name="twitter:title" content="[^"]*">/,data.head.ogTitle.replace('property="og:title"','name="twitter:title"'));
+ html=html.replace(/<meta name="twitter:description" content="[^"]*">/,data.head.ogDescription.replace('property="og:description"','name="twitter:description"'));
  html=html.replace(textPattern,(full,tag,attrs,key)=>
   '<'+tag+attrs+'>'+data.text[key]+'</'+tag+'>');
  for(const page of ['ofertas-supermercados-rd','apagones-higuey']){
