@@ -48,8 +48,8 @@ try{
   });
   try{
    await page.goto(base+'/',{waitUntil:'domcontentloaded',timeout:30000});
-   await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
-   let cards=page.locator('#news-grid a.story');
+   await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
+   let cards=page.locator('#news-grid article.story .isla-story-link');
    const actualCount=await cards.count();
    if(actualCount!==4){
      console.error('DEBUG '+test.name+' visible='+actualCount+' titles='+JSON.stringify(await cards.locator('h3').allTextContents()));
@@ -70,7 +70,7 @@ try{
    ensure(await page.locator('#news-grid img').count()===0,'unlicensed publisher images were shown');
    const svgIds=await page.locator('#news-grid svg defs [id]').evaluateAll(nodes=>nodes.map(n=>n.id));
    ensure(svgIds.length>0 && new Set(svgIds).size===svgIds.length,'duplicate SVG resource IDs');
-   ensure((await page.locator('#news-grid a.story').first().getAttribute('href'))===url,'news article does not link to original');
+   ensure((await page.locator('#news-grid article.story .isla-story-link').first().getAttribute('href'))===url,'news article does not link to original');
    await page.locator('#news-category').selectOption('Salud');
    ensure(await cards.count()===1,'news topic filter failed');
    await page.locator('#news-category').selectOption('all');
@@ -89,7 +89,7 @@ try{
    // The German homepage reuses the same fixture but must present its translated
    // content and retain accessible source links.
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
-   await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
+   await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
    ensure(await page.locator('html').getAttribute('lang')==='de','German locale is missing');
    ensure((await page.locator('#news-grid').innerText()).includes('Krankenhaus in Higüey'),'German translated headline missing');
    ensure((await page.locator('#news-grid').innerText()).includes('Die medizinische Versorgung wird ausgeweitet.'),'Valid German teaser missing');
@@ -97,9 +97,9 @@ try{
    ensure(await page.locator('#news-grid time[datetime]').count()===4,'German article publication timestamp missing');
    for(const locale of ['en','fr','ht']){
      await page.goto(base+'/'+locale+'/',{waitUntil:'domcontentloaded'});
-     await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
+     await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
      ensure(await page.locator('html').getAttribute('lang')===locale,'wrong document locale '+locale);
-     ensure(await page.locator('#news-grid a.story').count()===4,'news cards missing in '+locale);
+     ensure(await page.locator('#news-grid article.story .isla-story-link').count()===4,'news cards missing in '+locale);
      if(locale==='en'){
        const text=await page.locator('#news-grid').innerText();
        ensure(text.includes('Hospital de Higüey amplía atención médica'),'Broken English translation losing Higüey was incorrectly accepted');
@@ -119,7 +119,7 @@ try{
    ensure((await page.locator('#news-feed-health').innerText()).includes('verspätet'),'old RSS snapshot not flagged in German');
    fixture.updated=new Date().toISOString();
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
-   await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
+   await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
    ensure(await page.locator('#news-feed-health').getAttribute('data-status')==='partial','fresh RSS status did not recover');
    // Reproduce a valid import where every original report has aged out.
    // Stale content must NOT remain on screen when the JSON refreshes.
@@ -127,11 +127,11 @@ try{
    for(const item of fixture.items)item.published=new Date(Date.now()-49*3600000).toISOString();
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
    await page.locator('#news-grid .news-empty').waitFor({timeout:20000});
-   ensure(await page.locator('#news-grid a.story').count()===0,'expired reports remained visible');
+   ensure(await page.locator('#news-grid article.story .isla-story-link').count()===0,'expired reports remained visible');
    fixture.items.forEach((item,index)=>{item.published=originalDates[index]});
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
-   await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
-   ensure(await page.locator('#news-grid a.story').count()===4,'headlines did not recover after fresh import');
+   await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
+   ensure(await page.locator('#news-grid article.story .isla-story-link').count()===4,'headlines did not recover after fresh import');
    // A successful HTTP 200 RSS response with zero items must clear old cards.
    // This differs from an unavailable RSS endpoint, which is an error.
    const savedItems=fixture.items;
@@ -139,13 +139,13 @@ try{
    fixture.source_status='no_recent_articles';
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
    await page.locator('#news-grid .news-empty').waitFor({timeout:20000});
-   ensure(await page.locator('#news-grid a.story').count()===0,'valid zero-item RSS left stale news visible');
+   ensure(await page.locator('#news-grid article.story .isla-story-link').count()===0,'valid zero-item RSS left stale news visible');
    ensure(await page.locator('#news-controls').isHidden(),'zero-item RSS left irrelevant filters visible');
    fixture.items=savedItems;
    fixture.source_status='partial';
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
-   await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
-   ensure(await page.locator('#news-grid a.story').count()===4,'zero-item RSS recovery failed');
+   await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
+   ensure(await page.locator('#news-grid article.story .isla-story-link').count()===4,'zero-item RSS recovery failed');
    // A publisher based in Puerto Plata must not cause its international
    // stories to appear in the Puerto Plata-only feed without an explicit place.
    fixture.items.push({
@@ -155,13 +155,13 @@ try{
      preview:'Una reunión de diplomacia internacional.'
    });
    await page.goto(base+'/de/',{waitUntil:'domcontentloaded'});
-   await page.locator('#news-grid a.story').first().waitFor({timeout:20000});
-   ensure(await page.locator('#news-grid a.story').count()===5,'approved Puerto Plata publisher URL not accepted');
+   await page.locator('#news-grid article.story .isla-story-link').first().waitFor({timeout:20000});
+   ensure(await page.locator('#news-grid article.story .isla-story-link').count()===5,'approved Puerto Plata publisher URL not accepted');
    await page.locator('#news-tabs [data-scope="local"]').click();
-   ensure(await page.locator('#news-grid a.story').count()===1,'publisher headquarters incorrectly overrides geographic article tags');
+   ensure(await page.locator('#news-grid article.story .isla-story-link').count()===1,'publisher headquarters incorrectly overrides geographic article tags');
    fixture.items.pop();
    await page.locator('#news-tabs [data-scope="all"]').click();
-   const links=await page.locator('#news-grid a.story').evaluateAll(nodes=>nodes.map(x=>({
+   const links=await page.locator('#news-grid article.story .isla-story-link').evaluateAll(nodes=>nodes.map(x=>({
       target:x.getAttribute('target'),rel:x.getAttribute('rel'),href:x.href
    })));
    ensure(links.every(x=>x.target==='_blank'&&x.rel.includes('noopener')&&x.rel.includes('noreferrer')),'source link safety attributes missing');

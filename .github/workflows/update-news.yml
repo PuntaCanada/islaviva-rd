@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - "scripts/update_news.py"
+      - "scripts/build_news_links.py"
       - "scripts/audit_news_categories.py"
       - "scripts/news_quality.py"
       - "scripts/update_roadworks.py"
@@ -31,6 +32,8 @@ jobs:
           AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
           AZURE_TRANSLATOR_REGION: ${{ vars.AZURE_TRANSLATOR_REGION }}
         run: python scripts/update_news.py
+      - name: Generate permanent attributed news pages
+        run: python scripts/build_news_links.py
       - name: Audit current RSS categories and highlight possible mismatches
         run: python scripts/audit_news_categories.py
       - name: Report news category and image metadata coverage
@@ -64,6 +67,9 @@ jobs:
           git config user.name "isla-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json data/roadworks.json data/local_notices.json
+          for dir in noticias de/noticias en/noticias fr/noticias ht/noticias; do
+            if [ -d "$dir" ]; then git add "$dir"; fi
+          done
           if [ -f data/translation_usage.json ]; then git add data/translation_usage.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Refresh RSS headline metadata"
