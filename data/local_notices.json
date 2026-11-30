@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T00:11:05.748241+00:00",
+  "updated": "2026-11-30T08:17:16.641354+00:00",
   "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
@@ -29,7 +29,7 @@
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-11-30T00:11:05.748241+00:00"
+        "checked": "2026-11-30T08:17:16.641354+00:00"
       },
       {
         "source": "EDESUR",
@@ -37,156 +37,15 @@
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-11-30T00:11:05.748241+00:00"
+        "checked": "2026-11-30T08:17:16.641354+00:00"
       }
     ],
-    "schedules": [
-      {
-        "date": "2026-11-27",
-        "circuit": "LM3808",
-        "area": "Santo Domingo Este y San Antonio de Guerra",
-        "neighborhoods": "Altos de Cancino, Amapola, Colinas del Este, El Almendro, El Brisal, INVI Los Mina, Las Palmas de Alma Rosa, Los Mina Centro, Los Mina Viejo, Los Rosarios, Lucerna, Prados del Cachón de la Rubia, Residencial Belinda, Residencial del Este, Residencial Mieses, Respaldo Alma Rosa, San Antonio, San Lorenzo, Toronja, Vista Hermosa, Residencial Belinda",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "PARR02",
-        "area": "Santo Domingo Este y San Antonio de Guerra",
-        "neighborhoods": "San Antonio de Guerra – Las Parras",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "CNP805",
-        "area": "Distrito Nacional",
-        "neighborhoods": "Don Bosco, Gazcue, Miraflores, Villa Juana",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "CNP809",
-        "area": "Distrito Nacional",
-        "neighborhoods": "Gazcue",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "DESP06",
-        "area": "Distrito Nacional",
-        "neighborhoods": "Ciudad Colonial, San Antón, San Lázaro, San Miguel, Villa Francisca",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "DESP09",
-        "area": "Distrito Nacional",
-        "neighborhoods": "Ciudad Colonial, Ciudad Nueva, San Carlos, San Lázaro, San Miguel, Villa Francisca",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "BOCA03",
-        "area": "Boca Chica",
-        "neighborhoods": "Batey Andrés, Brisas de Caucedo, El Brisal (Brisas Caucedo), El Higo, INVI CEA, La Ceiba, Miramar I, Monte Adentro de La Caleta, Mi Hogar INVI, Azucenas",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "CATA02",
-        "area": "Boca Chica",
-        "neighborhoods": "Baní del Toro, Hato Viejo, El Viso, Paraje El Mamón, El Toro, El Mamey, La Catalina, La Garza, Estorga",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "CATA04",
-        "area": "Boca Chica",
-        "neighborhoods": "Hato Viejo, Hato Viejo 2, Hato Viejo 3, La Gina",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "CONS02",
-        "area": "San Pedro de Macorís",
-        "neighborhoods": "Barrio Inmaculada Concepción, Barrio Nuevo, Batey AB-4, Batey Don Juan, Batey Experimental, Batey San Juan Bautista, El INVI, El Kilombo, Filiu, George, Guachupita, Hato Mayor, INVI Villa Progreso, La Habana, La Loma, La Mina, La Palma, Libertad, Los Jardines, Los Maestros, Los Vecinos o La Carretera, Pueblo Nuevo, Puerto Príncipe, Puerto Rico, Santa Ana, Sueño Real, Villa Enriquillo, Villa Progreso (Cachipero), Villa Verde",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "RCL028",
-        "area": "La Romana",
-        "neighborhoods": "Los Pica Piedras, La Clínica, Los Cocos, La Lechoza, El Jobo, Villa Paraíso, La Tabacalera, La Caoba, Villa Caoba, Sabaneta, El Centro",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      },
-      {
-        "date": "2026-11-27",
-        "circuit": "ROPU01",
-        "area": "La Romana",
-        "neighborhoods": "Barrio Blanco, Sinaí, Los Pica Piedras, Los Profesores, Piedra Linda, Sabaneta, Villa Deportiva, Villa Zorrilla, Vista Hermosa, Villa España, Ensanche La Paz, Los Maestros, Jardines Piedra Linda, El Centro, Villa Paraíso, La Lechoza, El Jobo, Villa Hermosa, El Higo, San Andrés, El Tamarindo, Ramón Matías Mella, Comajón, La Caoba, Villa Caoba",
-        "start": "09:20",
-        "end": "15:20",
-        "timezone": "America/Santo_Domingo",
-        "status": "scheduled_not_live",
-        "source": "Atardecer (EDEEste)",
-        "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-27-noviembre-2026/"
-      }
-    ],
+    "schedules": [],
     "errors": [
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-30-noviembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-29-noviembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -196,6 +55,6 @@
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-11-30T00:11:05.748241+00:00"
+    "checked": "2026-11-30T08:17:16.641354+00:00"
   }
 }
