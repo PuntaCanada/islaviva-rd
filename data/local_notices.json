@@ -1,10 +1,8 @@
 {
-  "updated": "2026-11-30T22:30:39.386997+00:00",
-  "sources_checked": 6,
+  "updated": "2026-12-01T16:02:50.403621+00:00",
+  "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
-    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
-    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -31,7 +29,7 @@
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-11-30T22:30:39.386997+00:00"
+        "checked": "2026-12-01T16:02:50.403621+00:00"
       },
       {
         "source": "EDESUR",
@@ -39,11 +37,15 @@
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-11-30T22:30:39.386997+00:00"
+        "checked": "2026-12-01T16:02:50.403621+00:00"
       }
     ],
     "schedules": [],
     "errors": [
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-1-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-30-noviembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -51,12 +53,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-29-noviembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-28-noviembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-11-30T22:30:39.386997+00:00"
+    "checked": "2026-12-01T16:02:50.403621+00:00"
   }
 }
