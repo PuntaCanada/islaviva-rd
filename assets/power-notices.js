@@ -12,6 +12,14 @@ if(!labels.length)return;
 const main=document.querySelector("main");if(!main)return;
 const el=(tag,t)=>{const e=document.createElement(tag);if(t)e.textContent=t;return e};
 const section=el("section");section.className="card";section.append(el("h2",labels[0]),el("p",labels[3]));
+const communityLabels={
+es:["Mapa en vivo de LuzRD","Reportes de vecinos, no confirmación oficial de EDEEste. La ausencia de reportes no garantiza que haya electricidad.","Abrir mapa de LuzRD ↗"],
+de:["LuzRD – Live-Stromausfallkarte","Meldungen von Anwohnern, keine offizielle Bestätigung durch EDEEste. Fehlende Meldungen bedeuten nicht, dass Strom verfügbar ist.","LuzRD-Karte öffnen ↗"],
+en:["LuzRD live outage map","Community reports, not official EDEEste confirmation. No reports does not guarantee electricity is available.","Open LuzRD map ↗"],
+fr:["Carte des coupures en direct de LuzRD","Signalements des habitants, non confirmés officiellement par EDEEste. L’absence de signalements ne garantit pas la disponibilité du courant.","Ouvrir la carte LuzRD ↗"],
+ht:["Kat pann kouran LuzRD an dirèk","Rapò moun nan zòn nan, se pa konfimasyon ofisyèl EDEEste. Si pa gen rapò, sa pa vle di gen kouran.","Louvri kat LuzRD ↗"]
+}[lang];
+const community=el("aside");community.className="caution";const communityLink=el("a",communityLabels[2]);communityLink.href="https://luzrd.com/";communityLink.target="_blank";communityLink.rel="noopener noreferrer";community.append(el("h3",communityLabels[0]),el("p",communityLabels[1]),communityLink);section.append(community);
 const input=el("input");input.type="search";input.placeholder=labels[1];input.setAttribute("aria-label",labels[1]);input.style.cssText="width:100%;padding:12px;font:inherit;box-sizing:border-box";
 const stamp=el("p"),results=el("div"),plans=el("div"),scheduled=el("div");results.setAttribute("aria-live","polite");section.append(input,stamp,scheduled,results,el("h2",labels[4]),plans);main.insertBefore(section,main.querySelector(".cols")||null);
 const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
