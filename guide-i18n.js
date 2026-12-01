@@ -18,3 +18,5 @@ let savedLanguage='';try{savedLanguage=localStorage.getItem('islaviva-language')
 const initial=eligible?(savedLanguage&&labels[savedLanguage]?savedLanguage:'es'):chosen();
 if(eligible&&initial!=='es')go(initial);else render(initial);
 })();
+/* Network back-to-top standard */
+(()=>{if(document.querySelector('script[data-back-to-top]'))return;const s=document.createElement('script');s.src='/assets/back-to-top.js';s.dataset.backToTop='';document.head.append(s)})();
