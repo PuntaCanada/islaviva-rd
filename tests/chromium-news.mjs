@@ -172,6 +172,11 @@ try{
    ensure(timings.domContentLoadedMs>0 && timings.domContentLoadedMs<15000,'slow or missing initial DOM navigation');
    console.log('METRICS '+test.name+' '+JSON.stringify(timings));
    await page.screenshot({path:'artifacts/chromium/'+test.name+'-news.png',fullPage:true,animations:'disabled'});
+   for(const [locale,prefix] of [['es',''],['de','/de'],['en','/en'],['fr','/fr'],['ht','/ht']])for(const route of ['/apagones-higuey.html','/partners.html']){
+     await page.goto(base+prefix+route,{waitUntil:'domcontentloaded'});
+     const up=page.locator('.back-to-top');await up.waitFor({state:'attached'});ensure(await up.count()===1,'duplicate back-to-top '+prefix+route);
+     await page.emulateMedia({reducedMotion:'reduce'});await page.evaluate(()=>{document.body.style.minHeight=(innerHeight+900)+'px';scrollTo({top:400,behavior:'instant'})});await up.waitFor({state:'visible'});await up.click();await page.waitForFunction(()=>scrollY===0);await up.waitFor({state:'hidden'});
+   }
    console.log('PASS '+test.name+': news cards, illustrations, filters, local order, timestamps, viewport and JS errors');
   }catch(e){
    failures++;

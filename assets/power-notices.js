@@ -26,3 +26,4 @@ for(const x of (d.power_plans||{}).items||[]){if(x.status==="plan_reference_not_
 if(!plans.childElementCount)plans.append(el("p",labels[2]));
 }).catch(()=>{results.textContent=labels[6]});
 })();
+(()=>{if(document.querySelector('script[data-back-to-top]'))return;const s=document.createElement('script');s.src='/assets/back-to-top.js';s.dataset.backToTop='';document.head.append(s)})();
