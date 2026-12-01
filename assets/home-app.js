@@ -996,3 +996,6 @@ setInterval(()=>{if(document.visibilityState==='visible')loadAutoNews()},30*60*1
 // Refresh age labels, the 48-hour cutoff and the six-hour RSS-health warning
 // without extra network traffic.
 setInterval(()=>{if(document.visibilityState==='visible'&&newsFeedMetadata)renderNewsPortal()},5*60*1000);
+
+/* Network back-to-top standard */
+(()=>{if(document.querySelector('script[data-back-to-top]'))return;const s=document.createElement('script');s.src='/assets/back-to-top.js';s.dataset.backToTop='';document.head.append(s)})();
