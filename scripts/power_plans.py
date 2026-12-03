@@ -141,20 +141,57 @@ def parse_press(html, day, url):
    rows.append(dict(date=day.isoformat(),circuit=code.upper(),area=area,neighborhoods=places.rstrip("."),start=window[0],end=window[1],timezone="America/Santo_Domingo",status="scheduled_not_live",source="Atardecer (EDEEste)",url=url))
  return rows
 
+def discover_press_links(html, day):
+ """Only follow same-origin article links matching the requested calendar day."""
+ from urllib.parse import urljoin
+ class Links(HTMLParser):
+  def __init__(self):
+   super().__init__(convert_charrefs=True); self.links=[]
+  def handle_starttag(self,tag,attrs):
+   if tag=="a":
+    href=dict(attrs).get("href")
+    if href: self.links.append(href)
+ parser=Links(); parser.feed(html)
+ month=list(MONTHS)[day.month-1]
+ weekday="lunes martes miercoles jueves viernes sabado domingo".split()[day.weekday()]
+ pattern=rf"(?:^|-)({weekday})-{day.day}(?:-de)?-{month}(?:-(20\d{{2}}))?(?:/|$)"
+ result=[]
+ for href in parser.links:
+  try:
+   u=urlsplit(urljoin("https://atardecer.com.do/",href))
+   if u.scheme!="https" or u.netloc!="atardecer.com.do" or u.query or u.fragment: continue
+   if not re.search(r"cortes-luz-edeeste|sectores.*sin-luz",u.path): continue
+   m=re.search(pattern,u.path)
+   if not m or (m.group(2) and int(m.group(2))!=day.year): continue
+   url=u.geturl()
+   if url not in result: result.append(url)
+  except ValueError: continue
+ return result[:4]
+
+def fetch_press_page(url):
+ req=urllib.request.Request(url,headers={"User-Agent":"IslaVivaRD/1.0"})
+ with urllib.request.urlopen(req,timeout=8) as response:
+  final=urlsplit(response.geturl())
+  if final.scheme!="https" or final.netloc!="atardecer.com.do": raise ValueError("redirect")
+  raw=response.read(2000001)
+  if len(raw)>2000000: raise ValueError("size")
+ return raw.decode("utf-8")
+
 def press_schedules(today):
- rows=[]; errors=[]
+ rows=[]; errors=[]; listings=[]
  weekdays="lunes martes miercoles jueves viernes sabado domingo".split()
+ for listing in ("https://atardecer.com.do/","https://atardecer.com.do/republica/"):
+  try: listings.append(fetch_press_page(listing))
+  except (OSError,ValueError) as exc: errors.append({"source":listing,"error":type(exc).__name__})
  for offset in (0,1,2):
   day=today-dt.timedelta(days=offset)
-  url=f"https://atardecer.com.do/cortes-luz-edeeste-{weekdays[day.weekday()]}-{day.day}-{list(MONTHS)[day.month-1]}-{day.year}/"
-  try:
-   req=urllib.request.Request(url,headers={"User-Agent":"IslaVivaRD/1.0"})
-   with urllib.request.urlopen(req,timeout=8) as response:
-    if urlsplit(response.geturl()).hostname!="atardecer.com.do": raise ValueError("redirect")
-    raw=response.read(2000001)
-    if len(raw)>2000000: raise ValueError("size")
-   parsed=parse_press(raw.decode("utf-8"),day,url)
-   if not parsed: errors.append({"source":url,"error":"NoRecognizedCircuitRows"})
-   rows.extend(parsed)
-  except (OSError,ValueError) as exc: errors.append({"source":url,"error":type(exc).__name__})
+  old=f"https://atardecer.com.do/cortes-luz-edeeste-{weekdays[day.weekday()]}-{day.day}-{list(MONTHS)[day.month-1]}-{day.year}/"
+  candidates=list(dict.fromkeys([url for html in listings for url in discover_press_links(html,day)] + [old]))[:4]
+  for url in candidates:
+   try:
+    parsed=parse_press(fetch_press_page(url),day,url)
+    if not parsed: errors.append({"source":url,"error":"NoRecognizedCircuitRows"}); continue
+    rows.extend(parsed)
+    break
+   except (OSError,ValueError) as exc: errors.append({"source":url,"error":type(exc).__name__})
  return rows,errors

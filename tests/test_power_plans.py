@@ -3,7 +3,7 @@ import pathlib
 import sys
 import unittest
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"scripts"))
-from power_plans import parse_ranges, parse_explicit_rows, parse_press
+from power_plans import parse_ranges, parse_explicit_rows, parse_press, discover_press_links
 
 class PowerPlansTest(unittest.TestCase):
  def test_cross_month(self):
@@ -41,5 +41,14 @@ class PressRegression(unittest.TestCase):
   self.assertEqual({r["circuit"] for r in rows},{"HI3803","HI3805"})
   self.assertTrue(all(r["area"]=="Higüey" and r["start"]=="09:20" and r["end"]=="15:20" for r in rows))
   self.assertEqual(parse_press(html,dt.date(2026,11,27),"https://atardecer.com.do/"),[])
+class DiscoveryTest(unittest.TestCase):
+ def test_new_and_old_urls(self):
+  day=dt.date(2026,12,3)
+  links=['/estos-son-los-sectores-que-estaran-sin-luz-este-jueves-3-de-diciembre/','/cortes-luz-edeeste-jueves-3-diciembre-2026/','https://other.example/estos-son-los-sectores-que-estaran-sin-luz-este-jueves-3-de-diciembre/','/cortes-luz-edeeste-jueves-3-diciembre-2020/','/cortes-luz-edeeste-miercoles-2-diciembre-2026/']
+  html=''.join('<a href="'+u+'">article</a>' for u in links)
+  self.assertEqual(discover_press_links(html,day),['https://atardecer.com.do'+u for u in links[:2]])
+ def test_deduplicates(self):
+  u='/cortes-luz-edeeste-jueves-3-diciembre-2026/'
+  self.assertEqual(len(discover_press_links(('<a href="'+u+'">x</a>')*3,dt.date(2026,12,3))),1)
 if __name__=="__main__": unittest.main()
 
