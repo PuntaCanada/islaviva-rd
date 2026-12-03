@@ -1,2 +1,4 @@
 # Local radar staging
 All 36 sources are disabled until individual rights and live endpoint verification. Existing RSS endpoints are documented, not newly approved. Social accounts are pending identity/access verification; never scrape restricted platforms. Worker deployment is intentionally not performed. Verify Free account, bind RADAR_KV, configure same-origin route /api/live-radar, test CPU and request limits before enabling sources. Five-minute cron, one aggregate KV write per tick (288/day); no paid translation. Existing news remains independent. Current parser handles RSS only; other source formats and category classification are pending. Event time is unknown unless separately verified.
+
+2026-12-03: Rotation target for up to 39 approved sources is three five-minute batches, up to 13 feeds each. CPU budget and real network execution remain unverified; do not activate without measurement. Three free permission requests sent. No sources enabled.

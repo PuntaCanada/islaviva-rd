@@ -14,6 +14,11 @@
       "publicationPermission": "not established",
       "endpointTest": "not performed",
       "publicEvidence": "https://eltiempo.com.do/en-el-este/bomberos-controlan-incendio-en-una-vivienda-del-sector-juan-pablo-duarte/"
+    },
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://eltiempo.com.do/",
+      "result": "regional site reachable; no public email found"
     }
   },
   {
@@ -31,6 +36,11 @@
       "publicationPermission": "not established",
       "endpointTest": "not performed",
       "publicEvidence": null
+    },
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://bavarodigital.net/anunciate-con-nosotros/",
+      "result": "official contact form and social links; no public email found"
     }
   },
   {
@@ -48,6 +58,12 @@
       "publicationPermission": "not established",
       "endpointTest": "not performed",
       "publicEvidence": null
+    },
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://puntacanapost.com/politica-de-privacidad/",
+      "result": "official email; request sent",
+      "email": "redaccionpcp@gmail.com"
     }
   },
   {
@@ -66,7 +82,12 @@
       "endpointTest": "not performed",
       "publicEvidence": "https://fernandoplaceres.com/comunidades/higuey/"
     },
-    "directLink": "https://fernandoplaceres.com/comunidades/higuey/"
+    "directLink": "https://fernandoplaceres.com/comunidades/higuey/",
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://fernandoplaceres.com/",
+      "result": "current local articles; no public email found"
+    }
   },
   {
     "id": 5,
@@ -108,6 +129,11 @@
       "handle": "Cotubanama_digital",
       "evidence": "https://cotubanamadigital.com/",
       "automatedAccess": "not approved"
+    },
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://cotubanamadigital.com/",
+      "result": "web retrieval unavailable"
     }
   },
   {
@@ -148,6 +174,11 @@
       "instagram": "circuitocamposventura",
       "evidence": "https://www.youtube.com/watch?v=njk4iy0Uh2s",
       "automatedAccess": "not approved"
+    },
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://ccvdigital.com/",
+      "result": "official WhatsApp contact; no public email found"
     }
   },
   {
@@ -327,6 +358,11 @@
       "directory": "https://www.govserv.org/DO/Hig%C3%BCey/386842687835125/Bomberos-Higuey",
       "identity": "unverified",
       "automatedAccess": "not approved"
+    },
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://ayuntamientohiguey.gob.do/emergencia/",
+      "result": "official phone; third-party email not independently verified"
     }
   },
   {
@@ -659,6 +695,38 @@
       "publicationPermission": "not established",
       "endpointTest": "not performed",
       "publicEvidence": "https://ermdigital.com/realizan-desde-la-madrugada-operativo-de-gran-magnitud-en-higuey/"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Presencia Digital",
+    "url": "https://www.presenciadigital.com.do/",
+    "feed": null,
+    "enabled": false,
+    "technical": "official contact page found; feed unverified",
+    "rights": "pending",
+    "intervalMinutes": 5,
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://www.presenciadigital.com.do/contacto/",
+      "email": "info@presenciadigital.com.do",
+      "result": "request sent"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Bávaro News",
+    "url": "https://bavaronews.com/",
+    "feed": null,
+    "enabled": false,
+    "technical": "official contact page found; feed unverified",
+    "rights": "pending",
+    "intervalMinutes": 5,
+    "contactReview": {
+      "date": "2026-12-03",
+      "evidence": "https://bavaronews.com/contacto/",
+      "email": "publicidadeb@editorabavaro.com",
+      "result": "request sent"
     }
   }
 ]
