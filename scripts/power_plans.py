@@ -103,9 +103,10 @@ def parse_explicit_rows(html, today):
 def parse_press_window(value):
  """Recognize explicitly qualified Spanish clock ranges, never infer AM/PM."""
  part=r"(a\.?\s*m\.?|p\.?\s*m\.?|de la mañana|de la tarde|de la noche)"
- clock=r"(\d{1,2}:\d{2})\s*"+part
- m=re.search(clock+r"\s*(?:a|hasta|–|—|-)\s*(?:las\s+)?"+clock,value,re.I)
- if not m: return None
+ clock=r"(?<![\d:])(\d{1,2}:\d{2})\s*"+part+r"(?!\w)"
+ matches=list(re.finditer(clock+r"\s*(?:a|hasta|–|—|-)\s*(?:las\s+)?"+clock,value,re.I))
+ if len(matches)!=1: return None
+ m=matches[0]
  def convert(raw,period):
   h,minute=map(int,raw.split(":"))
   if not 1<=h<=12 or not 0<=minute<=59: raise ValueError()

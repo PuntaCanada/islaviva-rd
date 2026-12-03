@@ -57,6 +57,11 @@ class NewPressFormatTest(unittest.TestCase):
  def test_ambiguous_clock(self):
   for value in ("9:20 a 5:20","9:70 de la mañana a 5:20 de la tarde","9:20 de la tarde a 5:20 de la mañana"):
    self.assertIsNone(parse_press_window(value))
+ def test_invalid_clock_prefix(self):
+  self.assertIsNone(parse_press_window("19:20 de la mañana a 5:20 de la tarde"))
+  self.assertIsNone(parse_press_window("109:20 de la mañana a 5:20 de la tarde"))
+ def test_multiple_clock_ranges(self):
+  self.assertIsNone(parse_press_window("9:20 a. m. a 3:20 p. m. o 10:20 a. m. a 4:20 p. m."))
  def test_without_circuit(self):
   html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Cortes de luz en Boca Chica</h2><p>Sectores afectados: Sector A, Sector B. Desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p>"
   rows=parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/")
