@@ -1,27 +1,15 @@
 {
-  "updated": "2026-12-02T15:07:24.803954+00:00",
-  "sources_checked": 8,
+  "updated": "2026-12-03T17:17:44.150652+00:00",
+  "sources_checked": 7,
   "sources_configured": 10,
   "failed_feeds": [
+    "https://edenorte.com.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
-  "retained_count": 0,
+  "retained_count": 1,
   "status": "published_not_live",
   "items": [
-    {
-      "kind": "power",
-      "title": "Estos son los sectores que estarán sin luz este miércoles 2 de diciembre por trabajos de Edeeste",
-      "preview": "Santo Domingo.– La Empresa Distribuidora de Electricidad del Este (Edeeste) anunció que realizará varias intervenciones técnicas este miércoles 2 de diciembre de 2026, que provocarán in",
-      "url": "https://atardecer.com.do/estos-son-los-sectores-que-estaran-sin-luz-este-miercoles-2-de-diciembre/",
-      "source": "Atardecer",
-      "published": "2026-12-02T00:54:55+00:00",
-      "regions": [
-        "Santo Domingo"
-      ],
-      "status": "published_unverified",
-      "feed_url": "https://atardecer.com.do/feed/"
-    },
     {
       "kind": "power",
       "title": "Consulta los mantenimientos programados en tu sector del 28 de noviembre al 4 de diciembre 2026",
@@ -37,37 +25,46 @@
   "power_plans": {
     "items": [
       {
-        "source": "EDENORTE",
-        "url": "https://edenorte.com.do/interrupciones-programadas/",
-        "start_date": "2026-11-28",
-        "end_date": "2026-12-04",
-        "status": "plan_reference_not_live",
-        "checked": "2026-12-02T15:07:24.803954+00:00"
-      },
-      {
         "source": "EDESUR",
         "url": "https://www.edesur.com.do/enlaces-empresa/mantenimientos-programados/",
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-02T15:07:24.803954+00:00"
+        "checked": "2026-12-03T17:17:44.150652+00:00"
       }
     ],
-    "schedules": [],
+    "schedules": [
+      {
+        "date": "2026-12-02",
+        "circuit": null,
+        "area": "Distrito Nacional",
+        "neighborhoods": "tanto, La Ciénaga, Los Guandules y Guachupita",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/estos-son-los-sectores-que-estaran-sin-luz-este-miercoles-2-de-diciembre/"
+      }
+    ],
     "errors": [
       {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-2-diciembre-2026/",
+        "source": "EDENORTE",
+        "error": "TimeoutError"
+      },
+      {
+        "source": "https://atardecer.com.do/estos-son-los-sectores-que-estaran-sin-luz-este-jueves-3-de-diciembre/",
+        "error": "NoRecognizedCircuitRows"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-3-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-1-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-30-noviembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-02T15:07:24.803954+00:00"
+    "checked": "2026-12-03T17:17:44.150652+00:00"
   }
 }
