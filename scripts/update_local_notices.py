@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from news_quality import region_mentions, canonical_url, normalize
 from power_plans import collect as collect_power_plans
+from refresh_parallel import grouped_map
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/"data"/"local_notices.json"
 UTC=dt.timezone.utc
@@ -134,19 +135,23 @@ def retain_failed_feed_notices(previous,failed,successful):
   retained.append(item)
  return retained
 
+def fetch_notice_batches(sources, fetcher=None):
+ """Bound concurrent providers to four; serialize all endpoints of each authority."""
+ fetcher=get_notices if fetcher is None else fetcher
+ return grouped_map(sources, lambda s:s[0], lambda s:fetcher(*s), workers=4)
+
 def main():
  results=[]
  successes=0
  successful=set();failed=set()
- for s in SOURCES:
-  try:
-   rows=get_notices(*s)
-   for row in rows:row["feed_url"]=s[2]
-   results.extend(rows);successes+=1;successful.add(s[2])
-   print(s[0],len(rows),"eligible notices")
-  except (OSError,ValueError,ET.ParseError,TimeoutError) as exc:
+ for s,(rows,error) in zip(SOURCES,fetch_notice_batches(SOURCES)):
+  if error is not None:
    failed.add(s[2])
-   print(f"Optional authority feed unavailable: {s[0]} ({s[2]}): {type(exc).__name__} {exc}")
+   print(f"Optional authority feed unavailable: {s[0]} ({s[2]}): {type(error).__name__} {error}")
+   continue
+  for row in rows:row["feed_url"]=s[2]
+  results.extend(rows);successes+=1;successful.add(s[2])
+  print(s[0],len(rows),"eligible notices")
  results.extend(news_source_notices())
  try:previous=json.loads(OUT.read_text(encoding="utf-8")).get("items",[])
  except (OSError,ValueError,AttributeError):previous=[]
