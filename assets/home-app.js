@@ -539,7 +539,7 @@ function renderIslandWeather(){
  const fallbackIcon=phase==='night'?'🌙':phase==='dusk'?'🌇':phase==='dawn'?'🌄':'☀️';
  const timestamp=w?Date.parse(w.updated||''):NaN;
  const age=Date.now()-timestamp;
- if(!w||!Number.isFinite(timestamp)||age>6*3600000||age< -1800000||!Number.isFinite(Number(w.temperature_c))){
+ if(!validIslandForecast(w)){
   tempElement.textContent='--°';icon.textContent=fallbackIcon;
   el.textContent=t.unavailable;
   details.textContent=labels.at+': '+clock+':00';
@@ -563,14 +563,32 @@ function renderIslandWeather(){
  const wind=Number(w.wind_mps);
  details.textContent=labels.at+': '+clock+':00'+(Number.isFinite(wind)?' · '+labels.wind+': '+Math.round(wind*3.6)+' km/h':'');
 }
+function validIslandForecast(w, now=Date.now()){
+ const age=now-Date.parse(w?.updated||'');
+ const offset=now-Date.parse(w?.forecast_for||'');
+ return Number.isFinite(w?.temperature_c)&&Number.isFinite(age)&&age>=-1800000&&age<=6*3600000&&Number.isFinite(offset)&&Math.abs(offset)<=3*3600000&&typeof w.symbol==='string';
+}
+function mergeIslandWeather(worker, fallback, previous, now=Date.now()){
+ const cities={};
+ for(const name of ['Higüey','Punta Cana','Santo Domingo','Santiago','La Romana','Puerto Plata','Samaná']){
+  const candidates=[worker?.cities?.[name],fallback?.cities?.[name],previous?.cities?.[name]].filter(w=>validIslandForecast(w,now));
+  candidates.sort((a,b)=>Date.parse(b.updated)-Date.parse(a.updated));
+  if(candidates.length)cities[name]=candidates[0];
+ }
+ return {cities,source:'MET Norway',license:'CC BY 4.0'};
+}
 async function loadIslandWeather(){
- try{
-  const response=await fetch('/data/weather.json',{cache:'no-store'});
-  if(!response.ok)throw Error('forecast missing');
-  const forecast=await response.json();
-  if(!forecast || typeof forecast.cities!=='object')throw Error('invalid forecast');
-  islandWeather=forecast;
- }catch(e){console.warn('Weather data unavailable',e)}
+ const read=async(url)=>{
+  try{
+   const response=await fetch(url,{signal:AbortSignal.timeout(6000),credentials:'omit'});
+   if(!response.ok)throw Error('forecast missing');
+   const data=await response.json();
+   if(!data?.cities||typeof data.cities!=='object'||Array.isArray(data.cities))throw Error('invalid forecast');
+   return data;
+  }catch(e){return null;}
+ };
+ const [worker,fallback]=await Promise.all([read('https://islaviva-rd-updater.marc-rosemann1.workers.dev/weather'),read('/data/weather.json')]);
+ islandWeather=mergeIslandWeather(worker,fallback,islandWeather);
  renderIslandWeather();
 }
 let liveNews=[];
