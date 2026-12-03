@@ -100,8 +100,24 @@ def parse_explicit_rows(html, today):
   results.append({"date":day.isoformat(),"circuit":circuit,"area":area,"start":start,"end":end,"timezone":"America/Santo_Domingo","status":"scheduled_not_live"})
  return results
 
+def parse_press_window(value):
+ """Recognize explicitly qualified Spanish clock ranges, never infer AM/PM."""
+ part=r"(a\.?\s*m\.?|p\.?\s*m\.?|de la mañana|de la tarde|de la noche)"
+ clock=r"(\d{1,2}:\d{2})\s*"+part
+ m=re.search(clock+r"\s*(?:a|hasta|–|—|-)\s*(?:las\s+)?"+clock,value,re.I)
+ if not m: return None
+ def convert(raw,period):
+  h,minute=map(int,raw.split(":"))
+  if not 1<=h<=12 or not 0<=minute<=59: raise ValueError()
+  pm=normalize(period) in ("de la tarde","de la noche","p m","pm")
+  return f"{h%12+12*pm:02d}:{minute:02d}"
+ try:
+  start,end=convert(m[1],m[2]),convert(m[3],m[4])
+  return (start,end) if start<end else None
+ except ValueError: return None
+
 def parse_press(html, day, url):
- """Extract only explicit circuit paragraphs beneath dated locality headings."""
+ """Extract dated, explicit circuit or locality schedules, not live outages."""
  class Blocks(HTMLParser):
   def __init__(self):
    super().__init__(convert_charrefs=True); self.tag=None; self.parts=[]; self.blocks=[]
@@ -117,28 +133,29 @@ def parse_press(html, day, url):
  date=f"{day.day} de {list(MONTHS)[day.month-1]} de {day.year}"
  if not any(date in normalize(v) for tag,v in parser.blocks if tag=="p" and "edeeste" in normalize(v)): return []
  rows=[]; area=None; window=None
- def clock(value,part):
-  h,m=map(int,value.split(":"))
-  if not 1<=h<=12 or not 0<=m<=59: raise ValueError()
-  return f"{h%12+(12 if part.lower()=='p' else 0):02d}:{m:02d}"
+ def emit(code,places,times):
+  rows.append(dict(date=day.isoformat(),circuit=code,area=area,neighborhoods=places.rstrip("."),start=times[0],end=times[1],timezone="America/Santo_Domingo",status="scheduled_not_live",source="Atardecer (EDEEste)",url=url))
  for tag,value in parser.blocks:
   if tag.startswith("h"):
-   heading=re.fullmatch(r"Cortes de luz en (.{1,100})",value,re.I)
-   area=heading.group(1) if heading else None; window=None
+   heading=re.fullmatch(r"(?:Cortes de luz en|Sectores afectados en) (.{1,100})",value,re.I)
+   area=heading.group(1).rstrip(":") if heading else None
+   window=None
    continue
   if not area: continue
-  times=re.fullmatch(r"El horario previsto es de (\d{1,2}:\d{2})\s*([ap])\.?\s*m\.?\s+a\s+(\d{1,2}:\d{2})\s*([ap])\.?\s*m\.?\.?",value,re.I)
-  if times:
-   a,ap,b,bp=times.groups()
-   try:
-    start,end=clock(a,ap),clock(b,bp)
-    window=(start,end) if start<end else None
-   except ValueError: window=None
+  if re.match(r"El horario previsto es de\b",value,re.I):
+   window=parse_press_window(value)
    continue
   circuit=re.fullmatch(r"En el circuito ([A-Z]{2,5}\d{2,6}),\s*la programación incluye:\s*(.{1,3000})",value,re.I)
   if circuit and window:
-   code,places=circuit.groups()
-   rows.append(dict(date=day.isoformat(),circuit=code.upper(),area=area,neighborhoods=places.rstrip("."),start=window[0],end=window[1],timezone="America/Santo_Domingo",status="scheduled_not_live",source="Atardecer (EDEEste)",url=url))
+   emit(circuit[1].upper(),circuit[2],window)
+   continue
+  # Only accept a self-contained explicitly labelled locality list and time range.
+  # Do not carry an unrelated paragraph's time into a circuit-free row.
+  locality=re.fullmatch(r"(?:Los sectores afectados son|Los sectores afectados serán|Sectores afectados):\s*(.{1,2000}?)\.\s*(?:El horario previsto es de|Desde las|De las)\s+(.{1,200})",value,re.I)
+  if locality:
+   times=parse_press_window(locality[2])
+   if times: emit(None,locality[1],times)
+
  return rows
 
 def discover_press_links(html, day):

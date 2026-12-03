@@ -3,7 +3,7 @@ import pathlib
 import sys
 import unittest
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"scripts"))
-from power_plans import parse_ranges, parse_explicit_rows, parse_press, discover_press_links
+from power_plans import parse_ranges, parse_explicit_rows, parse_press, discover_press_links, parse_press_window
 
 class PowerPlansTest(unittest.TestCase):
  def test_cross_month(self):
@@ -50,5 +50,23 @@ class DiscoveryTest(unittest.TestCase):
  def test_deduplicates(self):
   u='/cortes-luz-edeeste-jueves-3-diciembre-2026/'
   self.assertEqual(len(discover_press_links(('<a href="'+u+'">x</a>')*3,dt.date(2026,12,3))),1)
+class NewPressFormatTest(unittest.TestCase):
+ def test_spanish_clock(self):
+  self.assertEqual(parse_press_window("9:20 de la mañana hasta las 5:20 de la tarde"),("09:20","17:20"))
+  self.assertEqual(parse_press_window("9:20 a. m. a 3:20 p. m."),("09:20","15:20"))
+ def test_ambiguous_clock(self):
+  for value in ("9:20 a 5:20","9:70 de la mañana a 5:20 de la tarde","9:20 de la tarde a 5:20 de la mañana"):
+   self.assertIsNone(parse_press_window(value))
+ def test_without_circuit(self):
+  html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Cortes de luz en Boca Chica</h2><p>Sectores afectados: Sector A, Sector B. Desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p>"
+  rows=parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/")
+  self.assertEqual(len(rows),1)
+  self.assertIsNone(rows[0]["circuit"])
+  self.assertEqual((rows[0]["start"],rows[0]["end"]),("09:20","15:20"))
+  self.assertEqual(rows[0]["status"],"scheduled_not_live")
+  self.assertEqual(parse_press(html,dt.date(2026,12,4),"https://atardecer.com.do/"),[])
+ def test_no_inherited_window(self):
+  html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Cortes de luz en Boca Chica</h2><p>El horario previsto es de 9:20 a. m. a 3:20 p. m.</p><p>Sectores afectados: Sector A.</p>"
+  self.assertEqual(parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/"),[])
 if __name__=="__main__": unittest.main()
 
