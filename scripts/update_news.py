@@ -13,6 +13,7 @@ import os
 import urllib.parse
 import uuid
 import urllib.request
+from refresh_parallel import grouped_map
 import xml.etree.ElementTree as ET
 from news_quality import category_for, region_mentions, canonical_url, select_stories, validate_news, cached_title_translations, trustworthy_regions, filter_title_translations, feed_health, news_diagnostics
 
@@ -97,17 +98,26 @@ def rss_image(node):
 items = {}
 successful_feeds = 0
 failed_feeds = []
-for source, feed_url, category, allowed_domain in FEEDS:
+def fetch_feed(record):
+    source, feed_url, category, allowed_domain = record
+    req = urllib.request.Request(feed_url, headers={
+        "User-Agent": "IslaVivaRD/1.0 (RSS news headlines, attribution and source links)",
+        "Accept": "application/rss+xml, application/xml, text/xml",
+    })
+    with urllib.request.urlopen(req, timeout=10) as response:
+        content = response.read(2_000_001)
+    if len(content)>2_000_000:
+        raise ValueError("Oversized RSS")
+    tree = ET.fromstring(content)
+    if tree.tag != "rss" or not tree.findall(".//item"):
+        raise ValueError("No RSS items")
+    return tree
+
+for (source, feed_url, category, allowed_domain),(tree,error) in zip(
+        FEEDS,grouped_map(FEEDS,lambda r:r[3],fetch_feed,workers=4)):
     try:
-        req = urllib.request.Request(feed_url, headers={
-            "User-Agent": "IslaVivaRD/1.0 (RSS news headlines, attribution and source links)",
-            "Accept": "application/rss+xml, application/xml, text/xml",
-        })
-        with urllib.request.urlopen(req, timeout=18) as response:
-            content = response.read(2_000_000)
-        tree = ET.fromstring(content)
-        if not tree.findall(".//item"):
-            raise ValueError("No RSS items")
+        if error is not None:
+            raise error
         successful_feeds += 1
         for node in tree.findall(".//item")[:35]:
             title = " ".join((node.findtext("title") or "").split())[:180]

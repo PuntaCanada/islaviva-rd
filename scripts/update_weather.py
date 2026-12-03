@@ -8,6 +8,7 @@ import pathlib
 import urllib.error
 import urllib.parse
 import urllib.request
+from refresh_parallel import grouped_map
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 CITIES={
@@ -27,39 +28,42 @@ if target.exists():
 
 result={}
 now=dt.datetime.now(dt.timezone.utc)
-for city,(lat,lon) in CITIES.items():
+def fetch_weather(record):
+    city,(lat,lon)=record
     url="https://api.met.no/weatherapi/locationforecast/2.0/compact?"+urllib.parse.urlencode({"lat":lat,"lon":lon})
     req=urllib.request.Request(url,headers={
         "User-Agent":"IslaVivaRD/1.0 (https://islaviva-rd.pages.dev; weather data attribution)",
         "Accept":"application/json",
     })
-    try:
-        with urllib.request.urlopen(req,timeout=25) as res:
-            data=json.load(res)
-        times=data["properties"]["timeseries"]
-        # Forecast closest to current time, not a stale historical reading.
-        current=next((v for v in times if dt.datetime.fromisoformat(v["time"].replace("Z","+00:00"))>=now-dt.timedelta(hours=2)),None)
-        if current is None: raise ValueError("No current forecast")
-        details=current["data"]["instant"]["details"]
-        upcoming=current["data"].get("next_1_hours",{})
-        symbol=upcoming.get("summary",{}).get("symbol_code","")
-        result[city]={
-            "temperature_c":round(float(details["air_temperature"]),1),
-            "wind_mps":round(float(details.get("wind_speed",0)),1),
-            "symbol":symbol,
-            "forecast_for":current["time"],
-            "updated":now.isoformat()
-        }
-        print(city, result[city]["temperature_c"])
-    except (ValueError,KeyError,TypeError,urllib.error.URLError,TimeoutError) as exc:
+    with urllib.request.urlopen(req,timeout=12) as res:
+        data=json.load(res)
+    times=data["properties"]["timeseries"]
+    # Forecast closest to current time, not a stale historical reading.
+    current=next((v for v in times if dt.datetime.fromisoformat(v["time"].replace("Z","+00:00"))>=now-dt.timedelta(hours=2)),None)
+    if current is None: raise ValueError("No current forecast")
+    details=current["data"]["instant"]["details"]
+    upcoming=current["data"].get("next_1_hours",{})
+    symbol=upcoming.get("summary",{}).get("symbol_code","")
+    return {
+        "temperature_c":round(float(details["air_temperature"]),1),
+        "wind_mps":round(float(details.get("wind_speed",0)),1),
+        "symbol":symbol,
+        "forecast_for":current["time"],
+        "updated":now.isoformat()
+    }
+for (city,_),(value,error) in zip(CITIES.items(),grouped_map(CITIES.items(),lambda r:r[0],fetch_weather,workers=2)):
+    if error is None:
+        result[city]=value
+        print(city, value['temperature_c'])
+    else:
         # Preserve a previous forecast ONLY if it is recent enough.
         previous=prior.get(city,{})
         try: age=now-dt.datetime.fromisoformat(previous["updated"].replace("Z","+00:00"))
         except (ValueError,KeyError,TypeError):age=dt.timedelta(days=99)
-        if age<dt.timedelta(hours=6):result[city]=previous
-        print(city,"unavailable",type(exc).__name__)
+        if dt.timedelta(0)<=age<dt.timedelta(hours=6):result[city]=previous
+        print(city,"unavailable",type(error).__name__)
 if result:
     target.parent.mkdir(exist_ok=True)
-    target.write_text(json.dumps({"updated":now.isoformat(),"source":"MET Norway","license":"CC BY 4.0","cities":result},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    target.write_text(json.dumps({"updated":max(v["updated"] for v in result.values()),"source":"MET Norway","license":"CC BY 4.0","cities":result},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 else:
     print("No forecast available; leaving snapshot unchanged.")

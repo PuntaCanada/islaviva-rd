@@ -223,6 +223,7 @@ function renderWaze(){
 }
 document.getElementById('waze-load').addEventListener('click',()=>{wazeLoaded=true;renderWaze()});
 let fuelPricesData=null;
+let fuelPricesFailed=false;
 let fuelUsdDopRate=null;
 let fuelUsdRateDate='';
 const FUEL_FX_KEY='islaviva-usd-dop-fx-v1';
@@ -276,7 +277,7 @@ function renderFuelPrices(){
  const today=/^\d{4}-\d{2}-\d{2}$/.test(date)?date:new Date().toLocaleDateString('sv-SE',{timeZone:'America/Santo_Domingo'});
  const valid=d&&d.valid_from<=today&&d.valid_until>=today&&Number.isFinite(d.regular)&&Number.isFinite(d.premium);
  if(!valid){
-  target.innerHTML='<p class="fuel-unavailable">'+esc(d?t.outdated:t.loading)+'</p>';
+  target.innerHTML='<p class="fuel-unavailable">'+esc((d||fuelPricesFailed)?t.outdated:t.loading)+'</p>';
   return;
  }
  const formatDate=value=>new Date(value+'T12:00:00Z').toLocaleDateString(lang,{timeZone:'America/Santo_Domingo',day:'2-digit',month:'long',year:'numeric'});
@@ -296,8 +297,9 @@ async function loadFuelPrices(){
   const d=await response.json();
   if(!Number.isFinite(d.regular)||!Number.isFinite(d.premium))throw Error('invalid fuel prices');
   fuelPricesData=d;
-  if(d.source_url?.startsWith('https://combustibles.do/'))document.getElementById('fuel-all').href=d.source_url;
- }catch(e){fuelPricesData=null}
+  fuelPricesFailed=false;
+  document.getElementById('fuel-all').href=d.all_url==='https://combustibles.do/'?d.all_url:'https://combustibles.do/';
+ }catch(e){fuelPricesData=null;fuelPricesFailed=true;document.getElementById('fuel-all').href='https://combustibles.do/'}
  renderFuelPrices();
 }
 
