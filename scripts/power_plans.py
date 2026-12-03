@@ -139,7 +139,9 @@ def parse_press(html, day, url):
  for tag,value in parser.blocks:
   if tag.startswith("h"):
    heading=re.fullmatch(r"(?:Cortes de luz en|Sectores afectados en) (.{1,100})",value,re.I)
-   area=heading.group(1).rstrip(":") if heading else None
+   plain=value.rstrip(":").strip()
+   known={"distrito nacional","santo domingo norte","santo domingo este","santo domingo oeste","boca chica","san pedro de macoris","la romana","higuey","el seibo","hato mayor","punta cana","bavaro","veron","guerra","san antonio de guerra","la altagracia","monte plata"}
+   area=heading.group(1).rstrip(":") if heading else plain if tag in ("h2","h3") and normalize(plain) in known else None
    window=None
    continue
   if not area: continue
@@ -155,7 +157,23 @@ def parse_press(html, day, url):
   locality=re.fullmatch(r"(?:Los sectores afectados son|Los sectores afectados serán|Sectores afectados):\s*(.{1,2000}?)\.\s*(?:El horario previsto es de|Desde las|De las)\s+(.{1,200})",value,re.I)
   if locality:
    times=parse_press_window(locality[2])
-   if times: emit(None,locality[1],times)
+   if times:
+    emit(None,locality[1],times)
+    window=times
+   else: window=None
+   continue
+  # Only extract named sectors from a self-contained, explicit schedule sentence.
+  inline=re.fullmatch(r"(?:En (?:los sectores |las comunidades )?|Los sectores )(.{1,1000}?)\s+(?:estarán sin (?:luz|energía eléctrica)|serán afectados|tendrán interrupciones|no tendrán electricidad)\s+(?:desde las|de las|de)\s+(.{1,200})",value,re.I)
+  if inline:
+   window=parse_press_window(inline[2])
+   if window: emit(None,inline[1],window)
+   continue
+  same=re.fullmatch(r"En ese mismo horario,\s*(?:también\s+)?(?:serán afectados|estarán sin (?:luz|energía eléctrica)|se verán afectados)\s+(?:los sectores\s+|las comunidades\s+)?(.{1,1000})",value,re.I)
+  if same and window and not re.search(r"\d{1,2}:\d{2}",same[1]):
+   emit(None,same[1],window)
+   continue
+  # Unrecognized paragraphs break implicit time references.
+  window=None
 
  return rows
 

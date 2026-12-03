@@ -73,5 +73,14 @@ class NewPressFormatTest(unittest.TestCase):
  def test_no_inherited_window(self):
   html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Cortes de luz en Boca Chica</h2><p>El horario previsto es de 9:20 a. m. a 3:20 p. m.</p><p>Sectores afectados: Sector A.</p>"
   self.assertEqual(parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/"),[])
+class SectionPressTest(unittest.TestCase):
+ def test_inline_and_same_section(self):
+  html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Boca Chica</h2><p>Los sectores A y B estarán sin luz desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p><p>En ese mismo horario, también serán afectados los sectores C y D.</p><h2>Distrito Nacional</h2><p>En ese mismo horario, serán afectados los sectores E y F.</p>"
+  rows=parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/")
+  self.assertEqual([(r["area"],r["neighborhoods"],r["start"],r["end"],r["circuit"]) for r in rows],[("Boca Chica","A y B","09:20","15:20",None),("Boca Chica","C y D","09:20","15:20",None)])
+ def test_unknown_heading_and_interruption(self):
+  html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Boca Chica</h2><p>Los sectores A y B estarán sin luz desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p><p>Otro anuncio.</p><p>En ese mismo horario, serán afectados los sectores C y D.</p><h2>Otros artículos</h2><p>Los sectores X y Y estarán sin luz desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p>"
+  rows=parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/")
+  self.assertEqual(len(rows),1)
 if __name__=="__main__": unittest.main()
 
