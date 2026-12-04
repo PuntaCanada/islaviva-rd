@@ -1,1422 +1,1295 @@
 {
-  "updated": "2026-12-04T09:39:45.896964+00:00",
+  "updated": "2026-12-04T20:48:29.441693+00:00",
   "source_status": "ok",
   "source_diagnostics": {
     "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
-      "AlMomento": 20,
-      "Bávaro Digital": 1,
-      "Diario 55": 4,
-      "Diario Libre": 1,
+      "AlMomento": 8,
+      "Bávaro Digital": 10,
+      "Diario 55": 1,
+      "Diario Libre": 5,
       "El Día": 15,
-      "Hoy": 24,
-      "Noticias SIN": 5,
-      "Punta Cana Post": 2
+      "El Tiempo": 4,
+      "Hoy": 11,
+      "Noticia.do": 7,
+      "Noticias SIN": 10,
+      "Punta Cana Post": 1
     },
-    "with_image_url": 25,
-    "with_region": 3,
+    "with_image_url": 16,
+    "with_region": 6,
     "by_region": {
       "Higüey": 1,
-      "Punta Cana": 2
+      "Punta Cana": 4,
+      "Santiago": 1
     },
     "regional_publishers": {
-      "Bávaro Digital": 1,
-      "Punta Cana Post": 2
+      "Bávaro Digital": 3,
+      "El Día": 1,
+      "Hoy": 1,
+      "Noticia.do": 1
     }
   },
   "failed_feeds": [],
   "items": [
     {
-      "title": "Presidente inaugura hoy Moon Palace Punta Cana, Primer Hotel de Altura del País",
-      "url": "https://puntacanapost.com/presidente-inaugura-hoy-moon-palace-punta-cana-primer-hotel-de-altura-del-pais/",
-      "source": "Punta Cana Post",
-      "category": "Política",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "“Dos torres de 18 niveles, una inversión superior a los US$1,500 millones y más de 6 mil nuevos empleos, Punta Cana estrena oficialmente un gigante hotelero que…",
-      "image": "",
-      "published": "2026-12-04T09:08:15+00:00",
-      "translations": {
-        "de": "Der Präsident eröffnet heute das Moon Palace Punta Cana, das erste Hochaltitude-Hotel des Landes",
-        "en": "President inaugurates today Moon Palace Punta Cana, the country's First High-Altitude Hotel",
-        "fr": "Le président inaugure aujourd’hui le Moon Palace Punta Cana, le premier hôtel d’altitude du pays",
-        "ht": "Prezidan an inogire jodi a Moon Palace Punta Cana, premye otèl ki gen gwo altitid nan peyi a"
-      },
-      "preview_translations": {
-        "de": "\"Zwei 18-stöckige Türme, eine Investition von über 1,5 Milliarden US-Dollar und mehr als 6.000 neue Arbeitsplätze – Punta Cana startet offiziell einen Hotelriesen, der...",
-        "en": "\"Two 18-story towers, an investment of over US$1.5 billion, and more than 6,000 new jobs, Punta Cana officially launches a hotel giant that...",
-        "fr": "« Deux tours de 18 étages, un investissement de plus de 1,5 milliard de dollars américains et plus de 6 000 nouveaux emplois, Punta Cana lance officiellement un géant hôtelier qui...",
-        "ht": "\"De gwo kay 18 etaj, yon envestisman plis pase US$1.5 milya, ak plis pase 6,000 nouvo travay, Punta Cana lanse ofisyèlman yon jeyan otèl ki..."
-      }
-    },
-    {
-      "title": "Arzobispo de Santiago llama a atender a los más vulnerables y expresa preocupación por la educación y la violencia",
-      "url": "https://diario55.com/arzobispo-de-santiago-llama-a-atender-a-los-mas-vulnerables-y-expresa-preocupacion-por-la-educacion-y-la-violencia/",
-      "source": "Diario 55",
+      "title": "Dan de alta a cinco estudiantes afectados por consumo de gomitas con presunto cannabis en Santiago",
+      "url": "https://eldia.com.do/dan-de-alta-a-cinco-estudiantes-afectados-por-consumo-de-gomitas-con-presunto-cannabis-en-santiago/",
+      "source": "El Día",
       "category": "Educación",
       "regions": [],
-      "preview": "Santiago, Rep. Dom. – El arzobispo metropolitano de Santiago, monseñor Héctor Rafael Rodríguez, llamó a las autoridades y a la sociedad dominicana a prestar mayor…",
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTIAGO.- Cinco estudiantes que recibieron atención médica tras presentar síntomas de intoxicación por…",
       "image": "",
-      "published": "2026-12-04T09:00:24+00:00",
+      "published": "2026-12-04T20:46:07+00:00",
       "translations": {
-        "de": "Der Erzbischof von Santiago ruft die Aufmerksamkeit auf die Verwundbarsten auf und äußert Besorgnis über Bildung und Gewalt",
-        "en": "Archbishop of Santiago calls for attention to the most vulnerable and expresses concern about education and violence",
-        "fr": "L’archevêque de Santiago appelle à l’attention des plus vulnérables et exprime son inquiétude concernant l’éducation et la violence",
-        "ht": "Achèvèk Santiago mande atansyon sou moun ki pi vilnerab yo epi li eksprime enkyetid sou edikasyon ak vyolans"
+        "de": "Fünf Schüler, die vom Konsum von Gummibärchen mit mutmaßlichem Cannabis betroffen sind, sind in Santiago registriert",
+        "en": "Five students affected by consumption of gummies with alleged cannabis are registered in Santiago",
+        "fr": "Cinq étudiants affectés par la consommation de gommes contenant du cannabis présumé sont enregistrés à Santiago",
+        "ht": "Senkan elèv ki afekte pa konsomasyon bonbon ki gen kannabis swadizan anrejistre nan Santiago"
       },
       "preview_translations": {
-        "de": "Santiago, Dom. Rep. – Der Metropoliten-Erzbischof von Santiago, Monsignore Héctor Rafael Rodríguez, forderte die Behörden und die dominikanische Gesellschaft auf, größere...",
-        "en": "Santiago, Dom. Rep. – The metropolitan archbishop of Santiago, Monsignor Héctor Rafael Rodríguez, called on the authorities and Dominican society to provide greater...",
-        "fr": "Santiago, Dom. Rep. – L’archevêque métropolitain de Santiago, Monseigneur Héctor Rafael Rodríguez, a appelé les autorités et la société dominicaine à fournir un plus grand...",
-        "ht": "Santiago, Dom. Reprezantan. – Achèvèk metwopoliten Santiago a, Monsenyè Héctor Rafael Rodríguez, te rele otorite yo ak sosyete Dominiken an pou bay plis..."
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. SANTIAGO.- Fünf Studenten, die medizinische Hilfe erhielten, nachdem sie Symptome einer Vergiftung durch ...",
+        "en": "This article was originally published in El Día. SANTIAGO.- Five students who received medical attention after showing symptoms of poisoning by...",
+        "fr": "Cet article a été initialement publié dans El Día. SANTIAGO. - Cinq étudiants ayant reçu des soins médicaux après avoir montré des symptômes d’empoisonnement par...",
+        "ht": "Atik sa a te pibliye orijinalman nan El Día. SANTIAGO.- Senkan elèv ki te resevwa swen medikal apre yo te montre sentòm anpwazonman pa..."
       }
     },
     {
-      "title": "Paliza expone reforma electoral sobre financiación de partidos",
-      "url": "https://almomento.net/paliza-expone-reforma-electoral-sobre-financiacion-de-partidos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "PUNTA CANA. – El ministro de la Presidencia, José Ignacio Paliza, presentó ante la Conferencia Internacional Anticorrupción los alcances del proyecto de…",
-      "image": "",
-      "published": "2026-12-04T09:00:18+00:00",
-      "translations": {
-        "de": "Paliza schlägt eine Wahlrechtsreform zur Parteifinanzierung vor",
-        "en": "Paliza proposes electoral reform on party financing",
-        "fr": "Paliza propose une réforme électorale du financement des partis",
-        "ht": "Paliza pwopoze refòm elektoral sou finansman pati yo"
-      },
-      "preview_translations": {
-        "de": "PUNTA CANA. – Der Minister der Präsidentschaft, José Ignacio Paliza, stellte der Internationalen Anti-Korruptions-Konferenz den Umfang des Entwurfs der ... vor.",
-        "en": "PUNTA CANA. – The Minister of the Presidency, José Ignacio Paliza, presented to the International Anti-Corruption Conference the scope of the draft the...",
-        "fr": "PUNTA CANA. – Le ministre de la Présidence, José Ignacio Paliza, a présenté à la Conférence internationale anti-corruption la portée du projet le...",
-        "ht": "PUNTA CANA. – Minis Prezidans lan, José Ignacio Paliza, prezante nan Konferans Entènasyonal Anti-Koripsyon an sijè bouyon an..."
-      }
-    },
-    {
-      "title": "Operación Criptox: la red vendían drogas a través de redes sociales",
-      "url": "https://almomento.net/operacion-criptox-la-red-vendian-drogas-a-traves-de-redes-sociales/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.— Una presunta estructura de narcotráfico utilizaba redes sociales y aplicaciones de mensajería para promocionar sustancias controladas, captar…",
-      "image": "",
-      "published": "2026-12-04T09:00:14+00:00",
-      "translations": {
-        "de": "Operation Cryptox: Das Netzwerk verkaufte Drogen über soziale Netzwerke",
-        "en": "Operation Cryptox: the network sold drugs through social networks",
-        "fr": "Opération Cryptox : le réseau vendait de la drogue via les réseaux sociaux",
-        "ht": "Operasyon Cryptox: rezo a te vann dwòg atravè rezo sosyal yo"
-      },
-      "preview_translations": {
-        "de": "SANTO DOMINGO.— Eine mutmaßliche Drogenhandelsstruktur nutzte soziale Netzwerke und Messaging-Apps, um kontrollierte Substanzen zu fördern, ...",
-        "en": "SANTO DOMINGO.— An alleged drug trafficking structure used social networks and messaging apps to promote controlled substances, recruit...",
-        "fr": "SANTO DOMINGO.— Une structure présumée liée au trafic de drogue utilisait les réseaux sociaux et les applications de messagerie pour promouvoir des substances contrôlées, recruter...",
-        "ht": "SANTO DOMINGO.— Yon estrikti trafik dwòg ki swadizan itilize rezo sosyal ak aplikasyon mesaj pou fè pwomosyon sibstans kontwole, rekrite..."
-      }
-    },
-    {
-      "title": "Lo que el juez no necesita leer",
-      "url": "https://almomento.net/lo-que-el-juez-no-necesita-leer/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "POR CARLOS SALCEDO Hay frases que los abogados escribimos sin pensar, como quien se persigna al entrar en una iglesia: “toda vez que”, “a su decir”, “a seguidas”…",
-      "image": "",
-      "published": "2026-12-04T09:00:11+00:00",
-      "translations": {
-        "de": "Was der Richter nicht lesen muss",
-        "en": "What the judge does not need to read",
-        "fr": "Ce que le juge n’a pas besoin de lire",
-        "ht": "Sa jij la pa bezwen li"
-      },
-      "preview_translations": {
-        "de": "VON CARLOS SALCEDO Es gibt Ausdrücke, die Anwälte ohne nachzudenken schreiben, wie jemand, der beim Betreten einer Kirche das Kreuzzeichen macht: \"da sie sagen\", \"nach ihrer eigenen Zeit\", \"ein Seguidas\"...",
-        "en": "BY CARLOS SALCEDO There are phrases that lawyers write without thinking, like someone making the sign of the cross upon entering a church: \"since they say,\" \"after their own time,\" \"a seguidas\"...",
-        "fr": "PAR CARLOS SALCEDO Il y a des phrases que les juristes écrivent sans réfléchir, comme quelqu’un qui fait le signe de croix en entrant dans une église : « puisqu’ils disent », « après leur propre temps », « a seguidas »...",
-        "ht": "PA CARLOS SALCEDO Gen fraz avoka ekri san reflechi, tankou yon moun k ap fè siy kwa a lè li antre nan yon legliz: \"paske yo di,\" \"apre tan pa yo,\" \"a seguidas\"..."
-      }
-    },
-    {
-      "title": "Cayacoa Group presenta Caney Hábitat a brokers inmobiliarios y abre su recorrido comercial en Verón Punta Cana",
-      "url": "https://puntacanapost.com/cayacoa-group-presenta-caney-habitat-a-brokers-inmobiliarios-y-abre-su-recorrido-comercial-en-veron-punta-cana/",
-      "source": "Punta Cana Post",
-      "category": "Regionales",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "“El nuevo desarrollo residencial comienza su etapa de comercialización con una presentación dirigida a profesionales inmobiliarios, en busca de conectar su…",
-      "image": "",
-      "published": "2026-12-04T08:41:10+00:00",
-      "translations": {
-        "de": "Die Cayacoa Group präsentiert Caney Hábitat Immobilienmaklern und eröffnet ihre Geschäftsroute in Verón Punta Cana",
-        "en": "Cayacoa Group presents Caney Hábitat to real estate brokers and opens its commercial route in Verón Punta Cana",
-        "fr": "Le Groupe Cayacoa présente Caney Hábitat aux courtiers immobiliers et ouvre sa route commerciale à Verón Punta Cana",
-        "ht": "Gwoup Cayacoa prezante Caney Hábitat bay koutye imobilye epi louvri wout komèsyal li nan Verón Punta Cana"
-      },
-      "preview_translations": {
-        "de": "\"Die neue Wohnbebauung beginnt ihre Kommerzialisierungsphase mit einer Präsentation, die sich an Immobilienprofis richtet, die ihre ...",
-        "en": "\"The new residential development begins its commercialization phase with a presentation aimed at real estate professionals, seeking to connect their...",
-        "fr": "« Le nouveau développement résidentiel entame sa phase de commercialisation par une présentation destinée aux professionnels de l’immobilier, cherchant à connecter leurs...",
-        "ht": "\"Nouvo devlopman rezidansyèl la kòmanse faz komèsyalizasyon li ak yon prezantasyon ki vize pwofesyonèl imobilye yo, k ap chèche konekte yo..."
-      }
-    },
-    {
-      "title": "¿Progreso para todos o bienestar para unos pocos?",
-      "url": "https://almomento.net/progreso-para-todos-o-bienestar-para-unos-pocos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "1. El espejismo del crecimiento económico La República Dominicana ha experimentado importantes avances económicos, urbanísticos y tecnológicos. El crecimiento del…",
-      "image": "",
-      "published": "2026-12-04T08:00:44+00:00",
-      "translations": {
-        "de": "Fortschritt für alle oder Wohlbefinden für einige wenige?",
-        "en": "Progress for all or well-being for a few?",
-        "fr": "Progrès pour tous ou bien-être pour quelques-uns ?",
-        "ht": "Pwogrè pou tout moun oswa byennèt pou kèk?"
-      },
-      "preview_translations": {
-        "de": "1. Die Fata Morgana des wirtschaftlichen Wachstums Die Dominikanische Republik hat bedeutende wirtschaftliche, städtische und technologische Fortschritte erlebt. Das Wachstum von...",
-        "en": "1. The mirage of economic growth The Dominican Republic has experienced significant economic, urban, and technological advances. The growth of...",
-        "fr": "1. Le mirage de la croissance économique La République dominicaine a connu d’importants progrès économiques, urbains et technologiques. La croissance de...",
-        "ht": "1. Miraj kwasans ekonomik Repiblik Dominikèn nan te fè eksperyans gwo pwogrè ekonomik, iben, ak teknolojik. Kwasi a..."
-      }
-    },
-    {
-      "title": "PLD dice que juramentará a más de 11,000 nuevos miembros",
-      "url": "https://almomento.net/pld-dice-que-juramentara-a-mas-de-11000-nuevos-miembros/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO. – El Partido de la Liberación Dominicana (PLD) juramentará a más de 11,000 nuevos integrantes y militantes que retornan a sus filas durante un acto…",
-      "image": "",
-      "published": "2026-12-04T08:00:21+00:00",
-      "translations": {
-        "de": "Die LDP sagt, sie werde mehr als 11.000 neue Mitglieder vereidigen",
-        "en": "LDP says it will swear in more than 11,000 new members",
-        "fr": "Le PLD affirme qu’il prêtera serment à plus de 11 000 nouveaux membres",
-        "ht": "LDP di li pral fè plis pase 11,000 nouvo manm fè sèman"
-      },
-      "preview_translations": {
-        "de": "SANTO DOMINGO. – Die Dominikanische Befreiungspartei (PLD) wird mehr als 11.000 neue Mitglieder und Kämpfer vereidigen, die während einer Veranstaltung in ihre Reihen zurückkehren...",
-        "en": "SANTO DOMINGO. – The Dominican Liberation Party (PLD) will swear in more than 11,000 new members and militants who return to its ranks during an event...",
-        "fr": "SANTO DOMINGO. – Le Parti de libération dominicain (PLD) prêtera serment à plus de 11 000 nouveaux membres et militants qui reviendront dans ses rangs lors d’un événement...",
-        "ht": "SANTO DOMINGO. – Pati Liberasyon Dominiken (PLD) pral fè plis pase 11,000 nouvo manm ak militan ki retounen nan ranje li pandan yon evènman..."
-      }
-    },
-    {
-      "title": "La lucha contra la corrupción no debe detenerse, señor Presidente",
-      "url": "https://hoy.com.do/opinion/lucha-corrupcion-debe-detenerse-senor-presidente_1110763.html",
-      "source": "Hoy",
-      "category": "Política",
-      "regions": [],
-      "preview": "Se considera que “no son todos los que están, pero tampoco están todos los que son”",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b118726799dc.jpeg",
-      "published": "2026-12-04T07:15:00+00:00",
-      "translations": {
-        "de": "Der Kampf gegen Korruption darf nicht aufhören, Herr Präsident",
-        "en": "The fight against corruption must not stop, Mr. President",
-        "fr": "La lutte contre la corruption ne doit pas s’arrêter, Monsieur le Président",
-        "ht": "Batay kont koripsyon pa dwe sispann, Mesye Prezidan"
-      },
-      "preview_translations": {
-        "de": "Es wird angenommen, dass \"nicht jeder, der hier ist, aber auch nicht jeder, der da ist, hier ist\"",
-        "en": "It is considered that \"not everyone who is here, but not everyone who is is here either\"",
-        "fr": "On considère que « tout le monde qui est ici, mais pas tout le monde qui est présent, l’est pas non plus »",
-        "ht": "Yo konsidere ke \"se pa tout moun ki la, men se pa tout moun ki la non plis\""
-      }
-    },
-    {
-      "title": "BPD financia el 133% de vehículos híbridos y eléctricos",
-      "url": "https://almomento.net/bpd-financia-el-133-de-vehiculos-hibridos-y-electricos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El Banco Popular Dominicano registró un crecimiento de 133% en su cartera de financiamiento de vehículos híbridos y eléctricos entre 2022 y 2026, al…",
-      "image": "",
-      "published": "2026-12-04T07:00:50+00:00",
-      "translations": {
-        "de": "BPD finanziert 133 % der Hybrid- und Elektrofahrzeuge",
-        "en": "BPD finances 133% of hybrid and electric vehicles",
-        "fr": "BPD finance 133 % des véhicules hybrides et électriques",
-        "ht": "BPD finanse 133% machin ibrid ak elektrik"
-      },
-      "preview_translations": {
-        "de": "SANTO DOMINGO.– Banco Popular Dominicano verzeichnete zwischen 2022 und 2026 ein Wachstum von 133 % in seinem Finanzierungsportfolio für Hybride und Elektrofahrzeuge, um...",
-        "en": "SANTO DOMINGO.– Banco Popular Dominicano recorded a 133% growth in its hybrid and electric vehicle financing portfolio between 2022 and 2026, by...",
-        "fr": "SANTO DOMINGO.– Banco Popular Dominicano a enregistré une croissance de 133 % de son portefeuille de financement de véhicules hybrides et électriques entre 2022 et 2026, par...",
-        "ht": "SANTO DOMINGO.– Banco Popular Dominicano te anrejistre yon kwasans 133% nan pòtfèy finansman machin ibrid ak elektrik li ant 2022 ak 2026, pa..."
-      }
-    },
-    {
-      "title": "Hipoteca silenciosa que nadie explica",
-      "url": "https://almomento.net/hipoteca-silenciosa-que-nadie-explica/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Hay deudas que se discuten en el Congreso, se anuncian en ruedas de prensa y se defienden con gráficos. Y hay otra deuda, más silenciosa, más técnica y más…",
-      "image": "",
-      "published": "2026-12-04T07:00:44+00:00",
-      "translations": {
-        "de": "Stille Hypothek, die niemand erklärt",
-        "en": "Silent mortgage that no one explains",
-        "fr": "Hypothèque silencieuse que personne n’explique",
-        "ht": "Ipotèk silansye ke pèsonn pa eksplike"
-      },
-      "preview_translations": {
-        "de": "Es gibt Schulden, die im Kongress diskutiert, auf Pressekonferenzen angekündigt und mit Diagrammen verteidigt werden. Und es gibt eine weitere Schuld, leiser, technischer und mehr...",
-        "en": "There are debts that are discussed in Congress, announced at press conferences, and defended with charts. And there is another debt, quieter, more technical, and more...",
-        "fr": "Il y a des dettes qui sont discutées au Congrès, annoncées lors de conférences de presse et défendues par des graphiques. Et il y a une autre dette, plus discrète, plus technique, et plus...",
-        "ht": "Gen dèt ki diskite nan Kongrè a, anonse nan konferans pou laprès, epi defann ak tablo. Epi gen yon lòt dèt, ki pi trankil, pi teknik, e plis..."
-      }
-    },
-    {
-      "title": "Leonel califica de «desastrosa» la política fiscal del Gobierno",
-      "url": "https://almomento.net/leonel-califica-de-desastrosa-la-politica-fiscal-del-gobierno/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "SANTO DOMNGO.- El expresidente Leonel Fernández responsabilizó al Gobierno del Partido Revolucionario Moderno (PRM) de las dificultades económicas que enfrenta el…",
-      "image": "",
-      "published": "2026-12-04T07:00:32+00:00",
-      "translations": {
-        "de": "Leonel beschreibt die Fiskalpolitik der Regierung als \"katastrophal\"",
-        "en": "Leonel describes the Government's fiscal policy as \"disastrous\"",
-        "fr": "Leonel décrit la politique budgétaire du gouvernement comme « désastreuse »",
-        "ht": "Leonel dekri politik fiskal Gouvènman an kòm \"dezastrè\""
-      },
-      "preview_translations": {
-        "de": "SANTO DOMINGO.- Der ehemalige Präsident Leonel Fernández machte die Regierung der Modernen Revolutionären Partei (PRM) für die wirtschaftlichen Schwierigkeiten verantwortlich, denen ...",
-        "en": "SANTO DOMINGO.- Former president Leonel Fernández held the Government of the Modern Revolutionary Party (PRM) responsible for the economic difficulties faced by...",
-        "fr": "SANTO DOMINGO.- L’ancien président Leonel Fernández tenait le gouvernement du Parti révolutionnaire moderne (PRM) responsable des difficultés économiques auxquelles étaient confrontés...",
-        "ht": "SANTO DOMINGO.- Ansyen prezidan Leonel Fernández te kenbe Gouvènman Pati Revolisyonè Modèn (PRM) responsab pou difikilte ekonomik yo..."
-      }
-    },
-    {
-      "title": "Un Momento – Cristo ha venido, viene y volverá",
-      "url": "https://diario55.com/un-momento-cristo-ha-venido-viene-y-volvera/",
+      "title": "Puro Carnaval 2027 estará dedicada al folklorista Manuel Ulises Bonelly",
+      "url": "https://diario55.com/puro-carnaval-2027-estara-dedicada-al-folklorista-manuel-ulises-bonelly/",
       "source": "Diario 55",
       "category": "Regionales",
       "regions": [],
-      "preview": "Cristo vino una vez al mundo, y eso es lo que celebramos de manera especial en este tiempo: el acontecimiento extraordinario de un Dios que, por amor, se hizo…",
+      "preview": "Santiago. La plataforma Puro Carnaval y Súper TV 55 dedicarán su versión 2027 al folklorista Manuel Ulises Bonelly, por sus valiosos aportes como gestor cultural…",
       "image": "",
-      "published": "2026-12-04T06:52:50+00:00",
+      "published": "2026-12-04T20:42:39+00:00",
       "translations": {
-        "de": "Einen Moment – Christus ist gekommen, kommt und wird zurückkehren",
-        "en": "One Moment – Christ has come, comes, and will return",
-        "fr": "Un instant – Le Christ est venu, vient et reviendra",
-        "ht": "Yon Moman – Kris la vini, li vini, epi li pral retounen"
+        "de": "Puro Carnaval 2027 wird dem Folkloristen Manuel Ulises Bonelly gewidmet sein",
+        "en": "Puro Carnaval 2027 will be dedicated to the folklorist Manuel Ulises Bonelly",
+        "fr": "Le Carnaval Puro 2027 sera dédié au folkloriste Manuel Ulises Bonelly",
+        "ht": "Karnaval Puro 2027 pral dedye a folklorist Manuel Ulises Bonelly"
       },
       "preview_translations": {
-        "de": "Christus ist einst auf die Welt gekommen, und genau das feiern wir besonders in dieser Zeit: das außergewöhnliche Ereignis eines Gottes, der aus Liebe ...",
-        "en": "Christ came into the world once, and that is what we celebrate especially at this time: the extraordinary event of a God who, out of love, became ...",
-        "fr": "Le Christ est venu au monde une fois, et c’est ce que nous célébrons particulièrement en ce moment : l’événement extraordinaire d’un Dieu qui, par amour, est devenu ...",
-        "ht": "Kris te vini sou latè yon fwa, e se sa nou selebre espesyalman nan moman sa a: evènman ekstraòdinè yon Bondye ki, soti nan lanmou, te vin ..."
+        "de": "Santiago. Die Plattform Puro Carnaval und Súper TV 55 werden ihre Ausgabe 2027 dem Folkloristen Manuel Ulises Bonelly widmen, für seine wertvollen Beiträge als Kulturmanager...",
+        "en": "Santiago. The Puro Carnaval platform and Súper TV 55 will dedicate their 2027 edition to the folklorist Manuel Ulises Bonelly, for his valuable contributions as a cultural manager...",
+        "fr": "Santiago. La plateforme du Carnaval de Puro et Súper TV 55 consacreront leur édition 2027 au folkloriste Manuel Ulises Bonelly, pour ses précieuses contributions en tant que gestionnaire culturel...",
+        "ht": "Santiago. Platfòm Kanaval Puro a ak Súper TV 55 pral dedye edisyon 2027 yo a folkloris Manuel Ulises Bonelly, pou kontribisyon valab li kòm yon manadjè kiltirèl..."
       }
     },
     {
-      "title": "El Mirador – Errores de los evangelistas Santiago y Mateo: Los católicos y los evangélicos",
-      "url": "https://diario55.com/el-mirador-errores-de-los-evangelistas-santiago-y-mateo-los-catolicos-y-los-evangelicos/",
-      "source": "Diario 55",
-      "category": "Regionales",
+      "title": "Brasil acusa a la UE de imponer barreras comerciales «injustificadas» al Mercosur",
+      "url": "https://noticiassin.com/mundo/2026/12/04/lula-acusa-a-la-ue-de-barreras-comerciales-al-mercosur-2182699/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
       "regions": [],
-      "preview": "Por Luis Céspedes Peña La columna de hoy tiene un significado de contradicciones religiosas, comenzando por los evangelistas Santiago y Mateo, dos de los apóstoles…",
+      "preview": "Lula acusa a la UE de imponer barreras comerciales que frenan las exportaciones del Mercosur.",
       "image": "",
-      "published": "2026-12-04T06:45:10+00:00",
+      "published": "2026-12-04T20:41:55+00:00",
       "translations": {
-        "de": "El Mirador – Irrtümer der Evangelisten Jakobus und Matthäus: Katholiken und Evangelikale",
-        "en": "El Mirador – Errors of the Evangelists James and Matthew: Catholics and Evangelicals",
-        "fr": "El Mirador – Erreurs des évangélistes Jacques et Matthieu : catholiques et évangéliques",
-        "ht": "El Mirador – Erè Evanjelis Jak ak Matye: Katolik ak Evanjelik"
+        "de": "Brasilien wirft der EU vor, dem Mercosur \"ungerechtfertigte\" Handelshemmnisse aufzuerlegen",
+        "en": "Brazil accuses the EU of imposing \"unjustified\" trade barriers on Mercosur",
+        "fr": "Le Brésil accuse l’UE d’imposer des barrières commerciales « injustifiées » au Mercosur",
+        "ht": "Brezil akize Inyon Ewopeyen an pou enpoze baryè komès \"san jistifikasyon\" sou Mercosur"
       },
       "preview_translations": {
-        "de": "Von Luis Céspedes Peña Die heutige Kolumne trägt eine Bedeutung religiöser Widersprüche, beginnend mit den Evangelisten Jakobus und Matthäus, zwei der Apostel...",
-        "en": "By Luis Céspedes Peña Today's column carries a meaning of religious contradictions, beginning with the evangelists James and Matthew, two of the apostles...",
-        "fr": "Par Luis Céspedes Peña La chronique d’aujourd’hui porte un sens de contradictions religieuses, en commençant par les évangélistes Jacques et Matthieu, deux des apôtres...",
-        "ht": "Pa Luis Céspedes Peña Kolòn jodi a pote yon sans kontradiksyon relijye, kòmanse ak evanjelis Jak ak Matye, de nan apot yo..."
+        "de": "Lula wirft der EU vor, Handelshemmnisse zu errichten, die die Exporte von Mercosur behindern.",
+        "en": "Lula accuses the EU of imposing trade barriers that hinder Mercosur exports.",
+        "fr": "Lula accuse l’UE d’imposer des barrières commerciales qui freinent les exportations du Mercosur.",
+        "ht": "Lula akize Inyon Ewopeyen an pou mete baryè komèsyal ki anpeche ekspòtasyon Mercosur."
       }
     },
     {
-      "title": "Tecnológicas y Gobierno de EE. UU. reclaman más seguridad en la red",
-      "url": "https://eldia.com.do/tecnologicas-y-gobierno-de-ee-uu-reclaman-mas-seguridad-en-la-red/",
+      "title": "Gobierno congela precios de los combustibles del 4 al 11 de diciembre",
+      "url": "https://eldia.com.do/gobierno-congela-precios-de-los-combustibles-del-4-al-11-de-diciembre/",
       "source": "El Día",
-      "category": "Política",
+      "category": "Economía",
       "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Nueva York.-La Agencia de Seguridad Nacional (NSA) de Estados Unidos y las principales empresas tecnológicas…",
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.– El Ministerio de Industria, Comercio y Mipymes (MICM) informó este viernes que los precios de…",
       "image": "",
-      "published": "2026-12-04T06:07:00+00:00",
+      "published": "2026-12-04T20:41:34+00:00",
       "translations": {
-        "de": "Technologieunternehmen und die US-Regierung fordern mehr Sicherheit im Netzwerk",
-        "en": "Tech companies and the U.S. government demand more security on the network",
-        "fr": "Les entreprises technologiques et le gouvernement américain exigent plus de sécurité sur le réseau",
-        "ht": "Konpayi teknoloji yo ak gouvènman Etazini mande plis sekirite sou rezo a"
+        "de": "Die Regierung friert Kraftstoffpreise vom 4. bis 11. Dezember ein",
+        "en": "Government freezes fuel prices from December 4 to 11",
+        "fr": "Le gouvernement gèle les prix du carburant du 4 au 11 décembre",
+        "ht": "Gouvènman an bloke pri gaz soti 4 pou rive 11 desanm"
       },
       "preview_translations": {
-        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. New York.—Die National Security Agency der Vereinigten Staaten (NSA) und große Technologieunternehmen...",
-        "en": "This article was originally published in El Día. New York.—The United States National Security Agency (NSA) and major tech companies...",
-        "fr": "Cet article a été initialement publié dans El Día. New York.—L’Agence nationale de sécurité des États-Unis (NSA) et les grandes entreprises technologiques...",
-        "ht": "Atik sa a te pibliye orijinalman nan El Día. New York.—Ajans Sekirite Nasyonal Etazini (NSA) ak gwo konpayi teknoloji yo..."
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. Santo Domingo.– Das Ministerium für Industrie, Handel und KMU (MICM) berichtete diesen Freitag, dass die Preise von...",
+        "en": "This article was originally published in El Día. Santo Domingo.– The Ministry of Industry, Trade and MSMEs (MICM) reported this Friday that the prices of...",
+        "fr": "Cet article a été initialement publié dans El Día. Santo Domingo.– Le ministère de l’Industrie, du Commerce et des PME (MICM) a rapporté ce vendredi que les prix de...",
+        "ht": "Atik sa a te pibliye okòmansman nan El Día. Santo Domingo.– Ministè Endistri, Komès ak MSME (MICM) rapòte vandredi sa a ke pri yo..."
       }
     },
     {
-      "title": "Frente Amplio respalda la regulación de datos Biométricos",
-      "url": "https://almomento.net/frente-amplio-respalda-la-regulacion-de-datos-biometricos/",
-      "source": "AlMomento",
+      "title": "Francia expulsa a Suecia al activista ecologista Andreas Malm tras detenerlo en París",
+      "url": "https://noticiassin.com/mundo/europa/2026/12/04/francia-expulsa-a-suecia-a-andreas-malm-tras-detenerlo-en-paris-2182687/",
+      "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.- El partido Frente Amplio respaldó la decisión de la Junta Central Electoral (JCE) de establecer un Reglamento de Biometría y Servicios de Consulta…",
+      "preview": "Francia expulsó a Suecia al activista Andreas Malm tras detenerlo en París y aplicar una prohibición administrativa de entrada.",
       "image": "",
-      "published": "2026-12-04T06:00:47+00:00",
+      "published": "2026-12-04T20:39:28+00:00",
       "translations": {
-        "de": "Frente Amplio unterstützt die Regulierung biometrischer Daten",
-        "en": "Frente Amplio supports the regulation of Biometric data",
-        "fr": "Frente Amplio soutient la régulation des données biométriques",
-        "ht": "Frente Amplio sipòte regilasyon done biyometrik"
+        "de": "Frankreich verweist den Umweltaktivisten Andreas Malm aus Schweden, nachdem er ihn in Paris verhaftet hatte",
+        "en": "France expels environmental activist Andreas Malm from Sweden after arresting him in Paris",
+        "fr": "La France expulse l’activiste environnemental Andreas Malm de Suède après l’avoir arrêté à Paris",
+        "ht": "Lafrans ekspilse aktivis anviwònman Andreas Malm soti nan Syèd apre yo te arete li nan Pari"
       },
       "preview_translations": {
-        "de": "SANTO DOMINGO.- Die Partei Frente Amplio unterstützte die Entscheidung des Zentralen Wahlausschusses (JCE), eine Verordnung über Biometrie und Konsultationsdienste zu erlassen...",
-        "en": "SANTO DOMINGO.- The Frente Amplio party supported the decision of the Central Electoral Board (JCE) to establish a Regulation on Biometrics and Consultation Services...",
-        "fr": "SANTO DOMINGO.- Le parti Frente Amplio a soutenu la décision du Conseil Électoral Central (JCE) d’établir un règlement sur la biométrie et les services de consultation...",
-        "ht": "SANTO DOMINGO.- Pati Frente Amplio te sipòte desizyon Konsèy Santral Elektoral la (JCE) pou etabli yon Règleman sou Byometrik ak Sèvis Konsiltasyon..."
+        "de": "Frankreich wies den Aktivisten Andreas Malm nach Schweden aus, nachdem es ihn in Paris festgenommen und ein administratives Einreiseverbot verhängt hatte.",
+        "en": "France expelled activist Andreas Malm to Sweden after detaining him in Paris and imposing an administrative entry ban.",
+        "fr": "La France a expulsé l’activiste Andreas Malm vers la Suède après l’avoir détenu à Paris et imposé une interdiction administrative d’entrée.",
+        "ht": "Lafrans te ekspilse aktivis Andreas Malm nan Syèd apre li te kenbe l nan Pari epi li te enpoze yon entèdiksyon administratif sou antre."
       }
     },
     {
-      "title": "Estrellas dominan el beisbol de RD; Águilas y Gigantes triunfan",
-      "url": "https://almomento.net/estrellas-dominan-el-beisbol-de-rd-aguilas-y-gigantes-triunfan/",
-      "source": "AlMomento",
+      "title": "El presidente iraní reitera que está dispuesto a negociar con EEUU",
+      "url": "https://noticiassin.com/mundo/2026/12/04/pezeshkian-reafirma-que-iran-esta-dispuesto-a-negociar-con-eeuu-2182696/",
+      "source": "Noticias SIN",
+      "category": "Política",
+      "regions": [],
+      "preview": "Irán dice que sigue dispuesto a negociar con EE.UU. pese al rechazo de Trump y la tensión por la guerra.",
+      "image": "",
+      "published": "2026-12-04T20:35:33+00:00",
+      "translations": {
+        "de": "Der iranische Präsident bekräftigt, dass er bereit ist, mit den USA zu verhandeln",
+        "en": "The Iranian president reiterates that he is willing to negotiate with the US",
+        "fr": "Le président iranien réitère qu’il est prêt à négocier avec les États-Unis",
+        "ht": "Prezidan Iran an repete ke li pare pou negosye ak Etazini"
+      },
+      "preview_translations": {
+        "de": "Iran sagt, er sei trotz Trumps Ablehnung und der Anspannungen über den Krieg weiterhin bereit, mit den USA zu verhandeln.",
+        "en": "Iran says it remains willing to negotiate with the U.S. despite Trump's rejection and tension over the war.",
+        "fr": "L’Iran affirme rester prêt à négocier avec les États-Unis malgré le rejet de Trump et la tension suscitée par la guerre.",
+        "ht": "Iran di li toujou pare pou negosye ak Etazini malgre rejè Trump ak tansyon li genyen sou lagè a."
+      }
+    },
+    {
+      "title": "Polonia recomienda a entidades deportivas no permitir participación de atletas rusos",
+      "url": "https://noticiassin.com/mundo/2026/12/04/polonia-recomienda-vetar-a-deportistas-rusos-en-competiciones-deportivas-2182693/",
+      "source": "Noticias SIN",
       "category": "Deportes",
       "regions": [],
-      "preview": "SANTO DOMINGO.– Las Águilas Cibaeñas consiguieron una contundente victoria por blanqueada 6-0 sobre los Tigres del Licey, en una jornada del campeonato de béisbol…",
+      "preview": "Polonia pide a entidades deportivas no aceptar a atletas rusos, incluso con estatus neutral, por riesgos para la seguridad.",
       "image": "",
-      "published": "2026-12-04T06:00:45+00:00",
+      "published": "2026-12-04T20:32:48+00:00",
       "translations": {
-        "de": "Estrellas dominieren RD-Baseball; Águilas und Gigantes triumphieren",
-        "en": "Estrellas dominate RD baseball; Águilas and Gigantes triumph",
-        "fr": "Les Estrellas dominent le baseball RD ; Triomphent les Águilas et les Gigantes",
-        "ht": "Estrellas domine bezbòl RD; Águilas ak Gigantes genyen"
+        "de": "Polen empfiehlt, dass Sportorganisationen die Teilnahme russischer Athleten nicht zulassen",
+        "en": "Poland recommends that sports entities not allow participation of Russian athletes",
+        "fr": "La Pologne recommande aux entités sportives de ne pas autoriser la participation d’athlètes russes",
+        "ht": "Polòy rekòmande pou antite espòtif yo pa pèmèt patisipasyon atlèt Ris yo"
       },
       "preview_translations": {
-        "de": "SANTO DOMINGO.– Die Águilas Cibaeñas errangen in einem Baseball-Meisterschaftsspiel einen überzeugenden 6:0-Shutout-Sieg gegen die Tigres del Licey...",
-        "en": "SANTO DOMINGO.– The Águilas Cibaeñas achieved a convincing 6-0 shutout victory over the Tigres del Licey, in a baseball championship game...",
-        "fr": "SANTO DOMINGO.– Les Águilas Cibaeñas ont remporté une victoire convaincante 6-0 sans but de but contre les Tigres del Licey, lors d’une finale de championnat de baseball...",
-        "ht": "SANTO DOMINGO.– Águilas Cibaeñas yo reyalize yon viktwa 6-0 san pèmèt gòl kont Tigres del Licey, nan yon match chanpyona bezbòl..."
+        "de": "Polen fordert Sportorganisationen auf, russische Athleten nicht einmal mit neutralem Status aufzunehmen, aufgrund von Sicherheitsrisiken.",
+        "en": "Poland asks sports entities not to accept Russian athletes, even with neutral status, due to safety risks.",
+        "fr": "La Pologne demande aux entités sportives de ne pas accepter les athlètes russes, même avec un statut neutre, en raison des risques pour la sécurité.",
+        "ht": "Polòy mande antite espòtif yo pou yo pa aksepte atlèt Ris, menm si yo gen estati net, akoz risk sekirite."
       }
     },
     {
-      "title": "¿Qué país estamos construyendo?",
-      "url": "https://almomento.net/que-pais-estamos-construyendo/",
+      "title": "Comerciantes desmienten irregularidades en importaciones de cebolla",
+      "url": "https://eldia.com.do/comerciantes-desmienten-irregularidades-en-importaciones-de-cebolla/",
+      "source": "El Día",
+      "category": "Economía",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.- La Federación Nacional de Comerciantes y Empresarios de la República Dominicana rechazó las…",
+      "image": "",
+      "published": "2026-12-04T20:29:36+00:00",
+      "translations": {
+        "de": "Händler bestreiten Unregelmäßigkeiten bei den Zwiebelimporten",
+        "en": "Merchants deny irregularities in onion imports",
+        "fr": "Les marchands nient les irrégularités dans les importations d’oignons",
+        "ht": "Machann yo demanti iregilarite nan enpòtasyon zonyon"
+      },
+      "preview_translations": {
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. SANTO DOMINGO. - Der Nationale Verband der Kaufleute und Unternehmer der Dominikanischen Republik lehnte die ...",
+        "en": "This article was originally published in El Día. SANTO DOMINGO.- The National Federation of Merchants and Entrepreneurs of the Dominican Republic rejected the...",
+        "fr": "Cet article a été initialement publié dans El Día. SANTO DOMINGO. - La Fédération nationale des marchands et entrepreneurs de la République dominicaine a rejeté le...",
+        "ht": "Atik sa a te pibliye orijinalman nan El Día. SANTO DOMINGO.- Federasyon Nasyonal Machann ak Antreprenè Repiblik Dominikèn nan te rejte..."
+      }
+    },
+    {
+      "title": "Reconocen labor ambiental de la Fundación Grupo Puntacana",
+      "url": "https://almomento.net/reconocen-labor-ambiental-de-la-fundacion-grupo-puntacana/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Entramos en el último mes de un año que ha conmovido a la sociedad dominicana y que nos obliga a preguntarnos cómo estamos viviendo juntos. Hemos pasado de una…",
+      "preview": "PUNTA CANA. La Fundación Grupo Puntacana fue reconocida por el Consejo Nacional de la Empresa Privada (CONEP) y el Programa de las Naciones Unidas para el…",
       "image": "",
-      "published": "2026-12-04T06:00:34+00:00",
+      "published": "2026-12-04T20:28:43+00:00",
       "translations": {
-        "de": "Was für ein Land bauen wir auf?",
-        "en": "What kind of country are we building?",
-        "fr": "Quel genre de pays construisons-nous ?",
-        "ht": "Ki kalite peyi n ap bati?"
+        "de": "Sie würdigen die Umweltarbeit der Stiftung Grupo Puntacana",
+        "en": "They recognize the environmental work of the Grupo Puntacana Foundation",
+        "fr": "Ils reconnaissent le travail environnemental de la Fondation Grupo Puntacana",
+        "ht": "Yo rekonèt travay anviwònman Fondasyon Grupo Puntacana"
       },
       "preview_translations": {
-        "de": "Wir treten in den letzten Monat eines Jahres ein, der die dominikanische Gesellschaft bewegt hat und uns zwingt, uns zu fragen, wie wir zusammenleben. Wir sind von einem...",
-        "en": "We are entering the last month of a year that has moved Dominican society and forces us to ask ourselves how we are living together. We have gone from a...",
-        "fr": "Nous entrons dans le dernier mois d’une année qui a bouleversé la société dominicaine et nous force à nous demander comment nous vivons ensemble. Nous sommes passés d’un...",
-        "ht": "Nou ap antre nan dènye mwa ane a ki boulvèse sosyete Dominiken an epi fòse nou mande tèt nou kijan nou ap viv ansanm. Nou soti nan yon..."
+        "de": "PUNTA CANA. Die Grupo Puntacana Foundation wurde vom National Council of Private Enterprise (CONEP) und dem Programm der Vereinten Nationen für die...",
+        "en": "PUNTA CANA. The Grupo Puntacana Foundation was recognized by the National Council of Private Enterprise (CONEP) and the United Nations Programme for the...",
+        "fr": "PUNTA CANA. La Fondation Grupo Puntacana a été reconnue par le Conseil National de l’Entreprise Privée (CONEP) et le Programme des Nations Unies pour le...",
+        "ht": "PUNTA CANA. Fondasyon Grupo Puntacana te rekonèt pa Konsèy Nasyonal Antrepriz Prive (CONEP) ak Pwogram Nasyonzini pou..."
       }
     },
     {
-      "title": "Cómo bajar la presión alta rápido",
-      "url": "https://almomento.net/como-bajar-la-presion-alta-rapido/",
-      "source": "AlMomento",
+      "title": "Colombia sigue sin frenar violencia contra las niñas, diez años después del caso Samboní",
+      "url": "https://noticiassin.com/mundo/2026/12/04/colombia-sigue-sin-frenar-la-violencia-contra-las-ninas-diez-anos-despues-de-samboni-2182688/",
+      "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Consejos prácticos de como bajar la presión alta rápido en casa. of-am",
+      "preview": "Diez años después del caso Samboní, persiste la violencia contra niñas en Colombia y crece la exigencia de vivir sin miedo.",
       "image": "",
-      "published": "2026-12-04T06:00:06+00:00",
+      "published": "2026-12-04T20:28:41+00:00",
       "translations": {
-        "de": "Wie man Bluthochdruck schnell senkt",
-        "en": "How to lower high blood pressure quickly",
-        "fr": "Comment faire baisser l’hypertension rapidement",
-        "ht": "Kijan pou bese tansyon wo rapidman"
+        "de": "Kolumbien hört die Gewalt gegen Mädchen immer noch nicht auf, zehn Jahre nach dem Samboní-Fall",
+        "en": "Colombia still does not stop violence against girls, ten years after the Samboní case",
+        "fr": "La Colombie ne cesse toujours pas la violence contre les filles, dix ans après l’affaire Samboní",
+        "ht": "Kolonbi poko sispann vyolans kont tifi, dis ane apre ka Samboní a"
       },
       "preview_translations": {
-        "de": "Praktische Tipps, wie man Bluthochdruck zu Hause schnell senkt. OF-AM",
-        "en": "Practical tips on how to quickly lower high blood pressure at home. of-am",
-        "fr": "Conseils pratiques pour faire baisser rapidement l’hypertension à domicile. of-am",
-        "ht": "Konsèy pratik sou kijan pou bese tansyon wo rapidman lakay. of-am"
+        "de": "Zehn Jahre nach dem Samboní-Fall hält Gewalt gegen Mädchen in Kolumbien an, und die Forderung, ohne Angst zu leben, wächst.",
+        "en": "Ten years after the Samboní case, violence against girls persists in Colombia and the demand to live without fear is growing.",
+        "fr": "Dix ans après l’affaire Samboní, la violence contre les filles persiste en Colombie et la demande de vivre sans peur grandit.",
+        "ht": "Dis ane apre ka Samboní a, vyolans kont tifi ap kontinye nan Kolonbi e demann pou viv san pè ap grandi."
       }
     },
     {
-      "title": "RD y Puerto Rico anuncian sus rosters para Estrellas del Caribe",
-      "url": "https://almomento.net/rd-y-puerto-rico-anuncian-sus-rosters-para-estrellas-del-caribe/",
-      "source": "AlMomento",
+      "title": "EEUU insiste en vincular a mineras chinas con la minería ilegal de oro en Costa Rica",
+      "url": "https://noticiassin.com/estados-unidos/2026/12/04/eeuu-vincula-mineras-chinas-con-mineria-ilegal-en-costa-rica-2182683/",
+      "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.– La Liga de Béisbol Profesional de la República Dominicana (LIDOM) y la Liga de Béisbol Profesional Roberto Clemente (LBPRC), de Puerto Rico…",
+      "preview": "EEUU sostiene que la presión de mineras chinas en Nicaragua empuja a mineros ilegales a Costa Rica y agrava la contaminación.",
       "image": "",
-      "published": "2026-12-04T05:40:08+00:00",
+      "published": "2026-12-04T20:26:19+00:00",
       "translations": {
-        "de": "DR und Puerto Rico geben ihre Kader für Caribbean Stars bekannt",
-        "en": "DR and Puerto Rico announce their rosters for Caribbean Stars",
-        "fr": "DR et Porto Rico annoncent leurs effectifs pour Caribbean Stars",
-        "ht": "DR ak Puerto Rico anonse lis jwè yo pou Caribbean Stars"
+        "de": "Die USA bestehen darauf, chinesische Bergbauunternehmen mit illegalem Goldbergbau in Costa Rica in Verbindung zu bringen",
+        "en": "The US insists on linking Chinese mining companies to illegal gold mining in Costa Rica",
+        "fr": "Les États-Unis insistent pour lier les entreprises minières chinoises à l’exploitation aurifère illégale au Costa Rica",
+        "ht": "Etazini ensiste pou lye konpayi min Chinwa yo ak min lò ilegal nan Costa Rica"
       },
       "preview_translations": {
-        "de": "SANTO DOMINGO.– Die Dominikanische Republik Professional Baseball League (LIDOM) und die Roberto Clemente Professional Baseball League (LBPRC) aus Puerto Rico...",
-        "en": "SANTO DOMINGO.– The Dominican Republic Professional Baseball League (LIDOM) and the Roberto Clemente Professional Baseball League (LBPRC), from Puerto Rico...",
-        "fr": "SANTO DOMINGO.– La Ligue professionnelle de baseball de la République dominicaine (LIDOM) et la Ligue professionnelle de baseball Roberto Clemente (LBPRC), originaires de Porto Rico...",
-        "ht": "SANTO DOMINGO.– Lig Bezbòl Pwofesyonèl Repiblik Dominikèn (LIDOM) ak Lig Bezbòl Pwofesyonèl Roberto Clemente (LBPRC), soti nan Pòtoriko..."
+        "de": "Die USA behaupten, dass der Druck chinesischer Bergbauunternehmen in Nicaragua illegale Bergleute nach Costa Rica dränge und die Umweltverschmutzung verschärfe.",
+        "en": "The US claims that pressure from Chinese mining companies in Nicaragua pushes illegal miners into Costa Rica and worsens pollution.",
+        "fr": "Les États-Unis affirment que la pression exercée par les compagnies minières chinoises au Nicaragua pousse les mineurs illégaux vers le Costa Rica et aggrave la pollution.",
+        "ht": "Etazini reklame ke presyon konpayi min Chinwa nan Nikaragwa pouse minè ilegal nan Kosta Rika epi agrave polisyon."
       }
     },
     {
-      "title": "EDUCA reconoce a Claro Dominicana por 15 años apoyo",
-      "url": "https://almomento.net/educa-reconoce-a-claro-dominicana-por-15-anos-apoyo/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– Acción Empresarial por la Educación (EDUCA) reconoció a Claro Dominicana por sus 15 años de respaldo al Congreso Internacional de Educación APRENDO…",
-      "image": "",
-      "published": "2026-12-04T05:30:57+00:00",
-      "translations": {
-        "de": "EDUCA würdigt Claro Dominicana für 15 Jahre Unterstützung",
-        "en": "EDUCA recognizes Claro Dominicana for 15 years of support",
-        "fr": "EDUCA reconnaît Claro Dominicana pour ses 15 ans de soutien",
-        "ht": "EDUCA rekonèt Claro Dominicana pou 15 ane sipò li"
-      },
-      "preview_translations": {
-        "de": "SANTO DOMINGO.– Business Action for Education (EDUCA) würdigte Claro Dominicana für seine 15-jährige Unterstützung des International Education Congress APRENDO...",
-        "en": "SANTO DOMINGO.– Business Action for Education (EDUCA) recognized Claro Dominicana for its 15 years of support for the International Education Congress APRENDO...",
-        "fr": "SANTO DOMINGO.– Business Action for Education (EDUCA) a reconnu Claro Dominicana pour ses 15 années de soutien au Congrès international d’éducation APRENDO...",
-        "ht": "SANTO DOMINGO.– Business Action for Education (EDUCA) rekonèt Claro Dominicana pou 15 ane sipò li bay Kongrè Entènasyonal Edikasyon APRENDO..."
-      }
-    },
-    {
-      "title": "Ramón Laureano pacta un año con Filis antes de cierre patronal",
-      "url": "https://almomento.net/ramon-laureano-pacta-un-ano-con-filis-antes-de-cierre-patronal/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "FILADELFIA.— Los Filis de Filadelfia firmaron el martes un contrato de un año con el jardinero Ramón Laureano y finalizaron acuerdos de un año con el jardinero…",
-      "image": "",
-      "published": "2026-12-04T05:30:57+00:00",
-      "translations": {
-        "de": "Ramón Laureano stimmt vor dem Lockout einem Einjahresvertrag mit Filis zu",
-        "en": "Ramón Laureano agrees to a one-year deal with Filis before lockout",
-        "fr": "Ramón Laureano accepte un contrat d’un an avec Filis avant le lock-out",
-        "ht": "Ramón Laureano dakò ak yon kontra yon ane ak Filis anvan blokaj la"
-      },
-      "preview_translations": {
-        "de": "PHILADELPHIA.— Die Philadelphia Phillies unterschrieben am Dienstag einen Einjahresvertrag mit Outfielder Ramón Laureano und schlossen Einjahresverträge mit dem Outfielder ab...",
-        "en": "PHILADELPHIA.— The Philadelphia Phillies signed a one-year contract with outfielder Ramón Laureano on Tuesday and finalized one-year agreements with outfielder...",
-        "fr": "PHILADELPHIE.— Les Philadelphia Phillies ont signé mardi un contrat d’un an avec le voltigeur Ramón Laureano et finalisé des accords d’un an avec le voltigeur...",
-        "ht": "PHILADELPHIA.— Philadelphia Phillies siyen yon kontra yon ane ak jaden deyò Ramón Laureano madi epi finalize kontra yon ane ak jaden deyò..."
-      }
-    },
-    {
-      "title": "Llegan a República Dominicana otros 35 deportados por EE.UU.",
-      "url": "https://almomento.net/llegan-a-republica-dominicana-otros-35-deportados-por-ee-uu/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- Estados Unidos deportó a otros 35 dominicanos que cumplieron condenas en cárceles de esa nación por tráfico de drogas, asesinato, asalto…",
-      "image": "",
-      "published": "2026-12-04T05:10:17+00:00",
-      "translations": {
-        "de": "Weitere 35 Deportierte aus den USA kommen in der Dominikanischen Republik an",
-        "en": "Another 35 deportees from the U.S. arrive in the Dominican Republic",
-        "fr": "35 autres déportés des États-Unis arrivent en République dominicaine",
-        "ht": "Yon lòt 35 depòte soti Ozetazini rive nan Repiblik Dominikèn"
-      },
-      "preview_translations": {
-        "de": "SANTO DOMINGO.- Die Vereinigten Staaten haben weitere 35 Dominikaner abgeschoben, die in diesem Land Haftstrafen wegen Drogenhandels, Mordes, Körperverletzung verbüßt hatten...",
-        "en": "SANTO DOMINGO.- The United States deported another 35 Dominicans who served sentences in prisons in that nation for drug trafficking, murder, assault...",
-        "fr": "SANTO DOMINGO.- Les États-Unis ont expulsé 35 autres Dominicains qui purgaient des peines dans des prisons de ce pays pour trafic de drogue, meurtre, agression...",
-        "ht": "SANTO DOMINGO.- Etazini te depòte yon lòt 35 Dominiken ki te fè santans nan prizon nan peyi sa a pou trafik dwòg, asasinay, agresyon..."
-      }
-    },
-    {
-      "title": "NY da inicio a navidad con encendido árbol Rockefeller Center",
-      "url": "https://almomento.net/ny-da-inicio-a-navidad-con-encendido-arbol-rockefeller-center/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "NUEVA YORK.- La temporada navideña comenzó oficialmente en la ciudad de Nueva York con el tradicional encendido del árbol de Navidad del Rockefeller Center…",
-      "image": "",
-      "published": "2026-12-04T05:00:54+00:00",
-      "translations": {
-        "de": "NY eröffnet Weihnachten mit der Baumbeleuchtung im Rockefeller Center",
-        "en": "NY kicks off Christmas with Rockefeller Center tree lighting",
-        "fr": "NY lance Noël avec l’illumination du sapin au Rockefeller Center",
-        "ht": "NY kòmanse Nwèl ak limen pye bwa Rockefeller Center"
-      },
-      "preview_translations": {
-        "de": "NEW YORK.- Die Weihnachtszeit begann offiziell in New York City mit der traditionellen Anzündung des Weihnachtsbaums des Rockefeller Center...",
-        "en": "NEW YORK.- The Christmas season officially began in New York City with the traditional lighting of the Rockefeller Center Christmas tree...",
-        "fr": "NEW YORK.- La saison de Noël a officiellement commencé à New York avec l’allumage traditionnel du sapin de Noël du Rockefeller Center...",
-        "ht": "NEW YORK.- Sezon Nwèl la te kòmanse ofisyèlman nan New York City ak limen tradisyonèl pye bwa Nwèl Rockefeller Center la..."
-      }
-    },
-    {
-      "title": "DiDi incorpora la IA para fortalecer seguridad vial en RD",
-      "url": "https://almomento.net/didi-incorpora-la-ia-para-fortalecer-seguridad-vial-en-rd/",
-      "source": "AlMomento",
-      "category": "Tránsito",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- DiDi incorporó en República Dominicana nuevas herramientas basadas en inteligencia artificial para identificar comportamientos de conducción…",
-      "image": "",
-      "published": "2026-12-04T05:00:31+00:00",
-      "translations": {
-        "de": "DiDi integriert KI, um die Verkehrssicherheit in der Dominikanischen Republik zu stärken",
-        "en": "DiDi incorporates AI to strengthen road safety in the Dominican Republic",
-        "fr": "DiDi intègre l’IA pour renforcer la sécurité routière en République dominicaine",
-        "ht": "DiDi entegre entèlijans atifisyèl pou ranfòse sekirite wout nan Repiblik Dominikèn"
-      }
-    },
-    {
-      "title": "Hendrich Ramírez regresa a La Altagracia como nuevo fiscal titular de la provincia",
-      "url": "https://bavarodigital.net/hendrich-ramirez-regresa-a-la-altagracia-como-nuevo-fiscal-titular-de-la-provincia/",
-      "source": "Bávaro Digital",
+      "title": "Entregan remozado Centro de Primer Nivel de La Otra Banda",
+      "url": "https://eltiempo.com.do/en-el-este/entregan-remozado-centro-de-primer-nivel-de-la-otra-banda/",
+      "source": "El Tiempo",
       "category": "Regionales",
+      "regions": [],
+      "preview": "Higüey. El remozado Centro de Primer Nivel (CPN) de La Otra Banda fue entregado para... La entrada Entregan remozado Centro de Primer Nivel de La Otra Banda se…",
+      "image": "",
+      "published": "2026-12-04T20:24:42+00:00",
+      "translations": {
+        "de": "Renoviertes Zentrum der ersten Ebene von La Otra Banda geliefert",
+        "en": "Renovated First Level Center of La Otra Banda Delivered",
+        "fr": "Centre rénové du premier étage de La Otra Banda livré",
+        "ht": "Sant premye nivo renove nan La Otra Banda delivre"
+      },
+      "preview_translations": {
+        "de": "Higüey. Das renovierte First Level Center (CPN) von La Otra Banda wurde gebaut für... Der Eingang Das renovierte First Level Center von La Otra Banda wird geliefert...",
+        "en": "Higüey. The renovated First Level Center (CPN) of La Otra Banda was delivered for... The entry Renovated First Level Center of La Otra Banda is delivered...",
+        "fr": "Higüey. Le Centre de Premier Niveau (CPN) rénové de La Otra Banda a été livré pour... L’entrée Le Centre de Premier Niveau Rénové de La Otra Banda est livré...",
+        "ht": "Higüey. Sant Premye Nivo (CPN) renove nan La Otra Banda te delivre pou... Sant Premye Nivo Renove La Otra Banda a delivre..."
+      }
+    },
+    {
+      "title": "Jasson Domínguez y Leandro López electos en Águilas de la Semana",
+      "url": "https://eldia.com.do/dominguez-y-lopez-reciben-distincion-aguilas/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. antiago. -El jardinero Jasson Domínguez y el lanzador Leandro López fueron electos los más sobresalientes, en…",
+      "image": "",
+      "published": "2026-12-04T20:23:51+00:00",
+      "translations": {
+        "de": "Jasson Domínguez und Leandro López wurden in die Águilas de la Semana gewählt",
+        "en": "Jasson Domínguez and Leandro López elected to Águilas de la Semana",
+        "fr": "Jasson Domínguez et Leandro López élus à Águilas de la Semana",
+        "ht": "Jasson Domínguez ak Leandro López eli nan Águilas de la Semana"
+      },
+      "preview_translations": {
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. Antiago. -Outfielder Jasson Domínguez und Pitcher Leandro López wurden als herausragendste ausgewählt, in...",
+        "en": "This article was originally published in El Día. Antiago. -Outfielder Jasson Domínguez and pitcher Leandro López were chosen as the most outstanding, in...",
+        "fr": "Cet article a été initialement publié dans El Día. Antiago. -Le voltigeur Jasson Domínguez et le lanceur Leandro López ont été choisis comme les plus remarquables, dans...",
+        "ht": "Atik sa a te pibliye orijinalman nan El Día. Antiago. -Jaden deyò Jasson Domínguez ak pichè Leandro López te chwazi kòm pi eksepsyonèl, nan..."
+      }
+    },
+    {
+      "title": "EE. UU. arresta a hombre pedido en extradición por asesinar y carbonizar a su pareja en Higüey",
+      "url": "https://eldia.com.do/ee-uu-arresta-a-hombre-pedido-en-extradicion-por-asesinar-y-carbonizar-a-su-pareja-en-higuey/",
+      "source": "El Día",
+      "category": "Actualidad",
       "regions": [
         "Higüey"
       ],
-      "preview": "El magistrado, quien anteriormente desempeñó funciones en Verón–Punta Cana y dirigió de manera interina la Fiscalía de El Seibo, fue seleccionado mediante un…",
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.– Autoridades de Estados Unidos arrestaron a un ciudadano norteamericano solicitado en…",
       "image": "",
-      "published": "2026-12-04T05:00:20+00:00",
+      "published": "2026-12-04T20:18:16+00:00",
       "translations": {
-        "de": "Hendrich Ramírez kehrt als neuer Chefstaatsanwalt der Provinz nach La Altagracia zurück",
-        "en": "Hendrich Ramírez returns to La Altagracia as the new chief prosecutor of the province",
-        "fr": "Hendrich Ramírez revient à La Altagracia en tant que nouveau procureur en chef de la province",
-        "ht": "Hendrich Ramírez retounen La Altagracia kòm nouvo chèf pwokirè pwovens lan"
+        "de": "Die USA nehmen einen Mann fest, der wegen Auslieferung gesucht wird, weil er seinen Partner in Higüey ermordet und verbrannt hat",
+        "en": "U.S. arrests man wanted for extradition for murdering and burning his partner in Higüey",
+        "fr": "Les États-Unis arrêtent un homme recherché pour extradition pour avoir assassiné et brûlé son partenaire à Higüey",
+        "ht": "Etazini arete yon nonm yo ap chèche pou ekstradisyon pou asasina ak boule patnè li nan Higüey"
+      },
+      "preview_translations": {
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. SANTO DOMINGO.– Die US-Behörden nahmen einen gesuchten US-Bürger fest in...",
+        "en": "This article was originally published in El Día. SANTO DOMINGO.– United States authorities arrested a U.S. citizen wanted in...",
+        "fr": "Cet article a été initialement publié dans El Día. SANTO DOMINGO. – Les autorités américaines ont arrêté un citoyen américain recherché en...",
+        "ht": "Atik sa a te pibliye orijinalman nan El Día. SANTO DOMINGO.– Otorite Etazini yo te arete yon sitwayen ameriken ki t ap chèche nan..."
       }
     },
     {
-      "title": "El trabajo sexual implica honestidad, el chapeo engaño",
-      "url": "https://almomento.net/el-trabajo-sexual-implica-honestidad-el-chapeo-engano/",
+      "title": "Peguero cuestiona nuevo plan urbano de Santiago",
+      "url": "https://noticia.do/peguero-plan-urbano-santiago/",
+      "source": "Noticia.do",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Noticia.do Peguero cuestiona nuevo plan urbano de Santiago Peguero pide evaluar los planes urbanos de Santiago antes de impulsar nuevas iniciativas de desarrollo y…",
+      "image": "",
+      "published": "2026-12-04T20:17:39+00:00",
+      "translations": {
+        "de": "Peguero hinterfragt Santiagos neuen Stadtplan",
+        "en": "Peguero questions Santiago's new urban plan",
+        "fr": "Peguero remet en question le nouveau plan urbain de Santiago",
+        "ht": "Peguero poze kesyon sou nouvo plan iben Santiago a"
+      },
+      "preview_translations": {
+        "de": "Noticia.do Peguero Santiagos neuen Stadtplan hinterfragt, bittet Peguero darum, die Stadtpläne von Santiago zu bewerten, bevor er neue Entwicklungsinitiativen voranbringt und...",
+        "en": "Noticia.do Peguero questions Santiago's new urban plan Peguero asks to evaluate Santiago's urban plans before promoting new development initiatives and...",
+        "fr": "Noticia.do Peguero remet en question le nouveau plan urbain de Santiago, Peguero demande d’évaluer les plans urbains de Santiago avant de promouvoir de nouvelles initiatives de développement et...",
+        "ht": "Noticia.do Peguero poze kesyon sou nouvo plan iben Santiago a, Peguero mande pou evalye plan iben Santiago yo anvan li ankouraje nouvo inisyativ devlopman ak..."
+      }
+    },
+    {
+      "title": "Perú rehabilita el ingreso de jamones de España e Italia que cumplan las normas sanitarias",
+      "url": "https://noticiassin.com/mundo/america/2026/12/04/peru-flexibiliza-el-ingreso-de-jamones-de-espana-e-italia-2182681/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Perú flexibiliza desde 2019 la entrada de jamones europeos si cumplen requisitos sanitarios contra la peste porcina africana.",
+      "image": "",
+      "published": "2026-12-04T20:15:19+00:00",
+      "translations": {
+        "de": "Peru stellt die Einfuhr von Schinken aus Spanien und Italien wieder her, die den hygienischen Standards entsprechen",
+        "en": "Peru restores the entry of hams from Spain and Italy that comply with sanitary standards",
+        "fr": "Le Pérou rétablit l’entrée des jambons d’Espagne et d’Italie qui respectent les normes sanitaires",
+        "ht": "Pewou retabli antre jambon ki soti Espay ak Itali ki konfòme yo ak estanda sanitè"
+      },
+      "preview_translations": {
+        "de": "Seit 2019 hat Peru die Zufuhr europäischer Schinken gelockert, sofern sie die hygienischen Anforderungen gegen die Afrikanische Schweinepest erfüllen.",
+        "en": "Since 2019, Peru has relaxed the entry of European hams if they meet sanitary requirements against African swine fever.",
+        "fr": "Depuis 2019, le Pérou a assoupli l’entrée des jambons européens s’ils remplissent les exigences sanitaires contre la peste porcine africaine.",
+        "ht": "Depi 2019, Pewou te fasilite antre janbon Ewopeyen si yo satisfè kondisyon sanitè kont lafyèv kochon Afriken."
+      }
+    },
+    {
+      "title": "Gobierno mantiene sin variación los precios de los combustibles esenciales",
+      "url": "https://noticiassin.com/pais/2026/12/04/gobierno-congela-precios-de-combustibles-hasta-el-11-de-diciembre-2182678/",
+      "source": "Noticias SIN",
+      "category": "Economía",
+      "regions": [],
+      "preview": "El Gobierno mantendrá sin cambios los precios de los combustibles esenciales la próxima semana.",
+      "image": "",
+      "published": "2026-12-04T20:12:19+00:00",
+      "translations": {
+        "de": "Die Regierung lässt die Preise für essentielle Kraftstoffe unverändert",
+        "en": "Government keeps essential fuel prices unchanged",
+        "fr": "Le gouvernement maintient les prix essentiels des carburants inchangés",
+        "ht": "Gouvènman an kenbe pri gaz esansyèl yo menm jan"
+      }
+    },
+    {
+      "title": "Delcy Rodríguez anuncia un sistema digital de visas para promover el turismo en Venezuela",
+      "url": "https://noticiassin.com/mundo/2026/12/04/delcy-rodriguez-anuncia-visas-digitales-para-impulsar-el-turismo-en-venezuela-2182667/",
+      "source": "Noticias SIN",
+      "category": "Turismo",
+      "regions": [],
+      "preview": "Rodríguez anunció visas digitales y una tarjeta para Margarita, en busca de atraer más turistas a Venezuela.",
+      "image": "",
+      "published": "2026-12-04T20:07:16+00:00",
+      "translations": {
+        "de": "Delcy Rodríguez kündigt ein digitales Visasystem an, um den Tourismus in Venezuela zu fördern",
+        "en": "Delcy Rodríguez announces a digital visa system to promote tourism in Venezuela",
+        "fr": "Delcy Rodríguez annonce un système de visas numérique pour promouvoir le tourisme au Venezuela",
+        "ht": "Delcy Rodríguez anonse yon sistèm viza dijital pou ankouraje touris nan Venezyela"
+      }
+    },
+    {
+      "title": "Los cubanos reaccionan al sobrevuelo de una avioneta: «Se formó un poquito de corredera»",
+      "url": "https://noticiassin.com/mundo/cuba/2026/12/04/cubanos-reaccionan-al-sobrevuelo-de-avioneta-sobre-la-habana-2182668/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Una avioneta sobrevoló La Habana y, según testigos, lanzó octavillas; Díaz-Canel denunció una violación del espacio aéreo.",
+      "image": "",
+      "published": "2026-12-04T20:04:51+00:00",
+      "translations": {
+        "de": "Die Kubaner reagieren auf den Überflug eines kleinen Flugzeugs: \"Ein wenig Schlittern hat sich gebildet\"",
+        "en": "Cubans react to the overflight of a small plane: \"A little skidding formed\"",
+        "fr": "Les Cubains réagissent au survol d’un petit avion : « Un petit dérapage s’est formé »",
+        "ht": "Kiben yo reyaji lè yon ti avyon ap vole anlè: \"Yon ti glise fòme\""
+      }
+    },
+    {
+      "title": "Más de dos mil participan en ejercicios militares en frontera",
+      "url": "https://almomento.net/mas-de-dos-mil-participan-en-ejercicios-militares-en-frontera/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "La palabra es nueva, el concepto que describe no. Antes de que los cantantes de géneros urbano marginales aplicaran el término “chapiar”, deformación de chapear, a…",
+      "preview": "DAJABÓN. – El ministro de Defensa, teniente general Carlos Antonio Fernández Onofre, ERD, supervisó los ejercicios militares que realizan más de 2,000 miembros de…",
       "image": "",
-      "published": "2026-12-04T05:00:19+00:00",
+      "published": "2026-12-04T20:00:49+00:00",
       "translations": {
-        "de": "Sexarbeit bedeutet Ehrlichkeit, Hat ist Täuschung",
-        "en": "Sex work involves honesty, hatting is deception",
-        "fr": "Le travail du sexe implique l’honnêteté, le chapeau est une tromperie",
-        "ht": "Travay seksyèl enplike onètete, chapo se twonpri"
+        "de": "Mehr als zweitausend Menschen nehmen an Militärübungen an der Grenze teil",
+        "en": "More than two thousand participate in military exercises on the border",
+        "fr": "Plus de deux mille participants participent à des exercices militaires à la frontière",
+        "ht": "Plis pase de mil moun patisipe nan egzèsis militè sou fwontyè a"
       }
     },
     {
-      "title": "CHICAGO: Consulado acuerda proteger trabajadores de RD",
-      "url": "https://almomento.net/chicago-consulado-acuerda-proteger-trabajadores-de-rd/",
-      "source": "AlMomento",
-      "category": "Actualidad",
+      "title": "Paracaidista accidentado en Dajabón está estable en Santiago",
+      "url": "https://noticia.do/paracaidista-accidentado-dajabon/",
+      "source": "Noticia.do",
+      "category": "Regionales",
       "regions": [],
-      "preview": "CHICAGO.- La cónsul general de la República Dominicana en Chicago, Omara Corporán Castillo, firmó un acuerdo de cooperación con el Departamento de Trabajo de…",
+      "preview": "Noticia.do Paracaidista accidentado en Dajabón está estable en Santiago Defensa informa que el paracaidista accidentado en Dajabón no presenta fracturas y permanece…",
       "image": "",
-      "published": "2026-12-04T05:00:18+00:00",
+      "published": "2026-12-04T19:56:29+00:00",
       "translations": {
-        "de": "CHICAGO: Konsulat erklärt sich bereit, die Mitarbeiter der DR zu schützen",
-        "en": "CHICAGO: Consulate agrees to protect DR workers",
-        "fr": "CHICAGO : Le consulat accepte de protéger les travailleurs de la RD",
-        "ht": "CHICAGO: Konsila a dakò pou pwoteje travayè DR yo"
+        "de": "Fallschirmjäger, der in Dajabón verletzt wurde, ist in Santiago stabil",
+        "en": "Paratrooper injured in Dajabón is stable in Santiago",
+        "fr": "Parachutiste blessé à Dajabón est stable à Santiago",
+        "ht": "Paratrooper blese nan Dajabón estab nan Santiago"
       }
     },
     {
-      "title": "Agenda País, viernes 04 de diciembre de 2026",
-      "url": "https://hoy.com.do/el-pais/agenda/agenda-pais-viernes-03-diciembre-2026_1110835.html",
+      "title": "El rapero Drake ofrecerá un concierto virtual en el videojuego Fortnite",
+      "url": "https://eldia.com.do/el-rapero-drake-ofrecera-un-concierto-virtual-en-el-videojuego-fortnite/",
+      "source": "El Día",
+      "category": "Gaming y tecnología",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Toronto.- El rapero canadiense Drake ofrecerá este sábado un concierto que tendrá como escenario virtual el…",
+      "image": "",
+      "published": "2026-12-04T19:55:16+00:00",
+      "translations": {
+        "de": "Rapper Drake wird ein virtuelles Konzert im Videospiel Fortnite geben",
+        "en": "Rapper Drake will perform a virtual concert in the video game Fortnite",
+        "fr": "Le rappeur Drake donnera un concert virtuel dans le jeu vidéo Fortnite",
+        "ht": "Rapè Drake pral fè yon konsè vityèl nan jwèt videyo Fortnite"
+      }
+    },
+    {
+      "title": "Banco Caribe mantiene Sello Platino Igualando RD",
+      "url": "https://bavarodigital.net/banco-caribe-mantiene-sello-platino-igualando-rd/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "La entidad, segunda institución bancaria dominicana en alcanzar esta distinción, fortalece su compromiso con la inclusión, la igualdad de oportunidades y la…",
+      "image": "",
+      "published": "2026-12-04T19:55:04+00:00",
+      "translations": {
+        "de": "Banco Caribe behält das Igualando RD Platin-Siegel",
+        "en": "Banco Caribe maintains Igualando RD Platinum Seal",
+        "fr": "Banco Caribe maintient le sceau Platine Igualando RD",
+        "ht": "Banco Caribe kenbe Egalando RD Platinum Seal"
+      }
+    },
+    {
+      "title": "Arrestan en EE. UU. a estadounidense imputado de matar y quemar a su pareja en Bávaro",
+      "url": "https://hoy.com.do/el-pais/arrestan-ee-uu-estadounidense-imputado-matar-quemar-pareja-bavaro_1110896.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "Adepoju Andrew Adedayo huyó del país tras cometer en hecho, y se encuentra bajo custodia en territorio norteamericano a la espera de que concluya el proceso para su…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/04/6b131a667ffe7.r_d.166-135-28708.jpeg",
+      "published": "2026-12-04T19:54:33+00:00",
+      "translations": {
+        "de": "Amerikaner in den USA festgenommen, beschuldigt, seinen Partner in Bávaro getötet und verbrannt zu haben",
+        "en": "American arrested in the U.S. accused of killing and burning his partner in Bávaro",
+        "fr": "Américain arrêté aux États-Unis, accusé d’avoir tué et brûlé son partenaire à Bávaro",
+        "ht": "Ameriken arete Ozetazini akize pou touye ak boule patnè li nan Bávaro"
+      }
+    },
+    {
+      "title": "Magistrada Zoila Rodríguez Ynfante continuará al frente de la Fiscalía de Hermanas Mirabal",
+      "url": "https://hoy.com.do/el-pais/provincias/magistrada-zoila-rodriguez-ynfante-continuara-frente-fiscalia-hermanas-mirabal_1110897.html",
       "source": "Hoy",
       "category": "Actualidad",
       "regions": [],
-      "preview": "10:00 a.m. Premios Emprende Lab. 2026. Hotel Radisson, Naco.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/12/03/69301db8bdc40.jpeg",
-      "published": "2026-12-04T05:00:01+00:00",
+      "preview": "La escogencia de Rodríguez Ynfante se realizó este 3 de diciembre de 2026, mediante su Segunda Resolución, de la Décimo Segunda Sesión Ordinaria del CSMP, junto a…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/04/6b13195d00982.r_d.817-512-11257.jpeg",
+      "published": "2026-12-04T19:53:33+00:00",
       "translations": {
-        "de": "Agenda País, Freitag, 4. Dezember 2026",
-        "en": "Agenda País, Friday, December 4, 2026",
-        "fr": "Agenda País, vendredi 4 décembre 2026",
-        "ht": "Ajanda País, Vandredi 4 Desanm 2026"
+        "de": "Richterin Zoila Rodríguez Ynfante wird weiterhin die Staatsanwaltschaft von Hermanas Mirabal leiten",
+        "en": "Magistrate Zoila Rodríguez Ynfante will continue to lead the Hermanas Mirabal Prosecutor's Office",
+        "fr": "La magistrate Zoila Rodríguez Ynfante continuera à diriger le parquet des Hermanas Mirabal",
+        "ht": "Majistra Zoila Rodríguez Ynfante ap kontinye dirije Biwo Pwokirè Hermanas Mirabal la"
       }
     },
     {
-      "title": "Lidom: En 1981 el club Atlético Licey despidió los importados",
-      "url": "https://www.diariolibre.com/deportes/columnistas/2026/12/04/lidom-en-1981-el-club-atletico-licey-despidio-los-importados/3739478",
+      "title": "Elecciones Comité Olímpico será transmitida por Colimdo TV, canal 88",
+      "url": "https://eldia.com.do/elecciones-cod-van-por-colimdo-yv/",
+      "source": "El Día",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. -La jornada electoral del Comité Olímpico Dominicano (COD), pautada para este miércoles 9 de…",
+      "image": "",
+      "published": "2026-12-04T19:53:30+00:00",
+      "translations": {
+        "de": "Die Wahlen des Olympischen Komitees werden auf Colimdo TV, Kanal 88, übertragen",
+        "en": "Olympic Committee Elections will be broadcast on Colimdo TV, channel 88",
+        "fr": "Les élections du Comité olympique seront diffusées sur Colimdo TV, chaîne 88",
+        "ht": "Eleksyon Komite Olenpik yo pral difize sou Colimdo TV, chanèl 88"
+      }
+    },
+    {
+      "title": "Celinés Toribio regresa a Nueva York con la cuarta edición de La Nueva Yo – Es Grandiosa",
+      "url": "https://bavarodigital.net/celines-toribio-regresa-a-nueva-york-con-la-cuarta-edicion-de-la-nueva-yo-es-grandiosa/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "La conferencia reunirá este sábado 5 de diciembre en Lehman College a mujeres de distintas generaciones para compartir experiencias sobre la fe, liderazgo…",
+      "image": "",
+      "published": "2026-12-04T19:52:15+00:00",
+      "translations": {
+        "de": "Celinés Toribio kehrt mit der vierten Auflage von La Nueva Yo – Es Grandiosa – nach New York zurück",
+        "en": "Celinés Toribio returns to New York with the fourth edition of La Nueva Yo – Es Grandiosa",
+        "fr": "Celinés Toribio revient à New York avec la quatrième édition de La Nueva Yo – Es Grandiosa",
+        "ht": "Celinés Toribio retounen New York ak katriyèm edisyon La Nueva Yo – Es Grandiosa"
+      }
+    },
+    {
+      "title": "NY: Dirigente FP alerta sobre aumento del déficit fiscal en RD",
+      "url": "https://almomento.net/ny-dirigente-fp-alerta-sobre-aumento-del-deficit-fiscal-en-rd/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "NUEVA YORK.- El secretario general del partido Fuerza del Pueblo en Nueva York, Odell Suero Báez, alertó sobre los riesgos económicos del incremento de RD$85,393…",
+      "image": "",
+      "published": "2026-12-04T19:49:37+00:00",
+      "translations": {
+        "de": "NY: FP-Führer warnt vor steigendem Haushaltsdefizit in der DR",
+        "en": "NY: FP leader warns about rising fiscal deficit in the DR",
+        "fr": "NY : Le leader du FP met en garde contre l’augmentation du déficit budgétaire en RD",
+        "ht": "NY: Lidè FP avèti sou ogmantasyon defisi fiskal nan DR"
+      }
+    },
+    {
+      "title": "Un grupo de 164 pandilleros recibe penas de entre 20 y 115 años de cárcel en El Salvador",
+      "url": "https://eldia.com.do/un-grupo-de-164-pandilleros-recibe-penas-de-entre-20-y-115-anos-de-carcel-en-el-salvador/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. San Salvador.- Un grupo de 164 miembros de la pandilla Mara Salvatrucha (MS13) fueron condenados en El Salvador…",
+      "image": "",
+      "published": "2026-12-04T19:48:00+00:00",
+      "translations": {
+        "de": "Eine Gruppe von 164 Bandenmitgliedern erhält in El Salvador Haftstrafen zwischen 20 und 115 Jahren",
+        "en": "A group of 164 gang members receives sentences ranging from 20 to 115 years in prison in El Salvador",
+        "fr": "Un groupe de 164 membres de gang reçoit des peines allant de 20 à 115 ans de prison au Salvador",
+        "ht": "Yon gwoup 164 manm gang resevwa kondanasyon ki sòti nan 20 rive 115 ane prizon nan El Salvador"
+      }
+    },
+    {
+      "title": "Santiago inicia obras para reducir las inundaciones en la avenida Antonio Guzmán",
+      "url": "https://noticia.do/drenaje-avenida-antonio-guzman/",
+      "source": "Noticia.do",
+      "category": "Medioambiente",
+      "regions": [],
+      "preview": "Noticia.do Santiago inicia obras para reducir las inundaciones en la avenida Antonio Guzmán La Alcaldía de Santiago estima dos meses para recuperar el drenaje de la…",
+      "image": "",
+      "published": "2026-12-04T19:44:29+00:00",
+      "translations": {
+        "de": "Santiago beginnt mit Arbeiten zur Verringerung der Überschwemmungen auf der Avenue Antonio Guzmán",
+        "en": "Santiago begins works to reduce flooding on Antonio Guzmán Avenue",
+        "fr": "Santiago commence les travaux pour réduire les inondations sur l’avenue Antonio Guzmán",
+        "ht": "Santiago kòmanse travay pou diminye inondasyon sou Avni Antonio Guzmán"
+      }
+    },
+    {
+      "title": "Gobierno congela precios de los principales combustibles",
+      "url": "https://eltiempo.com.do/economia/gobierno-congela-precios-de-los-principales-combustibles/",
+      "source": "El Tiempo",
+      "category": "Economía",
+      "regions": [],
+      "preview": "Punta Cana. El Gobierno dominicano destinará RD$514.6 millones en subsidios para mantener sin variación los... La entrada Gobierno congela precios de los…",
+      "image": "",
+      "published": "2026-12-04T19:38:17+00:00",
+      "translations": {
+        "de": "Die Regierung friert die Preise für Hauptbrennstoffe ein",
+        "en": "Government freezes prices of main fuels",
+        "fr": "Le gouvernement gèle les prix des principaux carburants",
+        "ht": "Gouvènman an friz pri prensipal gaz yo"
+      }
+    },
+    {
+      "title": "Carl’s Junior inaugura sucursal",
+      "url": "https://eldia.com.do/carls-junior-amplia-su-presencia-en-el-pais-con-la-apertura-de-su-segunda-sucursal/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- A menos de tres meses de su llegada al mercado dominicano, la franquicia internacional de…",
+      "image": "",
+      "published": "2026-12-04T19:36:49+00:00",
+      "translations": {
+        "de": "Carl's Junior eröffnet Filiale",
+        "en": "Carl's Junior opens branch",
+        "fr": "Carl’s Junior ouvre une succursale",
+        "ht": "Carl's Junior ouvè branch lan"
+      }
+    },
+    {
+      "title": "Alcaldía de Santiago inicia pago del salario 13 por RD$59.77 millones",
+      "url": "https://noticia.do/salario-13-alcaldia-santiago-2026/",
+      "source": "Noticia.do",
+      "category": "Economía",
+      "regions": [
+        "Santiago"
+      ],
+      "preview": "Noticia.do Alcaldía de Santiago inicia pago del salario 13 por RD$59.77 millones La Alcaldía de Santiago inició el pago del salario 13 por RD$59.77 millones, un 6.9…",
+      "image": "",
+      "published": "2026-12-04T19:36:13+00:00",
+      "translations": {
+        "de": "Das Rathaus von Santiago beginnt mit der Zahlung des Gehalts 13 in Höhe von 59,77 Millionen RD$",
+        "en": "Santiago City Hall begins payment of salary 13 for RD$59.77 million",
+        "fr": "L’hôtel de ville de Santiago commence le paiement du salaire 13 pour un montant de 59,77 millions de RD",
+        "ht": "Mairi Santiago kòmanse peye salè 13 pou RD$59.77 milyon"
+      }
+    },
+    {
+      "title": "Juan de Dios Valentín recibe el máximo galardón de los premios Pasaporte Abierto Generación Dorada 2026",
+      "url": "https://bavarodigital.net/juan-de-dios-valentin-recibe-el-maximo-galardon-de-los-premios-pasaporte-abierto-generacion-dorada-2026/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Campos do Jordão, Brasil.– 27 Noviembre de 2026. El periodista dominicano Juan de Dios Valentín recibió el máximo galardón de los premios Pasaporte Abierto…",
+      "image": "",
+      "published": "2026-12-04T19:36:06+00:00",
+      "translations": {
+        "de": "Juan de Dios Valentín erhält die höchste Auszeichnung bei den Golden Generation Open Passport Awards 2026",
+        "en": "Juan de Dios Valentín receives the highest award at the 2026 Golden Generation Open Passport Awards",
+        "fr": "Juan de Dios Valentín reçoit la plus haute distinction lors des Golden Generation Open Passport Awards 2026",
+        "ht": "Juan de Dios Valentín resevwa pi gwo prim nan Golden Generation Open Passport Awards 2026"
+      }
+    },
+    {
+      "title": "Escogen a 37 fiscales para ocupar titularidades vencidas en distintas dependencias del MP",
+      "url": "https://hoy.com.do/el-pais/escogen-37-fiscales-ocupar-titularidades-vencidas-distintas-dependencias-mp_1110891.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "En el concurso interno participaron 195 fiscales, 161 pasaron a la última fase. En total se escogieron 6 titulares de Cortes Regionales, 4 Titulares del Ministerio…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/04/6b13126579590.jpeg",
+      "published": "2026-12-04T19:35:20+00:00",
+      "translations": {
+        "de": "37 Staatsanwälte wurden ausgewählt, um abgelaufene Positionen in verschiedenen Abteilungen des Öffentlichen Ministeriums zu besetzen",
+        "en": "37 prosecutors chosen to fill expired positions in various departments of the Public Ministry",
+        "fr": "37 procureurs choisis pour pourvoir des postes expirés dans divers départements du ministère public",
+        "ht": "37 pwokirè chwazi pou ranpli pozisyon ki ekspire nan plizyè depatman Ministè Piblik la"
+      }
+    },
+    {
+      "title": "Díaz-Canel denuncia violación del espacio aéreo cubano",
+      "url": "https://almomento.net/diaz-canel-denuncia-violacion-del-espacio-aereo-cubano/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "LA HABANA.– El presidente de Cuba, Miguel Díaz-Canel, denunció una supuesta «flagrante violación del espacio aéreo» del país, sobre zonas urbanas densamente…",
+      "image": "",
+      "published": "2026-12-04T19:30:29+00:00",
+      "translations": {
+        "de": "Díaz-Canel verurteilt die Verletzung des kubanischen Luftraums",
+        "en": "Díaz-Canel denounces violation of Cuban airspace",
+        "fr": "Díaz-Canel dénonce la violation de l’espace aérien cubain",
+        "ht": "Díaz-Canel denonse vyolasyon espas ayeryen Kiben an"
+      }
+    },
+    {
+      "title": "Coraasan advierte sobre desbordamientos en Santiago",
+      "url": "https://noticia.do/coraasan-desbordamientos-alcantarillado-santiago/",
+      "source": "Noticia.do",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Noticia.do Coraasan advierte sobre desbordamientos en Santiago Coraasan atribuye desbordamientos en Santiago a conexiones de aguas pluviales al alcantarillado…",
+      "image": "",
+      "published": "2026-12-04T19:30:00+00:00",
+      "translations": {
+        "de": "Coraasan warnt vor Überschüssen in Santiago",
+        "en": "Coraasan warns about overflows in Santiago",
+        "fr": "Coraasan met en garde contre des débordements à Santiago",
+        "ht": "Coraasan avèti sou debòde nan Santiago"
+      }
+    },
+    {
+      "title": "COOPNAMA deposita RD$2,100 millones para beneficio de sus asociados en estas navidades",
+      "url": "https://hoy.com.do/economia/coopnama-deposita-rd-2-100-millones-beneficio-asociados-navidades_1110892.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Con esta iniciativa, COOPNAMA continúa consolidando su compromiso con la solidaridad, el bienestar colectivo y la calidad de vida de sus asociados, mediante…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/04/6b1312bce4cff.r_d.260-239-23076.webp",
+      "published": "2026-12-04T19:22:18+00:00",
+      "translations": {
+        "de": "COOPNAMA überweist in dieser Weihnachtssaison 2.100 Millionen RD$ zum Wohle seiner Mitglieder",
+        "en": "COOPNAMA deposits RD$2,100 million for the benefit of its members this Christmas season",
+        "fr": "COOPNAMA dépose 2 100 millions de RD$ au profit de ses membres cette saison de Noël",
+        "ht": "COOPNAMA depoze RD$2,100 milyon pou benefis manm li yo sezon Nwèl sa a"
+      }
+    },
+    {
+      "title": "Los Santos Foundation reconoce a Luis Abinader y David Collado por impulso al turismo dominicano",
+      "url": "https://eldia.com.do/los-santos-foundation-reconoce-a-luis-abinader-y-david-collado-por-impulso-al-turismo-dominicano/",
+      "source": "El Día",
+      "category": "Turismo",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. MIAMI, Florida.– La entidad Los Santos Foundation otorgó un reconocimiento especial al presidente de la…",
+      "image": "",
+      "published": "2026-12-04T19:19:57+00:00",
+      "translations": {
+        "de": "Die Los Santos Foundation würdigt Luis Abinader und David Collado für die Förderung des dominikanischen Tourismus",
+        "en": "Los Santos Foundation recognizes Luis Abinader and David Collado for promoting Dominican tourism",
+        "fr": "La Fondation Los Santos récompense Luis Abinader et David Collado pour la promotion du tourisme dominicain",
+        "ht": "Fondasyon Los Santos rekonèt Luis Abinader ak David Collado pou pwomosyon touris Dominiken"
+      }
+    },
+    {
+      "title": "Más de 4 de cada 10 personas que padecen diabetes no lo saben",
+      "url": "https://eldia.com.do/medico-express-llama-a-realizarse-pruebas-para-detectar-la-diabetes-a-tiempo/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.– Más de cuatro de cada diez personas que padecen diabetes desconocen que tienen la enfermedad…",
+      "image": "",
+      "published": "2026-12-04T19:15:41+00:00",
+      "translations": {
+        "de": "Mehr als 4 von 10 Menschen mit Diabetes wissen es nicht",
+        "en": "More than 4 out of 10 people with diabetes don't know it",
+        "fr": "Plus de 4 personnes diabétiques sur 10 ne le savent pas",
+        "ht": "Plis pase 4 sou 10 moun ki gen dyabèt pa konnen sa"
+      }
+    },
+    {
+      "title": "Dan de alta a cinco estudiantes intoxicados en Santiago",
+      "url": "https://noticia.do/alta-estudiantes-intoxicados-santiago/",
+      "source": "Noticia.do",
+      "category": "Educación",
+      "regions": [],
+      "preview": "Noticia.do Dan de alta a cinco estudiantes intoxicados en Santiago Cinco estudiantes intoxicados tras ingerir gomitas en Santiago recibieron el alta del Arturo…",
+      "image": "",
+      "published": "2026-12-04T19:11:53+00:00",
+      "translations": {
+        "de": "Fünf Studenten entlassen, nachdem sie in Santiago vergiftet worden waren",
+        "en": "Five students discharged after being poisoned in Santiago",
+        "fr": "Cinq étudiants libérés après avoir été empoisonnés à Santiago",
+        "ht": "Senkan elèv ki te sòti apre yo te pwazonnen nan Santiago"
+      }
+    },
+    {
+      "title": "El Sol de México vuelve a brillar: Luis Miguel estrena nuevo sencillo tras casi una década",
+      "url": "https://hoy.com.do/vivir/alegria/sol-mexico-vuelve-brillar-luis-miguel-estrena-nuevo-sencillo-decada_1110890.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El pasado lunes, el cantante anunció su regreso a los escenarios con una gira que llevará a cabo en 2027.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/04/6b130e1859912.jpeg",
+      "published": "2026-12-04T19:06:25+00:00",
+      "translations": {
+        "de": "Die Sonne Mexikos scheint erneut: Luis Miguel veröffentlicht nach fast einem Jahrzehnt neue Single",
+        "en": "The Sun of Mexico shines again: Luis Miguel releases new single after almost a decade",
+        "fr": "Le Soleil du Mexique brille à nouveau : Luis Miguel sort un nouveau single après presque une décennie",
+        "ht": "Soleil Meksik la klere ankò: Luis Miguel lage nouvo single apre prèske yon dekad"
+      }
+    },
+    {
+      "title": "Preocupa al PLD «deterioro de sostenibilidad fiscal» del país",
+      "url": "https://almomento.net/preocupa-al-pld-deterioro-de-sostenibilidad-fiscal-del-pais/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El secretario general del Partido de la Liberación Dominicana (PLD), Johnny Pujols, manifestó preocupación por lo que define como deterioro de las…",
+      "image": "",
+      "published": "2026-12-04T19:00:40+00:00",
+      "translations": {
+        "de": "Die PLD ist besorgt über die \"Verschlechterung der fiskalischen Tragbarkeit\" des Landes",
+        "en": "The PLD is concerned about the country's 'deterioration of fiscal sustainability'",
+        "fr": "Le PLD s’inquiète de la « détérioration de la viabilité budgétaire » du pays",
+        "ht": "PLD enkyete sou 'deteryorasyon dirabilite fiskal' peyi a"
+      }
+    },
+    {
+      "title": "Presidente Abinader encabezará esta tarde la inauguración del hotel Moon Palace Punta Cana",
+      "url": "https://bavarodigital.net/presidente-abinader-encabezara-esta-tarde-la-inauguracion-del-hotel-moon-palace-punta-cana/",
+      "source": "Bávaro Digital",
+      "category": "Política",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "PUNTA CANA, LA ALTAGRACIA.– El presidente Luis Abinader, junto al ministro de Turismo, David Collado, tiene previsto encabezar este viernes 4 de diciembre la…",
+      "image": "",
+      "published": "2026-12-04T18:56:11+00:00",
+      "translations": {
+        "de": "Präsident Abinader wird heute Nachmittag die Einweihung des Hotels Moon Palace Punta Cana leiten",
+        "en": "President Abinader will lead the inauguration of the Moon Palace Punta Cana hotel this afternoon",
+        "fr": "Le président Abinader dirigera cet après-midi l’inauguration de l’hôtel Moon Palace Punta Cana",
+        "ht": "Prezidan Abinader pral dirije inogirasyon otèl Moon Palace Punta Cana apremidi a"
+      }
+    },
+    {
+      "title": "Salud Pública plantea crear cuerpo de seguridad hospitalaria",
+      "url": "https://noticia.do/salud-publica-seguridad-hospitalaria/",
+      "source": "Noticia.do",
+      "category": "Salud",
+      "regions": [],
+      "preview": "Noticia.do Salud Pública plantea crear cuerpo de seguridad hospitalaria Salud Pública trabaja en un cuerpo de seguridad hospitalaria tras robos y agresiones en…",
+      "image": "",
+      "published": "2026-12-04T18:51:14+00:00",
+      "translations": {
+        "de": "Das Gesundheitswesen schlägt die Einrichtung einer Sicherheitseinheit des Krankenhauses vor",
+        "en": "Public Health proposes creating a hospital security force",
+        "fr": "La Santé publique propose la création d’une force de sécurité hospitalière",
+        "ht": "Sante Piblik pwopoze kreye yon fòs sekirite lopital"
+      }
+    },
+    {
+      "title": "Cuba denuncia la \"violación del espacio aéreo\" por una avioneta que sobrevoló La Habana",
+      "url": "https://eldia.com.do/cuba-denuncia-la-violacion-del-espacio-aereo-por-una-avioneta-que-sobrevolo-la-habana/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. La Habana. – El presidente cubano, Miguel Díaz-Canel, denunció este viernes en la red social X una «flagrante…",
+      "image": "",
+      "published": "2026-12-04T18:50:33+00:00",
+      "translations": {
+        "de": "Kuba verurteilt die \"Verletzung des Luftraums\", verursacht durch ein kleines Flugzeug, das über Havanna flog",
+        "en": "Cuba denounces the \"violation of airspace\" caused by a small plane that flew over Havana",
+        "fr": "Cuba dénonce la « violation de l’espace aérien » causée par un petit avion qui a survolé La Havane",
+        "ht": "Kiba denonse \"vyolasyon espas ayeryen\" ki te koze pa yon ti avyon ki te vole sou Havana"
+      }
+    },
+    {
+      "title": "De Instagram al delivery: así documentó la Fiscalía las ventas de drogas en Operación Criptox",
+      "url": "https://hoy.com.do/el-pais/instagram-delivery-asi-documento-fiscalia-ventas-drogas-operacion-criptox_1110889.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La solicitud de medida de coerción, de más de 480 páginas, detalla cómo el Ministerio Público habría documentado la venta de marihuana mediante Instagram y…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/01/6b0ed3e59b7ac.jpeg",
+      "published": "2026-12-04T18:48:55+00:00",
+      "translations": {
+        "de": "Von Instagram bis zur Zustellung: So dokumentierte die Staatsanwaltschaft Drogenverkäufe in Operation Cryptox",
+        "en": "From Instagram to delivery: this is how the Prosecutor's Office documented drug sales in Operation Cryptox",
+        "fr": "D’Instagram à la livraison : voici comment le bureau du procureur a documenté les ventes de drogue dans le cadre de l’opération Cryptox",
+        "ht": "Soti sou Instagram rive nan livrezon: se konsa Biwo Pwokirè a te dokimante vant dwòg nan Operasyon Cryptox"
+      }
+    },
+    {
+      "title": "Fenart 2026 reúne 90 artesanos y llena de creatividad la Plaza España",
+      "url": "https://eldia.com.do/inauguran-la-feria-nacional-de-artesania-fenart-2026-con-90-expositores-en-la-plaza-espana/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.- Con una vibrante muestra de talento, tradición y creatividad hecha a mano, la Feria Nacional de…",
+      "image": "",
+      "published": "2026-12-04T18:45:56+00:00",
+      "translations": {
+        "de": "Fenart 2026 bringt 90 Kunsthandwerker zusammen und erfüllt die Plaza España mit Kreativität",
+        "en": "Fenart 2026 brings together 90 artisans and fills Plaza España with creativity",
+        "fr": "Fenart 2026 réunit 90 artisans et remplit la Plaza España de créativité",
+        "ht": "Fenart 2026 rasanble 90 atizan epi ranpli Plaza España ak kreyativite"
+      }
+    },
+    {
+      "title": "Dos torres en Piantini y el mismo silencio: la trágica coincidencia de Yenny Carolina y Melissa Medina",
+      "url": "https://hoy.com.do/el-pais/dos-torres-piantini-silencio-tragica-coincidencia-yenny-carolina-melissa-medina_1110887.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Más allá de los tribunales, la repetición de tragedias tan graves en apenas tres años merece una reflexión seria.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/04/6b1307f5b7104.jpeg",
+      "published": "2026-12-04T18:42:00+00:00",
+      "translations": {
+        "de": "Zwei Türme in Piantini und dieselbe Stille: der tragische Zufall von Yenny Carolina und Melissa Medina",
+        "en": "Two towers in Piantini and the same silence: the tragic coincidence of Yenny Carolina and Melissa Medina",
+        "fr": "Deux tours à Piantini et le même silence : la tragique coïncidence entre Yenny Carolina et Melissa Medina",
+        "ht": "De gwo kay won nan Piantini ak menm silans lan: koincidans trajik Yenny Carolina ak Melissa Medina"
+      }
+    },
+    {
+      "title": "Lamine Yamal se perderá lo que resta de 2026 por lesión muscular",
+      "url": "https://eltiempo.com.do/deportes/lamine-yamal-se-perdera-lo-que-resta-de-2026-por-lesion-muscular/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Punta Cana. El delantero del FC Barcelona, Lamine Yamal, estará fuera de las canchas durante... La entrada Lamine Yamal se perderá lo que resta de 2026 por lesión…",
+      "image": "",
+      "published": "2026-12-04T18:41:44+00:00",
+      "translations": {
+        "de": "Lamine Yamal wird den Rest des Jahres 2026 wegen einer Muskelverletzung verpassen",
+        "en": "Lamine Yamal will miss the rest of 2026 due to a muscle injury",
+        "fr": "Lamine Yamal manquera le reste de 2026 en raison d’une blessure musculaire",
+        "ht": "Lamine Yamal pral rate rès 2026 la akoz yon blesi nan misk"
+      }
+    },
+    {
+      "title": "Expertos de la ONU condenan los abusos de Israel contra mujeres palestinas",
+      "url": "https://eldia.com.do/expertos-de-la-onu-condenan-los-abusos-de-israel-contra-mujeres-palestinas/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Ginebra.- Mujeres y niñas en Cisjordania y Gaza son víctimas de violencia reproductiva, abusos sexuales…",
+      "image": "",
+      "published": "2026-12-04T18:32:18+00:00",
+      "translations": {
+        "de": "UN-Experten verurteilen Israels Missbräuche gegen palästinensische Frauen",
+        "en": "UN experts condemn Israel's abuses against Palestinian women",
+        "fr": "Des experts de l’ONU condamnent les abus d’Israël envers les femmes palestiniennes",
+        "ht": "Ekspè Nasyonzini kondane abi Izrayèl fè kont fanm Palestinyen"
+      }
+    },
+    {
+      "title": "Abinader entregará 570 títulos de propiedad e inaugurará varias obras en Azua este domingo",
+      "url": "https://eldia.com.do/abinader-entregara-570-titulos-de-propiedad-e-inaugurara-varias-obras-en-azua-este-domingo/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – El presidente Luis Abinader desarrollará este fin de semana una agenda de actividades que…",
+      "image": "",
+      "published": "2026-12-04T18:13:13+00:00",
+      "translations": {
+        "de": "Abinader wird an diesem Sonntag 570 Immobilientitel liefern und mehrere Werke in Azua einweihen",
+        "en": "Abinader will deliver 570 property titles and inaugurate several works in Azua this Sunday",
+        "fr": "Abinader livrera 570 titres de propriété et inaugurera plusieurs œuvres à Azua ce dimanche",
+        "ht": "Abinader pral delivre 570 pwopriyete epi inogire plizyè travay nan Azua dimanch sa a"
+      }
+    },
+    {
+      "title": "Senadores elevan más $75,000 millones el tope deuda pública",
+      "url": "https://almomento.net/senadores-elevan-mas-75000-millones-el-tope-deuda-publica/",
+      "source": "AlMomento",
+      "category": "Economía",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- El Senado aprobó este viernes el proyecto de ley que eleva en 75,667 millones de pesos el límite autorizado al Gobierno para colocar valores de…",
+      "image": "",
+      "published": "2026-12-04T17:30:03+00:00",
+      "translations": {
+        "de": "Senatoren erhöhen die öffentliche Schuldenobergrenze um mehr als 75 Milliarden Dollar",
+        "en": "Senators raise the public debt ceiling by more than $75 billion",
+        "fr": "Les sénateurs relèvent le plafond de la dette publique de plus de 75 milliards de dollars",
+        "ht": "Senatè yo ogmante plafon dèt piblik la plis pase $75 milya"
+      }
+    },
+    {
+      "title": "Más de 2.2 millones de pasajeros conectaron RD con Nueva York hasta octubre de 2026",
+      "url": "https://puntacanapost.com/mas-de-2-2-millones-de-pasajeros-conectaron-rd-con-nueva-york-hasta-octubre-de-2026/",
+      "source": "Punta Cana Post",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "«Nueva York y República Dominicana mantienen un intenso intercambio aéreo, con más de 2.2 millones de pasajeros movilizados en conexiones que enlazan cuatro…",
+      "image": "",
+      "published": "2026-12-04T17:18:05+00:00",
+      "translations": {
+        "de": "Bis Oktober 2026 haben mehr als 2,2 Millionen Fahrgäste die DR mit New York verbunden",
+        "en": "More than 2.2 million passengers connected the DR with New York by October 2026",
+        "fr": "Plus de 2,2 millions de passagers ont relié la RD à New York d’ici octobre 2026",
+        "ht": "Plis pase 2.2 milyon pasaje te konekte DR ak New York an oktòb 2026"
+      }
+    },
+    {
+      "title": "Una aplicación móvil ayuda a reducir las migrañas",
+      "url": "https://eltiempo.com.do/salud/una-aplicacion-movil-ayuda-a-reducir-las-migranas/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Punta Cana. Una aplicación móvil llamada Cerebri, desarrollada para el entrenamiento mediante biorretroalimentación, mostró resultados... La entrada Una aplicación…",
+      "image": "",
+      "published": "2026-12-04T17:09:45+00:00",
+      "translations": {
+        "de": "Eine mobile App hilft, Migräne zu reduzieren",
+        "en": "A mobile app helps reduce migraines",
+        "fr": "Une application mobile aide à réduire les migraines",
+        "ht": "Yon aplikasyon mobil ede diminye migrèn"
+      }
+    },
+    {
+      "title": "Oscar Abreu pide un proceso justo para Eliezer Salvador en carta abierta al presidente y a la procuradora",
+      "url": "https://bavarodigital.net/oscar-abreu-pide-un-proceso-justo-para-eliezer-salvador-en-carta-abierta-al-presidente-y-a-la-procuradora/",
+      "source": "Bávaro Digital",
+      "category": "Política",
+      "regions": [],
+      "preview": "Bávaro-Punta Cana, diciembre de 2026.– El pintor dominicano Oscar Abreu publicó en su cuenta de Instagram, @oscarabreu_artist, una carta abierta dirigida al…",
+      "image": "",
+      "published": "2026-12-04T17:09:21+00:00",
+      "translations": {
+        "de": "Oscar Abreu fordert in einem offenen Brief an den Präsidenten und den Generalstaatsanwalt einen fairen Prozess für Eliezer Salvador",
+        "en": "Oscar Abreu calls for a fair trial for Eliezer Salvador in an open letter to the president and the attorney general",
+        "fr": "Oscar Abreu appelle à un procès équitable pour Eliezer Salvador dans une lettre ouverte adressée au président et au procureur général",
+        "ht": "Oscar Abreu mande yon jijman jis pou Eliezer Salvador nan yon lèt ouvè bay prezidan an ak avoka jeneral la"
+      }
+    },
+    {
+      "title": "Álvaro Abreu y Soranyi Rodríguez imponen récords en la décima edición de la Maratón Monumental",
+      "url": "https://bavarodigital.net/alvaro-abreu-y-soranyi-rodriguez-imponen-records-en-la-decima-edicion-de-la-maraton-monumental/",
+      "source": "Bávaro Digital",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "El evento reunió a más de 4,000 corredores de 26 nacionalidades y fue declarado Patrimonio Inmaterial de Santiago Santiago de los Caballeros.-Los fondistas…",
+      "image": "",
+      "published": "2026-12-04T17:02:46+00:00",
+      "translations": {
+        "de": "Álvaro Abreu und Soranyi Rodríguez stellten bei der zehnten Ausgabe des Monumentalmarathons Rekorde auf",
+        "en": "Álvaro Abreu and Soranyi Rodríguez set records in the tenth edition of the Monumental Marathon",
+        "fr": "Álvaro Abreu et Soranyi Rodríguez ont établi des records lors de la dixième édition du Marathon Monumental",
+        "ht": "Álvaro Abreu ak Soranyi Rodríguez te bat rekò nan dizyèm edisyon Maraton Moniman an"
+      }
+    },
+    {
+      "title": "Trece militares del Ejército ucraniano mueren envenenados",
+      "url": "https://almomento.net/trece-militares-del-ejercito-ucraniano-mueren-envenenados/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "KIEV.- Las autoridades de Ucrania informaron este viernes que al menos trece militares del Ejército ucraniano han muerto tras ser envenenados con sustancias tóxicas…",
+      "image": "",
+      "published": "2026-12-04T17:00:43+00:00",
+      "translations": {
+        "de": "Dreizehn Soldaten der ukrainischen Armee sterben vergiftet",
+        "en": "Thirteen Ukrainian Army soldiers die poisoned",
+        "fr": "Treize soldats de l’armée ukrainienne meurent empoisonnés",
+        "ht": "Trèz sòlda Lame Ikrèn mouri anpwazonnen"
+      }
+    },
+    {
+      "title": "Premios La Flor 2026 galardona a Yeury Bidó por su trayectoria y compromiso con el desarrollo social",
+      "url": "https://bavarodigital.net/premios-la-flor-2026-galardona-a-yeury-bido-por-su-trayectoria-y-compromiso-con-el-desarrollo-social/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Santo Domingo, RD. – El abogado, gestor público y líder social dominicano Yeury Bidó Tejada fue distinguido con un reconocimiento especial durante la quinta edición…",
+      "image": "",
+      "published": "2026-12-04T17:00:09+00:00",
+      "translations": {
+        "de": "Die La Flor Awards 2026 ehren Yeury Bidó für seine Karriere und sein Engagement für soziale Entwicklung",
+        "en": "La Flor Awards 2026 honors Yeury Bidó for his career and commitment to social development",
+        "fr": "Les Prix La Flor 2026 rendent hommage à Yeury Bidó pour sa carrière et son engagement envers le développement social",
+        "ht": "La Flor Awards 2026 onore Yeury Bidó pou karyè li ak angajman li nan devlopman sosyal"
+      }
+    },
+    {
+      "title": "EDUCA reconoce a Claro Dominicana por 15 años de respaldo al Congreso APRENDO",
+      "url": "https://bavarodigital.net/educa-reconoce-a-claro-dominicana-por-15-anos-de-respaldo-al-congreso-aprendo/",
+      "source": "Bávaro Digital",
+      "category": "Política",
+      "regions": [],
+      "preview": "SANTO DOMINGO. – Acción Empresarial por la Educación (EDUCA) reconoció a Claro Dominicana por 15 años conectando voluntades y respaldando el desarrollo del Congreso…",
+      "image": "",
+      "published": "2026-12-04T16:56:03+00:00",
+      "translations": {
+        "de": "EDUCA würdigt Claro Dominicana für 15 Jahre Unterstützung für den APRENDO Congress",
+        "en": "EDUCA recognizes Claro Dominicana for 15 years of support for the APRENDO Congress",
+        "fr": "EDUCA reconnaît Claro Dominicana pour ses 15 années de soutien au Congrès APRENDO",
+        "ht": "EDUCA rekonèt Claro Dominicana pou 15 ane sipò li bay Kongrè APRENDO a"
+      }
+    },
+    {
+      "title": "Bahia Principe culmina una nueva fase de renovación de Bahia Principe Explore Punta Cana y anuncia la reapertura de dos hoteles en Tenerife y Jamaica",
+      "url": "https://bavarodigital.net/bahia-principe-culmina-una-nueva-fase-de-renovacion-de-bahia-principe-explore-punta-cana-y-anuncia-la-reapertura-de-dos-hoteles-en-tenerife-y-jamaica/",
+      "source": "Bávaro Digital",
+      "category": "Turismo",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "La tercera etapa de reformas en Bahia Principe Explore Punta Cana contempló la renovación de 358 habitaciones y la actualización de espacios comunes, reforzando la…",
+      "image": "",
+      "published": "2026-12-04T16:54:53+00:00",
+      "translations": {
+        "de": "Bahia Principe schließt eine neue Renovierungsphase von Bahia Principe Explore Punta Cana ab und kündigt die Wiedereröffnung von zwei Hotels auf Teneriffa und Jamaika an",
+        "en": "Bahia Principe completes a new phase of renovation of Bahia Principe Explore Punta Cana and announces the reopening of two hotels in Tenerife and Jamaica",
+        "fr": "Bahia Principe achève une nouvelle phase de rénovation de Bahia Principe Explore Punta Cana et annonce la réouverture de deux hôtels à Tenerife et en Jamaïque",
+        "ht": "Bahia Principe fini yon nouvo faz renovasyon Bahia Principe Explore Punta Cana epi anonse reouvèti de otèl nan Tenerife ak Jamayik"
+      }
+    },
+    {
+      "title": "Entre pacas y pulgas: el comercio que mueve las calles dominicanas",
+      "url": "https://hoy.com.do/economia/pacas-pulgas-comercio-mueve-calles-dominicanas_1110884.html",
+      "source": "Hoy",
+      "category": "Economía",
+      "regions": [],
+      "preview": "En la Pulga del Merca de Santo Domingo, el ambiente está marcado por el movimiento constante de las personas que recorren los puestos en busca de algo que les llame…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12eb61291dd.r_d.480-640-12500.jpeg",
+      "published": "2026-12-04T16:40:47+00:00",
+      "translations": {
+        "de": "Zwischen Ballen und Flöhen: der Handel, der die Straßen der Dominikanischen Republik bewegt",
+        "en": "Between bales and fleas: the commerce that moves the streets of the Dominican Republic",
+        "fr": "Entre les ballots et les puces : le commerce qui circule dans les rues de la République dominicaine",
+        "ht": "Ant bal ak pikèt: komès ki deplase nan lari Repiblik Dominikèn nan"
+      }
+    },
+    {
+      "title": "Drogas en golosinas y tussi: alertan que estas sustancias narcóticas llegan cada vez con mayor facilidad a sectores vulnerables",
+      "url": "https://hoy.com.do/el-pais/drogas-golosinas-tussi-alertan-sustancias-narcoticas-llegan-vez-mayor-facilidad-sectores-vulnerables_1110885.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La organización también manifestó inquietud por la presencia de drogas sintéticas como el tussi, conocido como cocaína rosa, que, según indicó, estaría siendo…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/04/6b12ebc4e923c.jpeg",
+      "published": "2026-12-04T16:37:49+00:00",
+      "translations": {
+        "de": "Drogen in Süßigkeiten und Husten: Sie warnen, dass diese Betäubungsmittel immer leichter gefährdete Sektoren erreichen",
+        "en": "Drugs in candies and coughs: they warn that these narcotic substances are reaching vulnerable sectors more and more easily",
+        "fr": "Drogues dans les bonbons et la toux : ils avertissent que ces substances narcotiques atteignent de plus en plus facilement les secteurs vulnérables",
+        "ht": "Dwòg nan bonbon ak tous: yo avèti ke sibstans narkotik sa yo ap rive nan sektè vilnerab yo pi fasil"
+      }
+    },
+    {
+      "title": "El «vestido de la venganza» de la princesa Diana vuelve a subasta: esta es su millonaria valoración",
+      "url": "https://hoy.com.do/vivir/alegria/vestido-venganza-princesa-diana-vuelve-subasta-millonaria-valoracion_1110883.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Estos fondos se utilizarán específicamente para apoyar a los pacientes, a sus familias y al personal de ese hospital.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/04/6b12e63398379.jpeg",
+      "published": "2026-12-04T16:18:19+00:00",
+      "translations": {
+        "de": "Prinzessin Dianas 'Rachekleid' kehrt zur Auktion zurück: Das ist die Bewertung des Millionärs",
+        "en": "Princess Diana's 'revenge dress' returns to auction: this is its millionaire valuation",
+        "fr": "La « robe de vengeance » de la princesse Diana revient aux enchères : voici sa valorisation millionnaire",
+        "ht": "'Rad vanjans' Princess Diana retounen nan vant piblik: sa a se valè milyonè li"
+      }
+    },
+    {
+      "title": "¡Fuego controlado! Bomberos logran sofocar incendio en el Supermercado Nacional de Punta Cana",
+      "url": "https://bavarodigital.net/fuego-controlado-bomberos-logran-sofocar-incendio-en-el-supermercado-nacional-de-punta-cana/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "PUNTA CANA, LA ALTAGRACIA.– Miembros del Cuerpo de Bomberos de Verón–Punta Cana lograron sofocar el incendio registrado la mañana de este viernes 4 de diciembre de…",
+      "image": "",
+      "published": "2026-12-04T16:16:02+00:00",
+      "translations": {
+        "de": "Feuer unter Kontrolle! Feuerwehrleute schaffen es, das Feuer im Nationalen Supermarkt in Punta Cana zu löschen",
+        "en": "Fire under control! Firefighters manage to extinguish fire at the National Supermarket in Punta Cana",
+        "fr": "Incendie sous contrôle ! Les pompiers parviennent à éteindre un incendie au supermarché national de Punta Cana",
+        "ht": "Dife anba kontwòl! Ponpye yo rive etenn dife nan Makèt Nasyonal nan Punta Cana"
+      }
+    },
+    {
+      "title": "Ministro de Defensa revela cómo se encuentra el raso tras accidente con paracaídas",
+      "url": "https://hoy.com.do/el-pais/provincias/ministro-defensa-revela-encuentra-raso-accidente-paracaidas_1110881.html",
+      "source": "Hoy",
+      "category": "Política",
+      "regions": [],
+      "preview": "El oficial explicó que el militar fue trasladado al Hospital Metropolitano de Santiago (HOMS), donde recibe atención médica y continúa bajo evaluación.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/04/6b12e535f253d.jpeg",
+      "published": "2026-12-04T16:10:23+00:00",
+      "translations": {
+        "de": "Der Verteidigungsminister gibt den Zustand des Bodens nach einem Fallschirmunfall bekannt",
+        "en": "Minister of Defense reveals the condition of the ground after parachute accident",
+        "fr": "Le ministre de la Défense révèle l’état du sol après un accident de parachute",
+        "ht": "Minis Defans lan revele kondisyon tè a apre aksidan parapant lan"
+      }
+    },
+    {
+      "title": "Bajo el mismo sol triunfa en premios La Silla 2026",
+      "url": "https://www.diariolibre.com/revista/cine/2026/12/04/bajo-el-mismo-sol-triunfa-en-premios-la-silla-2026/3740349",
+      "source": "Diario Libre",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "La película Bajo el mismo sol se convirtió en la gran ganadora de los Premios La Silla 2026, al conquistar seis galardones, incluido el de mejor película, durante…",
+      "image": "https://resources.diariolibre.com/images/2026/12/04/bajo-el-mismo-sol-triunfa-en-premios-la-silla-2026-c52aea09-focus-0.05-0.22-400-300.jpg",
+      "published": "2026-12-04T16:01:00+00:00",
+      "translations": {
+        "de": "Under the Same Sun gewinnt bei den La Silla 2026 Awards",
+        "en": "Under the Same Sun wins at the La Silla 2026 awards",
+        "fr": "Under the Same Sun remporte les prix de La Silla 2026",
+        "ht": "Under the Same Sun genyen prim La Silla 2026"
+      }
+    },
+    {
+      "title": "Rusia duda de participación Europa en diálogo por Ucrania",
+      "url": "https://almomento.net/rusia-duda-de-participacion-europa-en-dialogo-por-ucrania/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MOSCÚ.- El Kremlin consideró este viernes “muy, muy problemático” hablar de una participación europea en las negociaciones sobre Ucrania, en medio de la polémica…",
+      "image": "",
+      "published": "2026-12-04T16:00:24+00:00",
+      "translations": {
+        "de": "Russland zweifelt an der Beteiligung Europas am Dialog über die Ukraine",
+        "en": "Russia doubts Europe's participation in dialogue over Ukraine",
+        "fr": "La Russie doute de la participation de l’Europe au dialogue sur l’Ukraine",
+        "ht": "Larisi doute patisipasyon Ewòp nan dyalòg sou Ikrèn"
+      }
+    },
+    {
+      "title": "Creatina y mujer: suplemento que interesa más allá del gimnasio",
+      "url": "https://www.diariolibre.com/revista/buena-vida/2026/12/04/creatina-y-mujer-suplemento-que-interesa-mas-alla-del-gimnasio/3740213",
+      "source": "Diario Libre",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "\"El objetivo puede ser mantener la fuerza, seguir activos y cuidar el bienestar cotidiano, además de mejorar el rendimiento deportivo\", explica a EFE Ilona…",
+      "image": "https://resources.diariolibre.com/images/2026/12/04/creatina-y-mujer-suplemento-que-interesa-mas-alla-del-gimnasio-3a4e55b1-focus-min0.03-0.46-400-300.jpg",
+      "published": "2026-12-04T16:00:00+00:00",
+      "translations": {
+        "de": "Kreatin und Frauen: ein Nahrungsergänzungsmittel, das dich über das Fitnessstudio hinaus interessiert",
+        "en": "Creatine and women: a supplement that interests you beyond the gym",
+        "fr": "Créatine et femmes : un complément qui vous intéresse au-delà de la salle de sport",
+        "ht": "Kreatin ak fanm: yon sipleman ki enterese w pi lwen pase jimnastik la"
+      }
+    },
+    {
+      "title": "Reconocen a personalidades para \"El Poder de la Excelencia 2026\"",
+      "url": "https://www.diariolibre.com/revista/sociales/2026/12/04/reconocen-a-personalidades-para-el-poder-de-la-excelencia-2026/3740358",
+      "source": "Diario Libre",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "Once personalidades de distintas industrias fueron seleccionadas para protagonizar «El Poder de la Excelencia 2026», un especial que reconoce trayectorias…",
+      "image": "https://resources.diariolibre.com/images/2026/12/04/reconocen-a-personalidades--para-el-poder-de-la-excelencia-2026-651e3994-focus-min0.17-0.43-400-300.jpg",
+      "published": "2026-12-04T15:41:00+00:00",
+      "translations": {
+        "de": "Persönlichkeiten geehrt für \"The Power of Excellence 2026\"",
+        "en": "Personalities recognized for \"The Power of Excellence 2026\"",
+        "fr": "Personnalités reconnues pour « Le pouvoir de l’excellence 2026 »",
+        "ht": "Pèsonalite rekonèt pou \"Pouvwa Ekselans 2026\""
+      }
+    },
+    {
+      "title": "Dan alta a estudiantes intoxicados por golosinas con cannabis",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/04/dan-alta-a-estudiantes-intoxicados-por-golosinas-con-cannabis/3740346",
+      "source": "Diario Libre",
+      "category": "Educación",
+      "regions": [],
+      "preview": "Los estudiantes que resultaron intoxicados tras consumir golosinas que presuntamente contenían cannabis en el centro educativo Elsa Dolores Batista Martínez, en…",
+      "image": "https://resources.diariolibre.com/images/2026/12/04/estudiantes-intoxicados-tras-consumir-golosinas-con-cannabis-reciben-atencion-medica-11329d16-focus-0-0-400-300.jpg",
+      "published": "2026-12-04T15:34:00+00:00",
+      "translations": {
+        "de": "Schüler, die von cannabishaltigen Süßigkeiten betrunken sind, werden entlassen",
+        "en": "Students intoxicated by cannabis-containing sweets are discharged",
+        "fr": "Les étudiants ivres par des bonbons contenant du cannabis sont renvoyés",
+        "ht": "Elèv ki bwè ak bonbon ki gen kannabis yo lage"
+      }
+    },
+    {
+      "title": "Peloteros tienen US$519 millones para resistir dos años de paro en MLB",
+      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/04/peloteros-tienen-us519-millones-para-resistir-dos-anos-de-paro-en-mlb/3740342",
       "source": "Diario Libre",
       "category": "Deportes",
       "regions": [],
-      "preview": "\"Estoy solo, pero no soy el único que lo está, todos estamos solos, solos para siempre\" Leonardo DiCaprio “ El 4 de diciembre de 1981, el club Atlético Licey, en la…",
-      "image": "https://resources.diariolibre.com/images/documents/10157/0/image_content_8131246_20170417221941-focus-0.01-0.22-400-300.jpg",
-      "published": "2026-12-04T05:00:00+00:00",
+      "preview": "Conscientes de que el cierre patronal decretado por los dueños de las Grandes Ligas podría extenderse no solo durante una temporada, sino hasta por dos, los…",
+      "image": "https://resources.diariolibre.com/images/2026/12/04/peloteros-tienen-us519-millones-para-resistir-dos-anos-de-paro-en-mlb-c5946444-focus-0-0-400-300.jpg",
+      "published": "2026-12-04T15:25:00+00:00",
       "translations": {
-        "de": "Lidom: 1981 entließ der Klub Atlético Licey die importierten",
-        "en": "Lidom: In 1981, the Atlético Licey club dismissed the imported",
-        "fr": "Lidom : En 1981, le club Atlético Licey a renvoyé les importés",
-        "ht": "Lidom: An 1981, klib Atlético Licey te revoke enpòte yo"
-      }
-    },
-    {
-      "title": "Red “operación Criptox” movilizó en dos años más de RD$221 millones",
-      "url": "https://eldia.com.do/drogas-con-precios-en-dolares-y-catalogos-digitales-el-negocio-que-destapa-la-operacion-criptox/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Catálogos digitales, precios en dólares, promociones, empaques llamativos y publicidad en redes…",
-      "image": "",
-      "published": "2026-12-04T05:00:00+00:00",
-      "translations": {
-        "de": "Das Netzwerk \"Operation Cryptox\" hat in zwei Jahren mehr als 221 Millionen RD$ mobilisiert",
-        "en": "Network \"Operation Cryptox\" mobilized more than RD$221 million in two years",
-        "fr": "Le réseau « Operation Cryptox » a mobilisé plus de 221 millions de RD$ en deux ans",
-        "ht": "Rezo \"Operasyon Cryptox\" mobilize plis pase RD$221 milyon nan de zan"
-      },
-      "preview_translations": {
-        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. Santo Domingo. - Digitale Kataloge, Dollarpreise, Aktionen, auffällige Verpackungen und Werbung in sozialen Medien...",
-        "en": "This article was originally published in El Día. Santo Domingo.- Digital catalogs, dollar prices, promotions, eye-catching packaging, and advertising on social media...",
-        "fr": "Cet article a été initialement publié dans El Día. Santo Domingo. - Catalogues numériques, prix en dollars, promotions, emballages accrocheurs et publicité sur les réseaux sociaux...",
-        "ht": "Atik sa a te pibliye orijinalman nan El Día. Santo Domingo. - Katalòg dijital, pri dola, pwomosyon, anbalaj atiran, ak piblisite sou rezo sosyal..."
-      }
-    },
-    {
-      "title": "Haití recupera espacios bajo control criminal",
-      "url": "https://eldia.com.do/las-fuerzas-armadas-de-haiti-recuperan-el-control-de-principal-carcel-de-puerto-principe/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Puerto Príncipe, Haití.-Las Fuerzas Armadas de Haití recuperaron el control de la Penitenciaría Nacional, la…",
-      "image": "",
-      "published": "2026-12-04T04:59:00+00:00",
-      "translations": {
-        "de": "Haiti gewinnt Räume unter krimineller Kontrolle zurück",
-        "en": "Haiti recovers spaces under criminal control",
-        "fr": "Haïti récupère des espaces sous contrôle criminel",
-        "ht": "Ayiti rekipere espas ki anba kontwòl kriminèl"
-      }
-    },
-    {
-      "title": "Cubanos desafían el mar y a las autoridades tras hundimiento de carguero",
-      "url": "https://eldia.com.do/cubanos-desafian-el-mar-y-a-las-autoridades-tras-hundimiento-de-carguero/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. PLAYA LA HERRADURA, Cuba.-El hundimiento del buque portacontenedores Halima cerca de un puerto cubano la semana…",
-      "image": "",
-      "published": "2026-12-04T04:58:00+00:00",
-      "translations": {
-        "de": "Kubaner trotzen dem Meer und den Behörden nach dem Versenken eines Frachtschiffs",
-        "en": "Cubans defy the sea and the authorities after the sinking of a cargo ship",
-        "fr": "Les Cubains défient la mer et les autorités après le naufrage d’un cargo",
-        "ht": "Kiben yo defye lanmè a ak otorite yo apre yon bato kago te koule"
-      }
-    },
-    {
-      "title": "Una nueva visión de la cocina marcada por el liderazgo femenino",
-      "url": "https://eldia.com.do/una-nueva-vision-de-la-cocina-marcada-por-el-liderazgo-femenino/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.-La gastronomía tiene la particularidad de crear experiencias en las que los sabores se…",
-      "image": "",
-      "published": "2026-12-04T04:57:00+00:00",
-      "translations": {
-        "de": "Eine neue Vision der Küche geprägt von weiblicher Führung",
-        "en": "A new vision of cuisine marked by female leadership",
-        "fr": "Une nouvelle vision de la cuisine marquée par un leadership féminin",
-        "ht": "Yon nouvo vizyon kwizin make pa lidèchip fanm"
-      }
-    },
-    {
-      "title": "Festival Presidente avanza montaje de una gran experiencia",
-      "url": "https://eldia.com.do/festival-presidente-avanza-montaje-de-una-gran-experiencia/",
-      "source": "El Día",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-La cuenta regresiva está en marcha. Festival Presidente 2026 está cada vez más cerca y la…",
-      "image": "",
-      "published": "2026-12-04T04:56:00+00:00",
-      "translations": {
-        "de": "Der Festivalpräsident fördert die Inszenierung eines großartigen Erlebnisses",
-        "en": "Festival President advances the staging of a great experience",
-        "fr": "Le président du festival fait avancer la mise en scène d’une expérience exceptionnelle",
-        "ht": "Prezidan Festival la avanse pou mete an sèn yon gwo eksperyans"
-      }
-    },
-    {
-      "title": "Banreservas estima alcanzar US$2,400 millones remesas",
-      "url": "https://eldia.com.do/banreservas-estima-alcanzar-us2400-millones-remesas/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-El Banco de Reservas superó en noviembre los US$2,138 millones en remesas recibidas durante 2026…",
-      "image": "",
-      "published": "2026-12-04T04:55:00+00:00",
-      "translations": {
-        "de": "Banreservas schätzt 2,4 Milliarden US-Dollar an Überweisungen",
-        "en": "Banreservas estimates reaching US$2.4 billion in remittances",
-        "fr": "Banreservas estime atteindre 2,4 milliards de dollars US en transferts de fonds",
-        "ht": "Banreservas estime rive nan 2.4 milya dola ameriken nan remèt lajan"
-      }
-    },
-    {
-      "title": "Luis Peña lanza seis entradas sin hits y Águilas blanquean al Licey",
-      "url": "https://noticiassin.com/deportes/beisbol/2026/12/04/luis-pena-domina-y-aguilas-blanquean-8-0-al-licey-2182250/",
-      "source": "Noticias SIN",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Luis Peña lanzó seis entradas sin hits y las Águilas blanquearon 8-0 al Licey para seguir en carrera.",
-      "image": "",
-      "published": "2026-12-04T04:39:12+00:00",
-      "translations": {
-        "de": "Luis Peña pitcht sechs Innings ohne Gegentor und Águilas hält Licey ohne Gegentor",
-        "en": "Luis Peña pitches six shutout innings and Águilas shut out Licey",
-        "fr": "Luis Peña lance six manches sans point et Águilas a tenu Licey à un point sûr",
-        "ht": "Luis Peña jete sis manch san kouri epi Águilas fè Licey fè yon shutout"
-      }
-    },
-    {
-      "title": "Gilberto Jiménez decide triunfo 11-10 de Gigantes sobre los Toros",
-      "url": "https://noticiassin.com/deportes/beisbol/2026/12/04/gilberto-jimenez-define-triunfo-11-10-de-gigantes-sobre-toros-2182245/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Jiménez decidió en el noveno y los Gigantes dejaron en el terreno 11-10 a los Toros.",
-      "image": "",
-      "published": "2026-12-04T04:31:22+00:00",
-      "translations": {
-        "de": "Gilberto Jiménez entscheidet den 11:10-Sieg der Giants über die Toros",
-        "en": "Gilberto Jiménez decides Giants' 11-10 win over the Toros",
-        "fr": "Gilberto Jiménez décide de la victoire 11-10 des Giants contre les Toros",
-        "ht": "Gilberto Jiménez deside viktwa Giants 11-10 sou Toros yo"
-      }
-    },
-    {
-      "title": "Día Internacional de los Bancos: su importancia en la economía dominicana",
-      "url": "https://noticiassin.com/economia/2026/12/04/dia-internacional-de-los-bancos-clave-para-la-economia-dominicana-2182242/",
-      "source": "Noticias SIN",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Los bancos impulsan crédito, ahorro e inclusión financiera y son clave para la economía dominicana.",
-      "image": "",
-      "published": "2026-12-04T04:22:54+00:00",
-      "translations": {
-        "de": "Internationaler Banktag: seine Bedeutung für die dominikanische Wirtschaft",
-        "en": "International Bank Day: its importance in the Dominican economy",
-        "fr": "Journée internationale de la banque : son importance dans l’économie dominicaine",
-        "ht": "Jounen Bank Entènasyonal la: enpòtans li nan ekonomi Dominiken an"
-      }
-    },
-    {
-      "title": "Edición impresa 04 de diciembre del 2026",
-      "url": "https://eldia.com.do/edicion-impresa-04-de-diciembre-del-2026/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Edición impresa La publicación Edición impresa 04 de diciembre del 2026 apareció primero en El Día.",
-      "image": "",
-      "published": "2026-12-04T04:21:00+00:00",
-      "translations": {
-        "de": "Printausgabe 4. Dezember 2026",
-        "en": "Print edition December 4, 2026",
-        "fr": "Édition imprimée : 4 décembre 2026",
-        "ht": "Edisyon enprime 4 desanm 2026"
-      }
-    },
-    {
-      "title": "Luis Miguel estrena nuevo sencillo ‘Mi gran amor’, el primero en casi una década",
-      "url": "https://noticiassin.com/vida-y-estilo/musica/2026/12/04/luis-miguel-estrena-mi-gran-amor-su-primer-sencillo-en-casi-una-decada-2182239/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Luis Miguel lanzó su primer tema inédito en casi una década y participó como compositor.",
-      "image": "",
-      "published": "2026-12-04T04:14:01+00:00",
-      "translations": {
-        "de": "Luis Miguel veröffentlicht die neue Single 'Mi gran amor', die erste seit fast einem Jahrzehnt",
-        "en": "Luis Miguel releases new single 'Mi gran amor', the first in almost a decade",
-        "fr": "Luis Miguel sort son nouveau single 'Mi gran amor', le premier en près d’une décennie",
-        "ht": "Luis Miguel lage nouvo single 'Mi gran amor', premye nan prèske yon dekad"
-      }
-    },
-    {
-      "title": "Santiago no necesita planes paralelos: los PIDU y la posverdad frente a la planificación estratégica y el ordenamiento territorial",
-      "url": "https://diario55.com/santiago-no-necesita-planes-paralelos-los-pidu-y-la-posverdad-frente-a-la-planificacion-estrategica-y-el-ordenamiento-territorial/",
-      "source": "Diario 55",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Reynaldo Peguero rpeguero@strategius.org Santiago, Rep. Dom. – La discusión sobre los denominados Planes Integrales de Desarrollo Urbano (PIDU), surgidos en…",
-      "image": "",
-      "published": "2026-12-04T04:06:23+00:00",
-      "translations": {
-        "de": "Santiago braucht keine parallelen Pläne: PIDU und Post-Truth versus strategische Planung und territoriale Organisation",
-        "en": "Santiago does not need parallel plans: the PIDU and post-truth versus strategic planning and territorial organization",
-        "fr": "Santiago n’a pas besoin de plans parallèles : le PIDU et la post-vérité versus planification stratégique et organisation territoriale",
-        "ht": "Santiago pa bezwen plan paralèl: PIDU ak post-verite kont planifikasyon estratejik ak òganizasyon teritoryal"
-      }
-    },
-    {
-      "title": "¡Histórico! 2026: grandioso para el deporte",
-      "url": "https://hoy.com.do/deportes/historico-2026-grandioso-deporte_1110858.html",
-      "source": "Hoy",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Los atletas de RD, en diferentes deportes sacaron la cara en los Juegos Centroamericanos y otras justas internacionales. Marileidy Paulino ganó más de 12 carreras…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b122d5ef049a.png",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Historisch! 2026: großartig für den Sport",
-        "en": "Historic! 2026: great for sport",
-        "fr": "Historique ! 2026 : génial pour le sport",
-        "ht": "Istorik! 2026: ekselan pou espò"
-      }
-    },
-    {
-      "title": "La emisora que se convirtió en escuela",
-      "url": "https://hoy.com.do/opinion/editorial/emisora-convirtio-escuela_1110825.html",
-      "source": "Hoy",
-      "category": "Educación",
-      "regions": [],
-      "preview": "El nacimiento de Radio Santa María fue como la aparición de una luz en medio de la oscuridad. Corría el año 1956. El país vivía bajo una cruenta dictadura y la…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1204c26b44d.r_d.600-593-10000.jpeg",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Der Bahnhof, der zur Schule wurde",
-        "en": "The station that became a school",
-        "fr": "La station qui est devenue une école",
-        "ht": "Estasyon ki te vin tounen yon lekòl"
-      }
-    },
-    {
-      "title": "Edición Impresa, viernes 04 de diciembre de 2026",
-      "url": "https://hoy.com.do/suplementos/impreso/edicion-impresa-viernes-04-diciembre-2026_1110860.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b122ec85ed0c.png",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Printausgabe, Freitag, 4. Dezember 2026",
-        "en": "Print Edition, Friday, December 4, 2026",
-        "fr": "Édition imprimée, vendredi 4 décembre 2026",
-        "ht": "Edisyon Enprime, Vandredi 4 Desanm 2026"
-      }
-    },
-    {
-      "title": "¿Por qué China sí y Cuba no?",
-      "url": "https://hoy.com.do/opinion/china-cuba_1110823.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Las relaciones con China y Cuba evidencian cómo los intereses económicos condicionan la defensa de los principios democráticos, mientras las políticas de…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/03/6b1201bbd88eb.r_d.197-172-30379.jpeg",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Warum China ja und Kuba nicht?",
-        "en": "Why China yes and Cuba no?",
-        "fr": "Pourquoi la Chine oui et Cuba non ?",
-        "ht": "Poukisa Lachin wi epi Kiba non?"
-      }
-    },
-    {
-      "title": "La familia como culpable",
-      "url": "https://hoy.com.do/opinion/familia-culpable_1110822.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Vivimos (o sufrimos) una sociedad hipócrita. De poses. De ocultamientos. De prédica de valores de cartón.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/26/6b08bb70d701c.webp",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Die Familie als Täter",
-        "en": "The family as the culprit",
-        "fr": "La famille en tant que coupable",
-        "ht": "Fanmi an kòm koupab la"
-      }
-    },
-    {
-      "title": "Crimen Melissa estremece país",
-      "url": "https://hoy.com.do/opinion/crimen-melissa-estremece-pais_1110821.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Confieso que me resulta difícil escribir sobre un tema con las implicaciones sociales que conlleva la muerte y las circunstancias en que perdió la vida una…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/02/6b10dff94b9b3.r_d.289-209-0.jpeg",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Melissa: Kriminalität erschüttert das Land",
-        "en": "Melissa crime shakes the country",
-        "fr": "Le crime de Melissa secoue le pays",
-        "ht": "Krim Melissa ap souke peyi a"
-      }
-    },
-    {
-      "title": "Casi todos los becarios del plan de la CFI retornaron seguido después de graduarse",
-      "url": "https://hoy.com.do/opinion/todos-becarios-plan-cfi-retornaron-seguido-despues-graduarse_1110820.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El plan de becas de la CFI logró que casi todos sus beneficiarios regresaran al país, contribuyendo al desarrollo nacional mediante la docencia, la ingeniería y el…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b11fef32ae32.jpeg",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Fast alle IFC Plan Fellows kehrten nach ihrem Abschluss häufig zurück",
-        "en": "Almost all IFC plan fellows returned frequently after graduation",
-        "fr": "Presque tous les boursiers du plan IFC sont revenus fréquemment après l’obtention de leur diplôme",
-        "ht": "Prèske tout bousye plan IFC yo te retounen souvan apre gradyasyon"
-      }
-    },
-    {
-      "title": "Paradoja en el Bronx: el dueño de los Yankees lidera el cierre patronal de MLB",
-      "url": "https://eldia.com.do/paradoja-en-el-bronx-el-dueno-de-los-yankees-lidera-el-cierre-patronal-de-mlb/",
-      "source": "El Día",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Resulta un tanto irónico, ¿verdad? El hombre cuyo padre convirtió a los New York Yankees en una potencia que…",
-      "image": "",
-      "published": "2026-12-04T04:05:00+00:00",
-      "translations": {
-        "de": "Paradoxon in der Bronx: Yankees-Besitzer führt MLB-Lockout an",
-        "en": "Paradox in the Bronx: Yankees owner leads MLB lockout",
-        "fr": "Paradoxe dans le Bronx : le propriétaire des Yankees mène le lock-out de la MLB",
-        "ht": "Paradox nan Bronx: Pwopriyetè Yankees yo mennen yon blokaj MLB"
-      }
-    },
-    {
-      "title": "Entidades apoyan el financiamiento inclusivo en el país",
-      "url": "https://eldia.com.do/entidades-apoyan-el-financiamiento-inclusivo-en-el-pais/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.-Proparco, la institución financiera de desarrollo francesa del Grupo Agence Française de…",
-      "image": "",
-      "published": "2026-12-04T04:02:00+00:00",
-      "translations": {
-        "de": "Einrichtungen unterstützen inklusive Finanzierung im Land",
-        "en": "Entities support inclusive financing in the country",
-        "fr": "Les entités soutiennent un financement inclusif dans le pays",
-        "ht": "Antite yo sipòte finansman enklizif nan peyi a"
-      }
-    },
-    {
-      "title": "En parte de Ecuador El Niño provoca inundaciones; en otra la sequía provoca apagones",
-      "url": "https://eldia.com.do/en-parte-de-ecuador-el-nino-provoca-inundaciones-en-otra-la-sequia-provoca-apagones/",
-      "source": "El Día",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. El fenómeno de El Niño ha provocado una paradoja este año en Ecuador: mientras buena parte de su territorio…",
-      "image": "",
-      "published": "2026-12-04T04:02:00+00:00",
-      "translations": {
-        "de": "In einem Teil Ecuadors verursacht El Niño Überschwemmungen; in einem anderen führt Dürre zu Stromausfällen",
-        "en": "In part of Ecuador, El Niño causes flooding; in another, drought causes blackouts",
-        "fr": "Dans une partie de l’Équateur, El Niño provoque des inondations ; dans une autre, la sécheresse provoque des coupures de courant",
-        "ht": "Nan yon pati nan Ekwatè, El Niño lakòz inondasyon; nan yon lòt, sechrès lakoz pann kouran"
-      }
-    },
-    {
-      "title": "Mi nuevo libro",
-      "url": "https://eldia.com.do/mi-nuevo-libro/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. En tránsito hacia Roma donde firmaría el Concordato con el Papa, el tirano Rafael Trujillo visitó España en…",
-      "image": "",
-      "published": "2026-12-04T04:02:00+00:00",
-      "translations": {
-        "de": "Mein neues Buch",
-        "en": "My new book",
-        "fr": "Mon nouveau livre",
-        "ht": "Nouvo liv mwen an"
-      }
-    },
-    {
-      "title": "Lewis Hamilton desea que termine ya, F1 2026",
-      "url": "https://eldia.com.do/lewis-hamilton-desea-que-termine-ya-f1-2026/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Abu Dabi.-Al comentar sobre el tramo final de la temporada 2026 el pasado fin de semana en Qatar, Lewis…",
-      "image": "",
-      "published": "2026-12-04T04:01:00+00:00",
-      "translations": {
-        "de": "Lewis Hamilton möchte, dass es jetzt endet, F1 2026",
-        "en": "Lewis Hamilton wants it to end now, F1 2026",
-        "fr": "Lewis Hamilton veut que cela se termine maintenant, F1 2026",
-        "ht": "Lewis Hamilton vle li fini kounye a, F1 2026"
-      }
-    },
-    {
-      "title": "Licey hace historia al transmitir en inglés",
-      "url": "https://eldia.com.do/licey-hace-historia-al-transmitir-en-ingles/",
-      "source": "El Día",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-Novedad. Los Tigres del Licey marcaron un precedente en la historia de la Liga de Béisbol…",
-      "image": "",
-      "published": "2026-12-04T04:01:00+00:00",
-      "translations": {
-        "de": "Licey schreibt Geschichte, indem er auf Englisch sendet.",
-        "en": "Licey makes history by broadcasting in English",
-        "fr": "Licey marque l’histoire en diffusant en anglais",
-        "ht": "Licey fè istwa lè li difize an anglè"
-      }
-    },
-    {
-      "title": "Apuesta por el reciclaje de vidrio roto",
-      "url": "https://eldia.com.do/apuesta-por-el-reciclaje-de-vidrio-roto/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. En un paso decisivo hacia la sostenibilidad y la economía circular en la República Dominicana, Cervecería…",
-      "image": "",
-      "published": "2026-12-04T04:01:00+00:00",
-      "translations": {
-        "de": "Verpflichtung zu recyceltem zerbrochenem Glas",
-        "en": "Commitment to recycled broken glass",
-        "fr": "Engagement envers le verre brisé recyclé",
-        "ht": "Angajman pou vè kase resikle"
-      }
-    },
-    {
-      "title": "El Estado somete a Falcondo por RD$13,000 MM",
-      "url": "https://hoy.com.do/el-pais/somete-falcondo-rd-13-000-mm_1110847.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Autoridades estatales depositan una formal denuncia ante la Procuraduría General de la República y piden investigación penal",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b1223574dffd.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Der Staat unterwirft Falcondo für 13.000 Millionen RD$",
-        "en": "The State subjugates Falcondo for RD$13,000 MM",
-        "fr": "L’État subjugue Falcondo pour 13 000 MM RD",
-        "ht": "Leta soumèt Falcondo pou RD$13,000 MM"
-      }
-    },
-    {
-      "title": "PLD cuestiona nueva deuda pública que aprobó Cámara Baja",
-      "url": "https://hoy.com.do/el-pais/pld-cuestiona-nueva-deuda-publica-aprobo-camara-baja_1110834.html",
-      "source": "Hoy",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Partido criticó aprobación proyecto a menos de 30 días de que concluya el año y asegura situación financiera es delicada",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/02/27/69a25a1cb5e72.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "PLD hinterfragt die vom Unterhaus genehmigte öffentliche Verschuldung",
-        "en": "PLD questions new public debt approved by the Lower House",
-        "fr": "PLD remet en question la nouvelle dette publique approuvée par la Chambre basse",
-        "ht": "PLD poze kesyon sou nouvo dèt piblik ki apwouve pa Chanm Ba a"
-      }
-    },
-    {
-      "title": "La Autovía del Ámbar: una vía para el desarrollo",
-      "url": "https://hoy.com.do/el-pais/autovia-ambar-via-desarrollo_1110831.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La construcción de esta autopista tiene el potencial de ampliar los mercados de bienes y servicios que ofertan Santiago y Puerto Plata",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b12161ab3015.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Der Amber Highway: ein Weg zur Entwicklung",
-        "en": "The Amber Highway: a path to development",
-        "fr": "L’Amber Highway : un chemin vers le développement",
-        "ht": "Amber Highway: yon chemen pou devlopman"
-      },
-      "preview_translations": {
-        "de": "Der Bau dieser Autobahn hat das Potenzial, die von Santiago und Puerto Plata angebotenen Märkte für Waren und Dienstleistungen zu erweitern",
-        "en": "The construction of this highway has the potential to expand the markets for goods and services offered by Santiago and Puerto Plata",
-        "fr": "La construction de cette route a le potentiel d’élargir les marchés des biens et services offerts par Santiago et Puerto Plata",
-        "ht": "Konstriksyon otowout sa a gen potansyèl pou elaji mache machandiz ak sèvis Santiago ak Puerto Plata ofri"
-      }
-    },
-    {
-      "title": "La ONU advierte que El Niño puede durar hasta marzo",
-      "url": "https://hoy.com.do/el-mundo/onu-advierte-nino-durar-marzo_1110853.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Según la agencia metereológica hay amenaza de inundaciones, sequías y consecuencias económicas",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b1226d0053c8.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Die UN warnt, dass El Niño bis März dauern könnte",
-        "en": "The UN warns that El Niño could last until March",
-        "fr": "L’ONU avertit que El Niño pourrait durer jusqu’en mars",
-        "ht": "Nasyonzini avèti ke El Niño ka dire jiska mwa Mas"
-      },
-      "preview_translations": {
-        "de": "Laut der meteorologischen Agentur besteht die Gefahr von Überschwemmungen, Dürren und wirtschaftlichen Folgen",
-        "en": "According to the meteorological agency, there is a threat of floods, droughts, and economic consequences",
-        "fr": "Selon l’agence météorologique, il existe une menace d’inondations, de sécheresses et de conséquences économiques",
-        "ht": "Dapre ajans meteyowolojik la, gen menas inondasyon, sechrès, ak konsekans ekonomik"
-      }
-    },
-    {
-      "title": "Mexicanos son reclutados para guerra Rusia-Ucrania",
-      "url": "https://hoy.com.do/el-mundo/mexicanos-son-reclutados-guerra-rusia-ucrania_1110852.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Así lo anunció la presidenta mexicana, quien dijo que mantiene contactos con la embajada rusa en el país",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b1226403a167.webp",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Mexikaner werden für den Russland-Ukraine-Krieg rekrutiert",
-        "en": "Mexicans are recruited for Russia-Ukraine war",
-        "fr": "Les Mexicains sont recrutés pour la guerre russo-ukrainienne",
-        "ht": "Meksiken yo rekrite pou lagè Larisi-Ikrèn"
-      },
-      "preview_translations": {
-        "de": "Dies wurde von der mexikanischen Präsidentin bekannt gegeben, die sagte, sie stehe in Kontakt mit der russischen Botschaft im Land",
-        "en": "This was announced by the Mexican president, who said she is in contact with the Russian embassy in the country",
-        "fr": "Cela a été annoncé par la présidente mexicaine, qui a déclaré être en contact avec l’ambassade russe dans le pays",
-        "ht": "Prezidan Meksiken an te anonse sa, li te di li an kontak ak anbasad Ris la nan peyi a"
-      }
-    },
-    {
-      "title": "Medida frena expectativa de que bajen los fletes",
-      "url": "https://hoy.com.do/economia/medida-frena-expectativa-bajen-fletes_1110818.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Restricciones en el Canal de Panamá podrían reducir el esperado descenso en las tarifas de fletes por una mayor oferta",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b11f80567002.webp",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Maßnahme stoppt die Erwartung eines Rückgangs der Frachtpreise",
-        "en": "Measure halts expectation of freight prices dropping",
-        "fr": "La mesure met fin à l’attente de baisse des prix du fret",
-        "ht": "Mezi a sispann atant ke pri machandiz ap bese"
-      },
-      "preview_translations": {
-        "de": "Beschränkungen im Panamakanal könnten den erwarteten Rückgang der Frachtpreise aufgrund erhöhter Versorgung verringern",
-        "en": "Restrictions in the Panama Canal could reduce the expected drop in freight rates due to increased supply",
-        "fr": "Les restrictions dans le canal de Panama pourraient réduire la baisse attendue des tarifs de fret due à l’augmentation de l’offre",
-        "ht": "Restriksyon nan Kanal Panama a ta ka diminye bese prevwa nan pri machandiz akoz ogmantasyon nan rezèv"
-      }
-    },
-    {
-      "title": "Chiqui Vicioso publica NuYORK: tributo a los primeros migrantes del siglo XIX",
-      "url": "https://hoy.com.do/el-pais/chiqui-vicioso-publica-nuyork-tributo-primeros-migrantes-siglo-xix_1110837.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La obra, que retrata la emigración dominicana en Nueva York, se presenta este viernes en Cuesta Libros.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b121ce1c0e1c.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Chiqui Vicioso veröffentlicht NuYORK: Hommage an die ersten Migranten des 19. Jahrhunderts",
-        "en": "Chiqui Vicioso publishes NuYORK: tribute to the first migrants of the 19th century",
-        "fr": "Chiqui Vicioso publie NuYORK : hommage aux premiers migrants du XIXe siècle",
-        "ht": "Chiqui Vicioso pibliye NuYORK: omaj pou premye migran 19yèm syèk la"
-      },
-      "preview_translations": {
-        "de": "Das Werk, das die Auswanderung der Dominikaner nach New York darstellt, wird diesen Freitag bei Cuesta Libros präsentiert.",
-        "en": "The work, which portrays Dominican emigration to New York, will be presented this Friday at Cuesta Libros.",
-        "fr": "L’œuvre, qui retrace l’émigration dominicaine vers New York, sera présentée ce vendredi chez Cuesta Libros.",
-        "ht": "Travay la, ki montre emigrasyon Dominiken nan New York, pral prezante vandredi sa a nan Cuesta Libros."
-      }
-    },
-    {
-      "title": "¡Magistral! Luis Peña tiró seis entradas perfectas en triunfo Aguilas Cibaeñas ante Licey",
-      "url": "https://hoy.com.do/deportes/beisbol/magistral-luis-pena-tiro-seis-entradas-perfectas-triunfo-aguilas-cibaenas-licey_1110861.html",
-      "source": "Hoy",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Los aguiluchos mejoran su récord en 16-21 y los azules en 20-17.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b1233d261b57.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Meisterhaft! Luis Peña pitchte sechs perfekte Innings beim Sieg von Aguilas Cibaeñas über Licey",
-        "en": "Masterful! Luis Peña pitched six perfect innings in Aguilas Cibaeñas' win over Licey",
-        "fr": "Magistral ! Luis Peña a lancé six manches parfaites lors de la victoire d’Aguilas Cibaeñas contre Licey",
-        "ht": "Mèt! Luis Peña te jwe sis innings pafè nan viktwa Aguilas Cibaeñas kont Licey"
-      },
-      "preview_translations": {
-        "de": "Die Aguiluchos verbesserten ihre Bilanz auf 16-21 und die Blues auf 20-17.",
-        "en": "The Aguiluchos improved their record to 16-21 and the Blues to 20-17.",
-        "fr": "Les Aguiluchos ont porté leur bilan à 16-21 et les Blues à 20-17.",
-        "ht": "Aguiluchos yo amelyore dosye yo a 16-21 epi Blues yo a 20-17."
-      }
-    },
-    {
-      "title": "Evidencias de investigaciones deben reflejarse en las aulas",
-      "url": "https://hoy.com.do/el-pais/evidencias-investigaciones-deben-reflejarse-aulas_1110836.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Expertos ven utilidad de métodos científicos existentes ya que no todos los problemas educativos necesitan producir más estudios",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b121ae15399e.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Forschungsergebnisse müssen sich im Unterricht widerspiegeln",
-        "en": "Research evidence must be reflected in classrooms",
-        "fr": "Les preuves de recherche doivent être reflétées dans les salles de classe",
-        "ht": "Prèv rechèch dwe reflete nan klas yo"
-      },
-      "preview_translations": {
-        "de": "Experten erkennen den Nutzen bestehender wissenschaftlicher Methoden, da nicht alle Bildungsprobleme weitere Studien hervorbringen müssen.",
-        "en": "Experts see the usefulness of existing scientific methods since not all educational problems need to produce further studies",
-        "fr": "Les experts considèrent l’utilité des méthodes scientifiques existantes puisque tous les problèmes éducatifs n’ont pas besoin de donner lieu à des études complémentaires",
-        "ht": "Ekspè yo wè itilite metòd syantifik ki egziste deja paske pa tout pwoblèm edikatif ki bezwen pwodui plis etid"
-      }
-    },
-    {
-      "title": "Economistas difieren sobre las exenciones",
-      "url": "https://hoy.com.do/economia/economistas-difieren-sobre-exenciones_1110817.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Los economistas Pavel Isa Contreras y Magdalena Lizardo: algunas exenciones deben mantenerse; Apolinar Veloz favoreció su eliminación",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b11f6b993d18.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Ökonomen sind sich bei Ausnahmen uneinig",
-        "en": "Economists disagree on exemptions",
-        "fr": "Les économistes sont en désaccord sur les exemptions",
-        "ht": "Ekonomis yo pa dakò sou eksepsyon yo"
-      },
-      "preview_translations": {
-        "de": "Die Ökonomen Pavel Isa Contreras und Magdalena Lizardo: Einige Ausnahmen müssen beibehalten werden; Apolinar Veloz befürwortete deren Abschaffung",
-        "en": "Economists Pavel Isa Contreras and Magdalena Lizardo: some exemptions must be maintained; Apolinar Veloz favored their elimination",
-        "fr": "Les économistes Pavel Isa Contreras et Magdalena Lizardo : certaines exemptions doivent être maintenues ; Apolinar Veloz a été favorable à leur suppression",
-        "ht": "Ekonomis Pavel Isa Contreras ak Magdalena Lizardo: kèk eksepsyon dwe kenbe; Apolinar Veloz te favorize eliminasyon yo"
-      }
-    },
-    {
-      "title": "Tendencias que revolucionan el buen comer",
-      "url": "https://hoy.com.do/vivir/tendencias-revolucionan-buen-comer_1110808.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El lujo gastronómico actual prioriza la calidad y la experiencia sensorial sobre la cantidad, basándose en ingredientes selectos y técnicas de preparación refinadas",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11ec3020fe1.r_d.1062-707-5733.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Trends, die gute Ernährung revolutionieren",
-        "en": "Trends Revolutionizing Good Eating",
-        "fr": "Des tendances qui révolutionnent la bonne alimentation",
-        "ht": "Tandans k ap revolisyone bon manje"
-      },
-      "preview_translations": {
-        "de": "Der heutige gastronomische Luxus stellt Qualität und sensorisches Erlebnis über Quantität, basierend auf ausgewählten Zutaten und ausgefeilten Zubereitungstechniken",
-        "en": "Today's gastronomic luxury prioritizes quality and sensory experience over quantity, based on select ingredients and refined preparation techniques",
-        "fr": "Le luxe gastronomique d’aujourd’hui privilégie la qualité et l’expérience sensorielle plutôt que la quantité, en s’appuyant sur des ingrédients sélectionnés et des techniques de préparation raffinées",
-        "ht": "Liks gastronomik jodi a mete kalite ak eksperyans sansoryèl anvan kantite, baze sou engredyan chwazi ak teknik preparasyon rafine"
-      }
-    },
-    {
-      "title": "El fisco frente al negocio que se intenta rescatar",
-      "url": "https://hoy.com.do/economia/fisco-frente-negocio-intenta-rescatar_1110810.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La Ley 141-15 busca salvar empresas viables en crisis, pero no adapta las reglas tributarias a su situación ni entiende su proceso de insolvencia",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11f06c2e641.r_d.421-233-14705.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Die Steuerbehörden, die dem Unternehmen gegenüberstehen, das sie zu retten versuchen",
-        "en": "The tax authorities facing the business they are trying to rescue",
-        "fr": "Les autorités fiscales confrontées à l’entreprise qu’elles tentent de sauver",
-        "ht": "Otorite taks yo ap fè fas ak biznis yo ap eseye sove a"
-      },
-      "preview_translations": {
-        "de": "Gesetz 141-15 zielt darauf ab, lebensfähige Unternehmen in Krisen zu retten, passt jedoch die Steuervorschriften nicht an ihre Situation an und versteht auch nicht deren Insolvenzverfahren",
-        "en": "Law 141-15 seeks to save viable companies in crisis, but it does not adapt tax rules to their situation nor does it understand their insolvency process",
-        "fr": "La loi 141-15 vise à sauver les entreprises viables en crise, mais elle n’adapte pas les règles fiscales à leur situation ni ne comprend leur processus d’insolvabilité",
-        "ht": "Lwa 141-15 ap chèche sove konpayi ki kapab nan kriz, men li pa adapte règ taks yo ak sitiyasyon yo ni li pa konprann pwosesis fayit yo"
-      }
-    },
-    {
-      "title": "Radio Santa María 70 años de historia, al servicio de la fe y las comunidades",
-      "url": "https://hoy.com.do/vivir/radio-santa-maria-70-anos-historia-servicio-fe-comunidades_1110809.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La emisora celebra su 70 aniversario de fundada y 55 años de las Escuelas Radiofónicas Santa María, con más de un millón de personas alfabetizadas en el país.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/03/6b11ee242e4bb.r_d.626-477-10434.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Radio Santa María 70 Jahre Geschichte, im Dienst von Glauben und Gemeinschaften",
-        "en": "Radio Santa María 70 years of history, at the service of faith and communities",
-        "fr": "Radio Santa María 70 ans d’histoire, au service de la foi et des communautés",
-        "ht": "Radyo Santa María 70 ane istwa, nan sèvis lafwa ak kominote yo"
-      },
-      "preview_translations": {
-        "de": "Der Sender feiert sein 70-jähriges Jubiläum seit der Gründung und 55 Jahre der Santa María Radio Schools, mit mehr als einer Million lesenkundiger Menschen im Land.",
-        "en": "The station celebrates its 70th anniversary since the founding and 55 years of the Santa María Radio Schools, with more than one million literate people in the country.",
-        "fr": "La station célèbre son 70e anniversaire depuis la fondation et les 55 ans des écoles de radio Santa María, avec plus d’un million de personnes alphabétisées dans le pays.",
-        "ht": "Estasyon an selebre 70yèm anivèsè li depi fondasyon li ak 55 lane Lekòl Radyo Santa María yo, ak plis pase yon milyon moun ki konn li nan peyi a."
-      }
-    },
-    {
-      "title": "Vaguada traerá aguaceros moderados hoy",
-      "url": "https://hoy.com.do/el-pais/vaguada-traera-aguaceros-moderados-hoy_1110849.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El Indomet también prevé que la temperatura mínima estará entre 23 °C y 25 °C y la máxima entre 31 °C y 33 °C.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/06/690c209fc970d.webp",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Der Trog wird heute moderate Schauer bringen",
-        "en": "Trough will bring moderate showers today",
-        "fr": "Le trou apportera des averses modérées aujourd’hui",
-        "ht": "Twough ap pote lapli modere jodi a"
-      },
-      "preview_translations": {
-        "de": "Indomet prognostiziert außerdem, dass die Mindesttemperatur zwischen 23 °C und 25 °C und die Höchsttemperatur zwischen 31 °C und 33 °C liegen wird.",
-        "en": "Indomet also forecasts that the minimum temperature will be between 23 °C and 25 °C and the maximum between 31 °C and 33 °C.",
-        "fr": "Indomet prévoit également que la température minimale sera comprise entre 23 °C et 25 °C et la température maximale entre 31 °C et 33 °C.",
-        "ht": "Indomet prevwa tou ke tanperati minimòm nan ap ant 23 °C ak 25 °C epi maksimòm nan ant 31 °C ak 33 °C."
-      }
-    },
-    {
-      "title": "Disputa legal por el acceso a la Playa Encuentro resurge",
-      "url": "https://hoy.com.do/el-pais/disputa-legal-acceso-playa-encuentro-resurge_1110848.html",
-      "source": "Hoy",
-      "category": "Turismo",
-      "regions": [],
-      "preview": "Conflicto lleva más de 10 años en tribunales con fallos diferentes en Suprema Corte, el Tribunal Constitucional y resoluciones cabildo",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/03/6b1223c9e2bf8.jpeg",
-      "published": "2026-12-04T04:00:00+00:00",
-      "translations": {
-        "de": "Rechtlicher Streit über den Zugang zum Encuentro Beach taucht wieder auf",
-        "en": "Legal dispute over access to Encuentro Beach resurfaces",
-        "fr": "Un litige juridique concernant l’accès à la plage d’Encuentro refait surface",
-        "ht": "Yon konfli legal sou aksè nan Plaj Encuentro parèt ankò"
-      },
-      "preview_translations": {
-        "de": "Der Konflikt dauert seit mehr als zehn Jahren vor Gerichten an, mit unterschiedlichen Entscheidungen des Obersten Gerichtshofs, des Verfassungsgerichts und der Ratsbeschlüsse",
-        "en": "Conflict has lasted more than 10 years in courts with different rulings in the Supreme Court, the Constitutional Court, and council resolutions",
-        "fr": "Le conflit dure depuis plus de dix ans dans les tribunaux avec des décisions différentes devant la Cour suprême, la Cour constitutionnelle et les résolutions du conseil",
-        "ht": "Konfli a dire plis pase 10 ane nan tribinal ki gen desizyon diferan nan Tribinal Siprèm nan, Tribinal Konstitisyonèl, ak rezolisyon konsèy yo"
-      }
-    },
-    {
-      "title": "Designan a Nelly Antonia Melo como nueva procuradora fiscal de Azua",
-      "url": "https://noticiassin.com/pais/nacional/2026/12/04/nelly-antonia-melo-es-designada-procuradora-fiscal-de-azua-2182234/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Nelly Antonia Melo fue designada nueva procuradora fiscal de Azua, en sustitución de Dante Castillo Medina.",
-      "image": "",
-      "published": "2026-12-04T03:52:53+00:00",
-      "translations": {
-        "de": "Nelly Antonia Melo ernannt zur neuen Steuerstaatsanwältin von Azua",
-        "en": "Nelly Antonia Melo appointed as the new fiscal prosecutor of Azua",
-        "fr": "Nelly Antonia Melo nommée nouvelle procureure fiscale d’Azua",
-        "ht": "Nelly Antonia Melo nonmen kòm nouvo pwokirè fiskal Azua"
-      },
-      "preview_translations": {
-        "de": "Nelly Antonia Melo wurde zur neuen Staatsanwältin von Azua ernannt und ersetzte damit Dante Castillo Medina.",
-        "en": "Nelly Antonia Melo was appointed the new prosecutor of Azua, replacing Dante Castillo Medina.",
-        "fr": "Nelly Antonia Melo fut nommée nouvelle procureure d’Azua, remplaçant Dante Castillo Medina.",
-        "ht": "Nelly Antonia Melo te nonmen kòm nouvo pwokirè Azua, li te ranplase Dante Castillo Medina."
+        "de": "Die Spieler haben 519 Millionen US-Dollar, um zwei Jahre MLB-Stopp zu überstehen",
+        "en": "Players have US$519 million to withstand two years of MLB stoppage",
+        "fr": "Les joueurs ont 519 millions de dollars US pour résister à deux ans d’arrêt en MLB",
+        "ht": "Jwè yo gen 519 milyon dola ameriken pou kenbe tèt ak de zan kote MLB sispann"
       }
     }
   ]

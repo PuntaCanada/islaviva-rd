@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T09:40:01.691367+00:00",
+  "updated": "2026-12-04T20:48:37.816287+00:00",
   "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
@@ -11,11 +11,11 @@
   "items": [
     {
       "kind": "power",
-      "title": "Consulta los mantenimientos programados en tu sector del 28 de noviembre al 4 de diciembre 2026",
-      "preview": "Mantente informado, selecciona tu localidad para conocer las fechas y horarios de los mantenimientos programados del 28 de noviembre al 4 de diciembre 2026. HAZ CLIC EN EL ENLACE CORRES",
-      "url": "https://edenorte.com.do/consulta-los-mantenimientos-programados-en-tu-sector-del-28-de-noviembre-al-4-de-diciembre-2026/",
+      "title": "Consulta los mantenimientos programados en tu sector del 5 al 11 de diciembre 2026",
+      "preview": "Mantente informado, selecciona la provincia que abarca tu sector o localidad para conocer las fechas y horarios de los mantenimientos programados del 5 al 11 de diciembre 2026. HAZ CLIC",
+      "url": "https://edenorte.com.do/consulta-los-mantenimientos-programados-en-tu-sector-del-5-al-11-de-diciembre-2026/",
       "source": "EDENORTE",
-      "published": "2026-11-27T15:00:10+00:00",
+      "published": "2026-12-04T15:03:33+00:00",
       "regions": [],
       "status": "published_unverified",
       "feed_url": "https://edenorte.com.do/feed/"
@@ -29,7 +29,15 @@
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-04T09:40:01.691367+00:00"
+        "checked": "2026-12-04T20:48:37.816287+00:00"
+      },
+      {
+        "source": "EDENORTE",
+        "url": "https://edenorte.com.do/interrupciones-programadas/",
+        "start_date": "2026-12-05",
+        "end_date": "2026-12-11",
+        "status": "plan_reference_not_live",
+        "checked": "2026-12-04T20:48:37.816287+00:00"
       },
       {
         "source": "EDESUR",
@@ -37,7 +45,7 @@
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-04T09:40:01.691367+00:00"
+        "checked": "2026-12-04T20:48:37.816287+00:00"
       }
     ],
     "schedules": [
@@ -56,10 +64,6 @@
     ],
     "errors": [
       {
-        "source": "https://atardecer.com.do/estos-son-los-sectores-que-estaran-sin-luz-este-viernes-4-de-diciembre/",
-        "error": "NoRecognizedCircuitRows"
-      },
-      {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-4-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
       },
@@ -68,6 +72,6 @@
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-04T09:40:01.691367+00:00"
+    "checked": "2026-12-04T20:48:37.816287+00:00"
   }
 }
