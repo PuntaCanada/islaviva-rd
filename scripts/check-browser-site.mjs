@@ -5,10 +5,32 @@ import {trackingFreeContext} from './test-analytics-isolation.mjs';
 const BASE='https://islaviva-rd.pages.dev';
 const languages=['es','de','en','fr','ht'];
 const home=lang=>BASE+'/'+(lang==='es'?'':lang+'/');
+const WEATHER_WORKER='https://islaviva-rd-updater.marc-rosemann1.workers.dev/weather';
+const WEATHER_STATIC=BASE+'/data/weather.json';
+async function stubWeather(context,{staleHiguey=false}={}){
+ const now=Date.now();
+ const record=(temperature_c,offset=0)=>({temperature_c,updated:new Date(now-offset).toISOString(),
+  forecast_for:new Date(now).toISOString(),symbol:'clearsky_day'});
+ const stale=7*3600000;
+ const served=new Set();
+ const fixtures=[
+  [WEATHER_WORKER,{cities:{'Higüey':staleHiguey?record(31,stale):record(25),'Punta Cana':record(25)}}],
+  [WEATHER_STATIC,{cities:{'Higüey':record(32,stale)}}]
+ ];
+ for(const [url,json] of fixtures){
+  await context.route(url,async route=>{
+   served.add(url);
+   await route.fulfill({json,headers:{'access-control-allow-origin':'*'}});
+  });
+ }
+ return served;
+}
+const isFixtureReading=()=>/^(25 °C|77 °F)$/.test(document.querySelector('#weather-temp')?.textContent?.trim()||'');
 let failures=0;
 const browser=await chromium.launch({headless:true});
 async function verify(lang){
  const context=await trackingFreeContext(browser,{locale:lang==='ht'?'fr-FR':lang==='es'?'es-DO':lang==='en'?'en-US':lang==='de'?'de-DE':'fr-FR'});
+ const servedWeather=await stubWeather(context);
  const page=await context.newPage();
  page.setDefaultTimeout(8000);
  const errors=[];
@@ -40,19 +62,8 @@ async function verify(lang){
   await page.locator('#city-chooser-grid [data-choose-city="Higüey"]').click();
   if(response?.status()!==200)throw Error('Homepage returned HTTP '+response?.status());
   stage="waiting for weather";
-  const weatherState=await page.evaluate(async()=>{
-    const response=await fetch('/data/weather.json',{cache:'no-store'});
-    const forecast=await response.json();
-    const record=forecast.cities?.['Higüey'];
-    const age=Date.now()-Date.parse(record?.updated||'');
-    return {fresh:response.ok && Number.isFinite(age) && age<=6*3600000 && age>=-1800000 && Number.isFinite(Number(record?.temperature_c)),ageHours:Math.round(age/3600000)};
-  });
-  if(weatherState.fresh){
-    await page.waitForFunction(()=>document.querySelector('#weather-temp')?.textContent?.includes('°C')||document.querySelector('#weather-temp')?.textContent?.includes('°F'),null,{timeout:8000});
-  }else{
-    await page.waitForFunction(()=>document.querySelector('#weather-temp')?.textContent==='--°',null,{timeout:8000});
-    console.warn('WARN',lang,'weather source is stale ('+weatherState.ageHours+'h); UI correctly hides stale reading');
-  }
+  await page.waitForFunction(isFixtureReading,null,{timeout:8000});
+  if(servedWeather.size!==2)throw Error('Both controlled forecast sources must be requested');
   const temp=await page.locator('#weather-temp').innerText();
   const renderedLang=await page.locator('html').getAttribute('lang');
   if(renderedLang!==lang)throw Error('Wrong rendered language '+renderedLang);
@@ -127,6 +138,25 @@ async function verify(lang){
  finally{await context.close()}
 }
 for(const lang of languages)await verify(lang);
+{
+ const context=await trackingFreeContext(browser,{locale:'es-DO'});
+ await context.addInitScript(()=>localStorage.setItem('islaviva-city','Punta Cana'));
+ const servedWeather=await stubWeather(context,{staleHiguey:true});
+ const page=await context.newPage();
+ page.setDefaultTimeout(8000);
+ try{
+  await page.goto(home('es'),{waitUntil:'domcontentloaded',timeout:35000});
+  await page.waitForFunction(isFixtureReading);
+  // A fresh Punta Cana reading proves both responses finished processing.
+  if(servedWeather.size!==2)throw Error('Both controlled forecast sources must be requested');
+  await page.locator('#city').selectOption('Higüey');
+  const temp=await page.locator('#weather-temp').innerText();
+  if(temp!=='--°')throw Error('Stale Higüey forecast should be hidden, got '+temp);
+  console.log('OK stale Higüey forecasts are hidden after both sources load');
+ }catch(e){failures++;console.error('FAIL stale weather: '+e.message)}
+ finally{await context.close()}
+}
+
 async function checkHomeLanguage(locale, choice, expected){
  const context=await trackingFreeContext(browser,{locale});
  if(choice){
@@ -182,5 +212,5 @@ for(const width of [375,320]){
  finally{await context.close()}
 }
 await browser.close();
-console.log('Browser regression failures: '+failures+' (five homepage checks and eight language routing checks)');
+console.log('Browser regression failures: '+failures+' (five homepage checks, stale weather, and eight language routing checks)');
 if(failures)process.exitCode=1;
