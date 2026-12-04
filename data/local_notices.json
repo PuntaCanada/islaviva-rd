@@ -1,13 +1,12 @@
 {
-  "updated": "2026-12-03T17:17:44.150652+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-04T09:40:01.691367+00:00",
+  "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
-    "https://edenorte.com.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
-  "retained_count": 1,
+  "retained_count": 0,
   "status": "published_not_live",
   "items": [
     {
@@ -25,12 +24,20 @@
   "power_plans": {
     "items": [
       {
+        "source": "EDENORTE",
+        "url": "https://edenorte.com.do/interrupciones-programadas/",
+        "start_date": "2026-11-28",
+        "end_date": "2026-12-04",
+        "status": "plan_reference_not_live",
+        "checked": "2026-12-04T09:40:01.691367+00:00"
+      },
+      {
         "source": "EDESUR",
         "url": "https://www.edesur.com.do/enlaces-empresa/mantenimientos-programados/",
         "start_date": "2026-11-28",
         "end_date": "2026-12-04",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-03T17:17:44.150652+00:00"
+        "checked": "2026-12-04T09:40:01.691367+00:00"
       }
     ],
     "schedules": [
@@ -49,22 +56,18 @@
     ],
     "errors": [
       {
-        "source": "EDENORTE",
-        "error": "TimeoutError"
+        "source": "https://atardecer.com.do/estos-son-los-sectores-que-estaran-sin-luz-este-viernes-4-de-diciembre/",
+        "error": "NoRecognizedCircuitRows"
       },
       {
-        "source": "https://atardecer.com.do/estos-son-los-sectores-que-estaran-sin-luz-este-jueves-3-de-diciembre/",
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-4-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-3-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-1-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-03T17:17:44.150652+00:00"
+    "checked": "2026-12-04T09:40:01.691367+00:00"
   }
 }
