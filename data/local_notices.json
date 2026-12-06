@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-06T02:19:45.030947+00:00",
+  "updated": "2026-12-06T11:51:50.791631+00:00",
   "sources_checked": 7,
   "sources_configured": 10,
   "failed_feeds": [
-    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
+    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -30,7 +30,7 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-06T02:19:45.030947+00:00"
+        "checked": "2026-12-06T11:51:50.791631+00:00"
       },
       {
         "source": "EDESUR",
@@ -38,11 +38,15 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-06T02:19:45.030947+00:00"
+        "checked": "2026-12-06T11:51:50.791631+00:00"
       }
     ],
     "schedules": [],
     "errors": [
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-6-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-5-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -50,12 +54,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-4-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-3-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-06T02:19:45.030947+00:00"
+    "checked": "2026-12-06T11:51:50.791631+00:00"
   }
 }
