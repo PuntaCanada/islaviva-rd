@@ -133,18 +133,52 @@ def parse_press(html, day, url):
  parser=Blocks(); parser.feed(html)
  date=f"{day.day} de {list(MONTHS)[day.month-1]} de {day.year}"
  if not any(date in normalize(v) for tag,v in parser.blocks if tag=="p" and "edeeste" in normalize(v)): return []
- rows=[]; area=None; window=None
+ rows=[]; area=None; window=None; heading_section=False; pending=None
+ code_pattern=r"[A-Z]{2,5}\d{2,6}"
  def emit(code,places,times):
   rows.append(dict(date=day.isoformat(),circuit=code,area=area,neighborhoods=places.rstrip("."),start=times[0],end=times[1],timezone="America/Santo_Domingo",status="scheduled_not_live",source="Atardecer (EDEEste)",url=url))
  for tag,value in parser.blocks:
   if tag.startswith("h"):
+   pending=None
+   window=None
+   if tag=="h3" and heading_section:
+    circuit_heading=re.fullmatch(
+     rf"({code_pattern}(?:\s*(?:,|y)\s*{code_pattern})*)(?:\s+\([^():]{{1,80}}\))?:\s*(.{{1,200}})",
+     value)
+    if circuit_heading:
+     codes=re.findall(code_pattern,circuit_heading[1])
+     times=parse_press_window(circuit_heading[2])
+     if times and len(codes)==len(set(codes)):
+      pending=(codes,times,False)
+    continue
+   heading_section=False
    heading=re.fullmatch(r"(?:Cortes de luz en|Sectores afectados en) (.{1,100})",value,re.I)
    plain=value.rstrip(":").strip()
    known={"distrito nacional","santo domingo norte","santo domingo este","santo domingo oeste","boca chica","san pedro de macoris","la romana","higuey","el seibo","hato mayor","punta cana","bavaro","veron","guerra","san antonio de guerra","la altagracia","monte plata"}
-   area=heading.group(1).rstrip(":") if heading else plain if tag in ("h2","h3") and normalize(plain) in known else None
-   window=None
+   program=re.fullmatch(r"Cortes programados en (.{1,100})",plain,re.I) if tag=="h2" else None
+   if program and normalize(program[1]) in known:
+    area=program[1]
+    heading_section=True
+   else:
+    area=heading.group(1).rstrip(":") if heading else plain if tag in ("h2","h3") and normalize(plain) in known else None
    continue
   if not area: continue
+  if heading_section:
+   if pending:
+    codes,times,work_seen=pending
+    pending=None
+    sectors=re.fullmatch(r"(?:Trabajo:\s*[^.]{1,200}\.\s*)?Sectores:\s*(.{1,6000})",value,re.I)
+    if sectors:
+     parts=re.split(rf"(?<!\w)({code_pattern}):\s*",sectors[1])
+     if len(codes)==1 and len(parts)==1:
+      emit(codes[0],parts[0],times)
+     elif (not parts[0].strip() and parts[1::2]==codes
+           and all(0<len(part.strip().rstrip("."))<=3000 for part in parts[2::2])):
+      for code,places in zip(codes,parts[2::2]):
+       emit(code,places.strip(),times)
+    elif not work_seen and re.fullmatch(r"Trabajo:\s*[^.]{1,200}\.?",value,re.I):
+     pending=(codes,times,True)
+   continue
   if re.match(r"El horario previsto es de\b",value,re.I):
    window=parse_press_window(value)
    continue

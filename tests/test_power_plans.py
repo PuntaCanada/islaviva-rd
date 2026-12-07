@@ -82,5 +82,41 @@ class SectionPressTest(unittest.TestCase):
   html="<p>EDEEste: 3 de diciembre de 2026</p><h2>Boca Chica</h2><p>Los sectores A y B estarán sin luz desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p><p>Otro anuncio.</p><p>En ese mismo horario, serán afectados los sectores C y D.</p><h2>Otros artículos</h2><p>Los sectores X y Y estarán sin luz desde las 9:20 de la mañana hasta las 3:20 de la tarde.</p>"
   rows=parse_press(html,dt.date(2026,12,3),"https://atardecer.com.do/")
   self.assertEqual(len(rows),1)
+class HeadingPressTest(unittest.TestCase):
+ def test_dated_december_article_format(self):
+  html=(
+   "<p>Edeeste anunció trabajos para el <strong>lunes 7 de diciembre de 2026</strong>.</p>"
+   "<h2>Cortes programados en Santo Domingo Norte</h2>"
+   "<h3>VIME03: 9:20 a. m. a 3:20 p. m.</h3>"
+   "<p>Trabajo: Mantenimiento de redes.</p><p><strong>Sectores:</strong> Vieja Habana.</p>"
+   "<h2>Cortes programados en Distrito Nacional</h2>"
+   "<h3>DESP03 y DESP09: 9:20 a. m. a 4:20 p. m.</h3>"
+   "<p>Trabajo: Zona Colonial. Sectores: DESP03: La Altagracia. DESP09: Ciudad Colonial.</p>"
+  )
+  day=dt.date(2026,12,7)
+  url="https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+  rows=parse_press(html,day,url)
+  self.assertEqual([(r["area"],r["circuit"],r["neighborhoods"],r["start"],r["end"]) for r in rows],[
+   ("Santo Domingo Norte","VIME03","Vieja Habana","09:20","15:20"),
+   ("Distrito Nacional","DESP03","La Altagracia","09:20","16:20"),
+   ("Distrito Nacional","DESP09","Ciudad Colonial","09:20","16:20"),
+  ])
+  self.assertTrue(all(r["date"]=="2026-12-07" and r["status"]=="scheduled_not_live" and r["url"]==url for r in rows))
+  self.assertEqual(parse_press(html,day+dt.timedelta(days=1),url),[])
+  self.assertEqual(parse_press(html.replace("Edeeste","Otro proveedor"),day,url),[])
+ def test_ambiguous_or_interrupted_heading_has_no_rows(self):
+  prefix="<p>Edeeste: 7 de diciembre de 2026.</p><h2>Cortes programados en Santo Domingo Norte</h2>"
+  a="<h3>VIME03: 9:20 a. m. a 3:20 p. m.</h3>"
+  b="<h3>DESP03 y DESP09: 9:20 a. m. a 4:20 p. m.</h3>"
+  for blocks in (
+   a+"<h3>Otro aviso</h3><p>Sectores: Sector A.</p>",
+   a+"<p>Otro anuncio.</p><p>Sectores: Sector A.</p>",
+   a+"<h2>Cortes programados en Higüey</h2><p>Sectores: Sector A.</p>",
+   b+"<p>Sectores: Sector A, Sector B.</p>",
+   b+"<p>Sectores: DESP03: Sector A.</p>",
+   "<h3>VIME03: 9:20 a 3:20</h3><p>Sectores: Sector A.</p>",
+  ):
+   with self.subTest(blocks=blocks):
+    self.assertEqual(parse_press(prefix+blocks,dt.date(2026,12,7),"https://atardecer.com.do/"),[])
 if __name__=="__main__": unittest.main()
 
