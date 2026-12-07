@@ -1,51 +1,16 @@
 {
-  "updated": "2026-12-07T02:32:32.836554+00:00",
-  "sources_checked": 8,
+  "updated": "2026-12-07T13:19:15.552564+00:00",
+  "sources_checked": 6,
   "sources_configured": 10,
   "failed_feeds": [
+    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
+    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
-    {
-      "kind": "water",
-      "title": "INAPA asumirá el nuevo acueducto de Puerto Plata, concebido hace 20 años",
-      "preview": "Noticia.do INAPA asumirá el nuevo acueducto de Puerto Plata, concebido hace 20 años INAPA asumirá el nuevo acueducto de Puerto Plata, según Zacarías Ripoll. El…",
-      "url": "https://noticia.do/inapa-acueducto-puerto-plata/",
-      "source": "Noticia.do",
-      "published": "2026-12-07T00:37:03+00:00",
-      "regions": [
-        "Puerto Plata"
-      ],
-      "status": "published_unverified",
-      "translations": {
-        "de": "INAPA wird das neue Aquädukt Puerto Plata übernehmen, das vor 20 Jahren konzipiert wurde",
-        "en": "INAPA will take over the new Puerto Plata aqueduct, conceived 20 years ago",
-        "fr": "INAPA reprendra le nouvel aqueduc de Puerto Plata, conçu il y a 20 ans",
-        "ht": "INAPA pral pran nouvo akwedyè Puerto Plata a, ki te fèt 20 ane de sa"
-      },
-      "preview_translations": {
-        "de": "Noticia.do INAPA das neue Puerto Plata-Aquädukt übernehmen wird, das vor 20 Jahren konzipiert wurde, wird die INAPA laut Zacarías Ripoll das neue Puerto Plata-Aquädukt übernehmen. Das...",
-        "en": "Noticia.do INAPA will take over the new Puerto Plata aqueduct, conceived 20 years ago INAPA will take over the new Puerto Plata aqueduct, according to Zacarías Ripoll. The...",
-        "fr": "Noticia.do INAPA reprendra le nouvel aqueduc de Puerto Plata, conçu il y a 20 ans, INAPA prendra en charge le nouvel aqueduc de Puerto Plata, selon Zacarías Ripoll. Le...",
-        "ht": "Noticia.do INAPA pral pran nouvo akeduk Puerto Plata a, ki te fèt 20 ane de sa, INAPA pral pran nouvo akwedik Puerto Plata a, dapre Zacarías Ripoll. A..."
-      }
-    },
-    {
-      "kind": "power",
-      "title": "Estos sectores estarán sin luz el lunes 7 de diciembre por trabajos de Edeeste",
-      "preview": "Edeeste anuncia intervenciones programadas el lunes 7 de diciembre en el Gran Santo Domingo, Boca Chica, San Pedro de Macorís y Monte Plata. Consulta horarios y sectores. Contenido publ",
-      "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/",
-      "source": "Atardecer",
-      "published": "2026-12-06T22:25:23+00:00",
-      "regions": [
-        "Santo Domingo"
-      ],
-      "status": "published_unverified",
-      "feed_url": "https://atardecer.com.do/feed/"
-    },
     {
       "kind": "power",
       "title": "Consulta los mantenimientos programados en tu sector del 5 al 11 de diciembre 2026",
@@ -66,7 +31,7 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-07T02:32:32.836554+00:00"
+        "checked": "2026-12-07T13:19:15.552564+00:00"
       },
       {
         "source": "EDESUR",
@@ -74,11 +39,19 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-07T02:32:32.836554+00:00"
+        "checked": "2026-12-07T13:19:15.552564+00:00"
       }
     ],
     "schedules": [],
     "errors": [
+      {
+        "source": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-7-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-6-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -86,12 +59,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-5-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-4-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-07T02:32:32.836554+00:00"
+    "checked": "2026-12-07T13:19:15.552564+00:00"
   }
 }
