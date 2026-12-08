@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:22:29.602935+00:00",
+  "updated": "2026-12-08T18:20:21.092007+00:00",
   "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
@@ -9,19 +9,6 @@
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
-    {
-      "kind": "power",
-      "title": "Edeeste anuncia cortes de luz este martes en el Distrito Nacional y Santo Domingo Este",
-      "preview": "Los trabajos del 8 de diciembre afectarán sectores de ambas demarcaciones en distintos horarios, a partir de las 8:20 a. m. Contenido publicado originalmente en AtaRDecer. Para leer la ",
-      "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/",
-      "source": "Atardecer",
-      "published": "2026-12-07T23:23:56+00:00",
-      "regions": [
-        "Santo Domingo"
-      ],
-      "status": "published_unverified",
-      "feed_url": "https://atardecer.com.do/feed/"
-    },
     {
       "kind": "power",
       "title": "Consulta los mantenimientos programados en tu sector del 5 al 11 de diciembre 2026",
@@ -42,7 +29,7 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-08T04:22:29.602935+00:00"
+        "checked": "2026-12-08T18:20:21.092007+00:00"
       },
       {
         "source": "EDESUR",
@@ -50,10 +37,106 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-08T04:22:29.602935+00:00"
+        "checked": "2026-12-08T18:20:21.092007+00:00"
       }
     ],
     "schedules": [
+      {
+        "date": "2026-12-08",
+        "circuit": "DESP03",
+        "area": "Distrito Nacional",
+        "neighborhoods": "La Altagracia, La Enriquillo (parcial), José Reyes, Juan Isidro Pérez, Las Mercedes (parcial), La Espaillat, Padre Billini (también indicada como parcial), la avenida Independencia (parcial), Santomé, Espaillat, 19 de Marzo (parcial), Hostos (parcial) y Arzobispo Portes (parcial)",
+        "start": "08:20",
+        "end": "16:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "CAPO01",
+        "area": "Distrito Nacional",
+        "neighborhoods": "el ensanche Espaillat, el ensanche Luperón y Villa María",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "CAPO02",
+        "area": "Distrito Nacional",
+        "neighborhoods": "Villas Agrícolas (parcial), Villa María (parcial), Villa Consuelo y Mejoramiento Social (parcial)",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "KM2405",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "el paraje El Mamón, El Toro, El Viso, kilómetro 22 (La Javilla), La Piedra, Proyecto Lago del Toro, Prados de Las Cañas, Mojarra (parcial), La Caoba, Cajuilito, El Coquito, La Culebra (parcial) y El Fao (parcial)",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "BRUJ01",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Mata Los Indios, Bella Vista, La Piña, Santa María de Guerra, Mata Vaca, Los Cocos de Mata de Palma, La Barias, La Batalla, San Ramón y Peje (parcial)",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "LM3802",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Alma Rosa, Alma Rosa II, Carolina, Hamarap, INVI Los Minas, Las Palmas de Alma Rosa, Mi Hogar, Respaldo Alma Rosa, San Lorenzo, urbanización Mendoza I, urbanización Mendoza II y Los Rosarios",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "LM3808",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Altos de Cancino, Amapola, Colinas del Este, El Almendro, El Brisal, INVI Los Minas, Las Palmas de Alma Rosa, Los Mina Centro, Los Mina Viejo, Los Rosarios, Lucerna, Prados del Cachón de La Rubia, residencial Belinda, residencial del Este, residencial Mieses, Respaldo Alma Rosa, San Antonio, San Lorenzo, Toronja y Vista Hermosa",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-08",
+        "circuit": "INVI05",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Trabajadores (parcial), Bello Campo, residencial Villa Carmen, La Estrella, residencial María Dolores, residencial Charles (parcial), residencial Oriente, Amanda I, María Mercedes, Vecinos Unidos, Los Marlin (parcial), La Primavera (parcial), Ralma, residencial Villa María (parcial), Capotillo Villa Faro (parcial), Savica (parcial), Mi Sueño I y II, Santa Lucía, residencial Milenium, Campana, residencial Jardines de Mendoza, La Botánica, Hamarap (parcial), Alpes I, residencial Luci, El Alba, urbanización Carola, Juan Pablo Duarte, Narcisa I y II, Los Trinitarios (parcial), Cancino I y II, residencial Sharae, residencial Inés II, residencial Arcoíris, Carolina (parcial) y residencial Amelia (parcial)",
+        "start": "13:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+      },
       {
         "date": "2026-12-07",
         "circuit": "RCL036",
@@ -297,14 +380,10 @@
     ],
     "errors": [
       {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
-      },
-      {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-6-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-08T04:22:29.602935+00:00"
+    "checked": "2026-12-08T18:20:21.092007+00:00"
   }
 }
