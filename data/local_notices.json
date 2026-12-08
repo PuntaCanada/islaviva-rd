@@ -1,16 +1,27 @@
 {
-  "updated": "2026-12-07T13:19:15.552564+00:00",
-  "sources_checked": 6,
+  "updated": "2026-12-08T04:22:29.602935+00:00",
+  "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
-    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
-    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
+    {
+      "kind": "power",
+      "title": "Edeeste anuncia cortes de luz este martes en el Distrito Nacional y Santo Domingo Este",
+      "preview": "Los trabajos del 8 de diciembre afectarán sectores de ambas demarcaciones en distintos horarios, a partir de las 8:20 a. m. Contenido publicado originalmente en AtaRDecer. Para leer la ",
+      "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/",
+      "source": "Atardecer",
+      "published": "2026-12-07T23:23:56+00:00",
+      "regions": [
+        "Santo Domingo"
+      ],
+      "status": "published_unverified",
+      "feed_url": "https://atardecer.com.do/feed/"
+    },
     {
       "kind": "power",
       "title": "Consulta los mantenimientos programados en tu sector del 5 al 11 de diciembre 2026",
@@ -31,7 +42,7 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-07T13:19:15.552564+00:00"
+        "checked": "2026-12-08T04:22:29.602935+00:00"
       },
       {
         "source": "EDESUR",
@@ -39,28 +50,261 @@
         "start_date": "2026-12-05",
         "end_date": "2026-12-11",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-07T13:19:15.552564+00:00"
+        "checked": "2026-12-08T04:22:29.602935+00:00"
       }
     ],
-    "schedules": [],
-    "errors": [
+    "schedules": [
       {
-        "source": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
+        "date": "2026-12-07",
+        "circuit": "RCL036",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Boreal, Brisas del Ozama, Cerros del Ozama, Génesis, Jardines del Ozama, Las Enfermeras (Los Minas), Las Frutas, Los Mina Centro, Los Mina Viejo, Los Tres Brazos, María Trinidad Sánchez, Mil Flores, Mirador del Ozama, Moisés, Puerto Rico y Ramón Matías Mella",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
       },
       {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-7-diciembre-2026/",
+        "date": "2026-12-07",
+        "circuit": "PARR02",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Capacito, La Granja, Basilio Frías, Mata de Palma, La Reforma de Mata de Palma, Valentín (El Buro), Mata de Palma de Guerra, Santa María de Guerra, Las Parras, La Barias (parcial), Batey CEA, Cueva de Valero, Batey Carbuccia, Landino, Puerta Residencial La Perla de Bayaguana, Carabela y La Zona",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "LM3803",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Alma Rosa (parcial), El Dique 1, Ensanche Ozama, Las Américas, Molinuevo, Oxígeno, Dique 2 (parcial), Ámbar, San Lorenzo (parcial), Pueblo Nuevo (parcial), Jardines de Alma Rosa (parcial), Maquiteria (parcial) y residencial Parque del Este (parcial)",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "LM6901",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Juan Pablo II, La Barquita, Katanga, Los Platanitos (parcial), San Antonio, Vietnam, Puerto Rico (parcial) y Cerros del Ozama (parcial)",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "LM6902",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Boreal, Los Tres Brazos, La Lila-Los Tres Brazos, Las Enfermeras, Los Mina Viejo (parcial), Los Platanitos, Mil Flores, Mirador del Ozama (parcial), Santo Tomás de Aquino, Riviera del Ozama, Jardines del Ozama (parcial) y Ramón M. Mella (parcial)",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "LM3806",
+        "area": "Santo Domingo Este",
+        "neighborhoods": "Jardines del Ozama, Ramón M. Mella, Moisés, Brisas del Ozama, Cerros del Ozama, Génesis, Mirador del Ozama (parcial), Los Tres Brazos (parcial), María Trinidad Sánchez, Puerto Rico (parcial), Las Frutas, Boreal (parcial), Los Mina Viejo (parcial), Los Platanitos (parcial) y Las Enfermeras",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "VIME01",
+        "area": "Santo Domingo Norte",
+        "neighborhoods": "Nueva Isabela (parcial), Proyecto Prof. Juan Bosch (parcial), Eugenio María de Hostos (V. M.) (parcial), Altos del Paraíso, Esfuerzo El Paraíso, Marañón II (parcial), Carlos Álvarez, Los Arqueanos, Paraíso, Mata Los Indios, Jardines del Remanso, Solares de San Felipe, Batey de Yagua (parcial), La Esperanza (parcial), Las Flores (parcial), Cercadillo, Punta del Licey, Prados del Licey, La Paz, Los Morenos (parcial), Canaán, Canaán II, Villa Esperanza, Paraíso Escondido, Mata Gorda (parcial), Mal Nombre (parcial), Vista Bella (parcial), Luz y Vida y El Fundo (parcial)",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "VIME03",
+        "area": "Santo Domingo Norte",
+        "neighborhoods": "Vieja Habana, residencial Las Carpas, Proyecto 26 de Enero, Nueva Isabela, Barrio Norte, Colinas del Arroyo I, Villa de Los Milagros, El Dorado, Mirador Isabela, Marañón II, Galindo, Carlos Álvarez, Vista Bella, El Fundo, Los Arqueanos, Jardines del Remanso, Mono Mojao, Luz y Vida, Santurce, Don Felipe, Paseo del Norte, Barrio Lindo, María Auxiliadora, Villa Martina, Mata Los Indios, Solares de San Felipe, San Felipe Apóstol, Los Jardines de Haras, residencial Carmen María, Los Cletos, residencial Crisquel, Progreso y Libertad, Batey de Yagua, Vietnam, residencial Diomedes, urbanización San Felipe, El Almendro, La Esperanza, Los Morenos, Las Flores, Nuevo Amanecer, Cercadillo y Prados del Licey",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "DAJA01",
+        "area": "Santo Domingo Norte",
+        "neighborhoods": "El Bonito, El Dajao, El Fundo, El Jobo, El Mamey, Ferregus, Haras Nacionales, El Hornillo, Jardines de Genoveva, Juan Pablo Duarte, La Virgen, Palmeras de Haras, Marjorie, Mal Nombre, María 2000, Maricao, Proyecto Haras, residencial Campo Verde, residencial Doña María, residencial Paraíso del Norte, Antares La Hortaliza, urbanización Resp. Sarah Gabriela, Villa Jerusalén, Villa Marbón, Villa Satélite, Tierra de Dios, El Condominio, Juan Tomás, Vacacional Haras, Mal Nombre, Villa Rivera y La 40",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "BOCA02",
+        "area": "Boca Chica",
+        "neighborhoods": "Andrés (parcial), Batey Andrés (parcial), Costa Blanca (parcial), Miramar I (parcial), Los Tanquecitos (parcial) y Azucenas (parcial)",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "CANU01",
+        "area": "Boca Chica",
+        "neighborhoods": "La Caleta-Centro (parcial), Campo Lindo-La Caleta (parcial), Monte Adentro Caleta (parcial), El Caliche (parcial), Paraíso, Los Unidos-La Caleta (parcial), Residencial Panamericano (parcial), Santa Lucía-La Caleta, Jardines del Aeropuerto (parcial), Brisas de Caucedo (parcial), INVI CEA (parcial), María Estela (parcial), El Higo (parcial), Andrés (parcial), Batey Andrés (parcial) y La Ceiba (parcial)",
+        "start": "09:20",
+        "end": "13:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "CAP009",
+        "area": "Distrito Nacional",
+        "neighborhoods": "Ensanche Luperón (parcial), Ensanche Capotillo, Los Manguitos (parcial), Ensanche Simón Bolívar, 24 de Abril (parcial), Las Cañitas (parcial), Gualey y Ensanche Espaillat (parcial)",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "CAP011",
+        "area": "Distrito Nacional",
+        "neighborhoods": "Villas Agrícolas (parcial), La Zurza (parcial), Brisa de La Isabela, Los Manguitos y Ensanche Capotillo (parcial)",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "TIM208",
+        "area": "Distrito Nacional",
+        "neighborhoods": "La Ciénaga, Los Guandules y Guachupita",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "CNP801",
+        "area": "Distrito Nacional",
+        "neighborhoods": "Ciudad Nueva y Gascue",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "CNP802",
+        "area": "Distrito Nacional",
+        "neighborhoods": "Gascue (parcial)",
+        "start": "09:20",
+        "end": "17:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "DESP03",
+        "area": "Distrito Nacional",
+        "neighborhoods": "La Altagracia, La Enriquillo (parcial), José Reyes, Juan Isidro Pérez, Las Mercedes (parcial), La Espaillat, Padre Billini, avenida Independencia (parcial), Santomé, Espaillat, 19 de Marzo (parcial), Padre Billini (parcial), Hostos (parcial) y Arzobispo Portes (parcial)",
+        "start": "09:20",
+        "end": "16:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "DESP09",
+        "area": "Distrito Nacional",
+        "neighborhoods": "Ciudad Colonial, Ciudad Nueva, San Carlos, San Lázaro, San Miguel y Villa Francisca",
+        "start": "09:20",
+        "end": "16:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "CONS02",
+        "area": "San Pedro de Macorís",
+        "neighborhoods": "Batey Ingenio Angelina (parcial), Batey Don Juan, Villa Progreso Consuelo, Gregorio, Las Palmas, INVI, Puerto Rico, Villa Progreso (Cachipero), Puerto Príncipe, Santa Ana (parcial), Hato Mayor, Pueblo Nuevo, Guachupita de Consuelo, Villa Verde, La Habana, La Loma, El Kilombo, Barrio Inmaculada Concepción, Libertad (parcial), Los Jardines (parcial), Sueño Real, Los Maestros (parcial), Villa Enriquillo (parcial), Las Minas (parcial), Los Vecinos, Filiu, Batey AB-4, Batey AB-6, Batey Experimental (parcial) y Batey San Juan Bautista (parcial)",
+        "start": "08:20",
+        "end": "14:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      },
+      {
+        "date": "2026-12-07",
+        "circuit": "DAJA02",
+        "area": "Monte Plata",
+        "neighborhoods": "La Cacata o La Unión (parcial), La Victoria (parcial), San Antonio, Santana (parcial), Villa Primavera, La Jaiba, La Primavera, Los Castillos, Los Solares, La Gina, Cruce La Gina, Villa Estrella, La Yuca, La Altagracia, Los Charleses, Hacienda Estrella, La Esperanza (Santo Domingo Norte), Marino Pérez, Los Coquitos, El Portillo, La Estrella Vieja, Los Nieto, La Campaña (Santo Domingo Norte), San Mateo, Terreno Baldío, Mata Redonda, Proyecto San Ramón, Batey La Línea, Batey Guanuma, El Cruce de La Bomba (parcial), Batey Yagua, La Luisa Prieta, Batey La Mayita (parcial), Batey Los Jovillos (parcial), La Luisa Blanca, El 12 de Luisa Blanca y Laurel",
+        "start": "09:20",
+        "end": "15:20",
+        "timezone": "America/Santo_Domingo",
+        "status": "scheduled_not_live",
+        "source": "Atardecer (EDEEste)",
+        "url": "https://atardecer.com.do/sectores-sin-luz-edeeste-lunes-7-diciembre-2026/"
+      }
+    ],
+    "errors": [
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-6-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-5-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-07T13:19:15.552564+00:00"
+    "checked": "2026-12-08T04:22:29.602935+00:00"
   }
 }
