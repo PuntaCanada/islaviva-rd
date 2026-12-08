@@ -117,30 +117,75 @@ def parse_press_window(value):
   return (start,end) if start<end else None
  except ValueError: return None
 
+# Atardecer also publishes a prose format with a leading clock range followed by
+# individually attributed circuits. Never copy a shared sector list to each circuit.
+_PRESS_CODE = r"[A-Z]{2,5}\d{2,6}"
+_PROSE_TIME = re.compile(r"De (\d{1,2}:\d{2} [ap]\. m\. a \d{1,2}:\d{2} [ap]\. m\.) (.{1,6000})",re.I)
+_PROSE_SAME = re.compile(r"En ese mismo horario,\s*(.{1,3000})",re.I)
+
+def parse_prose_circuits(body):
+ group=re.match(
+  rf"Para facilitar trabajos en [^.]+, Edeeste intervendrá los circuitos ({_PRESS_CODE}(?:, {_PRESS_CODE})*(?: y {_PRESS_CODE}))\."
+  r"\s+El aviso incluye [^.]+\.\s+",
+  body,re.I)
+ allowed=set(re.findall(_PRESS_CODE,group[1].upper())) if group else None
+ if group:
+  body=body[group.end():]
+ clauses=re.split(r"\.\s+(?=En el circuito |Los trabajos del circuito |El mantenimiento del circuito )",body,flags=re.I)
+ rows=[]
+ for clause in clauses:
+  match=re.fullmatch(
+   rf"(?:En el circuito ({_PRESS_CODE}),\s*(?:el aviso enumera|las interrupciones se prevén en|las obras abarcarán|los sectores incluidos son)\s+"
+   rf"|(?:Los trabajos|El mantenimiento) del circuito ({_PRESS_CODE})\s+(?:abarcarán|incluye)\s+"
+   rf"|el circuito ({_PRESS_CODE})\s+(?:tendrá trabajos que alcanzarán a|abarca)\s+)"
+   r"(.{1,3000})",clause,re.I)
+  if not match:
+   return []
+  code=next(v for v in match.groups()[:3] if v).upper()
+  places=match[4].strip().rstrip(".")
+  # Reject empty lists, hidden circuit/time changes and repeated circuit codes.
+  if (not places or re.search(_PRESS_CODE,places) or re.search(r"\d{1,2}:\d{2}",places)
+      or (allowed is not None and code not in allowed) or any(row[0]==code for row in rows)):
+   return []
+  rows.append((code,places))
+ return rows
+
 def parse_press(html, day, url):
  """Extract dated, explicit circuit or locality schedules, not live outages."""
  class Blocks(HTMLParser):
   def __init__(self):
-   super().__init__(convert_charrefs=True); self.tag=None; self.parts=[]; self.blocks=[]
+   super().__init__(convert_charrefs=True); self.tag=None; self.parts=[]; self.blocks=[]; self.related=0
   def handle_starttag(self,tag,attrs):
+   if self.related:
+    if tag=="div": self.related+=1
+    return
+   if tag=="div" and "jnews_inline_related_post" in (dict(attrs).get("class") or "").split():
+    self.related=1
+    self.blocks.append(("p",""))  # Break time inheritance, not the municipality.
+    return
    if tag in ("h1","h2","h3","p"):
     self.tag=tag; self.parts=[]
   def handle_data(self,data):
-   if self.tag: self.parts.append(data)
+   if self.tag and not self.related: self.parts.append(data)
   def handle_endtag(self,tag):
+   if self.related:
+    if tag=="div": self.related-=1
+    return
    if tag==self.tag:
     self.blocks.append((tag," ".join("".join(self.parts).split()))); self.tag=None
  parser=Blocks(); parser.feed(html)
  date=f"{day.day} de {list(MONTHS)[day.month-1]} de {day.year}"
  if not any(date in normalize(v) for tag,v in parser.blocks if tag=="p" and "edeeste" in normalize(v)): return []
  rows=[]; area=None; window=None; heading_section=False; pending=None
- code_pattern=r"[A-Z]{2,5}\d{2,6}"
+ prose_area=False; prose_time=None
+ code_pattern=_PRESS_CODE
  def emit(code,places,times):
   rows.append(dict(date=day.isoformat(),circuit=code,area=area,neighborhoods=places.rstrip("."),start=times[0],end=times[1],timezone="America/Santo_Domingo",status="scheduled_not_live",source="Atardecer (EDEEste)",url=url))
  for tag,value in parser.blocks:
   if tag.startswith("h"):
    pending=None
    window=None
+   prose_area=False; prose_time=None
    if tag=="h3" and heading_section:
     circuit_heading=re.fullmatch(
      rf"({code_pattern}(?:\s*(?:,|y)\s*{code_pattern})*)(?:\s+\([^():]{{1,80}}\))?:\s*(.{{1,200}})",
@@ -155,6 +200,7 @@ def parse_press(html, day, url):
    heading=re.fullmatch(r"(?:Cortes de luz en|Sectores afectados en) (.{1,100})",value,re.I)
    plain=value.rstrip(":").strip()
    known={"distrito nacional","santo domingo norte","santo domingo este","santo domingo oeste","boca chica","san pedro de macoris","la romana","higuey","el seibo","hato mayor","punta cana","bavaro","veron","guerra","san antonio de guerra","la altagracia","monte plata"}
+   prose_area=tag=="h2" and normalize(plain) in known
    program=re.fullmatch(r"Cortes programados en (.{1,100})",plain,re.I) if tag=="h2" else None
    if program and normalize(program[1]) in known:
     area=program[1]
@@ -179,6 +225,19 @@ def parse_press(html, day, url):
     elif not work_seen and re.fullmatch(r"Trabajo:\s*[^.]{1,200}\.?",value,re.I):
      pending=(codes,times,True)
    continue
+  if prose_area:
+   explicit=_PROSE_TIME.fullmatch(value)
+   same_time=_PROSE_SAME.fullmatch(value) if prose_time else None
+   times=parse_press_window(explicit[1]) if explicit else prose_time if same_time else None
+   prose_time=None
+   if explicit or same_time:
+    circuits=parse_prose_circuits(explicit[2] if explicit else same_time[1]) if times else []
+    for code,places in circuits:
+     emit(code,places,times)
+    # A single adjacent, explicit same-time reference is supported.
+    if explicit and circuits: prose_time=times
+    window=None
+    continue
   if re.match(r"El horario previsto es de\b",value,re.I):
    window=parse_press_window(value)
    continue

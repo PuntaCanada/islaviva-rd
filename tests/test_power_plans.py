@@ -118,5 +118,49 @@ class HeadingPressTest(unittest.TestCase):
   ):
    with self.subTest(blocks=blocks):
     self.assertEqual(parse_press(prefix+blocks,dt.date(2026,12,7),"https://atardecer.com.do/"),[])
+class ProsePressTest(unittest.TestCase):
+ def setUp(self):
+  self.day=dt.date(2026,12,8)
+  self.url="https://atardecer.com.do/cortes-luz-edeeste-martes-8-diciembre-2026/"
+  self.prefix="<p>Edeeste anunció trabajos para el martes 8 de diciembre de 2026.</p><h2>Distrito Nacional</h2>"
+  self.initial="<p>De 9:20 a. m. a 5:20 p. m. Los trabajos del circuito CAPO01 abarcarán Ensanche Espaillat.</p>"
+  self.same="<p>En ese mismo horario, el circuito CAPO02 abarca Villa Consuelo.</p>"
+ def test_source_format_with_related_block(self):
+  html=self.prefix+(
+   "<p>De 8:20 a. m. a 4:20 p. m. Para facilitar trabajos en la Zona Colonial, Edeeste intervendrá los circuitos DESP03 y DESP09. "
+   "El aviso incluye Ciudad Colonial. En el circuito DESP03, el aviso enumera La Altagracia.</p>"
+   "<div class='jnews_inline_related_post'><div><h3>Relacionadas</h3></div>"
+   "<p>Edeeste, 8 de diciembre de 2026: no es parte del artículo.</p></div>"
+   "<p>De 9:20 a. m. a 5:20 p. m. Los trabajos del circuito CAPO01 abarcarán Ensanche Espaillat. "
+   "En el circuito CAPO02, las interrupciones se prevén en Villa Consuelo.</p>"
+   "<h2>Santo Domingo Este</h2>"
+   "<p>De 9:20 a. m. a 3:20 p. m. En el circuito KM2405, las obras abarcarán El Mamón.</p>"
+   "<p>En ese mismo horario, el circuito BRUJ01 tendrá trabajos que alcanzarán a Bella Vista.</p>"
+  )
+  rows=parse_press(html,self.day,self.url)
+  self.assertEqual([(r["area"],r["circuit"],r["neighborhoods"],r["start"],r["end"]) for r in rows],[
+   ("Distrito Nacional","DESP03","La Altagracia","08:20","16:20"),
+   ("Distrito Nacional","CAPO01","Ensanche Espaillat","09:20","17:20"),
+   ("Distrito Nacional","CAPO02","Villa Consuelo","09:20","17:20"),
+   ("Santo Domingo Este","KM2405","El Mamón","09:20","15:20"),
+   ("Santo Domingo Este","BRUJ01","Bella Vista","09:20","15:20"),
+  ])
+  self.assertTrue(all(r["status"]=="scheduled_not_live" and r["url"]==self.url for r in rows))
+  self.assertEqual(parse_press(html,dt.date(2026,12,9),self.url),[])
+ def test_inheritance_stops_at_boundaries(self):
+  for block in ("<h2>Santo Domingo Este</h2>","<h3>Actualización</h3>","<p>Otro anuncio.</p>",
+                "<div class='jnews_inline_related_post'><h3>Relacionadas</h3></div>"):
+   with self.subTest(block=block):
+    rows=parse_press(self.prefix+self.initial+block+self.same,self.day,self.url)
+    self.assertEqual([r["circuit"] for r in rows],["CAPO01"])
+ def test_ambiguous_prose_not_inferred(self):
+  for text in (
+   "De 9:20 a 5:20. Los trabajos del circuito CAPO01 abarcarán Villa Consuelo.",
+   "De 9:20 a. m. a 5:20 p. m. Los trabajos del circuito CAPO01 abarcarán Villa Consuelo. CAPO02 abarca otra zona.",
+   "De 8:20 a. m. a 4:20 p. m. Para facilitar trabajos en la Zona Colonial, Edeeste intervendrá los circuitos DESP03 y DESP09. El aviso incluye Ciudad Colonial.",
+   "De 8:20 a. m. a 4:20 p. m. Para facilitar trabajos en la Zona Colonial, Edeeste intervendrá los circuitos DESP03 y DESP09. El aviso incluye Ciudad Colonial. En el circuito CAPO02, el aviso enumera Villa Consuelo.",
+  ):
+   with self.subTest(text=text):
+    self.assertEqual(parse_press(self.prefix+"<p>"+text+"</p>"+self.same,self.day,self.url),[])
 if __name__=="__main__": unittest.main()
 
