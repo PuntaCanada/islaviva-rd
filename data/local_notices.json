@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:26:18.404020+00:00",
+  "updated": "2026-12-12T14:45:35.816207+00:00",
   "sources_checked": 8,
   "sources_configured": 10,
   "failed_feeds": [
@@ -39,30 +39,22 @@
       {
         "source": "EDENORTE",
         "url": "https://edenorte.com.do/interrupciones-programadas/",
-        "start_date": "2026-12-05",
-        "end_date": "2026-12-11",
-        "status": "plan_reference_not_live",
-        "checked": "2026-12-11T23:26:18.404020+00:00"
-      },
-      {
-        "source": "EDENORTE",
-        "url": "https://edenorte.com.do/interrupciones-programadas/",
         "start_date": "2026-12-14",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-11T23:26:18.404020+00:00"
-      },
-      {
-        "source": "EDESUR",
-        "url": "https://www.edesur.com.do/enlaces-empresa/mantenimientos-programados/",
-        "start_date": "2026-12-05",
-        "end_date": "2026-12-11",
-        "status": "plan_reference_not_live",
-        "checked": "2026-12-11T23:26:18.404020+00:00"
+        "checked": "2026-12-12T14:45:35.816207+00:00"
       }
     ],
     "schedules": [],
     "errors": [
+      {
+        "source": "EDESUR",
+        "error": "ValueError"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-12-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-11-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -70,12 +62,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-10-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-9-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-11T23:26:18.404020+00:00"
+    "checked": "2026-12-12T14:45:35.816207+00:00"
   }
 }
