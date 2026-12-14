@@ -271,16 +271,17 @@ function renderFuelPrices(){
  document.getElementById('fuel-source').textContent=t.source;
  document.getElementById('fuel-all').textContent=t.all+' ↗';
  const target=document.getElementById('fuel-prices');
- const d=fuelPricesData;
  // Check against Dominican local calendar, NOT the visitor's calendar.
  const date=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Santo_Domingo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
  const today=/^\d{4}-\d{2}-\d{2}$/.test(date)?date:new Date().toLocaleDateString('sv-SE',{timeZone:'America/Santo_Domingo'});
+ const d=[fuelPricesData?.next_week,fuelPricesData].find(v=>v&&v.valid_from<=today&&v.valid_until>=today)||fuelPricesData;
  const valid=d&&d.valid_from<=today&&d.valid_until>=today&&Number.isFinite(d.regular)&&Number.isFinite(d.premium);
  if(!valid){
   target.innerHTML='<p class="fuel-unavailable">'+esc((d||fuelPricesFailed)?t.outdated:t.loading)+'</p>';
   return;
  }
  const formatDate=value=>new Date(value+'T12:00:00Z').toLocaleDateString(lang,{timeZone:'America/Santo_Domingo',day:'2-digit',month:'long',year:'numeric'});
+ if(d.source?.startsWith('MICM official'))document.getElementById('fuel-source').textContent='MICM · '+t.valid;
  const notice=d.official_notice_url?.startsWith('https://micm.gob.do/wp-content/uploads/')?
   ' · <a href="'+esc(d.official_notice_url)+'" target="_blank" rel="noopener noreferrer">MICM (PDF) ↗</a>':'';
  const price=n=>'RD$ '+n.toLocaleString(lang,{minimumFractionDigits:2,maximumFractionDigits:2});

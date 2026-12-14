@@ -11,10 +11,10 @@ class TransportFuelTests(unittest.TestCase):
   start=dt.date.fromisoformat(d["valid_from"])
   end=dt.date.fromisoformat(d["valid_until"])
   self.assertEqual((end-start).days,6)
-  self.assertTrue(d["source_url"].startswith("https://combustibles.do/"))
+  self.assertTrue(d["official_notice_url"].startswith("https://micm.gob.do/wp-content/uploads/"))
   self.assertGreater(d["regular"],0)
   self.assertGreater(d["premium"],d["regular"])
-  self.assertIn("no automatic scraping",d["note"].lower())
+  self.assertIn("no automatic scraping of combustibles.do",d["note"].lower())
  def test_currency_conversion_is_approximate_and_sourced(self):
   page=(ROOT/"index.html").read_text(encoding="utf-8")
   shared=(ROOT/"assets/home-app.js").read_text(encoding="utf-8")

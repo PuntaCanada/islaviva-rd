@@ -1,7 +1,7 @@
 name: Refresh RSS headlines
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,6 +12,8 @@ on:
       - "scripts/news_quality.py"
       - "scripts/update_roadworks.py"
       - "scripts/update_local_notices.py"
+      - "scripts/update_fuel_prices.py"
+      - "tests/test_fuel_updater.py"
       - ".github/workflows/update-news.yml"
 permissions:
   contents: write
@@ -21,7 +23,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -62,11 +64,15 @@ jobs:
         run: python scripts/update_roadworks.py
       - name: Read recent utility and local events notices (optional)
         run: python scripts/update_local_notices.py
+      - name: Validate fuel parser and refresh official weekly prices
+        run: |
+          python -m unittest discover -s tests -p test_fuel_updater.py -v
+          python scripts/update_fuel_prices.py
       - name: Publish updated metadata
         run: |
           git config user.name "isla-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/roadworks.json data/local_notices.json
+          git add data/news.json data/roadworks.json data/local_notices.json data/fuel_prices.json
           for dir in noticias de/noticias en/noticias fr/noticias ht/noticias; do
             if [ -d "$dir" ]; then git add "$dir"; fi
           done
