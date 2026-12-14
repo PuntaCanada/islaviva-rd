@@ -26,6 +26,7 @@ CANDIDATES = (
     ("Bávaro News", "Bávaro / Verón / Punta Cana", "https://bavaronews.com/feed/", "bavaronews.com"),
     ("PH Noticias", "Higüey / La Altagracia", "https://phnoticias.com.do/feed/", "phnoticias.com.do"),
     ("Diario Altagraciano", "Higüey / La Altagracia", "https://diarioaltagraciano.com/feed/", "diarioaltagraciano.com"),
+    ("FP Noticias", "Higüey / La Altagracia", "https://fernandoplaceres.com/category/higuey/feed/", "fernandoplaceres.com"),
     ("La Voz de Samaná", "Samaná", "https://www.lavozdesamana.net/feeds/posts/default?alt=rss", "lavozdesamana.net"),
 )
 MAX_SIZE = 1_500_000
@@ -131,7 +132,7 @@ if __name__=="__main__":
                 raise SystemExit(0)
         except (OSError,ValueError,TypeError,KeyError):
             pass
-        candidates=[c for c in CANDIDATES if c[0] in ("Bávaro News","PH Noticias","Diario Altagraciano")]
+        candidates=[c for c in CANDIDATES if c[0] in ("Bávaro News","PH Noticias","Diario Altagraciano","FP Noticias")]
         results=[probe(candidate) for candidate in candidates]
         data={"checked":now.isoformat(),"policy":"Candidate validation only; no production import or reuse-rights clearance.","results":results}
         tmp=report.with_suffix(".tmp")

@@ -3,7 +3,7 @@ import pathlib
 import sys
 import unittest
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"scripts"))
-from update_fuel_prices import parse_notice, window
+from update_fuel_prices import parse_notice, window, refresh_snapshot, valid_snapshot
 
 # Representative layout based on the 12–18 Dec 2026 MICM notice;
 # synthetic pdftotext-style spacing, not a live PDF extraction.
@@ -31,3 +31,60 @@ class FuelUpdaterTests(unittest.TestCase):
     def test_week_boundaries(self):
         self.assertEqual(window(self.end),(self.start,self.end))
         self.assertEqual(window(self.end+dt.timedelta(days=1)),(self.start+dt.timedelta(days=7),self.end+dt.timedelta(days=7)))
+
+class FuelRefreshTests(unittest.TestCase):
+    start=dt.date(2026,12,12)
+    end=dt.date(2026,12,18)
+    def snapshot(self,start):
+        return dict(valid_from=start.isoformat(),valid_until=(start+dt.timedelta(days=6)).isoformat(),premium=362.1,regular=317.5,diesel_regular=270.8,glp=135.2,official_notice_url="https://micm.gob.do/wp-content/uploads/notice.pdf")
+    def test_prefetch_thursday_and_keep_current(self):
+        old=self.snapshot(self.start)
+        calls=[]
+        def fetch(start,end,today):
+            calls.append((start,end))
+            return self.snapshot(start)
+        result=refresh_snapshot(old,self.end-dt.timedelta(days=1),fetch)
+        self.assertEqual(result["valid_from"],old["valid_from"])
+        self.assertEqual(result["next_week"]["valid_from"],"2026-12-19")
+        self.assertEqual(calls,[(dt.date(2026,12,19),dt.date(2026,12,25))])
+        self.assertNotIn("next_week",old)
+    def test_prefetched_snapshot_promotes_on_saturday_without_network(self):
+        old=self.snapshot(self.start)
+        old["next_week"]=self.snapshot(self.end+dt.timedelta(days=1))
+        def unexpected(*args): self.fail("network not needed")
+        self.assertEqual(refresh_snapshot(old,self.end+dt.timedelta(days=1),unexpected),old["next_week"])
+    def test_missing_notice_keeps_original_dates_and_retries(self):
+        old=self.snapshot(self.start)
+        calls=[]
+        def unavailable(*args): calls.append(args); return None
+        self.assertEqual(refresh_snapshot(old,self.end,unavailable),old)
+        self.assertEqual(refresh_snapshot(old,self.end+dt.timedelta(days=1),unavailable),old)
+        self.assertEqual(len(calls),2)
+        self.assertFalse(valid_snapshot(old,self.end+dt.timedelta(days=1),self.end+dt.timedelta(days=7)))
+    def test_corrupt_stage_is_not_promoted(self):
+        old=self.snapshot(self.start)
+        next_start=self.end+dt.timedelta(days=1)
+        old["next_week"]=self.snapshot(next_start)
+        old["next_week"]["regular"]=float("nan")
+        result=refresh_snapshot(old,next_start,lambda *args:self.snapshot(next_start))
+        self.assertEqual(result,self.snapshot(next_start))
+    def test_valid_existing_stage_avoids_duplicate_fetch(self):
+        old=self.snapshot(self.start)
+        old["next_week"]=self.snapshot(self.end+dt.timedelta(days=1))
+        def unexpected(*args): self.fail("network not needed")
+        self.assertEqual(refresh_snapshot(old,self.end,unexpected),old)
+    def test_wrong_week_from_fetcher_is_rejected(self):
+        old=self.snapshot(self.start)
+        self.assertEqual(refresh_snapshot(old,self.end,lambda *args:old),old)
+    def test_ordinary_day_without_expiry_needs_no_network(self):
+        old=self.snapshot(self.start)
+        def unexpected(*args): self.fail("network not needed")
+        self.assertEqual(refresh_snapshot(old,self.start+dt.timedelta(days=2),unexpected),old)
+    def test_invalid_staged_prices_removed_if_network_unavailable(self):
+        old=self.snapshot(self.start)
+        next_start=self.end+dt.timedelta(days=1)
+        old["next_week"]=self.snapshot(next_start)
+        old["next_week"]["official_notice_url"]="https://other.example/notice.pdf"
+        result=refresh_snapshot(old,next_start,lambda *args:None)
+        self.assertNotIn("next_week",result)
+        self.assertEqual(result["valid_until"],self.end.isoformat())

@@ -2,6 +2,7 @@
 """Read only dated official MICM notices; never extend expired prices or scrape aggregators."""
 import datetime as dt
 import json
+import math
 import pathlib
 import re
 import shutil
@@ -135,37 +136,57 @@ def retrieve(start,end,today):
             print("MICM candidate rejected:",url,type(exc).__name__,str(exc)[:150])
     return None
 
+def valid_snapshot(data,start,end):
+    if not isinstance(data,dict) or (data.get("valid_from"),data.get("valid_until"))!=(start.isoformat(),end.isoformat()):
+        return False
+    try:
+        prices=[data[k] for k in ("premium","regular","diesel_regular","glp")]
+        return (all(type(v) in (int,float) and math.isfinite(v) and 10<=v<=1000 for v in prices)
+                and prices[0]>prices[1] and official(data.get("official_notice_url","")))
+    except (KeyError,TypeError,ValueError,OverflowError):
+        return False
+
+def refresh_snapshot(old,today,fetcher=retrieve):
+    start,end=window(today)
+    new=dict(old)
+    staged=old.get("next_week")
+    if valid_snapshot(staged,start,end):
+        new={k:v for k,v in staged.items() if k!="next_week"}
+    if not valid_snapshot(new,start,end):
+        found=fetcher(start,end,today)
+        if valid_snapshot(found,start,end):
+            new=dict(found)
+        else:
+            print("::warning::No verified current MICM fuel notice; keeping previous dated snapshot.")
+    if "next_week" in new and not valid_snapshot(new["next_week"],end+dt.timedelta(days=1),end+dt.timedelta(days=7)):
+        new.pop("next_week")
+    # Start looking a day earlier for holiday/early publications. An upcoming
+    # notice must never replace today's still-valid prices before midnight.
+    if today>=end-dt.timedelta(days=1) and valid_snapshot(new,start,end):
+        next_start=end+dt.timedelta(days=1)
+        next_end=next_start+dt.timedelta(days=6)
+        if not valid_snapshot(new.get("next_week"),next_start,next_end):
+            if valid_snapshot(staged,next_start,next_end):
+                new["next_week"]=staged
+            else:
+                found=fetcher(next_start,next_end,today)
+                if valid_snapshot(found,next_start,next_end):
+                    new["next_week"]=found
+                else:
+                    print("::warning::Next MICM notice not yet verified; will retry.")
+    return new
+
 def main():
     today=dt.datetime.now(ZoneInfo("America/Santo_Domingo")).date()
     start,end=window(today)
     old=json.loads(OUT.read_text(encoding="utf-8"))
-    new=dict(old)
-    # Promote a previously verified next-week snapshot at the local date boundary.
-    staged=old.get("next_week")
-    if isinstance(staged,dict) and staged.get("valid_from")==start.isoformat() and staged.get("valid_until")==end.isoformat():
-        new=dict(staged)
-    if (new.get("valid_from"),new.get("valid_until"))!=(start.isoformat(),end.isoformat()):
-        found=retrieve(start,end,today)
-        if found:
-            new=found
-        else:
-            print("::warning::No verified current MICM fuel notice; keeping previous dated snapshot.")
-    # Prefetch on Friday only; never show upcoming values before their start.
-    if today==end and new.get("valid_until")==end.isoformat():
-        next_start=end+dt.timedelta(days=1)
-        next_end=next_start+dt.timedelta(days=6)
-        if new.get("next_week",{}).get("valid_from")!=next_start.isoformat():
-            found=retrieve(next_start,next_end,today)
-            if found:
-                new["next_week"]=found
-            else:
-                print("::warning::Next MICM notice not yet verified; will retry.")
+    new=refresh_snapshot(old,today)
     if new!=old:
         tmp=OUT.with_suffix(".tmp")
         tmp.write_text(json.dumps(new,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         tmp.replace(OUT)
-    print("Fuel snapshot:",new.get("valid_from"),new.get("valid_until"),"next:",new.get("next_week",{}).get("valid_from"))
-    if (new.get("valid_from"),new.get("valid_until"))!=(start.isoformat(),end.isoformat()):
+    print("Fuel snapshot:",new.get("valid_from"),new.get("valid_until"),"next:",(new.get("next_week") or {}).get("valid_from") if isinstance(new.get("next_week"),dict) else None)
+    if not valid_snapshot(new,start,end):
         raise SystemExit("No verified current fuel snapshot; retry on next scheduled run.")
 
 if __name__=="__main__":
