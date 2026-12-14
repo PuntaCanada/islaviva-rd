@@ -61,7 +61,11 @@ if(sm){for(const language of languages){for(const g of ['',...guides]){if(!sm.in
 const weather=await fetchText('/data/weather.json');
 if(weather){try{const obj=JSON.parse(weather);if(!Number.isFinite(Number(obj?.cities?.['Higüey']?.temperature_c)))fail('Weather JSON has no numeric Higüey temperature');const age=Date.now()-Date.parse(obj.updated||'');if(!Number.isFinite(age))fail('Weather timestamp invalid');else if(age>24*3600*1000)warn('Weather snapshot older than 24 hours');}catch(e){fail('Weather JSON invalid: '+e.message)}}
 const news=await fetchText('/data/news.json');
-if(news){try{const feed=JSON.parse(news);if(!Array.isArray(feed.items))fail('News JSON does not contain items array');else if(!feed.items.length)warn('News feed has zero items');}catch(e){fail('News JSON invalid: '+e.message)}}
-console.log('Checked 15 public pages, shared assets, sitemap, weather and news.');
+if(news){try{const feed=JSON.parse(news);if(!Array.isArray(feed.items))fail('News JSON does not contain items array');else if(!feed.items.length)warn('News feed has zero items');const age=Date.now()-Date.parse(feed.updated||'');if(!Number.isFinite(age)||age< -1800000||age>6*3600000)fail('News snapshot missing or older than six hours');else if(age>3*3600000)warn('News snapshot older than three hours');}catch(e){fail('News JSON invalid: '+e.message)}}
+const local=await fetchText('/data/local_notices.json');
+if(local){try{const d=JSON.parse(local),age=Date.now()-Date.parse(d.updated||'');if(!Array.isArray(d.items)||!Number.isFinite(age)||age< -1800000||age>6*3600000)fail('Local snapshot invalid or older than six hours');else if(age>3*3600000)warn('Local snapshot older than three hours');if(!Number.isInteger(d.sources_checked)||d.sources_checked<1)fail('No successful local sources');else if(d.sources_checked<d.sources_configured)warn('Local sources partially unavailable: '+d.sources_checked+'/'+d.sources_configured);if(d.power_plans?.errors?.length)warn('Power schedule parser/source errors: '+d.power_plans.errors.length);}catch(e){fail('Local notices JSON invalid: '+e.message)}}
+const fuel=await fetchText('/data/fuel_prices.json');
+if(fuel){try{const d=JSON.parse(fuel);const today=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Santo_Domingo'});const v=[d.next_week,d].find(x=>x&&x.valid_from<=today&&x.valid_until>=today&&Number.isFinite(x.regular)&&Number.isFinite(x.premium));if(!v)fail('No currently valid fuel prices');}catch(e){fail('Fuel JSON invalid: '+e.message)}}
+console.log('Checked 15 public pages, shared assets, sitemap and dated data.');
 console.log('Failures:',failures,'Warnings:',warnings);
 if(failures)process.exitCode=1;

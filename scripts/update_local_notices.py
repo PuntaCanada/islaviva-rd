@@ -15,6 +15,7 @@ from html.parser import HTMLParser
 from news_quality import region_mentions, canonical_url, normalize
 from power_plans import collect as collect_power_plans
 from refresh_parallel import grouped_map
+from rss_recovery import recover
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 OUT=ROOT/"data"/"local_notices.json"
 UTC=dt.timezone.utc
@@ -45,10 +46,14 @@ def clean(s):
  except ValueError: pass
  return " ".join(html.unescape("".join(p.parts)).split())[:185]
 def get_notices(source,kind,url,domain):
- req=urllib.request.Request(url,headers={"User-Agent":"IslaVivaRD/1.0 (https://islaviva-rd.pages.dev; public news attribution)",
- "Accept":"application/rss+xml,application/xml,text/xml"})
- with urllib.request.urlopen(req,timeout=14) as response:
-  root=ET.fromstring(response.read(1_500_000))
+ # One recovery attempt per affected authority, using its own public page.
+ discovery={
+  "https://ayuntamientohiguey.gob.do/category/noticias/feed/":"https://ayuntamientohiguey.gob.do/category/noticias/",
+  "https://inapa.gob.do/noticias/feed/":"https://inapa.gob.do/",
+  "https://www.edesur.com.do/feed/":"https://www.edesur.com.do/"
+ }.get(url)
+ root,resolved=recover(url,domain,discovery)
+ if resolved!=url:print("Recovered advertised RSS:",url,"->",resolved)
  notices=[]
  for item in root.findall(".//item")[:40]:
   title=" ".join((item.findtext("title") or "").split())[:180]
@@ -70,7 +75,7 @@ def get_notices(source,kind,url,domain):
   if source=="Atardecer" and not regions:continue
   # Never infer locality merely from a publisher's headquarters.
   notices.append({"kind":kind,"title":title,"preview":preview,"url":link,"source":source,
-   "published":published.isoformat(),"regions":regions,"status":"published_unverified"})
+   "published":published.isoformat(),"regions":regions,"status":"published_unverified","resolved_feed_url":resolved})
  return notices
 def news_source_notices():
  """Cross-check existing 48h news: only explicit relevant topics and named local areas.

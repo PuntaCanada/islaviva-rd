@@ -21,6 +21,10 @@ CANDIDATES = (
     # possible feed paths are HYPOTHESES, not approved production RSS feeds.
     ("Diario Norte RD", "Puerto Plata", "https://diarionorterd.com/feed/", "diarionorterd.com"),
     ("G Micheli al Día", "La Romana", "https://gmichelialdia.com/feed/", "gmichelialdia.com"),
+    # East-region candidate paths; not verified until XML audit succeeds.
+    ("Bávaro News", "Bávaro / Verón / Punta Cana", "https://bavaronews.com/feed/", "bavaronews.com"),
+    ("PH Noticias", "Higüey / La Altagracia", "https://phnoticias.com.do/feed/", "phnoticias.com.do"),
+    ("Diario Altagraciano", "Higüey / La Altagracia", "https://diarioaltagraciano.com/feed/", "diarioaltagraciano.com"),
     ("La Voz de Samaná", "Samaná", "https://www.lavozdesamana.net/feeds/posts/default?alt=rss", "lavozdesamana.net"),
 )
 MAX_SIZE = 1_500_000

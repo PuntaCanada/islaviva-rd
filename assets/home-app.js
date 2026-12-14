@@ -52,6 +52,31 @@ async function loadRoadNotices(){
 document.getElementById('road-toggle-scope').addEventListener('click',()=>{roadAllRegions=!roadAllRegions;renderRoadNotices()});
 
 let localBulletins=[];
+const localHealthLabels={
+ es:['Avisos: actualización retrasada','Avisos: fuentes parcialmente disponibles','Avisos: fuente no disponible','Última recopilación'],
+ de:['Lokale Meldungen: Aktualisierung verspätet','Lokale Meldungen: Quellen teilweise erreichbar','Lokale Meldungen: Abruf fehlgeschlagen','Letzter Import'],
+ en:['Local notices: update delayed','Local notices: partial source availability','Local notices: fetch failed','Last collection'],
+ fr:['Avis locaux : mise à jour retardée','Avis locaux : sources partiellement disponibles','Avis locaux : échec du chargement','Dernière collecte'],
+ ht:['Avi lokal: mizajou anreta','Avi lokal: kèk sous pa disponib','Avi lokal: chajman echwe','Dènye koleksyon']
+};
+let localMeta=null,localFetchFailed=false;
+function localHealth(meta,failed){
+ const age=Date.now()-Date.parse(meta?.updated||'');
+ const stale=!Number.isFinite(age)||age< -1800000||age>3*3600000;
+ const partial=!Number.isInteger(meta?.sources_checked)||!Number.isInteger(meta?.sources_configured)||meta.sources_checked<meta.sources_configured||Boolean(meta?.power_plans?.errors?.length);
+ return {age,stale,partial,failed};
+}
+function renderLocalHealth(){
+ const grid=document.getElementById('pulse-grid');if(!grid)return;
+ let node=document.getElementById('local-feed-health');
+ if(!node){node=document.createElement('p');node.id='local-feed-health';node.className='news-feed-health';node.setAttribute('role','status');grid.before(node)}
+ const t=localHealthLabels[lang]||localHealthLabels.es,h=localHealth(localMeta,localFetchFailed);
+ const labels=[];if(h.failed)labels.push(t[2]);if(h.stale)labels.push(t[0]);if(h.partial&&localMeta)labels.push(t[1]);
+ if(Number.isFinite(h.age))labels.push(t[3]+': '+new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(localMeta.updated)));
+ if(Number.isInteger(localMeta?.sources_checked)&&Number.isInteger(localMeta?.sources_configured))labels.push(localMeta.sources_checked+'/'+localMeta.sources_configured);
+ node.textContent=labels.join(' · ');node.dataset.status=h.failed||h.stale?'stale':h.partial?'partial':'complete';
+}
+
 let archivedLocalContext=[];
 const pulseTranslations={
  es:{kicker:'TU VIDA LOCAL',title:'Lo importante cerca de ti',subtitle:'Información oficial y avisos publicados. No es un monitor en tiempo real.',badge:'Estado actual no confirmado',read:'Ver avisos oficiales',power:'Electricidad',powerDesc:'Trabajos programados y comunicados de EDEEste; consulta fecha, circuito y vigencia.',water:'Agua potable',waterDesc:'Comunicados de INAPA sobre servicio, averías y obras. Ningún corte actual confirmado aquí.',roads:'Obras y carreteras',roadsDesc:'Avisos publicados de obras, desvíos y restricciones con fuente y fecha, directamente en IslaViva RD.',events:'Eventos',eventsDesc:'Agenda de actividades del Ministerio de Turismo o noticias municipales de Higüey.'},
@@ -62,6 +87,7 @@ const pulseTranslations={
 };
 function renderLocalPulse(){
  const t=pulseTranslations[lang]||pulseTranslations.es;
+ renderLocalHealth();
  const guides={es:'⚡ Guía: cortes de luz en Higüey',de:'⚡ Ratgeber: Stromausfälle in Higüey',en:'⚡ Guide: power outages in Higüey',fr:'⚡ Guide : coupures de courant à Higüey',ht:'⚡ Gid: kouran koupe nan Higüey'};
  document.getElementById('power-guide-link').textContent=(guides[lang]||guides.es)+' ↗';
  document.getElementById('pulse-kicker').textContent=t.kicker;
@@ -83,7 +109,7 @@ function renderLocalPulse(){
   ht:{none:'Pa gen nouvo avi lokal nan sous nou yo',view:'Louvri sous ofisyèl',status:'Avi pibliye, pa sitiyasyon an dirèk',events:'Gade evènman',roads:'Gade avi wout'}
  }[lang]||{none:'Sin avisos locales recientes',view:'Ver fuente',status:'Aviso publicado',events:'Eventos',roads:'Vías'};
  document.getElementById('pulse-grid').innerHTML=cards.map(([icon,title,desc,url,internal,kind])=>{
-  const relevant=localBulletins.filter(x=>x.kind===kind&&Array.isArray(x.regions)&&x.regions.includes(city)).slice(0,2);
+  const relevant=localBulletins.filter(x=>!localHealth(localMeta,localFetchFailed).stale&&Date.now()-Date.parse(x.published)>=0&&Date.now()-Date.parse(x.published)<=7*86400000&&x.kind===kind&&Array.isArray(x.regions)&&x.regions.includes(city)).slice(0,2);
   const historical=kind==='power'&&!relevant.length?archivedLocalContext.filter(x=>x.kind===kind&&Array.isArray(x.regions)&&x.regions.includes(city)).slice(0,1):[];
   const historicalText={
    es:'Archivo · No confirma un apagón actual',de:'Ältere Meldung · Kein bestätigter aktueller Ausfall',en:'Past report · Not a confirmed current outage',fr:'Ancien article · Pas de panne actuelle confirmée',ht:'Ansyen rapò · Pa konfimasyon pann kounye a'
@@ -134,11 +160,9 @@ async function loadLocalBulletins(){
   if(!r.ok)throw Error('local bulletins unavailable');
   const data=await r.json();
   if(!Array.isArray(data.items))throw Error('invalid local bulletins');
-  const latest=Date.parse(data.updated||'');
-  // Old cached announcements must not remain as apparent current notices.
-  localBulletins=(Date.now()-latest<30*3600000&&latest<=Date.now()+1800000)?
-    data.items.filter(n=>n.status==='published_unverified'&&Date.now()-Date.parse(n.published)<7*86400000):[];
- }catch(e){localBulletins=[]}
+  localMeta=data;localFetchFailed=false;
+  localBulletins=data.items.filter(n=>n&&n.status==='published_unverified'&&Date.now()-Date.parse(n.published)>=0&&Date.now()-Date.parse(n.published)<=7*86400000);
+ }catch(e){localFetchFailed=true}
  renderLocalPulse();
 }
 
@@ -687,10 +711,9 @@ function renderNewsFeedHealth(){
  const total=Number.isInteger(diag.feeds_configured)?diag.feeds_configured:null;
  const validCounts=ok!==null&&total!==null&&total>0&&ok>=0&&ok<=total;
  const importedAt=Date.parse(meta.updated||'');
- // The scheduled RSS importer runs every three hours. Six hours is enough
- // grace for a delayed run; never label an old snapshot as a live healthy feed.
+ // Hourly scheduled import: warn after three hours, never imply realtime.
  const stale=!Number.isFinite(importedAt)||importedAt>Date.now()+30*60*1000||
-             Date.now()-importedAt>6*60*60*1000;
+             Date.now()-importedAt>3*60*60*1000;
  const status=stale?'stale':
               meta.source_status==='ok'&&validCounts&&ok===total?'complete':
               meta.source_status==='partial'&&validCounts?'partial':
@@ -974,7 +997,7 @@ async function loadAutoNews(){
   // beyond the 48-hour limit instead of leaving stale cards on screen.
   window.islaRenderNews=renderNewsPortal;
   renderNewsPortal();
- }catch(error){console.warn('News feed unavailable, demo remains labeled',error)}
+ }catch(error){if(newsFeedMetadata){newsFeedMetadata={...newsFeedMetadata,source_status:'unknown'};renderNewsFeedHealth()}console.warn('News feed unavailable, demo remains labeled',error)}
 }
 document.getElementById('news-personalize-button').addEventListener('click',()=>{
  const panel=document.getElementById('news-preferences'),button=document.getElementById('news-personalize-button');
@@ -1013,10 +1036,10 @@ setInterval(renderIslandWeather,5*60*1000);
 setInterval(loadIslandWeather,30*60*1000);
 // Long-open tabs should not show frozen headlines after the scheduled importer
 // has updated the JSON. Skip background-tab network requests.
-setInterval(()=>{if(document.visibilityState==='visible')loadAutoNews()},30*60*1000);
-// Refresh age labels, the 48-hour cutoff and the six-hour RSS-health warning
+setInterval(()=>{if(document.visibilityState==='visible'){loadAutoNews();loadLocalBulletins();loadRoadNotices();loadFuelPrices()}},15*60*1000);
+// Refresh age labels, the 48-hour cutoff and the three-hour RSS-health warning
 // without extra network traffic.
-setInterval(()=>{if(document.visibilityState==='visible'&&newsFeedMetadata)renderNewsPortal()},5*60*1000);
+setInterval(()=>{if(document.visibilityState==='visible'){if(newsFeedMetadata)renderNewsPortal();renderLocalPulse();renderFuelPrices()}},5*60*1000);
 
 /* Network back-to-top standard */
 (()=>{if(document.querySelector('script[data-back-to-top]'))return;const s=document.createElement('script');s.src='/assets/back-to-top.js';s.dataset.backToTop='';document.head.append(s)})();

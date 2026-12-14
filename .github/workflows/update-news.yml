@@ -13,6 +13,8 @@ on:
       - "scripts/update_roadworks.py"
       - "scripts/update_local_notices.py"
       - "scripts/update_fuel_prices.py"
+      - "scripts/rss_recovery.py"
+      - "tests/test_rss_recovery.py"
       - "tests/test_fuel_updater.py"
       - ".github/workflows/update-news.yml"
 permissions:
@@ -65,7 +67,9 @@ jobs:
       - name: Validate power schedule parser
         id: power_tests
         continue-on-error: true
-        run: python -m unittest discover -s tests -p test_power_plans.py -v
+        run: |
+          python -m unittest discover -s tests -p test_power_plans.py -v
+          python -m unittest discover -s tests -p test_rss_recovery.py -v
       - name: Read recent utility and local events notices (optional)
         id: local_notices
         if: steps.power_tests.outcome == 'success'
