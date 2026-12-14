@@ -165,6 +165,8 @@ def main():
         tmp.write_text(json.dumps(new,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         tmp.replace(OUT)
     print("Fuel snapshot:",new.get("valid_from"),new.get("valid_until"),"next:",new.get("next_week",{}).get("valid_from"))
+    if (new.get("valid_from"),new.get("valid_until"))!=(start.isoformat(),end.isoformat()):
+        raise SystemExit("No verified current fuel snapshot; retry on next scheduled run.")
 
 if __name__=="__main__":
     main()

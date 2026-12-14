@@ -14,6 +14,7 @@ on:
       - "scripts/update_local_notices.py"
       - "scripts/update_fuel_prices.py"
       - "scripts/rss_recovery.py"
+      - "scripts/probe-regional-rss.py"
       - "tests/test_rss_recovery.py"
       - "tests/test_fuel_updater.py"
       - ".github/workflows/update-news.yml"
@@ -81,11 +82,16 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_fuel_updater.py -v
           python scripts/update_fuel_prices.py
+      - name: Daily East-region RSS candidate audit (no live import)
+        id: east_audit
+        continue-on-error: true
+        run: python scripts/probe-regional-rss.py --east-report
       - name: Publish updated metadata
         run: |
           git config user.name "isla-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/news.json data/roadworks.json
+          if [ "${{ steps.east_audit.outcome }}" = "success" ] && [ -f docs/east-rss-audit.json ]; then git add docs/east-rss-audit.json; fi
           if [ "${{ steps.local_notices.outcome }}" = "success" ]; then git add data/local_notices.json; fi
           if [ "${{ steps.fuel_refresh.outcome }}" = "success" ]; then git add data/fuel_prices.json; fi
           for dir in noticias de/noticias en/noticias fr/noticias ht/noticias; do

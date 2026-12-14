@@ -154,7 +154,7 @@ def parse_prose_circuits(body):
 def parse_inline_circuit_schedule(value, inherited=None):
  """Recognize explicitly dated section prose; never inherit across an unknown clause."""
  explicit = re.fullmatch(
-  rf"(?:(?:En el circuito )?({_PRESS_CODE}),\s*(?:(?:el corte está programado|la interrupción está prevista)\s+)?de\s+(.{{1,100}}?)(?:\s+en\s+|,\s*el programa incluye\s+|:\s*)(.{{1,3000}}))",
+  rf"(?:(?:En el circuito )?({_PRESS_CODE}),\s*(?:(?:el corte está programado|la interrupción está prevista)\s+)?de\s+(.{{1,100}}?)(?:\s+en\s+|,\s*el programa incluye\s+|:\s+)(.{{1,3000}}))",
   value,re.I)
  same = re.fullmatch(
   rf"En el (?:circuito )?({_PRESS_CODE}),\s*en (?:ese|el) mismo horario,\s*(?:la interrupción abarcará|el programa incluye)\s+(.{{1,3000}})",

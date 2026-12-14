@@ -178,6 +178,9 @@ class InlineCircuitPressTest(unittest.TestCase):
   rows=parse_press(html,self.day,self.url)
   self.assertEqual([(r["circuit"],r["start"],r["end"]) for r in rows],[("CAPO01","09:20","17:20"),("CAPO10","09:20","17:20"),("VIME08","09:20","17:20"),("MP6901","08:20","17:20"),("CONS02","08:20","14:20")])
   self.assertTrue(all(r["status"]=="scheduled_not_live" for r in rows))
+ def test_clock_colon_not_a_separator(self):
+  from power_plans import parse_inline_circuit_schedule
+  self.assertEqual(parse_inline_circuit_schedule("En el circuito CAPO01, el corte está programado de 9:20 a. m. a 5:20 p. m. en Sector A."),("CAPO01","Sector A",("09:20","17:20")))
  def test_no_unknown_time_or_neighborhood_assignment(self):
   for value in ("En el circuito CAPO01, el corte está programado de 9:20 a 5:20 en Sector A.",
    "En el circuito CAPO01, el corte está programado de 9:20 a. m. a 5:20 p. m. en Sector A y CAPO02.",

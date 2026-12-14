@@ -9,6 +9,7 @@ import argparse
 import datetime as dt
 import email.utils
 import json
+import pathlib
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -115,9 +116,28 @@ def selftest():
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--selftest",action="store_true")
+    parser.add_argument("--east-report",action="store_true",help="Audit East candidates at most once per 24 hours; no production import")
     args=parser.parse_args()
     if args.selftest:
         selftest()
+    elif args.east_report:
+        report=pathlib.Path(__file__).resolve().parents[1]/"docs"/"east-rss-audit.json"
+        now=dt.datetime.now(dt.timezone.utc)
+        try:
+            previous=json.loads(report.read_text(encoding="utf-8"))
+            age=now-dt.datetime.fromisoformat(previous["checked"])
+            if dt.timedelta(0)<=age<dt.timedelta(hours=24):
+                print("East RSS audit not due; no network requests.")
+                raise SystemExit(0)
+        except (OSError,ValueError,TypeError,KeyError):
+            pass
+        candidates=[c for c in CANDIDATES if c[0] in ("Bávaro News","PH Noticias","Diario Altagraciano")]
+        results=[probe(candidate) for candidate in candidates]
+        data={"checked":now.isoformat(),"policy":"Candidate validation only; no production import or reuse-rights clearance.","results":results}
+        tmp=report.with_suffix(".tmp")
+        tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+        tmp.replace(report)
+        print(json.dumps(data,ensure_ascii=False))
     else:
         results=[probe(candidate) for candidate in CANDIDATES]
         for item in results:
