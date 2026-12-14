@@ -14,6 +14,8 @@ on:
       - "scripts/update_local_notices.py"
       - "scripts/update_fuel_prices.py"
       - "scripts/rss_recovery.py"
+      - "scripts/check_data_freshness.py"
+      - "tests/test_data_freshness.py"
       - "scripts/probe-regional-rss.py"
       - "tests/test_rss_recovery.py"
       - "tests/test_fuel_updater.py"
@@ -122,3 +124,8 @@ jobs:
         run: |
           echo "::error::At least one independent local/fuel update failed; successful data updates were not blocked."
           exit 1
+      - name: Audit snapshot freshness and source health
+        if: always()
+        run: |
+          python -m unittest discover -s tests -p test_data_freshness.py -v
+          python scripts/check_data_freshness.py

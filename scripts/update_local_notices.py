@@ -46,8 +46,9 @@ def clean(s):
  except ValueError: pass
  return " ".join(html.unescape("".join(p.parts)).split())[:185]
 def get_notices(source,kind,url,domain):
- # One recovery attempt per affected authority, using its own public page.
+ # Bounded recovery of each failed endpoint via an official advertised feed.
  discovery={
+  "https://ayuntamientohiguey.gob.do/feed/":"https://ayuntamientohiguey.gob.do/",
   "https://ayuntamientohiguey.gob.do/category/noticias/feed/":"https://ayuntamientohiguey.gob.do/category/noticias/",
   "https://inapa.gob.do/noticias/feed/":"https://inapa.gob.do/",
   "https://www.edesur.com.do/feed/":"https://www.edesur.com.do/"

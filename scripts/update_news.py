@@ -14,6 +14,7 @@ import urllib.parse
 import uuid
 import urllib.request
 from refresh_parallel import grouped_map
+from check_data_freshness import failed_news_snapshot
 import xml.etree.ElementTree as ET
 from news_quality import category_for, region_mentions, canonical_url, select_stories, validate_news, cached_title_translations, trustworthy_regions, filter_title_translations, feed_health, news_diagnostics
 
@@ -213,8 +214,17 @@ def translate_batch(texts):
     return parsed
 
 if successful_feeds == 0:
-    # Preserve the previous snapshot; the frontend independently refuses to show stale items.
-    print("All RSS feeds failed: preserving existing file, no fake updates.")
+    # Preserve the successful import timestamp and items, but publish failure
+    # diagnostics immediately so readers do not see a false green status.
+    try:
+        prior=json.loads(out.read_text(encoding="utf-8"))
+    except (OSError,ValueError):
+        prior={}
+    data=failed_news_snapshot(prior,failed_feeds,len(FEEDS),NOW)
+    tmp=out.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    tmp.replace(out)
+    print("::warning::All RSS feeds failed; previous successful timestamp retained.")
 else:
     latest, duplicates_removed = select_stories(items.values(), limit=72, per_source_limit=24)
     print("Near-duplicate or duplicate URLs removed:", duplicates_removed)
