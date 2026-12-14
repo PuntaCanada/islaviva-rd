@@ -62,11 +62,18 @@ jobs:
           PY
       - name: Build dated roadwork and closure notices
         run: python scripts/update_roadworks.py
-      - name: Read recent utility and local events notices (optional)
-        run: python scripts/update_local_notices.py
       - name: Validate power schedule parser
+        id: power_tests
+        continue-on-error: true
         run: python -m unittest discover -s tests -p test_power_plans.py -v
+      - name: Read recent utility and local events notices (optional)
+        id: local_notices
+        if: steps.power_tests.outcome == 'success'
+        continue-on-error: true
+        run: python scripts/update_local_notices.py
       - name: Validate fuel parser and refresh official weekly prices
+        id: fuel_refresh
+        continue-on-error: true
         run: |
           python -m unittest discover -s tests -p test_fuel_updater.py -v
           python scripts/update_fuel_prices.py
@@ -74,7 +81,9 @@ jobs:
         run: |
           git config user.name "isla-news-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/roadworks.json data/local_notices.json data/fuel_prices.json
+          git add data/news.json data/roadworks.json
+          if [ "${{ steps.local_notices.outcome }}" = "success" ]; then git add data/local_notices.json; fi
+          if [ "${{ steps.fuel_refresh.outcome }}" = "success" ]; then git add data/fuel_prices.json; fi
           for dir in noticias de/noticias en/noticias fr/noticias ht/noticias; do
             if [ -d "$dir" ]; then git add "$dir"; fi
           done
@@ -98,3 +107,8 @@ jobs:
             echo "RSS publish could not complete after five safe retries"
             exit 1
           fi
+      - name: Surface partial updater failures after publishing valid data
+        if: steps.power_tests.outcome == 'failure' || steps.local_notices.outcome == 'failure' || steps.fuel_refresh.outcome == 'failure'
+        run: |
+          echo "::error::At least one independent local/fuel update failed; successful data updates were not blocked."
+          exit 1
