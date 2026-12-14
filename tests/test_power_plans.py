@@ -162,5 +162,27 @@ class ProsePressTest(unittest.TestCase):
   ):
    with self.subTest(text=text):
     self.assertEqual(parse_press(self.prefix+"<p>"+text+"</p>"+self.same,self.day,self.url),[])
+
+class InlineCircuitPressTest(unittest.TestCase):
+ def setUp(self):
+  self.day=dt.date(2026,12,11)
+  self.url="https://atardecer.com.do/cortes-luz-edeeste-viernes-11-diciembre-2026/"
+  self.prefix="<p>Edeeste programó cortes de luz para el viernes 11 de diciembre de 2026.</p><h2>Distrito Nacional</h2>"
+ def test_circuit_prose_and_same_time(self):
+  html=self.prefix+("<p>En el circuito CAPO01, el corte está programado de 9:20 a. m. a 5:20 p. m. en los ensanches Espaillat y Luperón. "
+   "En el CAPO10, en el mismo horario, la interrupción abarcará Capotillo.</p>"
+   "<p>En el circuito VIME08, en ese mismo horario, el programa incluye Altos del Parque.</p>"
+   "<h2>Monte Plata</h2><p>En el circuito MP6901, en ese mismo horario, el programa incluye Barrio Lindo.</p>"
+   "<p>En el circuito MP6901, la interrupción está prevista de 8:20 a. m. a 5:20 p. m. en Barrio Lindo.</p>"
+   "<h2>San Pedro de Macorís</h2><p>En el circuito CONS02, de 8:20 a. m. a 2:20 p. m., el programa incluye Barrio Nuevo.</p>")
+  rows=parse_press(html,self.day,self.url)
+  self.assertEqual([(r["circuit"],r["start"],r["end"]) for r in rows],[("CAPO01","09:20","17:20"),("CAPO10","09:20","17:20"),("VIME08","09:20","17:20"),("MP6901","08:20","17:20"),("CONS02","08:20","14:20")])
+  self.assertTrue(all(r["status"]=="scheduled_not_live" for r in rows))
+ def test_no_unknown_time_or_neighborhood_assignment(self):
+  for value in ("En el circuito CAPO01, el corte está programado de 9:20 a 5:20 en Sector A.",
+   "En el circuito CAPO01, el corte está programado de 9:20 a. m. a 5:20 p. m. en Sector A y CAPO02.",
+   "En el CAPO10, en el mismo horario, la interrupción abarcará Sector A."):
+   self.assertEqual(parse_press(self.prefix+"<p>"+value+"</p>",self.day,self.url),[])
+
 if __name__=="__main__": unittest.main()
 

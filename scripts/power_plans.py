@@ -150,6 +150,25 @@ def parse_prose_circuits(body):
   rows.append((code,places))
  return rows
 
+
+def parse_inline_circuit_schedule(value, inherited=None):
+ """Recognize explicitly dated section prose; never inherit across an unknown clause."""
+ explicit = re.fullmatch(
+  rf"(?:(?:En el circuito )?({_PRESS_CODE}),\s*(?:(?:el corte está programado|la interrupción está prevista)\s+)?de\s+(.{{1,100}}?)(?:\s+en\s+|,\s*el programa incluye\s+|:\s*)(.{{1,3000}}))",
+  value,re.I)
+ same = re.fullmatch(
+  rf"En el (?:circuito )?({_PRESS_CODE}),\s*en (?:ese|el) mismo horario,\s*(?:la interrupción abarcará|el programa incluye)\s+(.{{1,3000}})",
+  value,re.I)
+ if explicit:
+  code,times,places=explicit[1].upper(),parse_press_window(explicit[2]),explicit[3]
+ elif same and inherited:
+  code,times,places=same[1].upper(),inherited,same[2]
+ else:
+  return None
+ if not times or re.search(_PRESS_CODE,places) or re.search(r"\d{1,2}:\d{2}",places):
+  return None
+ return code,places.strip().rstrip("."),times
+
 def parse_press(html, day, url):
  """Extract dated, explicit circuit or locality schedules, not live outages."""
  class Blocks(HTMLParser):
@@ -226,6 +245,23 @@ def parse_press(html, day, url):
      pending=(codes,times,True)
    continue
   if prose_area:
+   # Observed 11 Dec 2026: separate circuit-specific sentences, with
+   # explicit same-time references within the same locality.
+   clauses=re.split(r"\.\s+(?=En el (?:circuito )?[A-Z]{2,5}\d{2,6},)",value)
+   inline_rows=[]; inline_window=prose_time
+   for clause in clauses:
+    parsed=parse_inline_circuit_schedule(clause,inline_window)
+    if not parsed:
+     inline_rows=[]
+     break
+    inline_rows.append(parsed)
+    inline_window=parsed[2]
+   if inline_rows and len({r[0] for r in inline_rows})==len(inline_rows):
+    for code,places,times in inline_rows:
+     emit(code,places,times)
+    prose_time=inline_window
+    window=None
+    continue
    explicit=_PROSE_TIME.fullmatch(value)
    same_time=_PROSE_SAME.fullmatch(value) if prose_time else None
    times=parse_press_window(explicit[1]) if explicit else prose_time if same_time else None
@@ -309,10 +345,10 @@ def fetch_press_page(url):
 def press_schedules(today):
  rows=[]; errors=[]; listings=[]
  weekdays="lunes martes miercoles jueves viernes sabado domingo".split()
- for listing in ("https://atardecer.com.do/","https://atardecer.com.do/republica/"):
+ for listing in ("https://atardecer.com.do/economia/electricidad/","https://atardecer.com.do/republica/"):
   try: listings.append(fetch_press_page(listing))
   except (OSError,ValueError) as exc: errors.append({"source":listing,"error":type(exc).__name__})
- for offset in (0,1,2):
+ for offset in (-1,0,1,2):
   day=today-dt.timedelta(days=offset)
   old=f"https://atardecer.com.do/cortes-luz-edeeste-{weekdays[day.weekday()]}-{day.day}-{list(MONTHS)[day.month-1]}-{day.year}/"
   candidates=list(dict.fromkeys([url for html in listings for url in discover_press_links(html,day)] + [old]))[:4]

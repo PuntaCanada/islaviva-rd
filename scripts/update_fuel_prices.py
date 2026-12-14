@@ -78,7 +78,7 @@ def parse_notice(text,start,end):
     flat=" ".join(normalize(text).split())
     # Match the explicit seven-day validity in the body, not the filename.
     match=re.search(r"sabado[^()]{0,40}\((\d{1,2})\)\s*(?:de [a-z]+(?: de [^()]{1,60}\(20\d{2}\))?\s*)?al\s+(?:dia\s+)?viernes[^()]{0,40}\((\d{1,2})\)\s+de ("+"|".join(MONTHS)+r")\s+de [^()]{1,80}\((20\d{2})\)",flat)
-    if not match or "micm" not in flat or "precio oficial a pagar" not in flat:
+    if not match or "micm" not in flat or not all(word in flat for word in ("precio oficial", "a pagar", "publico")):
         raise ValueError("missing official validity or retail price heading")
     a,b,month,year=match.groups()
     actual_end=dt.date(int(year),MONTHS.index(month)+1,int(b))

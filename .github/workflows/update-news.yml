@@ -64,6 +64,8 @@ jobs:
         run: python scripts/update_roadworks.py
       - name: Read recent utility and local events notices (optional)
         run: python scripts/update_local_notices.py
+      - name: Validate power schedule parser
+        run: python -m unittest discover -s tests -p test_power_plans.py -v
       - name: Validate fuel parser and refresh official weekly prices
         run: |
           python -m unittest discover -s tests -p test_fuel_updater.py -v
