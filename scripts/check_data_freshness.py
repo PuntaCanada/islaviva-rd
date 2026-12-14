@@ -19,6 +19,26 @@ def failed_news_snapshot(previous, failures, configured, now):
                 failed_feeds=list(failures),last_attempt=now.isoformat())
     return data
 
+def news_content_freshness(items, now):
+    """Check real publication ages independently of the collection timestamp."""
+    dates = []
+    for item in items if isinstance(items, list) else []:
+        try:
+            published = dt.datetime.fromisoformat(item["published"].replace("Z", "+00:00"))
+            age = (now - published).total_seconds()
+            if age >= -1800:
+                dates.append(age)
+        except (KeyError, ValueError, TypeError, AttributeError, OverflowError):
+            continue
+    if not dates:
+        return ("error", "news_content_age", "No valid dated news articles")
+    age = min(dates)
+    if age > 6 * 3600:
+        return ("error", "news_content_age", f"Newest article is {age / 3600:.1f} hours old")
+    if age > 3 * 3600:
+        return ("warning", "news_content_age", f"Newest article is {age / 3600:.1f} hours old")
+    return None
+
 def check_freshness(news, local, fuel, now):
     messages = []
     def add(level, code, detail):
@@ -42,6 +62,9 @@ def check_freshness(news, local, fuel, now):
             add("error", name+"_sources", "No valid successful source count")
         elif ok<total:
             add("warning", name+"_sources", f"Partial source availability: {ok}/{total}")
+    content_finding = news_content_freshness(news.get("items"), now)
+    if content_finding:
+        messages.append(content_finding)
     plans=local.get("power_plans")
     if not isinstance(plans,dict) or not isinstance(plans.get("errors"),list):
         add("error","power_schema","Missing power plan diagnostics")

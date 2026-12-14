@@ -54,7 +54,7 @@ jobs:
           report=(f"### RSS quality snapshot\n"
                   f"- Captured articles: {len(entries)}\n"
                   f"- RSS image URLs: {images}/{len(entries)} "
-                  f"({images / len(entries) * 100:.1f}%)\n"
+                  f"({(images / len(entries) * 100 if entries else 0):.1f}%)\n"
                   f"- Missing RSS image URLs: {len(entries) - images}\n"
                   f"- Categories: {', '.join(f'{k}: {v}' for k, v in sorted(categories.items()))}\n"
                   "- Images are publisher-declared metadata, not a license to copy them. "
