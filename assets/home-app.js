@@ -744,7 +744,15 @@ function renderNewsFeedHealth(){
  details.textContent=terms.join(' · ');
  const note=document.createElement('small');
  note.textContent=(reported.length?l.unavailable+': '+reported.join(', ')+'. ':'')+l.note;
- node.replaceChildren(heading,details,note);
+ const p=meta.worker_pilot;
+ if(p){
+  const imported=Date.parse(p.updated),published=Date.parse(p.newest_published);
+  const recent=Number.isFinite(imported)&&Number.isFinite(published)&&Date.now()-imported<=3600000&&Date.now()-published<=6*3600000;
+  const labels={es:['Actualización adicional (Cloudflare)','Actualización adicional retrasada','fuentes','titulares adicionales'],de:['Zusätzlicher aktueller Import (Cloudflare)','Zusätzlicher Import verspätet','Quellen','zusätzliche Schlagzeilen'],en:['Additional fresh import (Cloudflare)','Additional import delayed','sources','additional headlines'],fr:['Collecte supplémentaire récente (Cloudflare)','Collecte supplémentaire retardée','sources','titres supplémentaires'],ht:['Koleksyon siplemantè resan (Cloudflare)','Koleksyon siplemantè anreta','sous','tit siplemantè']}[lang]||[];
+  const line=document.createElement('span');
+  line.textContent=(recent?labels[0]:labels[1])+' · '+p.sources+'/2 '+labels[2]+' · '+p.added+' '+labels[3]+' · '+new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(imported));
+  node.replaceChildren(heading,details,note,line);
+ }else node.replaceChildren(heading,details,note);
 }
 const sourceHosts={'diariolibre.com':'Diario Libre','hoy.com.do':'Hoy','eldia.com.do':'El Día','almomento.net':'AlMomento','noticiassin.com':'Noticias SIN','puntacanapost.com':'Punta Cana Post','eltiempo.com.do':'El Tiempo','bavarodigital.net':'Bávaro Digital','diario55.com':'Diario 55','noticia.do':'Noticia.do','diarionorterd.com':'Diario Norte RD'};
 // Every illustration is original inline SVG, NOT a photograph of the reported event.
@@ -802,7 +810,7 @@ function newsActive(){
 }
 function effectiveNewsCategory(n){
  const interest=newsInterest(n);
- return ({gaming:'Gaming y tecnología',sport:'Deportes',health:'Salud',science:'Ciencia',education:'Educación',safety:'Seguridad',traffic:'Tránsito'})[interest]||(n.category||'Actualidad');
+ return ({gaming:'Gaming y tecnología',sport:'Deportes',health:'Salud',science:'Ciencia',education:'Educación',safety:'Seguridad',traffic:'Tránsito'})[interest]||(n.category||({tourism:'Turismo',economy:'Economía',politics:'Política',culture:'Cultura',nature:'Medioambiente',local:'Regionales'})[interest]||'Actualidad');
 }
 const newsCategoryLabels={
  es:{Salud:'Salud',Ciencia:'Ciencia',Educación:'Educación',Seguridad:'Seguridad',Tránsito:'Tránsito','Gaming y tecnología':'Gaming y tecnología',Cultura:'Cultura',Medioambiente:'Medioambiente',Vivienda:'Vivienda',Mundo:'Mundo',Deportes:'Deportes',Actualidad:'Actualidad',Turismo:'Turismo',Economía:'Economía',Regionales:'Regionales',Política:'Política'},
@@ -984,20 +992,44 @@ async function permanentNewsLinks(){
  }catch{}
  }));
 }
+function mergePilotNews(base, pilot, now=Date.now()){
+ const age=v=>now-Date.parse(v||'');
+ const validAge=(v,max)=>Number.isFinite(age(v))&&age(v)>=-1800000&&age(v)<=max;
+ const hosts={'eldia.com.do':'El Día','bavarodigital.net':'Bávaro Digital'};
+ const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^utm_/i.test(k)||['fbclid','gclid'].includes(k))u.searchParams.delete(k);return u.href.replace(/\/$/,'')}catch{return ''}};
+ const original=base&&Array.isArray(base.items)?base:{updated:null,source_status:'unknown',items:[]};
+ if(!pilot||pilot.pilot!==true||pilot.stale!==false||!['ok','partial'].includes(pilot.source_status)||!validAge(pilot.updated,3600000)||!validAge(pilot.last_attempt,3600000)||!Array.isArray(pilot.items)||!Array.isArray(pilot.sources))return original;
+ const available=new Set(pilot.sources.filter(s=>s&&s.ok===true&&Object.values(hosts).includes(s.source)).map(s=>s.source));
+ if(!available.size)return original;
+ const fresh=[], dates=[];
+ const seen=new Set(original.items.map(n=>key(n?.url)).filter(Boolean));
+ for(const n of pilot.items.slice(0,40)){
+  if(!n||typeof n.title!=='string'||!n.title.trim()||n.title.length>180||typeof n.url!=='string'||n.url.length>2000||!validAge(n.published,48*3600000))continue;
+  const k=key(n.url);if(!k||hosts[new URL(k).hostname]!==n.source||!available.has(n.source))continue;
+  const published=new Date(Date.parse(n.published)).toISOString();dates.push(Date.parse(published));
+  if(seen.has(k))continue;
+  const normalized=n.title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const regions=Object.entries({'Higüey':/\bhiguey\b/,'Punta Cana':/\b(?:punta cana|bavaro|veron|cap cana)\b/,'Santo Domingo':/\bsanto domingo\b/,'Santiago':/\bsantiago de los caballeros\b/,'La Romana':/\bla romana\b/,'Puerto Plata':/\bpuerto plata\b/,'Samaná':/\bsamana\b/}).filter(([,re])=>re.test(normalized)).map(([city])=>city);
+  fresh.push({title:n.title.trim(),url:n.url,source:n.source,published,regions,preview:'',image:'',worker_pilot:true});seen.add(k);
+ }
+ const newest=Math.max(...dates);
+ if(!Number.isFinite(newest)||now-newest>6*3600000)return original;
+ return {...original,items:[...original.items,...fresh],worker_pilot:{updated:pilot.updated,newest_published:new Date(newest).toISOString(),sources:available.size,added:fresh.length}};
+}
 async function loadAutoNews(){
+ if(loadAutoNews.busy)return;
+ loadAutoNews.busy=true;
+ const read=async path=>{const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error('news unavailable');return r.json()};
  try{
-  const response=await fetch('/data/news.json',{cache:'no-store'});
-  if(!response.ok)throw Error('news data unavailable');
-  const feed=await response.json();
-  if(!Array.isArray(feed.items))throw Error('news data malformed');
+  const [staticResult,pilotResult]=await Promise.allSettled([read('/data/news.json'),read('/api/news-pilot')]);
+  const staticFeed=staticResult.status==='fulfilled'&&Array.isArray(staticResult.value?.items)?staticResult.value:null;
+  const previous=newsFeedMetadata?{...newsFeedMetadata,worker_pilot:undefined,source_status:'unknown',items:newsFeedMetadata.items.filter(n=>!n.worker_pilot)}:null;
+  const feed=mergePilotNews(staticFeed||previous,pilotResult.status==='fulfilled'?pilotResult.value:null);
   newsFeedMetadata=feed;
-  renderNewsFeedHealth();
   liveNews=feed.items;
-  // Rendering an empty-but-valid snapshot removes articles that have aged
-  // beyond the 48-hour limit instead of leaving stale cards on screen.
   window.islaRenderNews=renderNewsPortal;
   renderNewsPortal();
- }catch(error){if(newsFeedMetadata){newsFeedMetadata={...newsFeedMetadata,source_status:'unknown'};renderNewsFeedHealth()}console.warn('News feed unavailable, demo remains labeled',error)}
+ }catch(error){console.warn('News rendering failed',error)}finally{loadAutoNews.busy=false}
 }
 document.getElementById('news-personalize-button').addEventListener('click',()=>{
  const panel=document.getElementById('news-preferences'),button=document.getElementById('news-personalize-button');
