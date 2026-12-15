@@ -9,8 +9,11 @@ def story_id(url):
 def build(root=ROOT):
     data=json.loads((root/"data/news.json").read_text(encoding="utf-8"))
     count=0
-    for item in data["items"]:
+    seen=set()
+    for item in data["items"] + data.get("pilot_archive", []):
         url=item["url"]
+        if url in seen: continue
+        seen.add(url)
         u=urllib.parse.urlsplit(url)
         if u.scheme!="https" or not u.hostname or u.username or u.password: continue
         title=str(item["title"])[:180]

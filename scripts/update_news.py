@@ -14,6 +14,7 @@ import urllib.parse
 import uuid
 import urllib.request
 from refresh_parallel import grouped_map
+from pilot_archive import fetch_pilot
 from check_data_freshness import failed_news_snapshot
 import xml.etree.ElementTree as ET
 from news_quality import category_for, region_mentions, canonical_url, select_stories, validate_news, cached_title_translations, trustworthy_regions, filter_title_translations, feed_health, news_diagnostics
@@ -155,6 +156,14 @@ for (source, feed_url, category, allowed_domain),(tree,error) in zip(
     except Exception as exc:
         failed_feeds.append({"source":source,"url":feed_url,"reason":type(exc).__name__})
         print(f"RSS feed unavailable: {feed_url}: {type(exc).__name__} {exc}")
+# The pilot is supplemental, not a successful direct RSS import.
+# Preserve richer direct feed records and use the same classification/translation pipeline.
+pilot_archive = fetch_pilot(NOW)
+for candidate in pilot_archive:
+    item = {**candidate, "category": category_for(candidate["title"], "Actualidad"),
+            "regions": trustworthy_regions(candidate["title"]), "preview": "", "image": ""}
+    items.setdefault(canonical_url(candidate["url"]), item)
+print("Validated Cloudflare archive candidates:", len(pilot_archive))
 out = ROOT / "data" / "news.json"
 out.parent.mkdir(exist_ok=True)
 
@@ -221,6 +230,8 @@ if successful_feeds == 0:
     except (OSError,ValueError):
         prior={}
     data=failed_news_snapshot(prior,failed_feeds,len(FEEDS),NOW)
+    if pilot_archive:
+        data["pilot_archive"] = pilot_archive
     tmp=out.with_suffix(".tmp")
     tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(out)
@@ -275,7 +286,7 @@ else:
             "source_status": feed_health(successful_feeds, len(FEEDS), len(latest)),
             "source_diagnostics": news_diagnostics(latest, successful_feeds, len(FEEDS)),
             "failed_feeds": failed_feeds,
-            "items": latest}
+            "items": latest, "pilot_archive": pilot_archive}
     validate_news(data["items"], NOW)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Successfully fetched {successful_feeds}/{len(FEEDS)} feeds; {len(latest)} recent headlines")
