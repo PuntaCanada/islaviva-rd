@@ -14,7 +14,7 @@ import urllib.parse
 import uuid
 import urllib.request
 from refresh_parallel import grouped_map
-from pilot_archive import fetch_pilot
+from pilot_archive import fetch_pilot, fetch_rotation
 from check_data_freshness import failed_news_snapshot
 import xml.etree.ElementTree as ET
 from news_quality import category_for, region_mentions, canonical_url, select_stories, validate_news, cached_title_translations, trustworthy_regions, filter_title_translations, feed_health, news_diagnostics
@@ -158,7 +158,7 @@ for (source, feed_url, category, allowed_domain),(tree,error) in zip(
         print(f"RSS feed unavailable: {feed_url}: {type(exc).__name__} {exc}")
 # The pilot is supplemental, not a successful direct RSS import.
 # Preserve richer direct feed records and use the same classification/translation pipeline.
-pilot_archive = fetch_pilot(NOW)
+pilot_archive = fetch_pilot(NOW) + fetch_rotation(NOW)
 for candidate in pilot_archive:
     item = {**candidate, "category": category_for(candidate["title"], "Actualidad"),
             "regions": trustworthy_regions(candidate["title"]), "preview": "", "image": ""}

@@ -770,7 +770,13 @@ function renderNewsFeedHealth(){
  if(p&&Number.isFinite(Date.parse(p.updated))&&Number.isFinite(Date.parse(p.newest_published))){
   line.textContent=healthLabels[3]+': '+(pilotStatus==='stale'?healthLabels[6]:pilotStatus==='unknown'?healthLabels[5]:p.sources+'/2 '+l.feeds)+' · '+l.updated+': '+fmt(p.updated)+' · '+healthLabels[4]+': '+fmt(p.newest_published);
  }else line.textContent=healthLabels[3]+': '+healthLabels[5];
- node.replaceChildren(heading,line,details,note);
+ const rotation=rotationHealth(meta);
+ const rotationLine=document.createElement('span');
+ const rotationLabel={es:['Rotación (Cloudflare)','Sin confirmar','Actual','Sin noticias recientes o no disponible'],de:['Quellenrotation (Cloudflare)','Nicht bestätigt','Aktuell','Keine neuen Meldungen oder nicht erreichbar'],en:['Source rotation (Cloudflare)','Unconfirmed','Current','No recent news or unavailable'],fr:['Rotation des sources (Cloudflare)','Non confirmée','Actuelle','Pas de nouvelles récentes ou indisponible'],ht:['Wotasyon sous (Cloudflare)','Pa konfime','Resan','Pa gen nouvèl resan oswa pa disponib']}[lang];
+ rotationLine.textContent=rotationLabel[0]+': '+(rotation.known?rotation.ok+'/'+rotation.total+' '+l.feeds:rotationLabel[1]);
+ const diagnostic=document.createElement('small');
+ if(rotation.known)diagnostic.textContent=rotation.sources.map(s=>s.source+': '+(s.ok?rotationLabel[2]:rotationLabel[3])+(Number.isFinite(Date.parse(s.updated))?' · '+l.updated+': '+fmt(s.updated):'')+(s.newest_published?' · '+healthLabels[4]+': '+fmt(s.newest_published):'')).join(' | ');
+ node.replaceChildren(heading,line,rotationLine,diagnostic,details,note);
 }
 const sourceHosts={'diariolibre.com':'Diario Libre','hoy.com.do':'Hoy','eldia.com.do':'El Día','almomento.net':'AlMomento','noticiassin.com':'Noticias SIN','puntacanapost.com':'Punta Cana Post','eltiempo.com.do':'El Tiempo','bavarodigital.net':'Bávaro Digital','diario55.com':'Diario 55','noticia.do':'Noticia.do','diarionorterd.com':'Diario Norte RD'};
 // Every illustration is original inline SVG, NOT a photograph of the reported event.
@@ -990,15 +996,52 @@ function mergePilotNews(base, pilot, now=Date.now()){
  if(!Number.isFinite(newest)||now-newest>6*3600000)return original;
  return {...original,items:[...original.items,...fresh],worker_pilot:{updated:pilot.updated,newest_published:new Date(newest).toISOString(),sources:available.size,added:fresh.length}};
 }
+function mergeRotationNews(base, rotation, now=Date.now()){
+ const hosts={'diariolibre.com':'Diario Libre','puntacanapost.com':'Punta Cana Post','hoy.com.do':'Hoy','eltiempo.com.do':'El Tiempo'};
+ const age=(value,max)=>{const a=now-Date.parse(value||'');return Number.isFinite(a)&&a>=-1800000&&a<=max};
+ const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid|mc_)/i.test(k))u.searchParams.delete(k);return u.href.replace(/\/$/,'')}catch{return ''}};
+ const original=base&&Array.isArray(base.items)?base:{updated:null,source_status:'unknown',items:[]};
+ if(!rotation||rotation.rotation!==true||!Array.isArray(rotation.sources)||rotation.sources.length>4||!Array.isArray(rotation.items)||rotation.items.length>80)return original;
+ const sources=Object.values(hosts).map(source=>{
+  const matches=rotation.sources.filter(s=>s?.source===source);
+  const s=matches.length===1?matches[0]:null;
+  return {source,ok:s?.ok===true&&age(s.updated,75*60000)&&age(s.last_attempt,75*60000),updated:s?.updated||null,last_attempt:s?.last_attempt||null,newest_published:null};
+ });
+ const seen=new Set(original.items.map(n=>key(n?.url)).filter(Boolean)),fresh=[];
+ for(const n of rotation.items){
+  if(!n||typeof n.title!=='string'||!n.title.trim()||n.title.length>180||typeof n.url!=='string'||n.url.length>2000||!age(n.published,48*3600000))continue;
+  const k=key(n.url),s=sources.find(x=>x.source===n.source);
+  if(!k||hosts[new URL(k).hostname]!==n.source||!s?.ok)continue;
+  const published=new Date(Date.parse(n.published)).toISOString();
+  if(!s.newest_published||published>s.newest_published)s.newest_published=published;
+  if(seen.has(k))continue;
+  const normalized=n.title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+  const regions=Object.entries({'Higüey':/\bhiguey\b/,'Punta Cana':/\b(?:punta cana|bavaro|veron|cap cana)\b/,'Santo Domingo':/\bsanto domingo\b/,'Santiago':/\bsantiago de los caballeros\b/,'La Romana':/\bla romana\b/,'Puerto Plata':/\bpuerto plata\b/,'Samaná':/\bsamana\b/}).filter(([,re])=>re.test(normalized)).map(([city])=>city);
+  fresh.push({title:n.title.trim(),url:n.url,source:n.source,published,regions,preview:'',image:'',worker_pilot:true});seen.add(k);
+ }
+ for(const s of sources)if(!age(s.newest_published,6*3600000))s.ok=false;
+ const allowed=new Set(sources.filter(s=>s.ok).map(s=>s.source));
+ // A stale or failed source never displaces the base or core pilot.
+ const items=rotation.stale===false&&['ok','partial'].includes(rotation.source_status)?fresh.filter(n=>allowed.has(n.source)):[];
+ return {...original,items:[...original.items,...items],worker_rotation:{sources,available:rotation.stale===false&&['ok','partial'].includes(rotation.source_status),added:items.length}};
+}
+function rotationHealth(meta,now=Date.now()){
+ const r=meta?.worker_rotation;
+ if(!r)return {ok:0,total:4,known:false,sources:[]};
+ const age=(value,max)=>{const a=now-Date.parse(value||'');return Number.isFinite(a)&&a>=-1800000&&a<=max};
+ const sources=r.sources.map(s=>({...s,ok:r.available&&s.ok&&age(s.updated,75*60000)&&age(s.last_attempt,75*60000)&&age(s.newest_published,6*3600000)}));
+ return {ok:sources.filter(s=>s.ok).length,total:4,known:true,sources};
+}
 async function loadAutoNews(){
  if(loadAutoNews.busy)return;
  loadAutoNews.busy=true;
  const read=async path=>{const r=await fetch(path,{cache:'no-store',signal:AbortSignal.timeout(8000)});if(!r.ok)throw Error('news unavailable');return r.json()};
  try{
-  const [staticResult,pilotResult]=await Promise.allSettled([read('/data/news.json'),read('/api/news-pilot')]);
+  const [staticResult,pilotResult,rotationResult]=await Promise.allSettled([read('/data/news.json'),read('/api/news-pilot'),read('/api/news-rotation')]);
   const staticFeed=staticResult.status==='fulfilled'&&Array.isArray(staticResult.value?.items)?staticResult.value:null;
-  const previous=newsFeedMetadata?{...newsFeedMetadata,worker_pilot:undefined,source_status:'unknown',items:newsFeedMetadata.items.filter(n=>!n.worker_pilot)}:null;
-  const feed=mergePilotNews(staticFeed||previous,pilotResult.status==='fulfilled'?pilotResult.value:null);
+  const previous=newsFeedMetadata?{...newsFeedMetadata,worker_pilot:undefined,worker_rotation:undefined,source_status:'unknown',items:newsFeedMetadata.items.filter(n=>!n.worker_pilot)}:null;
+  const core=mergePilotNews(staticFeed||previous,pilotResult.status==='fulfilled'?pilotResult.value:null);
+  const feed=mergeRotationNews(core,rotationResult.status==='fulfilled'?rotationResult.value:null);
   newsFeedMetadata=feed;
   liveNews=feed.items;
   window.islaRenderNews=renderNewsPortal;
