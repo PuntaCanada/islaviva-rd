@@ -1,16 +1,44 @@
 {
-  "updated": "2026-12-13T21:30:24.693100+00:00",
-  "sources_checked": 6,
+  "updated": "2026-12-15T06:40:00.323016+00:00",
+  "sources_checked": 7,
   "sources_configured": 10,
   "failed_feeds": [
-    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
-    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
+    "https://www.edeeste.gob.do/feed/",
     "https://www.edesur.com.do/feed/"
   ],
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
+    {
+      "kind": "power",
+      "title": "Estos son los sectores que estarán sin luz este martes 15 de diciembre por trabajos de Edesur",
+      "preview": "Edesur programó diez intervenciones en siete provincias. La primera comienza a las 8:00 a. m. en Santo Domingo. Contenido publicado originalmente en AtaRDecer. Para leer la nota complet",
+      "url": "https://atardecer.com.do/cortes-luz-edesur-martes-15-diciembre-2026/",
+      "source": "Atardecer",
+      "published": "2026-12-15T01:34:07+00:00",
+      "regions": [
+        "Santo Domingo"
+      ],
+      "status": "published_unverified",
+      "resolved_feed_url": "https://atardecer.com.do/feed/",
+      "feed_url": "https://atardecer.com.do/feed/"
+    },
+    {
+      "kind": "power",
+      "title": "Estos son los sectores que estarán sin luz este martes 15 de diciembre por trabajos de Edeeste",
+      "preview": "Edeeste programó trabajos en 19 circuitos del Distrito Nacional, Santo Domingo, La Altagracia y Monte Plata. Contenido publicado originalmente en AtaRDecer. Para leer la nota completa, ",
+      "url": "https://atardecer.com.do/cortes-luz-edeeste-martes-15-diciembre-2026/",
+      "source": "Atardecer",
+      "published": "2026-12-15T01:33:55+00:00",
+      "regions": [
+        "Higüey",
+        "Santo Domingo"
+      ],
+      "status": "published_unverified",
+      "resolved_feed_url": "https://atardecer.com.do/feed/",
+      "feed_url": "https://atardecer.com.do/feed/"
+    },
     {
       "kind": "power",
       "title": "Edeeste anuncia trabajos programados en subestación de Higuey 138kv con el objetivo de seguir realizando mejoras en la red eléctrica de la zona",
@@ -22,6 +50,7 @@
         "Higüey"
       ],
       "status": "published_unverified",
+      "resolved_feed_url": "https://edeeste.com.do/feed/",
       "feed_url": "https://edeeste.com.do/feed/"
     },
     {
@@ -33,6 +62,7 @@
       "published": "2026-12-10T15:00:41+00:00",
       "regions": [],
       "status": "published_unverified",
+      "resolved_feed_url": "https://edenorte.com.do/feed/",
       "feed_url": "https://edenorte.com.do/feed/"
     }
   ],
@@ -44,28 +74,36 @@
         "start_date": "2026-12-14",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-13T21:30:24.693100+00:00"
+        "checked": "2026-12-15T06:40:00.323016+00:00"
+      },
+      {
+        "source": "EDESUR",
+        "url": "https://www.edesur.com.do/enlaces-empresa/mantenimientos-programados/",
+        "start_date": "2026-12-12",
+        "end_date": "2026-12-18",
+        "status": "plan_reference_not_live",
+        "checked": "2026-12-15T06:40:00.323016+00:00"
       }
     ],
     "schedules": [],
     "errors": [
       {
-        "source": "EDESUR",
-        "error": "ValueError"
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-16-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-15-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-14-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-13-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-12-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-11-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-13T21:30:24.693100+00:00"
+    "checked": "2026-12-15T06:40:00.323016+00:00"
   }
 }
