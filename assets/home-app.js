@@ -693,6 +693,17 @@ const feedHealthText={
  fr:{complete:'Flux RSS disponibles',partial:'Flux RSS partiellement disponibles',empty:'Aucun titre récent',stale:'Mise à jour RSS en retard',unknown:'État RSS non confirmé',feeds:'flux',publishers:'éditeurs avec articles',items:'titres',updated:'Dernière collecte',unavailable:'Indisponibles',note:'Couverture RSS, sans vérification éditoriale de chaque article.'},
  ht:{complete:'Sous RSS yo disponib',partial:'Kèk sous RSS pa disponib',empty:'Pa gen nouvèl resan',stale:'Mizajou RSS anreta',unknown:'Eta RSS la pa konfime',feeds:'fil RSS',publishers:'medya ki gen atik',items:'tit',updated:'Dènye koleksyon',unavailable:'Pa disponib',note:'Se eta sous RSS yo, pa yon verifikasyon chak nouvèl.'}
 };
+function getPilotHealth(meta,now=Date.now()){
+ const p=meta?.worker_pilot;
+ if(!p)return 'unknown';
+ const valid=(v,max)=>{const a=now-Date.parse(v||'');return Number.isFinite(a)&&a>=-1800000&&a<=max};
+ if(!valid(p.updated,3600000)||!valid(p.newest_published,6*3600000))return 'stale';
+ return p.sources===2?'complete':p.sources===1?'partial':'unknown';
+}
+function getHeadlineAge(published,now=Date.now()){
+ const minutes=Math.max(0,Math.floor((now-Date.parse(published))/60000));
+ return minutes<60?{value:minutes,unit:'minute'}:{value:Math.floor(minutes/60),unit:'hour'};
+}
 function renderNewsFeedHealth(){
  const meta=newsFeedMetadata;
  if(!meta)return;
@@ -718,19 +729,28 @@ function renderNewsFeedHealth(){
               meta.source_status==='ok'&&validCounts&&ok===total?'complete':
               meta.source_status==='partial'&&validCounts?'partial':
               meta.source_status==='no_recent_articles'?'empty':'unknown';
- node.dataset.status=status;
+ const pilotStatus=getPilotHealth(meta);
+ node.dataset.status=pilotStatus==='complete'?'complete':pilotStatus==='partial'?'partial':status;
  const publishers=diag.publishers&&typeof diag.publishers==='object'&&!Array.isArray(diag.publishers)?
                   Object.keys(diag.publishers).length:null;
  const date=Date.parse(meta.updated||'');
  const timestamp=Number.isFinite(date)?new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(date)):null;
  const reported=Array.isArray(meta.failed_feeds)?[...new Set(meta.failed_feeds.map(x=>x&&x.source).filter(x=>typeof x==='string'&&x.length<70))].slice(0,3):[];
  const heading=document.createElement('strong');
- heading.textContent=(status==='complete'?l.complete:status==='partial'?l.partial:status==='empty'?l.empty:status==='stale'?l.stale:l.unknown);
+ const sourceStatusText=status==='complete'?l.complete:status==='partial'?l.partial:status==='empty'?l.empty:status==='stale'?l.stale:l.unknown;
+ const healthLabels={
+ es:['Noticias: actualización rápida reciente','Noticias: actualización rápida parcial','Importación general (GitHub)','Importación rápida (Cloudflare)','Última noticia','Importación rápida no confirmada','Importación rápida retrasada'],
+ de:['Nachrichten: aktueller Schnellimport','Nachrichten: teilweise aktueller Schnellimport','Basisimport (GitHub)','Schnellimport (Cloudflare)','Neueste Meldung','Schnellimport nicht bestätigt','Schnellimport verspätet'],
+ en:['News: recent fast import','News: partially available fast import','Base import (GitHub)','Fast import (Cloudflare)','Newest headline','Fast import unconfirmed','Fast import delayed'],
+ fr:['Actualités : collecte rapide récente','Actualités : collecte rapide partielle','Collecte de base (GitHub)','Collecte rapide (Cloudflare)','Dernier titre','Collecte rapide non confirmée','Collecte rapide retardée'],
+ ht:['Nouvèl: koleksyon rapid resan','Nouvèl: kèk sous rapid disponib','Koleksyon baz (GitHub)','Koleksyon rapid (Cloudflare)','Dènye tit','Koleksyon rapid pa konfime','Koleksyon rapid anreta']
+ }[lang]||[];
+ heading.textContent=pilotStatus==='complete'?healthLabels[0]:pilotStatus==='partial'?healthLabels[1]:sourceStatusText;
  const details=document.createElement('span');
- const terms=[];
+ const terms=[healthLabels[2]+': '+sourceStatusText];
  if(validCounts)terms.push(ok+'/'+total+' '+l.feeds);
  if(publishers!==null)terms.push(publishers+' '+l.publishers);
- if(Array.isArray(meta.items))terms.push(meta.items.length+' '+l.items);
+ if(Array.isArray(meta.items))terms.push(meta.items.filter(n=>!n.worker_pilot).length+' '+l.items);
  if(timestamp)terms.push(l.updated+': '+timestamp);
  // Only count locations explicitly attached to articles. Never infer a
  // publisher's region or promise comprehensive local coverage.
@@ -745,14 +765,12 @@ function renderNewsFeedHealth(){
  const note=document.createElement('small');
  note.textContent=(reported.length?l.unavailable+': '+reported.join(', ')+'. ':'')+l.note;
  const p=meta.worker_pilot;
- if(p){
-  const imported=Date.parse(p.updated),published=Date.parse(p.newest_published);
-  const recent=Number.isFinite(imported)&&Number.isFinite(published)&&Date.now()-imported<=3600000&&Date.now()-published<=6*3600000;
-  const labels={es:['Actualización adicional (Cloudflare)','Actualización adicional retrasada','fuentes','titulares adicionales'],de:['Zusätzlicher aktueller Import (Cloudflare)','Zusätzlicher Import verspätet','Quellen','zusätzliche Schlagzeilen'],en:['Additional fresh import (Cloudflare)','Additional import delayed','sources','additional headlines'],fr:['Collecte supplémentaire récente (Cloudflare)','Collecte supplémentaire retardée','sources','titres supplémentaires'],ht:['Koleksyon siplemantè resan (Cloudflare)','Koleksyon siplemantè anreta','sous','tit siplemantè']}[lang]||[];
-  const line=document.createElement('span');
-  line.textContent=(recent?labels[0]:labels[1])+' · '+p.sources+'/2 '+labels[2]+' · '+p.added+' '+labels[3]+' · '+new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(imported));
-  node.replaceChildren(heading,details,note,line);
- }else node.replaceChildren(heading,details,note);
+ const line=document.createElement('span');
+ const fmt=v=>new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(v));
+ if(p&&Number.isFinite(Date.parse(p.updated))&&Number.isFinite(Date.parse(p.newest_published))){
+  line.textContent=healthLabels[3]+': '+(pilotStatus==='stale'?healthLabels[6]:pilotStatus==='unknown'?healthLabels[5]:p.sources+'/2 '+l.feeds)+' · '+l.updated+': '+fmt(p.updated)+' · '+healthLabels[4]+': '+fmt(p.newest_published);
+ }else line.textContent=healthLabels[3]+': '+healthLabels[5];
+ node.replaceChildren(heading,line,details,note);
 }
 const sourceHosts={'diariolibre.com':'Diario Libre','hoy.com.do':'Hoy','eldia.com.do':'El Día','almomento.net':'AlMomento','noticiassin.com':'Noticias SIN','puntacanapost.com':'Punta Cana Post','eltiempo.com.do':'El Tiempo','bavarodigital.net':'Bávaro Digital','diario55.com':'Diario 55','noticia.do':'Noticia.do','diarionorterd.com':'Diario Norte RD'};
 // Every illustration is original inline SVG, NOT a photograph of the reported event.
@@ -832,6 +850,9 @@ document.getElementById('news-grid').addEventListener('click',async e=>{
  try{if(b.dataset.shareCopy){await navigator.clipboard.writeText(b.dataset.shareCopy);out.textContent='✓ '+b.dataset.shareCopy}else await navigator.share({title:b.dataset.shareTitle,url:b.dataset.shareNative})}catch(err){if(err.name!=='AbortError')out.textContent=b.dataset.shareCopy||b.dataset.shareNative}
 });
 
+function rankNewsByDate(items,limit=12){
+ return [...items].filter(n=>Number.isFinite(Date.parse(n.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).slice(0,limit);
+}
 function renderNewsPortal(){
  renderNewsFeedHealth();
  if(!liveNews.length){
@@ -869,60 +890,11 @@ function renderNewsPortal(){
  const selected=valid.filter(n=>(newsScope!=='local'||(Array.isArray(n.regions)&&n.regions.includes(city))) &&
    (newsCategory==='all'||effectiveNewsCategory(n)===newsCategory) &&
    (newsSource==='all'||n.source===newsSource));
- // Editorial order: city-first, then explicitly named nearby cities, then other RD.
- // Avoid source round-robin *after* ranking: it formerly pushed local news down.
- // Only publish already validated, recent (<48h) source-linked feed entries.
- const nearbyCities={
-  'Higüey':['Punta Cana','La Romana'],
-  'Punta Cana':['Higüey','La Romana'],
-  'La Romana':['Higüey','Punta Cana'],
-  'Santo Domingo':[],
-  'Santiago':[],
-  'Puerto Plata':[],
-  'Samaná':[]
- };
- const relevance=n=>{
-  const places=Array.isArray(n.regions)?n.regions:[];
-  if(places.includes(city))return 2;
-  if(places.some(place=>(nearbyCities[city]||[]).includes(place)))return 1;
-  return 0;
- };
- const ranked=[...selected].sort((a,b)=>{
-  const difference=relevance(b)-relevance(a);
-  return difference||Date.parse(b.published)-Date.parse(a.published);
- });
- // Maintain some editorial diversity within each region tier, without ever
- // allowing a national article to displace a currently available city story.
- const picked=[];
- const countsBySource=new Map();
- for(const tier of [2,1,0]){
-  const options=ranked.filter(n=>relevance(n)===tier);
-  // Prefer a balanced publisher mix, but only *within the same geographic tier*.
-  for(const n of options){
-   if(picked.length>=12)break;
-   if((countsBySource.get(n.source)||0)>=4)continue;
-   picked.push(n);
-   countsBySource.set(n.source,(countsBySource.get(n.source)||0)+1);
-  }
-  // Fill all available city articles before showing nearby/national articles.
-  for(const n of options){
-   if(picked.length>=12)break;
-   if(!picked.includes(n))picked.push(n);
-  }
- }
+ // The national and city-filtered views are chronological. Geography must not
+ // make yesterday's story displace a newly published headline.
+ const picked=rankNewsByDate(selected);
  const priority=document.getElementById('news-local-priority');
- const localCount=picked.filter(n=>relevance(n)===2).length;
- const nearCount=picked.filter(n=>relevance(n)===1).length;
- const bannerLabels={
-  es:['📍 Noticias de '+city+' primero','También de la zona: '+nearCount],
-  de:['📍 Meldungen aus '+city+' zuerst','Weitere Meldungen aus der Umgebung: '+nearCount],
-  en:['📍 '+city+' news first','More nearby stories: '+nearCount],
-  fr:['📍 Actualités de '+city+' en premier','Autres actualités proches : '+nearCount],
-  ht:['📍 Nouvèl '+city+' an premye','Lòt nouvèl toupre: '+nearCount]
- };
- const chosenText=bannerLabels[lang]||bannerLabels.es;
- priority.hidden=newsScope==='local'||!(localCount||nearCount);
- if(!priority.hidden)priority.innerHTML='<span>'+esc(chosenText[0])+'</span><small>'+esc(localCount+' · '+chosenText[1])+'</small>';
+ priority.hidden=true;
  const grid=document.getElementById('news-grid');
  if(!picked.length)grid.innerHTML='<div class="news-empty">'+esc(visibleNewsInterests.size?ui.empty:(interestUi[lang]||interestUi.es).hidden)+'</div>';
  else grid.innerHTML=picked.map((n,i)=>{
@@ -946,8 +918,9 @@ function renderNewsPortal(){
    const preview=(lang==='es'?n.preview:(safeTranslation?n.preview_translations?.[lang]:''))||'';
    const hasTranslation=lang!=='es'&&safeTranslation;
    const translatedLabel={es:'EN ESPAÑOL',de:'ÜBERSETZT',en:'TRANSLATED',fr:'TRADUIT',ht:'TRADUI'};
-   const t=Date.parse(n.published);const hours=Math.max(0,Math.floor((Date.now()-t)/3600000));
-   const date=hours<1?new Intl.DateTimeFormat(lang,{hour:'2-digit',minute:'2-digit',timeZone:'America/Santo_Domingo'}).format(new Date(t)):(lang==='es'?'Hace ':lang==='de'?'Vor ':lang==='en'?'':lang==='fr'?'Il y a ':'Sa gen ')+hours+' h';
+   const t=Date.parse(n.published);
+   const age=getHeadlineAge(n.published);
+   const date=new Intl.RelativeTimeFormat(lang,{numeric:'auto',style:'short'}).format(-age.value,age.unit);
    // Relative hours alone lose the calendar day; expose the original instant
    // to mouse, keyboard and assistive-technology users alike.
    const absolutePublished=new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(t));
@@ -970,7 +943,8 @@ function renderNewsPortal(){
  const notice=document.querySelector('[data-t="newsdisclaimer"]');
  if(notice){
   const hasTranslation=picked.some(n=>lang!=='es'&&n.translations?.[lang]);
-  notice.textContent=(hasTranslation?ui.translated:ui.original)+(newsScope==='local'?' '+ui.localNote:'');
+  const mixed={es:'Los títulos sin traducción se muestran en español (ES).',de:'Noch nicht übersetzte Titel erscheinen auf Spanisch (ES).',en:'Headlines without a translation are shown in Spanish (ES).',fr:'Les titres non traduits sont affichés en espagnol (ES).',ht:'Tit ki poko tradui yo parèt an panyòl (ES).'}[lang];
+  notice.textContent=(hasTranslation?ui.translated+' '+mixed:ui.original)+(newsScope==='local'?' '+ui.localNote:'');
  }
 }
 async function permanentNewsLinks(){
