@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-16T02:57:22.837581+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-16T14:23:44.709887+00:00",
+  "sources_checked": 6,
   "sources_configured": 10,
   "failed_feeds": [
+    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edeeste.gob.do/feed/",
     "https://www.edesur.com.do/feed/"
@@ -10,20 +11,6 @@
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
-    {
-      "kind": "power",
-      "title": "Estos son los sectores que estarán sin luz este miércoles 16 de diciembre por trabajos de Edesur",
-      "preview": "Edesur programó cuatro intervenciones en Santo Domingo, San Juan, Peravia y Bahoruco. Contenido publicado originalmente en AtaRDecer. Para leer la nota completa, acceda a: Estos son los",
-      "url": "https://atardecer.com.do/cortes-luz-edesur-miercoles-16-diciembre-2026/",
-      "source": "Atardecer",
-      "published": "2026-12-16T01:10:00+00:00",
-      "regions": [
-        "Santo Domingo"
-      ],
-      "status": "published_unverified",
-      "resolved_feed_url": "https://atardecer.com.do/feed/",
-      "feed_url": "https://atardecer.com.do/feed/"
-    },
     {
       "kind": "power",
       "title": "EDEEste pone en servicio nuevos circuitos para descargar los alimentadores HAMO02 y HAMO06 y mejorar la calidad del servicio eléctrico",
@@ -73,7 +60,7 @@
         "start_date": "2026-12-14",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-16T02:57:22.837581+00:00"
+        "checked": "2026-12-16T14:23:44.709887+00:00"
       },
       {
         "source": "EDESUR",
@@ -81,11 +68,15 @@
         "start_date": "2026-12-12",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-16T02:57:22.837581+00:00"
+        "checked": "2026-12-16T14:23:44.709887+00:00"
       }
     ],
     "schedules": [],
     "errors": [
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-17-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-16-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -97,12 +88,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-14-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-13-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-16T02:57:22.837581+00:00"
+    "checked": "2026-12-16T14:23:44.709887+00:00"
   }
 }
