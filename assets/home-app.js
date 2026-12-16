@@ -972,12 +972,14 @@ async function permanentNewsLinks(){
  }catch{}
  }));
 }
+function workerTitleTranslations(n){const v=n?.translations;return Object.fromEntries(['de','en','fr','ht'].filter(l=>typeof v?.[l]==='string'&&v[l].trim()&&v[l].length<=250).map(l=>[l,v[l]]));}
+function mergeWorkerTitleTranslations(items,k,n,key){return items.map(x=>key(x?.url)===k&&x.title===n.title.trim()?{...x,translations:{...workerTitleTranslations(n),...workerTitleTranslations(x)}}:x);}
 function mergePilotNews(base, pilot, now=Date.now()){
  const age=v=>now-Date.parse(v||'');
  const validAge=(v,max)=>Number.isFinite(age(v))&&age(v)>=-1800000&&age(v)<=max;
  const hosts={'eldia.com.do':'El Día','bavarodigital.net':'Bávaro Digital'};
  const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^utm_/i.test(k)||['fbclid','gclid'].includes(k))u.searchParams.delete(k);return u.href.replace(/\/$/,'')}catch{return ''}};
- const original=base&&Array.isArray(base.items)?base:{updated:null,source_status:'unknown',items:[]};
+ const original=base&&Array.isArray(base.items)?{...base,items:[...base.items]}:{updated:null,source_status:'unknown',items:[]};
  if(!pilot||pilot.pilot!==true||pilot.stale!==false||!['ok','partial'].includes(pilot.source_status)||!validAge(pilot.updated,3600000)||!validAge(pilot.last_attempt,3600000)||!Array.isArray(pilot.items)||!Array.isArray(pilot.sources))return original;
  const available=new Set(pilot.sources.filter(s=>s&&s.ok===true&&Object.values(hosts).includes(s.source)).map(s=>s.source));
  if(!available.size)return original;
@@ -987,10 +989,10 @@ function mergePilotNews(base, pilot, now=Date.now()){
   if(!n||typeof n.title!=='string'||!n.title.trim()||n.title.length>180||typeof n.url!=='string'||n.url.length>2000||!validAge(n.published,48*3600000))continue;
   const k=key(n.url);if(!k||hosts[new URL(k).hostname]!==n.source||!available.has(n.source))continue;
   const published=new Date(Date.parse(n.published)).toISOString();dates.push(Date.parse(published));
-  if(seen.has(k))continue;
+  if(seen.has(k)){original.items=mergeWorkerTitleTranslations(original.items,k,n,key);continue;}
   const normalized=n.title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const regions=Object.entries({'Higüey':/\bhiguey\b/,'Punta Cana':/\b(?:punta cana|bavaro|veron|cap cana)\b/,'Santo Domingo':/\bsanto domingo\b/,'Santiago':/\bsantiago de los caballeros\b/,'La Romana':/\bla romana\b/,'Puerto Plata':/\bpuerto plata\b/,'Samaná':/\bsamana\b/}).filter(([,re])=>re.test(normalized)).map(([city])=>city);
-  fresh.push({title:n.title.trim(),url:n.url,source:n.source,published,regions,preview:'',image:'',worker_pilot:true});seen.add(k);
+  fresh.push({title:n.title.trim(),url:n.url,source:n.source,published,regions,preview:'',image:'',translations:workerTitleTranslations(n),worker_pilot:true});seen.add(k);
  }
  const newest=Math.max(...dates);
  if(!Number.isFinite(newest)||now-newest>6*3600000)return original;
@@ -1000,8 +1002,8 @@ function mergeRotationNews(base, rotation, now=Date.now()){
  const hosts={'diariolibre.com':'Diario Libre','puntacanapost.com':'Punta Cana Post','hoy.com.do':'Hoy','eltiempo.com.do':'El Tiempo'};
  const age=(value,max)=>{const a=now-Date.parse(value||'');return Number.isFinite(a)&&a>=-1800000&&a<=max};
  const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid|mc_)/i.test(k))u.searchParams.delete(k);return u.href.replace(/\/$/,'')}catch{return ''}};
- const original=base&&Array.isArray(base.items)?base:{updated:null,source_status:'unknown',items:[]};
- if(!rotation||rotation.rotation!==true||!Array.isArray(rotation.sources)||rotation.sources.length>4||!Array.isArray(rotation.items)||rotation.items.length>80)return original;
+ const original=base&&Array.isArray(base.items)?{...base,items:[...base.items]}:{updated:null,source_status:'unknown',items:[]};
+ if(!rotation||rotation.stale!==false||!['ok','partial'].includes(rotation.source_status)||rotation.rotation!==true||!Array.isArray(rotation.sources)||rotation.sources.length>4||!Array.isArray(rotation.items)||rotation.items.length>80)return original;
  const sources=Object.values(hosts).map(source=>{
   const matches=rotation.sources.filter(s=>s?.source===source);
   const s=matches.length===1?matches[0]:null;
@@ -1014,10 +1016,10 @@ function mergeRotationNews(base, rotation, now=Date.now()){
   if(!k||hosts[new URL(k).hostname]!==n.source||!s?.ok)continue;
   const published=new Date(Date.parse(n.published)).toISOString();
   if(!s.newest_published||published>s.newest_published)s.newest_published=published;
-  if(seen.has(k))continue;
+  if(seen.has(k)){original.items=mergeWorkerTitleTranslations(original.items,k,n,key);continue;}
   const normalized=n.title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const regions=Object.entries({'Higüey':/\bhiguey\b/,'Punta Cana':/\b(?:punta cana|bavaro|veron|cap cana)\b/,'Santo Domingo':/\bsanto domingo\b/,'Santiago':/\bsantiago de los caballeros\b/,'La Romana':/\bla romana\b/,'Puerto Plata':/\bpuerto plata\b/,'Samaná':/\bsamana\b/}).filter(([,re])=>re.test(normalized)).map(([city])=>city);
-  fresh.push({title:n.title.trim(),url:n.url,source:n.source,published,regions,preview:'',image:'',worker_pilot:true});seen.add(k);
+  fresh.push({title:n.title.trim(),url:n.url,source:n.source,published,regions,preview:'',image:'',translations:workerTitleTranslations(n),worker_pilot:true});seen.add(k);
  }
  for(const s of sources)if(!age(s.newest_published,6*3600000))s.ok=false;
  const allowed=new Set(sources.filter(s=>s.ok).map(s=>s.source));

@@ -4,6 +4,8 @@ import json
 import urllib.parse
 import urllib.request
 
+from news_quality import filter_title_translations
+
 URL = "https://islaviva-rd-updater.marc-rosemann1.workers.dev/news-pilot"
 HOSTS = {"eldia.com.do": "El Día", "bavarodigital.net": "Bávaro Digital"}
 MAX_BYTES = 100_000
@@ -43,7 +45,7 @@ def pilot_candidates(snapshot, now, hosts=HOSTS, max_import_age=3600):
         if not -1800 <= age(item.get("published")) <= 48 * 3600 or url in seen:
             continue
         seen.add(url)
-        result.append({"title": title.strip(), "url": url, "source": item["source"], "published": dt.datetime.fromisoformat(item["published"].replace("Z", "+00:00")).astimezone(dt.timezone.utc).isoformat()})
+        result.append({"translations": filter_title_translations(title.strip(), item.get("translations")), "title": title.strip(), "url": url, "source": item["source"], "published": dt.datetime.fromisoformat(item["published"].replace("Z", "+00:00")).astimezone(dt.timezone.utc).isoformat()})
     if not result or min(age(x["published"]) for x in result) > 6 * 3600:
         return []
     return sorted(result, key=lambda x: x["published"], reverse=True)

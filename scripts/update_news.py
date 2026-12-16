@@ -162,7 +162,10 @@ pilot_archive = fetch_pilot(NOW) + fetch_rotation(NOW)
 for candidate in pilot_archive:
     item = {**candidate, "category": category_for(candidate["title"], "Actualidad"),
             "regions": trustworthy_regions(candidate["title"]), "preview": "", "image": ""}
-    items.setdefault(canonical_url(candidate["url"]), item)
+    key = canonical_url(candidate["url"])
+    existing = items.setdefault(key, item)
+    if existing["title"] == candidate["title"]:
+        existing["translations"] = {**filter_title_translations(candidate["title"], candidate.get("translations")), **existing.get("translations", {})}
 print("Validated Cloudflare archive candidates:", len(pilot_archive))
 out = ROOT / "data" / "news.json"
 out.parent.mkdir(exist_ok=True)
@@ -172,7 +175,7 @@ API_KEY=os.getenv("AZURE_TRANSLATOR_KEY","").strip()
 REGION=os.getenv("AZURE_TRANSLATOR_REGION","").strip()
 USAGE_FILE=ROOT/"data"/"translation_usage.json"
 MONTH=NOW.strftime("%Y-%m")
-TRANSLATION_BUDGET=1_800_000  # Local cap; shared Azure F0 usage must leave sufficient headroom.
+TRANSLATION_BUDGET=1_200_000  # Separate Worker cap: 600k; shared F0 headroom: 200k.
 try:
     accounting=json.loads(USAGE_FILE.read_text(encoding="utf-8"))
 except (OSError,ValueError):
@@ -249,7 +252,7 @@ else:
     for entry in latest:
         if entry["url"] in translations_by_url:
             old_title, saved_translations=translations_by_url[entry["url"]]
-            entry["translations"]=cached_title_translations(old_title, entry["title"], saved_translations)
+            entry["translations"]={**entry.get("translations", {}), **cached_title_translations(old_title, entry["title"], saved_translations)}
     for entry in latest:
         if entry["url"] in previews_by_url:
             entry["preview_translations"]=previews_by_url[entry["url"]]
