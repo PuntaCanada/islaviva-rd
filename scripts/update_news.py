@@ -172,7 +172,7 @@ API_KEY=os.getenv("AZURE_TRANSLATOR_KEY","").strip()
 REGION=os.getenv("AZURE_TRANSLATOR_REGION","").strip()
 USAGE_FILE=ROOT/"data"/"translation_usage.json"
 MONTH=NOW.strftime("%Y-%m")
-TRANSLATION_BUDGET=400_000
+TRANSLATION_BUDGET=1_800_000  # Local cap; shared Azure F0 usage must leave sufficient headroom.
 try:
     accounting=json.loads(USAGE_FILE.read_text(encoding="utf-8"))
 except (OSError,ValueError):
