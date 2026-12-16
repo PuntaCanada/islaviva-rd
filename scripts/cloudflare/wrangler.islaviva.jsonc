@@ -1,0 +1,58 @@
+{
+  "name": "islaviva-rd-updater",
+  "main": "islaviva-worker-1.6.2.js",
+  "workers_dev": true,
+  "preview_urls": false,
+  "compatibility_date": "2026-12-03",
+  "compatibility_flags": [
+    "fetch_redirect_error"
+  ],
+  "keep_vars": true,
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1,
+    "redact_query_string": false,
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "persist": true,
+      "invocation_logs": true
+    },
+    "traces": {
+      "enabled": false,
+      "persist": true,
+      "head_sampling_rate": 1
+    }
+  },
+  "vars": {
+    "AZURE_TRANSLATION_ENABLED": "true",
+    "AZURE_TRANSLATOR_REGION": "global"
+  },
+  "kv_namespaces": [
+    {
+      "id": "1932db9f191d4b698a11f77dce99e5a8",
+      "binding": "RADAR_KV"
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "AZURE_BUDGET",
+        "class_name": "AzureBudget"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1-azure-budget",
+      "new_sqlite_classes": [
+        "AzureBudget"
+      ]
+    }
+  ]
+}
