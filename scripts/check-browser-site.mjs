@@ -166,8 +166,9 @@ async function checkHomeLanguage(locale, choice, expected){
  page.setDefaultTimeout(8000);
  try{
   const navigated=await page.goto(BASE+'/',{waitUntil:'domcontentloaded',timeout:35000});
-  await page.waitForURL(home(expected),{timeout:15000});
-  if((await page.locator('html').getAttribute('lang'))!==expected)throw Error('Wrong language after redirect');
+  await page.waitForURL(home('es'),{timeout:15000});
+  if((await page.locator('html').getAttribute('lang'))!=='es')throw Error('Root Spanish canonical changed');
+  if(expected!=='es'){const preferred=page.locator('[data-set-language="'+expected+'"]'); await preferred.waitFor({state:'attached'}); if(!(await preferred.getAttribute('class')||'').includes('language-suggested'))throw Error('Missing language suggestion'); if(!(await preferred.getAttribute('href')))throw Error('Missing crawlable language URL'); if(['de','fr','ht'].includes(expected))await page.locator('#language summary').click(); await preferred.click(); await page.waitForURL(home(expected));}
   console.log('OK root browser locale='+locale+', chosen='+(choice||'none')+' => '+expected);
  }catch(e){failures++;console.error('FAIL root locale '+locale+' preference '+(choice||'none')+': '+e.message)}
  finally{await context.close()}
