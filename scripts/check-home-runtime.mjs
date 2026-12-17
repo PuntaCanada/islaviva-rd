@@ -11,7 +11,8 @@ const languageRouter=load('assets/language-home.js');
 try{new vm.Script(languageRouter,{filename:'assets/language-home.js'})}catch(e){fail('assets/language-home.js','syntax: '+e.message)}
 if(!languageRouter.includes("islaviva-language-choice"))fail('language routing','user preference not checked');
 if(!languageRouter.includes('navigator.languages'))fail('language routing','browser languages ignored');
-if(!languageRouter.includes("location.pathname!=='/'"))fail('language routing','missing root-only redirect guard');
+if(!languageRouter.includes("location.pathname!=='/'"))fail('language routing','missing root-only preference guard');
+if(/location\.(?:replace|assign)\(/.test(languageRouter))fail('language routing','automatic redirect would destabilize canonical URLs');
 if(js.includes("localStorage.setItem('islaviva-language',lang)"))fail('language routing','opening a page overwrites explicit language choice');
 
 if(js){try{new vm.Script(js,{filename:'assets/home-app.js'})}catch(e){fail('assets/home-app.js','syntax: '+e.message)}}

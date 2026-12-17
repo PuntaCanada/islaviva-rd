@@ -456,7 +456,7 @@ function updateCityAccess(){
  document.querySelectorAll('[data-set-language]').forEach(button=>{
   const selected=button.dataset.setLanguage===lang;
   button.classList.toggle('active',selected);
-  button.setAttribute('aria-pressed',String(selected));
+  button.setAttribute('aria-current',selected?'page':'false');
  });
  const more=document.getElementById('language');
  if(more){
@@ -509,9 +509,9 @@ function showSearch(){dialog(tr('search'),tr('search'),`<div class="searchwrap">
 function setSiteLanguage(next){
  if(!['es','de','en','fr','ht'].includes(next))return;
  try{localStorage.setItem('islaviva-language',next);localStorage.setItem('islaviva-language-choice',next)}catch(e){}
- location.assign(next==='es'?'/':'/'+next+'/');
+ location.assign((next==='es'?'/':'/'+next+'/')+location.search+location.hash);
 }
-document.querySelectorAll('[data-set-language]').forEach(button=>button.addEventListener('click',()=>setSiteLanguage(button.dataset.setLanguage)));
+document.querySelectorAll('[data-set-language]').forEach(button=>button.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;e.preventDefault();setSiteLanguage(button.dataset.setLanguage)}));
 document.querySelector('#city').addEventListener('change',e=>{city=e.target.value;localStorage.setItem('islaviva-city',city);render()});document.querySelector('#searchBtn').addEventListener('click',showSearch);document.querySelector('#close').addEventListener('click',closeDialog);document.querySelector('#overlay').addEventListener('click',e=>{if(e.target.id==='overlay')closeDialog()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeDialog()});function closeDialog(){document.querySelector('#overlay').classList.remove('visible');document.body.style.overflow=''}
 
 const weatherLabels={
