@@ -37,6 +37,7 @@ function build(language){
  }
  html=html.replaceAll('href="/descubre/"','href="/'+language+'/descubre/"');
  html=html.replace('href="/partners.html">Nuestros proyectos','href="/'+language+'/partners.html">'+({de:'Unsere Projekte',en:'Our projects',fr:'Nos projets',ht:'Pwojè nou yo'})[language]);
+ html=html.replace('href="https://website-network-contact.marc-rosemann1.workers.dev/contact?project=islaviva-rd&amp;lang=es" style="color:inherit;text-decoration:underline;">Publicidad y contacto','href="https://website-network-contact.marc-rosemann1.workers.dev/contact?project=islaviva-rd&amp;lang='+language+'" style="color:inherit;text-decoration:underline;">'+({de:'Werbung &amp; Kontakt',en:'Advertising &amp; contact',fr:'Publicité et contact',ht:'Piblisite ak kontak'})[language]);
  return html;
 }
 let failures=0;
