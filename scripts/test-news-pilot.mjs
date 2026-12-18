@@ -18,6 +18,12 @@ await test('independent source timestamps',()=>{assert.equal(m.updated,b.updated
 for(const [name,bad] of Object.entries({stale:{...p,stale:true},unavailable:{...p,source_status:'unavailable'},old:{...p,updated:'2026-12-14T00:00:00Z'},foreign:{...p,items:[{...item,url:'https://evil.example/x'}]},future:{...p,items:[{...item,published:'2026-12-16T00:00:00Z'}]},credentials:{...p,items:[{...item,url:'https://user@bavarodigital.net/x'}]},missing:null,oldContent:{...p,items:[{...item,published:'2026-12-14T00:00:00Z'}]}}))await test('fallback '+name,()=>assert.equal(JSON.stringify(merge(b,bad,now)),JSON.stringify(b)));
 await test('partial sources',()=>assert.equal(merge(b,{...p,source_status:'partial',sources:[{source:'El Día',ok:true},{source:'Bávaro Digital',ok:false}]},now).items.length,1));
 await test('one source delayed does not report both current',()=>{const r=merge(b,{...p,items:[p.items[0],{...item,published:new Date(now-24*3600000).toISOString()}]},now);assert.equal(r.worker_pilot.sources,1);assert.equal(r.items.length,2)});
+const dedupe=vm.runInNewContext(src+'\ndedupeNewsAliases',{URL,Date,Map,Set,Object,Number,Array,Math,JSON});
+await test('WordPress alias duplicate keeps pretty link and existing translation',()=>{
+ const a={...old,url:'https://eldia.com.do/?p=1993979'},b={...old,url:'https://eldia.com.do/pretty/',translations:{en:'English'}};
+ for(const pairs of [[a,b],[b,a]]){const r=dedupe(pairs);assert.equal(r.length,1);assert.equal(r[0].url,b.url);assert.equal(r[0].translations.de,'Alt');assert.equal(r[0].translations.en,'English')}
+ assert.equal(dedupe([a,{...b,published:'2026-12-15T00:01:00Z'}]).length,2);
+});
 await test('pilot without static',()=>assert.equal(merge(null,p,now).items.length,2));
 let saved=null,calls=0;const cache={match:async()=>saved?.clone()||null,put:async(k,v)=>{saved=v.clone()}},req=new Request('https://islaviva-rd.pages.dev/api/news-pilot?x=1'),fetcher=async(url,opt)=>{calls++;assert.ok(url.endsWith('/news-pilot'));assert.equal(opt.redirect,'manual');return Response.json(p)};
 await test('proxy success',async()=>{const r=await proxy(req,cache,fetcher);assert.equal(r.status,200);assert.equal((await r.json()).pilot,true)});
