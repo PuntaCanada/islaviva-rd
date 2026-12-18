@@ -821,11 +821,24 @@ const newsCategoryLabels={
 };
 function newsCategoryLabel(c){return newsCategoryLabels[lang]?.[c]||c}
 
+// Inline icons keep the share row compact without loading third-party images or SDKs.
+function islaShareIcon(name){
+ const shapes={
+  whatsapp:'<path d="M12 3a9 9 0 0 0-7.7 13.7L3 21l4.4-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 7.1c.3-.3.8-.3 1-.1l1.5 2.4c.2.3.1.6-.2.9l-.8.8c.7 1.5 1.8 2.6 3.3 3.3l.8-.8c.3-.3.6-.4.9-.2l2.4 1.3c.4.2.4.7.2 1.1-.6 1.2-1.7 1.7-3 1.3-3.7-1-6.8-4.1-7.8-7.7-.3-1.1.2-1.9 1.7-2.3Z"/>',
+  facebook:'<path d="M14.4 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.7 1.7-1.7h1.9V2.5a24 24 0 0 0-2.8-.2c-2.8 0-4.7 1.7-4.7 4.8v2.4H7.4V13h3.1v9h3.9Z"/>',
+  x:'<path d="M18.5 2.8h3.2l-7 8 8.2 10.4h-6.4l-5-6.4-5.7 6.4H2.5l7.5-8.6L2.1 2.8h6.6l4.5 5.9 5.3-5.9Zm-1.1 16.6h1.8L7.7 4.5H5.8l11.6 14.9Z"/>',
+  telegram:'<path d="M21.8 4.2 18.5 20c-.2 1.1-.8 1.4-1.7.8L11 16.5l-2.8 2.7c-.3.3-.5.5-1 .5l.4-6.1 11-9.9c.5-.5-.1-.7-.7-.3L4.3 12l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20 2.9c1-.4 2 .3 1.8 1.3Z" transform="translate(2 1) scale(.91)"/>',
+  copy:'<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3"/></g>',
+  native:'<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-4 4 4-4 4 4M7 10H5a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-2"/></g>'
+ };
+ return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">'+shapes[name]+'</svg>';
+}
 function islaShareMarkup(title,href,locale,escape){
  let url;try{url=new URL(href,location.origin);if(url.protocol!=='https:'&&url.origin!==location.origin)return ''}catch{return ''}
  const labels={es:['Compartir esta noticia','Copiar enlace','Compartir'],de:['Diese Nachricht teilen','Link kopieren','Teilen'],en:['Share this story','Copy link','Share'],fr:['Partager cette actualité','Copier le lien','Partager'],ht:['Pataje nouvèl sa a','Kopye lyen','Pataje']}[locale]||['Compartir esta noticia','Copiar enlace','Compartir'];
- const q=encodeURIComponent,u=url.href,links=[['WhatsApp','https://wa.me/?text='+q(title+' '+u)],['Facebook','https://www.facebook.com/sharer/sharer.php?u='+q(u)],['X','https://twitter.com/intent/tweet?text='+q(title)+'&url='+q(u)],['Telegram','https://t.me/share/url?url='+q(u)+'&text='+q(title)]];
- return '<div class="isla-share" role="group" aria-label="'+escape(labels[0])+'"><strong>'+escape(labels[0])+'</strong><div class="isla-share-actions">'+links.map(([n,h])=>'<a href="'+escape(h)+'" target="_blank" rel="noopener noreferrer">'+n+'</a>').join('')+'<button type="button" data-share-copy="'+escape(u)+'">'+escape(labels[1])+'</button>'+(navigator.share?'<button type="button" data-share-native="'+escape(u)+'" data-share-title="'+escape(title)+'">'+escape(labels[2])+'</button>':'')+'</div><output aria-live="polite"></output></div>';
+ const q=encodeURIComponent,u=url.href,links=[['whatsapp','WhatsApp','https://wa.me/?text='+q(title+' '+u)],['facebook','Facebook','https://www.facebook.com/sharer/sharer.php?u='+q(u)],['x','X','https://twitter.com/intent/tweet?text='+q(title)+'&url='+q(u)],['telegram','Telegram','https://t.me/share/url?url='+q(u)+'&text='+q(title)]];
+ const attrs=(key,label)=>' class="share-icon share-'+key+'" aria-label="'+escape(label)+'" title="'+escape(label)+'"';
+ return '<div class="isla-share" role="group" aria-label="'+escape(labels[0])+'"><strong>'+escape(labels[0])+'</strong><div class="isla-share-actions">'+links.map(([key,n,h])=>'<a'+attrs(key,n)+' href="'+escape(h)+'" target="_blank" rel="noopener noreferrer">'+islaShareIcon(key)+'</a>').join('')+'<button type="button"'+attrs('copy',labels[1])+' data-share-copy="'+escape(u)+'">'+islaShareIcon('copy')+'</button>'+(navigator.share?'<button type="button"'+attrs('native',labels[2])+' data-share-native="'+escape(u)+'" data-share-title="'+escape(title)+'">'+islaShareIcon('native')+'</button>':'')+'</div><output aria-live="polite"></output></div>';
 }
 document.getElementById('news-grid').addEventListener('click',async e=>{
  const b=e.target.closest('button[data-share-copy],button[data-share-native]');if(!b)return;const out=b.closest('.isla-share').querySelector('output');

@@ -1,0 +1,35 @@
+import {readFileSync} from 'node:fs';
+import {strict as assert} from 'node:assert';
+import vm from 'node:vm';
+const js=readFileSync('assets/home-app.js','utf8');
+const code=js.slice(js.indexOf('function islaShareIcon('),js.indexOf("document.getElementById('news-grid').addEventListener",js.indexOf('function islaShareMarkup(')));
+const origin='https://islaviva-rd.pages.dev',article=origin+'/de/noticias/test.html?x=1&y=2',title='News & "Test" <script>';
+const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const context=vm.createContext({URL,location:{origin},navigator:{share:()=>{}},escape});
+vm.runInContext(code,context);
+const buttons={es:['Copiar enlace','Compartir'],de:['Link kopieren','Teilen'],en:['Copy link','Share'],fr:['Copier le lien','Partager'],ht:['Kopye lyen','Pataje']};
+for(const [locale,labels] of Object.entries(buttons)){
+ const html=context.islaShareMarkup(title,article,locale,escape);
+ const entries=[...html.matchAll(/<a class="share-icon share-([^"]+)" aria-label="([^"]+)" title="([^"]+)" href="([^"]+)" target="_blank" rel="noopener noreferrer">(<svg[\s\S]+?<\/svg>)<\/a>/g)];
+ assert.equal(entries.length,4);
+ const urls=entries.map(e=>new URL(e[4].replaceAll('&amp;','&')));
+ assert.deepEqual(entries.map(e=>e[1]),['whatsapp','facebook','x','telegram']);
+ assert.deepEqual(entries.map(e=>e[2]),['WhatsApp','Facebook','X','Telegram']);
+ assert.equal(urls[0].searchParams.get('text'),title+' '+article);
+ assert.equal(urls[1].searchParams.get('u'),article);
+ assert.equal(urls[2].searchParams.get('text'),title);
+ assert.equal(urls[2].searchParams.get('url'),article);
+ assert.equal(urls[3].searchParams.get('url'),article);
+ assert.equal(urls[3].searchParams.get('text'),title);
+ assert.ok(html.includes('aria-label="'+labels[0]+'" title="'+labels[0]+'"'));
+ assert.ok(html.includes('aria-label="'+labels[1]+'" title="'+labels[1]+'"'));
+ assert.ok(html.includes('data-share-copy="'+escape(article)+'"'));
+ assert.ok(html.includes('data-share-native="'+escape(article)+'"'));
+ assert.equal((html.match(/<svg /g)||[]).length,6);
+ assert.ok(!html.includes('<script>'));
+ context.navigator.share=undefined;
+ assert.equal((context.islaShareMarkup(title,article,locale,escape).match(/<svg /g)||[]).length,5);
+ context.navigator.share=()=>{};
+ console.log('PASS '+locale+' — platform icons, escaped links, tooltips, copy and optional native share');
+}
+assert.equal(context.islaShareMarkup(title,'javascript:alert(1)','es',escape),'');

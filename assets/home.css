@@ -378,3 +378,17 @@ body.city-chooser-open{overflow:hidden}
  .quick-price strong{font-size:clamp(18px,5vw,25px)}
  .quick-icon{font-size:40px}
 }
+
+/* Recognizable sharing controls, touch-friendly and accessible without visible labels. */
+.isla-share>strong{font-size:12px;font-weight:750}
+.isla-share-actions{gap:5px;margin-top:7px;align-items:center}
+.isla-share-actions .share-icon{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;padding:0;border:1px solid transparent;border-radius:10px;color:#fff;transition:filter .15s ease,box-shadow .15s ease}
+.isla-share-actions .share-icon svg{width:24px;height:24px;display:block;flex:none;pointer-events:none}
+.isla-share-actions .share-whatsapp{background:#087e4d}
+.isla-share-actions .share-facebook{background:#1877f2}
+.isla-share-actions .share-x{background:#151515}
+.isla-share-actions .share-telegram{background:#087ba9}
+.isla-share-actions .share-copy,.isla-share-actions .share-native{background:#edf5f2;color:#24574e;border-color:#c5dcd3}
+.isla-share-actions .share-icon:hover{filter:brightness(.91);box-shadow:0 2px 6px #0002}
+.isla-share-actions .share-icon:focus-visible{outline:2px solid #1b6b59;outline-offset:3px}
+.isla-share output:empty{display:none}
