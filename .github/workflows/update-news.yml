@@ -83,6 +83,13 @@ jobs:
         continue-on-error: true
         run: |
           python -m unittest discover -s tests -p test_fuel_updater.py -v
+          # Ubuntu runner images may omit the Poppler PDF converter.
+          # Reuse the current job and install only when the executable is missing.
+          if ! command -v pdftotext >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends poppler-utils
+          fi
+          command -v pdftotext >/dev/null
           python scripts/update_fuel_prices.py
       - name: Daily East-region RSS candidate audit (no live import)
         id: east_audit
