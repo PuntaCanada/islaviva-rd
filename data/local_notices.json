@@ -1,14 +1,44 @@
 {
-  "updated": "2026-12-18T13:53:00.398036+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-18T18:55:16.197550+00:00",
+  "sources_checked": 5,
   "sources_configured": 9,
   "failed_feeds": [
+    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
+    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
+    {
+      "kind": "power",
+      "title": "ETED fortalece la red eléctrica del Distrito Nacional con nueva subestación de RD$544 millones en Villa Consuelo",
+      "preview": "La instalación de 138 kV utiliza equipos aislados en gas y amplía la capacidad de transmisión en el Gran Santo Domingo. Contenido publicado originalmente en AtaRDecer. Para leer la nota",
+      "url": "https://atardecer.com.do/eted-subestacion-villa-consuelo/",
+      "source": "Atardecer",
+      "published": "2026-12-18T17:12:39+00:00",
+      "regions": [
+        "Santo Domingo"
+      ],
+      "status": "published_unverified",
+      "resolved_feed_url": "https://atardecer.com.do/feed/",
+      "feed_url": "https://atardecer.com.do/feed/"
+    },
+    {
+      "kind": "power",
+      "title": "EDEEste fortalece el servicio eléctrico en Higüey con la puesta en servicio de un nuevo circuito.",
+      "preview": "La nueva infraestructura beneficia a 7,585 clientes, elimina las condiciones de congestión del circuito HI3804 y fortalece la capacidad y confiabilidad de la red eléctrica del municipio",
+      "url": "https://edeeste.com.do/edeeste-fortalece-el-servicio-electrico-en-higuey-con-la-puesta-en-servicio-de-un-nuevo-circuito/",
+      "source": "EDEEste",
+      "published": "2026-12-18T14:03:14+00:00",
+      "regions": [
+        "Higüey"
+      ],
+      "status": "published_unverified",
+      "resolved_feed_url": "https://edeeste.com.do/feed/",
+      "feed_url": "https://edeeste.com.do/feed/"
+    },
     {
       "kind": "power",
       "title": "EDEEste pone en servicio nuevos circuitos para descargar los alimentadores HAMO02 y HAMO06 y mejorar la calidad del servicio eléctrico",
@@ -32,7 +62,7 @@
         "start_date": "2026-12-14",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-18T13:53:00.398036+00:00"
+        "checked": "2026-12-18T18:55:16.197550+00:00"
       },
       {
         "source": "EDESUR",
@@ -40,7 +70,7 @@
         "start_date": "2026-12-12",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-18T13:53:00.398036+00:00"
+        "checked": "2026-12-18T18:55:16.197550+00:00"
       }
     ],
     "schedules": [],
@@ -62,6 +92,6 @@
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-18T13:53:00.398036+00:00"
+    "checked": "2026-12-18T18:55:16.197550+00:00"
   }
 }
