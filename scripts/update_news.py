@@ -11,6 +11,7 @@ import json
 import pathlib
 import os
 import urllib.parse
+import urllib.error
 import uuid
 import urllib.request
 from refresh_parallel import grouped_map
@@ -193,8 +194,10 @@ if out.exists():
                 previews_by_url[canonical_url(old["url"])]=(old.get("preview"),old["preview_translations"])
     except (ValueError,KeyError,OSError):
         pass
+translation_deferred = False
 def translate_batch(texts):
-    if not API_KEY or not texts:
+    global translation_deferred
+    if translation_deferred or not API_KEY or not texts:
         return {}
     url="https://api.cognitive.microsofttranslator.com/translate?api-version=3.0&from=es"+ "".join("&to="+lang for lang in LANGUAGES)
     data=json.dumps([{"text":t} for t in texts],ensure_ascii=False).encode("utf-8")
@@ -210,7 +213,19 @@ def translate_batch(texts):
         with urllib.request.urlopen(request,timeout=25) as response:
             result=json.load(response)
     except Exception as exc:
-        print("Translation service unavailable:",type(exc).__name__)
+        # Keep imported headlines and cached translations; do not hammer a
+        # failing provider with the remaining title/preview batches.
+        translation_deferred = True
+        status = f" HTTP {exc.code}" if isinstance(exc, urllib.error.HTTPError) else ""
+        print(f"::warning::Translation deferred for this import: {type(exc).__name__}{status}")
+        return {}
+    if not isinstance(result, list) or len(result) != len(texts) or any(
+        not isinstance(row, dict) or not isinstance(row.get("translations"), list)
+        or any(not isinstance(tr, dict) or not isinstance(tr.get("text"), str)
+               for tr in row["translations"]) for row in result
+    ):
+        translation_deferred = True
+        print("::warning::Translation deferred for this import: unexpected response format")
         return {}
     parsed={}
     for idx,row in enumerate(result):
@@ -264,28 +279,34 @@ else:
     pending=[entry for entry in latest if len(entry.get("translations",{}))!=len(LANGUAGES)]
     if API_KEY and pending:
         for start in range(0,len(pending),8):
+            if translation_deferred:
+                break
             batch=pending[start:start+8]
             budget_cost=sum(len(x["title"]) for x in batch)*len(LANGUAGES)
             if accounting["characters"]+budget_cost>TRANSLATION_BUDGET:
                 print("Monthly translation budget cap reached")
                 break
+            # Reserve attempted characters even on an ambiguous network error:
+            # the provider may have processed the request before disconnecting.
+            accounting["characters"]+=budget_cost
             translated=translate_batch([x["title"] for x in batch])
             if translated:
                 for idx,languages in translated.items():
                     batch[idx]["translations"]={**batch[idx].get("translations",{}),
                                                 **filter_title_translations(batch[idx]["title"],languages)}
-                accounting["characters"]+=budget_cost
     preview_pending=[entry for entry in latest if entry.get("preview") and len(entry.get("preview_translations",{}))!=len(LANGUAGES)]
     if API_KEY and preview_pending:
         for start in range(0,len(preview_pending),8):
+            if translation_deferred:
+                break
             batch=preview_pending[start:start+8]
             estimated=sum(len(e["preview"]) for e in batch)*len(LANGUAGES)
             if accounting["characters"]+estimated>TRANSLATION_BUDGET:break
+            accounting["characters"]+=estimated
             converted=translate_batch([e["preview"] for e in batch])
             if converted:
                 for idx,values in converted.items():
-                    batch[idx]["preview_translations"]=values
-                accounting["characters"]+=estimated
+                    batch[idx]["preview_translations"]={**batch[idx].get("preview_translations", {}), **values}
     if API_KEY:
         USAGE_FILE.write_text(json.dumps(accounting,indent=2)+"\n",encoding="utf-8")
     totals={lang:sum(bool(entry.get("translations",{}).get(lang)) for entry in latest) for lang in LANGUAGES}

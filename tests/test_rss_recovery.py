@@ -66,3 +66,54 @@ class ImportSafetyTests(unittest.TestCase):
             self.assertEqual(result["source_status"],"no_recent_articles")
             self.assertEqual(result["source_diagnostics"]["feeds_successful"],0)
             self.assertEqual(result["source_diagnostics"]["feeds_reachable"],18)
+
+
+class TranslationOutageTests(unittest.TestCase):
+    def test_http_failure_defers_remaining_batches_and_preserves_news(self):
+        import datetime as dt
+        import email.utils
+        import json
+        import os
+        import runpy
+        import shutil
+        import tempfile
+        import urllib.error
+        import urllib.request
+        import xml.etree.ElementTree as ET
+        from unittest.mock import patch
+        import refresh_parallel, pilot_archive
+
+        root = pathlib.Path(__file__).resolve().parents[1]
+        now = dt.datetime.now(dt.timezone.utc)
+        title = "Reabren carretera tras finalizar obras de pavimentación"
+        preview = "Las autoridades informaron que la carretera ya está abierta al tránsito."
+        link = "https://diariolibre.com/noticias/example-road"
+        feed = ET.fromstring(f"<rss><channel><item><title>{title}</title><link>{link}</link>"
+                             f"<description>{preview}</description><pubDate>{email.utils.format_datetime(now)}</pubDate>"
+                             "</item></channel></rss>")
+        cached = {"de": "Straße nach Bauarbeiten wieder geöffnet"}
+        for error in (urllib.error.HTTPError("https://example.org", 429, "rate", {}, None),
+                      TimeoutError("network timeout")):
+            with self.subTest(error=type(error).__name__), tempfile.TemporaryDirectory() as directory:
+                target = pathlib.Path(directory)
+                (target / "scripts").mkdir()
+                (target / "data").mkdir()
+                shutil.copyfile(root / "scripts/update_news.py", target / "scripts/update_news.py")
+                snapshot = target / "data/news.json"
+                snapshot.write_text(json.dumps({"items": [{"title": title, "url": link,
+                    "translations": cached}]}))
+                with patch.dict(os.environ, {"AZURE_TRANSLATOR_KEY": "test-not-a-real-key"}), patch.object(
+                    refresh_parallel, "grouped_map", lambda records,*args,**kwargs:
+                        [(feed,None)] + [(None, ValueError("fixture"))]*(len(records)-1)
+                ), patch.object(pilot_archive,"fetch_pilot",return_value=[]), patch.object(
+                    pilot_archive,"fetch_rotation",return_value=[]
+                ), patch.object(urllib.request,"urlopen",side_effect=error) as request:
+                    runpy.run_path(str(target / "scripts/update_news.py"))
+                self.assertEqual(request.call_count, 1, "preview must not retry a failed title request")
+                result = json.loads(snapshot.read_text())
+                self.assertEqual(len(result["items"]), 1)
+                self.assertEqual(result["items"][0]["translations"], cached)
+                self.assertEqual(result["items"][0]["preview"], preview)
+                self.assertEqual(result["source_diagnostics"]["feeds_successful"], 1)
+                self.assertEqual(json.loads((target / "data/translation_usage.json").read_text())["characters"],
+                                 len(title)*4)
