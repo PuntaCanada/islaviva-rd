@@ -1,0 +1,31 @@
+import {readFileSync} from 'node:fs';
+import {strict as assert} from 'node:assert';
+import vm from 'node:vm';
+const js=readFileSync('assets/home-app.js','utf8');
+const code=js.slice(js.indexOf('function renderFuelPrices(){'),js.indexOf('async function loadFuelPrices(){'));
+const labels={es:'Tráfico en directo',de:'Live-Verkehr',en:'Live traffic',fr:'Trafic en direct',ht:'Trafik an dirèk'};
+for(const [lang,label] of Object.entries(labels)){
+ const html=readFileSync(lang==='es'?'index.html':lang+'/index.html','utf8');
+ const pos=id=>html.indexOf('id="'+id+'"');
+ assert.ok(pos('actualidad')<pos('verkehr')&&pos('verkehr')<pos('alltag'));
+ assert.ok(pos('traffic-quick-link')<pos('actualidad')&&pos('fuel-quick-link')<pos('actualidad'));
+ assert.ok(html.includes('href="#verkehr" data-t="trafficlink">🚗 '+label));
+ assert.match(html,/id="fuel-quick-link" href="#kraftstoff"/);
+ assert.equal((html.match(/id="kraftstoff"/g)||[]).length,1);
+ const elements=new Map();
+ const document={getElementById(id){if(!elements.has(id))elements.set(id,{textContent:'',innerHTML:'',hidden:true});return elements.get(id)}};
+ const t={regular:'Regular',premium:'Premium',gallon:'per gallon',valid:'Valid',outdated:'Outdated',loading:'Loading'};
+ const context=vm.createContext({document,lang,tfTranslations:{[lang]:t},fuelPricesData:{valid_from:'2000-01-01',valid_until:'2099-12-31',regular:317.5,premium:362.1},fuelPricesFailed:false,fuelUsdDopRate:null,esc:String});
+ vm.runInContext(code+'\nrenderFuelPrices()',context);
+ const el=document.getElementById('fuel-quick-value');
+ assert.equal(el.hidden,false);
+ assert.ok(el.textContent.includes('Regular RD$ '+(317.5).toLocaleString(lang,{minimumFractionDigits:2,maximumFractionDigits:2})));
+ assert.ok(el.textContent.includes('Premium RD$ ')&&el.textContent.includes('per gallon'));
+ context.fuelPricesData.valid_until='2000-01-02';
+ vm.runInContext('renderFuelPrices()',context);
+ assert.equal(el.hidden,true);assert.equal(el.textContent,'');
+ context.fuelPricesData=null;
+ vm.runInContext('renderFuelPrices()',context);
+ assert.equal(el.hidden,true);
+ console.log('PASS '+lang+' — news first, quick links, localized price, expired/missing price hidden');
+}
