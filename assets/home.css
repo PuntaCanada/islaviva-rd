@@ -340,3 +340,41 @@ body.city-chooser-open{overflow:hidden}
  .status-links .status-priority{padding:8px}
  #verkehr,#kraftstoff{scroll-margin-top:120px}
 }
+
+/* Daily dashboard: legible values, recognizable icons, no extra data requests. */
+.status-inner{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2.7fr);gap:20px;align-items:center}
+.status-intro{width:auto;min-width:0}
+.status-links{display:grid;grid-template-columns:minmax(0,1.65fr) repeat(2,minmax(0,.67fr));gap:7px;width:100%;align-items:stretch}
+.status-links a{min-width:0;white-space:normal;overflow-wrap:anywhere;justify-content:center;text-align:center}
+.status-links .status-priority{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;gap:12px;padding:13px;border-radius:16px}
+#fuel-quick-link{grid-row:span 2;background:#fff3d8;color:#24433d;border:1px solid #e4bb73;box-shadow:0 3px 12px #163c3020}
+.statusbar.weather-night #fuel-quick-link,.statusbar.weather-dusk #fuel-quick-link{background:#fff3d8;color:#24433d;border-color:#e4bb73}
+.quick-icon{font-size:clamp(34px,4vw,48px);line-height:1;flex:none}
+.fuel-quick-content{min-width:0;flex:1}
+.quick-title{font-size:15px;line-height:1.25;font-weight:850}
+#fuel-quick-value{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 13px;margin-top:8px;font-size:12px;line-height:1.25}
+.quick-price{display:flex;flex-direction:column;gap:4px;min-width:0}
+.quick-price strong{font:800 clamp(16px,1.65vw,24px)/1.12 Manrope,sans-serif;letter-spacing:-.7px;overflow-wrap:normal}
+.quick-unit{grid-column:1/-1;font-size:11px;color:#526456}
+#traffic-quick-link{grid-column:span 2;background:#e4f4ed;color:#174e40;border-color:#9fcabb}
+.statusbar.weather-night #traffic-quick-link,.statusbar.weather-dusk #traffic-quick-link{background:#e4f4ed;color:#174e40;border-color:#9fcabb}
+#traffic-quick-link .quick-icon{font-size:36px}
+.status-links .status-priority:hover{box-shadow:0 3px 14px #0002;filter:brightness(.98)}
+.status-links a:focus-visible{outline:3px solid #cf8d34;outline-offset:3px}
+.statusbar.weather-night .weather-info small,.statusbar.weather-dusk .weather-info small{color:#e1edf6}
+#actualidad #news-feed-health{margin:0 0 12px;padding:0;border:0;border-radius:0;background:transparent;color:#4b6c5e;font-size:12px;line-height:1.45}
+#actualidad #news-feed-health[data-status="stale"],#actualidad #news-feed-health[data-status="partial"],#actualidad #news-feed-health[data-status="empty"],#actualidad #news-feed-health[data-status="unknown"]{color:#825415}
+@media(max-width:980px){
+ .status-inner{grid-template-columns:1fr}
+ .status-links{grid-template-columns:minmax(0,1.6fr) repeat(2,minmax(0,.7fr))}
+ .quick-price strong{font-size:23px}
+}
+@media(max-width:600px){
+ .status-inner{gap:10px}
+ .status-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #fuel-quick-link{grid-row:auto;grid-column:1/-1}
+ #traffic-quick-link{grid-column:1/-1}
+ .status-links .status-priority{padding:10px 12px;gap:12px}
+ .quick-price strong{font-size:clamp(18px,5vw,25px)}
+ .quick-icon{font-size:40px}
+}
