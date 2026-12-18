@@ -22,7 +22,8 @@ UTC=dt.timezone.utc
 NOW=dt.datetime.now(UTC)
 SOURCES=[
  ("EDEEste","power","https://edeeste.com.do/feed/","edeeste.com.do"),
- ("EDEEste","power","https://www.edeeste.gob.do/feed/","edeeste.gob.do"),
+ # The legacy .gob.do endpoint returns the same 10 articles as .com.do,
+ # all with .com.do article URLs. Use the already-configured canonical feed.
  ("EDENORTE","power","https://edenorte.com.do/feed/","edenorte.com.do"),
  ("EDESUR","power","https://www.edesur.com.do/feed/","edesur.com.do"),
  ("Atardecer","power","https://atardecer.com.do/feed/","atardecer.com.do"),
@@ -175,3 +176,4 @@ def main():
  OUT.parent.mkdir(exist_ok=True)
  OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 if __name__=="__main__":main()
+

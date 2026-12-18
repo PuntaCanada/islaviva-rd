@@ -17,7 +17,7 @@ from refresh_parallel import grouped_map
 from pilot_archive import fetch_pilot, fetch_rotation
 from check_data_freshness import failed_news_snapshot
 import xml.etree.ElementTree as ET
-from news_quality import category_for, region_mentions, canonical_url, select_stories, validate_news, cached_title_translations, trustworthy_regions, filter_title_translations, feed_health, news_diagnostics
+from news_quality import category_for, region_mentions, canonical_url, select_stories, validate_news, cached_title_translations, trustworthy_regions, filter_title_translations, feed_health, news_diagnostics, rss_candidates, rss_feed_detail
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 UTC = dt.timezone.utc
@@ -100,6 +100,8 @@ def rss_image(node):
 items = {}
 successful_feeds = 0
 failed_feeds = []
+feed_details = []
+reachable_feeds = 0
 def fetch_feed(record):
     source, feed_url, category, allowed_domain = record
     req = urllib.request.Request(feed_url, headers={
@@ -107,6 +109,9 @@ def fetch_feed(record):
         "Accept": "application/rss+xml, application/xml, text/xml",
     })
     with urllib.request.urlopen(req, timeout=10) as response:
+        p=urllib.parse.urlsplit(response.geturl())
+        if p.scheme!="https" or p.hostname not in (allowed_domain,"www."+allowed_domain) or p.username or p.password or p.port is not None:
+            raise ValueError("Unexpected RSS redirect")
         content = response.read(2_000_001)
     if len(content)>2_000_000:
         raise ValueError("Oversized RSS")
@@ -120,22 +125,15 @@ for (source, feed_url, category, allowed_domain),(tree,error) in zip(
     try:
         if error is not None:
             raise error
+        reachable_feeds += 1
+        candidates = rss_candidates(tree, allowed_domain, NOW)
+        detail = rss_feed_detail(source, feed_url, candidates, NOW)
+        feed_details.append(detail)
+        if not candidates:
+            failed_feeds.append({"source":source,"url":feed_url,"reason":"NoUsableRecentItems"})
+            continue
         successful_feeds += 1
-        for node in tree.findall(".//item")[:35]:
-            title = " ".join((node.findtext("title") or "").split())[:180]
-            url = (node.findtext("link") or "").strip()
-            p = urllib.parse.urlparse(url)
-            if not title or p.scheme != "https" or not p.hostname or (p.hostname!=allowed_domain and p.hostname!="www."+allowed_domain):
-                continue
-            try:
-                published = email.utils.parsedate_to_datetime(node.findtext("pubDate") or "")
-                if published.tzinfo is None:
-                    published = published.replace(tzinfo=UTC)
-                published = published.astimezone(UTC)
-            except (ValueError, TypeError, IndexError):
-                continue
-            if published > NOW + dt.timedelta(minutes=30) or NOW - published > MAX_AGE:
-                continue
+        for node, title, url, published in candidates:
             summary=node.findtext("description") or ""
             preview=clean_preview(summary)
             # RSS categories are publisher-provided metadata, not article text.
@@ -155,6 +153,7 @@ for (source, feed_url, category, allowed_domain),(tree,error) in zip(
                 items[key] = entry
     except Exception as exc:
         failed_feeds.append({"source":source,"url":feed_url,"reason":type(exc).__name__})
+        feed_details.append({"source":source,"url":feed_url,"usable_items":0,"newest_published":None,"status":"unavailable"})
         print(f"RSS feed unavailable: {feed_url}: {type(exc).__name__} {exc}")
 # The pilot is supplemental, not a successful direct RSS import.
 # Preserve richer direct feed records and use the same classification/translation pipeline.
@@ -189,9 +188,9 @@ if out.exists():
         existing=json.loads(out.read_text(encoding="utf-8"))
         for old in existing.get("items",[]):
             if isinstance(old.get("translations"),dict):
-                translations_by_url[old["url"]]=(old.get("title", ""), old["translations"])
-            if isinstance(old.get("preview_translations"),dict) and old.get("preview")==next((e.get("preview") for e in items.values() if e["url"]==old["url"]),""):
-                previews_by_url[old["url"]]=old["preview_translations"]
+                translations_by_url[canonical_url(old["url"])]=(old.get("title", ""), old["translations"])
+            if isinstance(old.get("preview_translations"),dict):
+                previews_by_url[canonical_url(old["url"])]=(old.get("preview"),old["preview_translations"])
     except (ValueError,KeyError,OSError):
         pass
 def translate_batch(texts):
@@ -233,6 +232,10 @@ if successful_feeds == 0:
     except (OSError,ValueError):
         prior={}
     data=failed_news_snapshot(prior,failed_feeds,len(FEEDS),NOW)
+    if reachable_feeds:
+        data["source_status"]="no_recent_articles"
+    data["source_diagnostics"].update(feeds_reachable=reachable_feeds, feeds_with_fresh_headlines=0)
+    data["feed_details"]=feed_details
     if pilot_archive:
         data["pilot_archive"] = pilot_archive
     tmp=out.with_suffix(".tmp")
@@ -250,12 +253,14 @@ else:
     print("Selected publisher distribution:", source_counts)
     # Only translate new stories, reusing existing translations.
     for entry in latest:
-        if entry["url"] in translations_by_url:
-            old_title, saved_translations=translations_by_url[entry["url"]]
+        key=canonical_url(entry["url"])
+        if key in translations_by_url:
+            old_title, saved_translations=translations_by_url[key]
             entry["translations"]={**entry.get("translations", {}), **cached_title_translations(old_title, entry["title"], saved_translations)}
     for entry in latest:
-        if entry["url"] in previews_by_url:
-            entry["preview_translations"]=previews_by_url[entry["url"]]
+        old_preview, saved=previews_by_url.get(canonical_url(entry["url"]),(None,{}))
+        if entry.get("preview") and old_preview==entry["preview"]:
+            entry["preview_translations"]={lang:text for lang,text in saved.items() if lang in LANGUAGES and isinstance(text,str) and text.strip()}
     pending=[entry for entry in latest if len(entry.get("translations",{}))!=len(LANGUAGES)]
     if API_KEY and pending:
         for start in range(0,len(pending),8):
@@ -289,7 +294,13 @@ else:
             "source_status": feed_health(successful_feeds, len(FEEDS), len(latest)),
             "source_diagnostics": news_diagnostics(latest, successful_feeds, len(FEEDS)),
             "failed_feeds": failed_feeds,
+            "feed_details": feed_details,
+            "last_attempt": NOW.isoformat(),
             "items": latest, "pilot_archive": pilot_archive}
+    data["source_diagnostics"].update(feeds_reachable=reachable_feeds, feeds_with_fresh_headlines=sum(d["status"]=="fresh" for d in feed_details))
     validate_news(data["items"], NOW)
-    out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp=out.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(out)
     print(f"Successfully fetched {successful_feeds}/{len(FEEDS)} feeds; {len(latest)} recent headlines")
+

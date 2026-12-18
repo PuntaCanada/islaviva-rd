@@ -724,7 +724,7 @@ function renderNewsFeedHealth(){
  const importedAt=Date.parse(meta.updated||'');
  // Hourly scheduled import: warn after three hours, never imply realtime.
  const stale=!Number.isFinite(importedAt)||importedAt>Date.now()+30*60*1000||
-             Date.now()-importedAt>3*60*60*1000;
+             Date.now()-importedAt>3*60*60*1000||diag.feeds_with_fresh_headlines===0;
  const status=stale?'stale':
               meta.source_status==='ok'&&validCounts&&ok===total?'complete':
               meta.source_status==='partial'&&validCounts?'partial':
@@ -749,6 +749,9 @@ function renderNewsFeedHealth(){
  const details=document.createElement('span');
  const terms=[healthLabels[2]+': '+sourceStatusText];
  if(validCounts)terms.push(ok+'/'+total+' '+l.feeds);
+ const freshCount=diag.feeds_with_fresh_headlines;
+ const freshLabel={es:'con titulares en las últimas 6 h',de:'mit Meldungen in den letzten 6 Std.',en:'with headlines in the last 6 h',fr:'avec des titres depuis 6 h',ht:'ak tit nan 6 dènye èdtan'}[lang];
+ if(Number.isInteger(freshCount)&&validCounts&&freshCount>=0&&freshCount<=total)terms.push(freshCount+'/'+total+' '+freshLabel);
  if(publishers!==null)terms.push(publishers+' '+l.publishers);
  if(Array.isArray(meta.items))terms.push(meta.items.filter(n=>!n.worker_pilot).length+' '+l.items);
  if(timestamp)terms.push(l.updated+': '+timestamp);
@@ -978,17 +981,18 @@ function mergePilotNews(base, pilot, now=Date.now()){
  const age=v=>now-Date.parse(v||'');
  const validAge=(v,max)=>Number.isFinite(age(v))&&age(v)>=-1800000&&age(v)<=max;
  const hosts={'eldia.com.do':'El Día','bavarodigital.net':'Bávaro Digital'};
- const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^utm_/i.test(k)||['fbclid','gclid'].includes(k))u.searchParams.delete(k);return u.href.replace(/\/$/,'')}catch{return ''}};
+ const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid|mc_)/i.test(k))u.searchParams.delete(k);u.searchParams.sort();return u.href.replace(/\/$/,'')}catch{return ''}};
  const original=base&&Array.isArray(base.items)?{...base,items:[...base.items]}:{updated:null,source_status:'unknown',items:[]};
  if(!pilot||pilot.pilot!==true||pilot.stale!==false||!['ok','partial'].includes(pilot.source_status)||!validAge(pilot.updated,3600000)||!validAge(pilot.last_attempt,3600000)||!Array.isArray(pilot.items)||!Array.isArray(pilot.sources))return original;
  const available=new Set(pilot.sources.filter(s=>s&&s.ok===true&&Object.values(hosts).includes(s.source)).map(s=>s.source));
  if(!available.size)return original;
- const fresh=[], dates=[];
+ const fresh=[], dates=[], newestBySource=new Map();
  const seen=new Set(original.items.map(n=>key(n?.url)).filter(Boolean));
  for(const n of pilot.items.slice(0,40)){
   if(!n||typeof n.title!=='string'||!n.title.trim()||n.title.length>180||typeof n.url!=='string'||n.url.length>2000||!validAge(n.published,48*3600000))continue;
   const k=key(n.url);if(!k||hosts[new URL(k).hostname]!==n.source||!available.has(n.source))continue;
   const published=new Date(Date.parse(n.published)).toISOString();dates.push(Date.parse(published));
+  newestBySource.set(n.source,Math.max(newestBySource.get(n.source)||0,Date.parse(published)));
   if(seen.has(k)){original.items=mergeWorkerTitleTranslations(original.items,k,n,key);continue;}
   const normalized=n.title.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
   const regions=Object.entries({'Higüey':/\bhiguey\b/,'Punta Cana':/\b(?:punta cana|bavaro|veron|cap cana)\b/,'Santo Domingo':/\bsanto domingo\b/,'Santiago':/\bsantiago de los caballeros\b/,'La Romana':/\bla romana\b/,'Puerto Plata':/\bpuerto plata\b/,'Samaná':/\bsamana\b/}).filter(([,re])=>re.test(normalized)).map(([city])=>city);
@@ -996,12 +1000,12 @@ function mergePilotNews(base, pilot, now=Date.now()){
  }
  const newest=Math.max(...dates);
  if(!Number.isFinite(newest)||now-newest>6*3600000)return original;
- return {...original,items:[...original.items,...fresh],worker_pilot:{updated:pilot.updated,newest_published:new Date(newest).toISOString(),sources:available.size,added:fresh.length}};
+ return {...original,items:[...original.items,...fresh],worker_pilot:{updated:pilot.updated,newest_published:new Date(newest).toISOString(),sources:[...newestBySource.values()].filter(stamp=>now-stamp<=6*3600000).length,added:fresh.length}};
 }
 function mergeRotationNews(base, rotation, now=Date.now()){
  const hosts={'diariolibre.com':'Diario Libre','puntacanapost.com':'Punta Cana Post','hoy.com.do':'Hoy','eltiempo.com.do':'El Tiempo'};
  const age=(value,max)=>{const a=now-Date.parse(value||'');return Number.isFinite(a)&&a>=-1800000&&a<=max};
- const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid|mc_)/i.test(k))u.searchParams.delete(k);return u.href.replace(/\/$/,'')}catch{return ''}};
+ const key=value=>{try{const u=new URL(value);if(u.protocol!=='https:'||u.username||u.password||u.port)return '';u.hash='';u.hostname=u.hostname.replace(/^www\./,'');for(const k of [...u.searchParams.keys()])if(/^(utm_|fbclid|gclid|mc_)/i.test(k))u.searchParams.delete(k);u.searchParams.sort();return u.href.replace(/\/$/,'')}catch{return ''}};
  const original=base&&Array.isArray(base.items)?{...base,items:[...base.items]}:{updated:null,source_status:'unknown',items:[]};
  if(!rotation||rotation.stale!==false||!['ok','partial'].includes(rotation.source_status)||rotation.rotation!==true||!Array.isArray(rotation.sources)||rotation.sources.length>4||!Array.isArray(rotation.items)||rotation.items.length>80)return original;
  const sources=Object.values(hosts).map(source=>{
@@ -1094,3 +1098,4 @@ setInterval(()=>{if(document.visibilityState==='visible'){if(newsFeedMetadata)re
 
 /* Network back-to-top standard */
 (()=>{if(document.querySelector('script[data-back-to-top]'))return;const s=document.createElement('script');s.src='/assets/back-to-top.js';s.dataset.backToTop='';document.head.append(s)})();
+

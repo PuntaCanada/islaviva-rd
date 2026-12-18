@@ -6,6 +6,7 @@ No paid model, account, external package, or remote service is required.
 """
 import datetime as dt
 import difflib
+import email.utils
 import re
 import unicodedata
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
@@ -233,6 +234,39 @@ def region_mentions(title):
     return [region for region, pats in REGION_PATTERNS.items()
             if any(p.search(t) for p in pats)]
 
+def rss_candidates(tree, domain, now, age_hours=48, limit=35):
+    """Only dated, same-publisher HTTPS headlines; reject ambiguous timezones."""
+    if tree.tag != "rss":
+        raise ValueError("Not an RSS document")
+    entries=[]
+    for node in tree.findall("./channel/item")[:limit]:
+        title=" ".join((node.findtext("title") or "").split())[:180]
+        url=(node.findtext("link") or "").strip()
+        try:
+            p=urlsplit(url)
+            if (not title or len(url)>2000 or p.scheme!="https" or p.username or p.password
+                    or p.port is not None or p.hostname not in (domain,"www."+domain)):
+                continue
+            published=email.utils.parsedate_to_datetime(node.findtext("pubDate") or "")
+            if published.tzinfo is None:
+                continue
+            published=published.astimezone(dt.timezone.utc)
+        except (ValueError,TypeError,IndexError,OverflowError):
+            continue
+        if not now-dt.timedelta(hours=age_hours)<=published<=now+dt.timedelta(minutes=30):
+            continue
+        entries.append((node,title,url,published))
+    return entries
+
+
+def rss_feed_detail(source, url, candidates, now):
+    newest=max((entry[3] for entry in candidates),default=None)
+    return {"source":source,"url":url,"usable_items":len(candidates),
+            "newest_published":newest.isoformat() if newest else None,
+            "status":"fresh" if newest and now-newest<=dt.timedelta(hours=6)
+                     else "delayed" if newest else "no_recent_articles"}
+
+
 def feed_health(successful, total, article_count):
     """Distinguish complete, partial and empty imports truthfully."""
     if not 0 <= successful <= total or total < 1 or article_count < 0:
@@ -269,7 +303,7 @@ def canonical_url(url):
              if not k.lower().startswith(("utm_", "fbclid", "gclid", "mc_"))]
     path = parts.path.rstrip("/") or "/"
     return urlunsplit((parts.scheme.lower(), parts.netloc.lower().removeprefix("www."),
-                       path, urlencode(query), ""))
+                       path, urlencode(sorted(query,key=lambda pair: pair[0])), ""))
 
 def headline_tokens(title):
     return [w for w in normalize(title).split()
@@ -282,7 +316,7 @@ def is_near_duplicate(left, right):
         return True
     a, b = headline_tokens(left["title"]), headline_tokens(right["title"])
     if len(a) < 5 or len(b) < 5:
-        return False
+        return len(a)>=3 and a==b and left.get("source")==right.get("source")
     sa, sb = set(a), set(b)
     overlap = len(sa & sb) / max(1, len(sa | sb))
     # At least 4 shared meaningful words and very high similarity.
@@ -357,3 +391,4 @@ def validate_news(items, now, age_hours=48):
         published = dt.datetime.fromisoformat(entry["published"])
         assert now - dt.timedelta(hours=age_hours, minutes=5) <= published <= now + dt.timedelta(minutes=30), "stale or future news"
     return True
+

@@ -10,10 +10,10 @@ class PilotArchiveTests(unittest.TestCase):
         self.now = dt.datetime(2026, 12, 15, 0, 10, tzinfo=dt.timezone.utc)
         self.stamp = self.now.isoformat()
         self.item = dict(title="Noticias de Higüey", url="https://eldia.com.do/story/", source="El Día", published=(self.now-dt.timedelta(minutes=20)).isoformat())
-        self.data = dict(pilot=True, stale=False, source_status="ok", updated=self.stamp, last_attempt=self.stamp, sources=[dict(source="El Día", ok=True)], items=[self.item])
+        self.data = dict(pilot=True, stale=False, source_status="ok", updated=self.stamp, last_attempt=self.stamp, sources=[dict(source="El Día", ok=True)], items=[{**self.item,"translations":{}}])
 
     def test_valid(self):
-        self.assertEqual(pilot_candidates(self.data, self.now), [self.item])
+        self.assertEqual(pilot_candidates(self.data, self.now), [{**self.item,"translations":{}}])
 
     def test_duplicates(self):
         self.data["items"] *= 2
@@ -48,10 +48,11 @@ class PilotArchiveTests(unittest.TestCase):
         class Opener:
             def __init__(self, body): self.body = body
             def open(self, request, timeout): return Reply(self.body)
-        self.assertEqual(fetch_pilot(self.now, Opener(json.dumps(self.data).encode())), [self.item])
+        self.assertEqual(fetch_pilot(self.now, Opener(json.dumps(self.data).encode())), [{**self.item,"translations":{}}])
         self.assertEqual(fetch_pilot(self.now, Opener(b"x" * (MAX_BYTES + 1))), [])
         self.assertEqual(fetch_pilot(self.now, Opener(b"not json")), [])
 
 
 if __name__ == "__main__":
     unittest.main()
+

@@ -236,6 +236,38 @@ class NewsQualityTests(unittest.TestCase):
             "regional_publishers":{"El Día":1},
         })
 
+    def test_rss_requires_usable_dated_publisher_items(self):
+        import xml.etree.ElementTree as ET
+        import email.utils
+        from news_quality import rss_candidates, rss_feed_detail
+        now=dt.datetime(2026,12,18,5,tzinfo=dt.timezone.utc)
+        root=ET.Element("rss"); channel=ET.SubElement(root,"channel")
+        def add(url,hours,title="Titular correcto",dated=True):
+            item=ET.SubElement(channel,"item")
+            ET.SubElement(item,"title").text=title
+            ET.SubElement(item,"link").text=url
+            date=now-dt.timedelta(hours=hours)
+            ET.SubElement(item,"pubDate").text=email.utils.format_datetime(date) if dated else date.strftime("%a, %d %b %Y %H:%M:%S")
+        add("https://example.org/new",1)
+        add("https://example.org/delayed",24)
+        add("https://example.org/expired",49)
+        add("https://example.org/future",-1)
+        add("https://example.org/no-zone",2,dated=False)
+        add("https://user@example.org/credentials",1)
+        add("https://example.org:443/port",1)
+        add("https://other.org/wrong",1)
+        add("https://example.org/no-title",1,title="")
+        result=rss_candidates(root,"example.org",now)
+        self.assertEqual(len(result),2)
+        self.assertEqual(rss_feed_detail("Test","https://example.org/feed",result,now)["status"],"fresh")
+        self.assertEqual(rss_feed_detail("Test","https://example.org/feed",result[1:],now)["status"],"delayed")
+        self.assertEqual(rss_feed_detail("Test","https://example.org/feed",[],now)["status"],"no_recent_articles")
+
+    def test_canonical_query_order_and_tracking(self):
+        a="https://www.example.org/item/?id=45&lang=es&utm_source=x"
+        b="https://example.org/item?lang=es&id=45&mc_campaign=y"
+        self.assertEqual(canonical_url(a),canonical_url(b))
+
     def test_cached_news_structure(self):
         data=json.loads((ROOT/"data"/"news.json").read_text(encoding="utf-8"))
         self.assertIsInstance(data.get("items"), list)
@@ -246,3 +278,4 @@ class NewsQualityTests(unittest.TestCase):
 
 if __name__=="__main__":
     unittest.main()
+
