@@ -1,15 +1,42 @@
 {
-  "updated": "2026-12-18T00:39:21.103553+00:00",
+  "updated": "2026-12-18T06:36:08.368085+00:00",
   "sources_checked": 7,
-  "sources_configured": 10,
+  "sources_configured": 9,
   "failed_feeds": [
     "https://inapa.gob.do/noticias/feed/",
-    "https://www.edeeste.gob.do/feed/",
     "https://www.edesur.com.do/feed/"
   ],
   "retained_count": 0,
   "status": "published_not_live",
   "items": [
+    {
+      "kind": "power",
+      "title": "Estos son los sectores que estarán sin luz este viernes 18 de diciembre por trabajos de Edesur",
+      "preview": "Edesur programó cinco intervenciones en Santo Domingo, Bahoruco, San Juan y Peravia. Los primeros cortes comenzarán a las 9:00 a. m. Contenido publicado originalmente en AtaRDecer. Para",
+      "url": "https://atardecer.com.do/cortes-luz-edesur-viernes-18-diciembre-2026/",
+      "source": "Atardecer",
+      "published": "2026-12-18T04:00:00+00:00",
+      "regions": [
+        "Santo Domingo"
+      ],
+      "status": "published_unverified",
+      "resolved_feed_url": "https://atardecer.com.do/feed/",
+      "feed_url": "https://atardecer.com.do/feed/"
+    },
+    {
+      "kind": "power",
+      "title": "Estos son los sectores que estarán sin luz este viernes 18 de diciembre por trabajos de Edeeste",
+      "preview": "El programa contempla seis intervenciones en San Pedro de Macorís, el Distrito Nacional y la provincia Santo Domingo, a partir de las 8:20 a. m. Contenido publicado originalmente en Ata",
+      "url": "https://atardecer.com.do/cortes-luz-edeeste-viernes-18-diciembre-2026/",
+      "source": "Atardecer",
+      "published": "2026-12-18T04:00:00+00:00",
+      "regions": [
+        "Santo Domingo"
+      ],
+      "status": "published_unverified",
+      "resolved_feed_url": "https://atardecer.com.do/feed/",
+      "feed_url": "https://atardecer.com.do/feed/"
+    },
     {
       "kind": "power",
       "title": "EDEEste pone en servicio nuevos circuitos para descargar los alimentadores HAMO02 y HAMO06 y mejorar la calidad del servicio eléctrico",
@@ -47,7 +74,7 @@
         "start_date": "2026-12-14",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-18T00:39:21.103553+00:00"
+        "checked": "2026-12-18T06:36:08.368085+00:00"
       },
       {
         "source": "EDESUR",
@@ -55,11 +82,15 @@
         "start_date": "2026-12-12",
         "end_date": "2026-12-18",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-18T00:39:21.103553+00:00"
+        "checked": "2026-12-18T06:36:08.368085+00:00"
       }
     ],
     "schedules": [],
     "errors": [
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-19-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
+      },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-18-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
@@ -71,12 +102,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-16-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-15-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-18T00:39:21.103553+00:00"
+    "checked": "2026-12-18T06:36:08.368085+00:00"
   }
 }
