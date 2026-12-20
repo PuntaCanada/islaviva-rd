@@ -7,7 +7,7 @@ const root=process.cwd();
 const source=readFileSync(join(root,'index.html'),'utf8');
 const cfg=JSON.parse(readFileSync(join(root,'home-locales.json'),'utf8'));
 const locales=['de','en','fr','ht'];
-const textPattern=/<([a-z][\w-]*)\b([^>]*\b(?:data-t(?:-html)?|data-event-t|data-safety-t|data-excursion-t)="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/gi;
+const textPattern=/<([a-z][\w-]*)\b([^>]*\b(?:data-t(?:-html)?|data-event-t|data-safety-t|data-excursion-t|data-salud-t)="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/gi;
 const htmlSourceKeys=[...source.matchAll(textPattern)].map(m=>m[3]);
 const headPatterns={
  title:/<title>[^<]*<\/title>/,
@@ -36,6 +36,7 @@ function build(language){
   html=html.replaceAll('href="/'+page+'.html"','href="/'+language+'/'+page+'.html"');
  }
  html=html.replaceAll('href="/descubre/"','href="/'+language+'/descubre/"');
+ html=html.replaceAll('href="/salud/"','href="/'+language+'/salud/"');
  html=html.replaceAll('href="/eventos/"','href="/'+language+'/eventos/"');
  html=html.replace('href="/partners.html">Nuestros proyectos','href="/'+language+'/partners.html">'+({de:'Unsere Projekte',en:'Our projects',fr:'Nos projets',ht:'Pwojè nou yo'})[language]);
  html=html.replace('href="https://website-network-contact.marc-rosemann1.workers.dev/contact?project=islaviva-rd&amp;lang=es" style="color:inherit;text-decoration:underline;">Publicidad y contacto','href="https://website-network-contact.marc-rosemann1.workers.dev/contact?project=islaviva-rd&amp;lang='+language+'" style="color:inherit;text-decoration:underline;">'+({de:'Werbung &amp; Kontakt',en:'Advertising &amp; contact',fr:'Publicité et contact',ht:'Piblisite ak kontak'})[language]);
