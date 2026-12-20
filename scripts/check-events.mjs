@@ -27,3 +27,22 @@ for(const lang of ['es','de','en','fr','ht']){
  assert.equal((html.match(/id="eventos"/g)||[]).length,1);
 }
 console.log('PASS: event feed, date, city, genre, currency, expiry, unsafe URL rejection and five localized homepage integrations.');
+
+const base='https://islaviva-rd.pages.dev', sitemap=fs.readFileSync('sitemap.xml','utf8');
+for(const lang of ['es','de','en','fr','ht']){
+ const prefix=lang==='es'?'':lang+'/',page=fs.readFileSync(prefix+'eventos/index.html','utf8'),home=fs.readFileSync(prefix+'index.html','utf8'),url=base+'/'+prefix+'eventos/';
+ assert.ok(page.includes('<html lang="'+lang+'">'));
+ assert.ok(page.includes('<link rel="canonical" href="'+url+'">'));
+ assert.ok(page.includes('name="robots" content="index,follow"'));
+ assert.equal((page.match(/<h1\b/g)||[]).length,1);
+ assert.ok(page.includes('id="eventos" data-events-expanded'));
+ assert.ok(!page.includes('id="iv-event-page-link"'));
+ assert.ok(home.includes('id="iv-event-page-link" href="/'+prefix+'eventos/"'));
+ assert.ok(sitemap.includes('<loc>'+url+'</loc>'));
+ for(const target of ['es','de','en','fr','ht','x-default']){
+  const alt=base+'/'+(['es','x-default'].includes(target)?'':target+'/')+'eventos/';
+  assert.ok(page.includes('hreflang="'+target+'" href="'+alt+'"'));
+  assert.ok(sitemap.includes('<xhtml:link rel="alternate" hreflang="'+target+'" href="'+alt+'"/>'));
+ }
+}
+console.log('PASS: five indexable event landing pages, internal links, canonical, hreflang and sitemap.');

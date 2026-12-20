@@ -19,3 +19,11 @@
 @media(max-width:850px){.iv-event-filters{grid-template-columns:repeat(3,minmax(0,1fr))}.iv-event-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.iv-events{padding:27px 0}.iv-event-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.iv-event-grid{grid-template-columns:1fr}.iv-event-card{padding:14px}}
 @media(min-width:981px){.mainnav .navlinks{gap:9px 14px;flex-wrap:wrap;justify-content:flex-end;min-width:0}.mainnav .navinner{gap:16px}.mainnav .controls{flex-shrink:0}}
+.iv-event-page .navinner{justify-content:space-between;flex-wrap:wrap}
+.iv-event-languages{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;font-weight:700}
+.iv-event-languages a{color:#17634f}.iv-event-languages a[aria-current="page"]{text-decoration:underline}
+.iv-event-intro{padding-top:20px;padding-bottom:20px;font-size:15px;line-height:1.55;color:#36564d}
+.iv-event-intro a{font-weight:700;color:#17634f}
+.iv-event-intro-title{font-size:20px;font-weight:800;margin:12px 0 0}
+.iv-event-page #iv-events-title{margin:0;font:800 clamp(26px,3.3vw,40px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-.7px;color:#153f35}
+.iv-event-page .iv-event-intro h2{color:#153f35;font-size:22px}
