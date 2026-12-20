@@ -57,3 +57,11 @@ for(const locale of languages){
  if(!load('sitemap.xml').includes('<loc>https://islaviva-rd.pages.dev/'+prefix+'partners.html</loc>'))throw Error('Missing partner sitemap '+locale);
 }
 console.log('PASS: five localized partner pages and 14 distinct projects each');
+
+for(const lang of languages){
+ const prefix=lang==='es'?'':lang+'/';const html=load(prefix+'index.html');
+ const quick=html.match(/<a id="excursion-quick-link"[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/);
+ if(!quick||quick[1]!=='/'+prefix+'descubre/'||!quick[2].trim())throw Error('Missing localized excursion shortcut '+lang);
+ if(!html.includes('data-excursion-t="navexcursions"'))throw Error('Excursion navigation must retain static translated label '+lang);
+}
+console.log('PASS: five localized excursion shortcuts and persistent navigation labels');
