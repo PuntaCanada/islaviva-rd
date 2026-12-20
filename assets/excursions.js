@@ -19,7 +19,7 @@ button(labels[1],async()=>{try{await navigator.clipboard.writeText(url);out.text
 /* Editorial, same-origin photographs: only licensed, identified destinations. */
 (async()=>{
   const main=document.querySelector('main');
-  if(!main||!/^\/(?:de\/|en\/|fr\/|ht\/)?descubre\/(?:[a-z0-9-]+\.html)?$/.test(location.pathname))return;
+  if(!main||!/^\/(?:de\/|en\/|fr\/|ht\/)?descubre\/(?:[a-z0-9-]+(?:\.html)?)?$/.test(location.pathname))return;
   const labels={es:['Foto','Imagen redimensionada; recorte en vista previa'],de:['Foto','Bild verkleinert; Ausschnitt in der Vorschau'],en:['Photo','Image resized; preview cropped'],fr:['Photo','Image redimensionnée ; aperçu recadré'],ht:['Foto','Imaj redimansyone; aperçu koupe']}[document.documentElement.lang];
   if(!labels)return;
   try{
@@ -46,7 +46,7 @@ button(labels[1],async()=>{try{await navigator.clipboard.writeText(url);out.text
       const photo=figure(card.dataset.id,title.textContent,title.href,i<4);
       if(photo){card.prepend(photo);card.classList.add('has-photo');i++}
     }
-    const match=location.pathname.match(/\/descubre\/([a-z0-9-]+)\.html$/);
+    const match=location.pathname.match(/\/descubre\/([a-z0-9-]+)(?:\.html)?$/);
     if(match&&match[1]!=='index'){const title=main.querySelector('h1');const photo=title&&figure(match[1],title.textContent,null,true);if(photo){photo.classList.add('destination-photo-detail');title.after(photo)}}
   }catch(e){console.warn('Destination photos unavailable',e)}
 })();

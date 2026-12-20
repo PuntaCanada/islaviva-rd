@@ -31,5 +31,6 @@ for(const lang of ['es','de','en','fr','ht']){
  assert.equal(fig.children[1].children[1].href,photos.saona.source);assert.equal(noPhoto.children.length,0);
  img.events.error();assert.equal(fig.removed,true);
  context.location.pathname='/de/descubre/saona.html';main.querySelectorAll=()=>[];await vm.runInNewContext(js,context);assert.equal(title.next.children[0].src,photos.saona.src);
+ context.location.pathname='/de/descubre/saona';title.next=null;await vm.runInNewContext(js,context);assert.equal(title.next.children[0].src,photos.saona.src);
 }
 console.log('Photo rendering, credits, missing/error fallback and detail link verified in five languages (DOM test doubles)');
