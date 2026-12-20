@@ -848,6 +848,25 @@ document.getElementById('news-grid').addEventListener('click',async e=>{
 function rankNewsByDate(items,limit=12){
  return [...items].filter(n=>Number.isFinite(Date.parse(n.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).slice(0,limit);
 }
+// External, opt-in website translation. Do not fetch or copy publisher bodies.
+const newsTranslationLabels={
+ de:{read:'Auf Deutsch lesen · Google Übersetzer',original:'Original auf Spanisch',note:'Vollständige Artikel werden extern durch Google übersetzt; Original bleibt verlinkt. Übersetzungen können fehlerhaft oder nicht verfügbar sein.'},
+ en:{read:'Read in English · Google Translate',original:'Original in Spanish',note:'Full articles are translated externally by Google; the original remains linked. Translations may be inaccurate or unavailable.'},
+ fr:{read:'Lire en français · Google Traduction',original:'Original en espagnol',note:'Les articles complets sont traduits par Google sur un site externe ; le lien original reste disponible. La traduction peut être inexacte ou indisponible.'},
+ ht:{read:'Li an kreyòl · Google Translate',original:'Orijinal an panyòl',note:'Google tradui atik konplè yo sou yon sit ekstèn; lyen orijinal la toujou disponib. Tradiksyon an ka gen erè oswa li ka pa disponib.'}
+};
+function translatedNewsUrl(value,locale){
+ if(!Object.hasOwn(newsTranslationLabels,locale)||typeof value!=='string'||value.length>2000)return '';
+ try{
+  const original=new URL(value);
+  if(original.protocol!=='https:'||original.username||original.password||original.port||!Object.hasOwn(sourceHosts,original.hostname.replace(/^www\./,'')))return '';
+  const translator=new URL('https://translate.google.com/translate');
+  translator.searchParams.set('sl','es');
+  translator.searchParams.set('tl',locale);
+  translator.searchParams.set('u',original.href);
+  return translator.href;
+ }catch{return ''}
+}
 function renderNewsPortal(){
  renderNewsFeedHealth();
  if(!liveNews.length){
@@ -931,7 +950,11 @@ function renderNewsPortal(){
    const visualCaption='<span class="news-caption">'+esc(newsVisualLabel())+'</span>';
 
    const teaser=preview?'<div class="news-teaser">'+esc(preview)+'</div>':'';
-   return '<article class="story '+(!i?'featured':'')+'"><a class="isla-story-link" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer"><div class="news-image">'+art+photoMarkup+visualCaption+(photo?'<span class="news-photo-credit">'+esc(n.source)+'</span>':'')+'</div><div class="story-content"><div class="story-meta"><span class="tag">📰 '+esc(newsCategoryLabel(effectiveNewsCategory(n)))+'</span>'+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><h3>'+esc(title)+'</h3>'+teaser+'<p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><span class="source">'+esc(ui.read)+' <span aria-hidden="true">↗</span></span></div></a>'+islaShareMarkup(title,n.url,lang,esc)+'</article>';
+   const translatedUrl=translatedNewsUrl(n.url,lang);
+   const readingUrl=translatedUrl||n.url;
+   const readLabel=translatedUrl?newsTranslationLabels[lang].read:ui.read;
+   const originalLink=translatedUrl?'<a class="news-original-link" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(newsTranslationLabels[lang].original)+' <span aria-hidden="true">↗</span></a>':'';
+   return '<article class="story '+(!i?'featured':'')+'"><a class="isla-story-link" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer"><div class="news-image">'+art+photoMarkup+visualCaption+(photo?'<span class="news-photo-credit">'+esc(n.source)+'</span>':'')+'</div><div class="story-content"><div class="story-meta"><span class="tag">📰 '+esc(newsCategoryLabel(effectiveNewsCategory(n)))+'</span>'+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><h3>'+esc(title)+'</h3>'+teaser+'<p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><span class="source">'+esc(readLabel)+' <span aria-hidden="true">↗</span></span></div></a>'+originalLink+islaShareMarkup(title,n.url,lang,esc)+'</article>';
 
  }).join('');
  void permanentNewsLinks();
@@ -939,7 +962,7 @@ function renderNewsPortal(){
  if(notice){
   const hasTranslation=picked.some(n=>lang!=='es'&&n.translations?.[lang]);
   const mixed={es:'Los títulos sin traducción se muestran en español (ES).',de:'Noch nicht übersetzte Titel erscheinen auf Spanisch (ES).',en:'Headlines without a translation are shown in Spanish (ES).',fr:'Les titres non traduits sont affichés en espagnol (ES).',ht:'Tit ki poko tradui yo parèt an panyòl (ES).'}[lang];
-  notice.textContent=(hasTranslation?ui.translated+' '+mixed:ui.original)+(newsScope==='local'?' '+ui.localNote:'');
+  notice.textContent=(hasTranslation?ui.translated+' '+mixed:ui.original)+(newsTranslationLabels[lang]?' '+newsTranslationLabels[lang].note:'')+(newsScope==='local'?' '+ui.localNote:'');
  }
 }
 async function permanentNewsLinks(){

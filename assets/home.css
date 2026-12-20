@@ -392,3 +392,7 @@ body.city-chooser-open{overflow:hidden}
 .isla-share-actions .share-icon:hover{filter:brightness(.91);box-shadow:0 2px 6px #0002}
 .isla-share-actions .share-icon:focus-visible{outline:2px solid #1b6b59;outline-offset:3px}
 .isla-share output:empty{display:none}
+
+/* External translated article and independent, always available publisher link. */
+#news-grid .story .news-original-link{align-self:flex-start;display:inline-flex;align-items:center;gap:4px;box-sizing:border-box;min-height:44px;max-width:100%;margin:0 19px;padding:8px 0;color:#155b47;font-size:13px;font-weight:700;line-height:1.4;text-decoration:underline;overflow-wrap:anywhere;white-space:normal}
+#news-grid .story .isla-story-link .source{white-space:normal;overflow-wrap:anywhere}
