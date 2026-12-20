@@ -46,3 +46,34 @@ for(const lang of ['es','de','en','fr','ht']){
  }
 }
 console.log('PASS: five indexable event landing pages, internal links, canonical, hreflang and sitemap.');
+
+const {holidayForDate,renderDailyHoliday}=await import('../assets/events.mjs');
+for(const lang of ['es','de','en','fr','ht']){
+ for(const date of ['2026-12-25','2027-01-01','2027-01-04','2027-01-06','2027-01-21','2027-01-25','2027-01-26','2027-02-27','2027-03-26','2027-05-01','2027-05-27','2027-08-16','2027-09-24','2027-11-06','2027-12-25']){
+  const h=holidayForDate(date,lang);assert.ok(h?.title&&h.label&&h.note&&h.sourceLabel&&h.source.startsWith('https://'),date+' '+lang);
+ }
+ assert.equal(holidayForDate('2027-02-26',lang),null);
+ assert.equal(holidayForDate('2027-02-28',lang),null);
+ assert.equal(holidayForDate('2028-02-27',lang),null);
+ assert.equal(holidayForDate('2027-02-30',lang),null);
+}
+assert.equal(holidayForDate('2027-02-27','de').title,'Tag der nationalen Unabhängigkeit');
+assert.match(holidayForDate('2027-01-06','de').note,/04\/01\/2027/);
+assert.match(holidayForDate('2027-01-04','de').note,/06\/01\/2027/);
+assert.equal(todayDR(new Date('2027-02-27T03:59Z')),'2027-02-26');
+assert.equal(todayDR(new Date('2027-02-27T04:00Z')),'2027-02-27');
+
+// Small DOM test double: checks placement, duplicate prevention, language and day rollover.
+let mounted=null;
+const el=tag=>({tag,dataset:{},children:[],append(...children){this.children.push(...children)},remove(){mounted=null},replaceWith(other){mounted=other}});
+const doc={documentElement:{lang:'de'},querySelector:()=>({after(card){mounted=card}}),getElementById:()=>mounted,createElement:el};
+renderDailyHoliday(doc,new Date('2027-02-27T04:00Z'));
+assert.equal(mounted.id,'iv-daily-holiday');assert.equal(mounted.children[1].textContent,'Tag der nationalen Unabhängigkeit');
+const first=mounted;
+renderDailyHoliday(doc,new Date('2027-02-27T12:00Z'));assert.equal(mounted,first);
+doc.documentElement.lang='en';renderDailyHoliday(doc,new Date('2027-02-27T12:00Z'));assert.equal(mounted.children[1].textContent,'National Independence Day');
+renderDailyHoliday(doc,new Date('2027-02-28T04:00Z'));assert.equal(mounted,null);
+const eventCSS=fs.readFileSync('assets/events.css','utf8');
+assert.match(eventCSS,/\.iv-events \.sectionhead \.underlink\{[^}]*white-space:normal[^}]*overflow-wrap:anywhere/);
+assert.match(eventCSS,/@media\(max-width:650px\)\s*\{\s*\.iv-events \.sectionhead\{[^}]*flex-direction:column/);
+console.log('PASS: official holiday dates, shifted days, five languages, DR midnight, DOM notice lifecycle and responsive CSS guards.');

@@ -92,3 +92,69 @@ async function mount(){
  render();
 }
 if(typeof document!=='undefined')mount();
+
+// Official annual holiday calendars; do not infer future observed days.
+// 2026: Presidency / Ministry of Labour; 2027: Senate archive of Ministry calendar.
+// Review the next official calendar before adding another year.
+const holidaySources={
+ '2026':'https://presidencia.gob.do/noticias/ministerio-de-trabajo-informa-dias-feriados-correspondientes-al-ano-2026',
+ '2027':'https://memoriahistorica.senadord.gob.do/server/api/core/bitstreams/5957d2dc-b0a2-4ee8-9669-07fa5977c7a8/content#page=15'
+};
+const holidayNames={
+ newyear:['Año Nuevo','Neujahr','New Year’s Day','Jour de l’An','Joudlan'],
+ kings:['Día de los Reyes Magos','Heilige Drei Könige','Three Kings’ Day','Épiphanie','Fèt Twa Wa yo'],
+ altagracia:['Día de Nuestra Señora de la Altagracia','Tag der Virgen de la Altagracia','Our Lady of Altagracia Day','Notre-Dame de l’Altagracia','Fèt Notre-Dame de la Altagracia'],
+ duarte:['Natalicio de Juan Pablo Duarte','Geburtstag von Juan Pablo Duarte','Juan Pablo Duarte’s birthday','Anniversaire de Juan Pablo Duarte','Anivèsè nesans Juan Pablo Duarte'],
+ independence:['Día de la Independencia Nacional','Tag der nationalen Unabhängigkeit','National Independence Day','Fête de l’indépendance nationale','Jounen Endepandans Nasyonal'],
+ goodfriday:['Viernes Santo','Karfreitag','Good Friday','Vendredi saint','Vandredi Sen'],
+ labour:['Día del Trabajo','Tag der Arbeit','Labour Day','Fête du Travail','Fèt Travay'],
+ corpus:['Corpus Christi','Fronleichnam','Corpus Christi','Fête-Dieu','Fèt Sakreman'],
+ restoration:['Día de la Restauración','Tag der Restauration','Restoration Day','Jour de la Restauration','Jounen Retablisman'],
+ mercedes:['Día de Nuestra Señora de las Mercedes','Tag der Virgen de las Mercedes','Our Lady of Mercedes Day','Notre-Dame de la Merci','Fèt Notre-Dame de las Mercedes'],
+ constitution:['Día de la Constitución','Tag der Verfassung','Constitution Day','Jour de la Constitution','Jounen Konstitisyon'],
+ christmas:['Navidad','Weihnachten','Christmas Day','Noël','Nwèl']
+};
+const holidayCalendar={
+ '2026':[['01-01','newyear'],['01-06','kings','01-05'],['01-21','altagracia'],['01-26','duarte'],['02-27','independence'],['04-03','goodfriday'],['05-01','labour','05-04'],['06-04','corpus'],['08-16','restoration'],['09-24','mercedes'],['11-06','constitution','11-09'],['12-25','christmas']],
+ '2027':[['01-01','newyear'],['01-06','kings','01-04'],['01-21','altagracia'],['01-26','duarte','01-25'],['02-27','independence'],['03-26','goodfriday'],['05-01','labour'],['05-27','corpus'],['08-16','restoration'],['09-24','mercedes'],['11-06','constitution'],['12-25','christmas']]
+};
+const holidayUI={
+ es:['Hoy en República Dominicana','Feriado nacional','Fecha conmemorativa · feriado trasladado al','Feriado trasladado · fecha conmemorativa','Calendario oficial'],
+ de:['Heute in der Dominikanischen Republik','Nationaler Feiertag','Gedenktag · Feiertag verschoben auf','Verschobener Feiertag · Gedenktag','Offizieller Kalender'],
+ en:['Today in the Dominican Republic','National public holiday','Commemorative date · public holiday moved to','Moved public holiday · commemorative date','Official calendar'],
+ fr:['Aujourd’hui en République dominicaine','Jour férié national','Date commémorative · jour férié reporté au','Jour férié reporté · date commémorative','Calendrier officiel'],
+ ht:['Jodi a nan Repiblik Dominikèn','Jou ferye nasyonal','Dat komemorasyon · jou ferye deplase pou','Jou ferye deplase · dat komemorasyon','Kalandriye ofisyèl']
+};
+export function holidayForDate(date,language='es'){
+ if(!validDate(date))return null;
+ const year=date.slice(0,4),day=date.slice(5);
+ const match=(holidayCalendar[year]||[]).find(([actual,,observed])=>actual===day||observed===day);
+ if(!match)return null;
+ const [actual,id,observed]=match,lang=Object.hasOwn(holidayUI,language)?language:'es',i=['es','de','en','fr','ht'].indexOf(lang);
+ const ui=holidayUI[lang];
+ const format=d=>d.slice(3)+'/'+d.slice(0,2)+'/'+year;
+ const note=observed?(day===actual?ui[2]+' '+format(observed):ui[3]+' '+format(actual)):ui[1];
+ return {id,title:holidayNames[id][i],label:ui[0],note,sourceLabel:ui[4],source:holidaySources[year]};
+}
+export function renderDailyHoliday(doc=document,now=new Date()){
+ const header=doc.querySelector('#actualidad .sectionhead');
+ if(!header)return;
+ const info=holidayForDate(todayDR(now),doc.documentElement.lang);
+ const existing=doc.getElementById('iv-daily-holiday');
+ if(!info){if(existing)existing.remove();return}
+ if(existing?.dataset.date===todayDR(now)&&existing.dataset.language===doc.documentElement.lang)return;
+ const card=doc.createElement('aside');card.id='iv-daily-holiday';card.className='iv-daily-holiday';card.dataset.date=todayDR(now);card.dataset.language=doc.documentElement.lang;
+ const label=doc.createElement('p');label.className='iv-holiday-label';label.textContent='🇩🇴 '+info.label;
+ const title=doc.createElement('h3');title.textContent=info.title;
+ const note=doc.createElement('p');note.textContent=info.note;
+ const source=doc.createElement('a');source.href=info.source;source.textContent=info.sourceLabel+' ↗';source.target='_blank';source.rel='noopener noreferrer';
+ card.append(label,title,note,source);
+ if(existing)existing.replaceWith(card);else header.after(card);
+}
+if(typeof document!=='undefined'&&document.querySelector('#actualidad')){
+ renderDailyHoliday();
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)renderDailyHoliday()});
+ window.addEventListener('pageshow',()=>renderDailyHoliday());
+ // No network requests: only a local date check while a tab remains open.
+ setInterval(()=>{if(!document.hidden)renderDailyHoliday()},60000);
+}

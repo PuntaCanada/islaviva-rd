@@ -27,3 +27,20 @@
 .iv-event-intro-title{font-size:20px;font-weight:800;margin:12px 0 0}
 .iv-event-page #iv-events-title{margin:0;font:800 clamp(26px,3.3vw,40px)/1.2 Manrope,Arial,sans-serif;letter-spacing:-.7px;color:#153f35}
 .iv-event-page .iv-event-intro h2{color:#153f35;font-size:22px}
+
+/* Allow translated event headings and the long calendar link to reflow. */
+.iv-events .sectionhead>div{min-width:0}
+.iv-events .sectionhead .underlink{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+@media(max-width:850px){
+ .iv-events .sectionhead{flex-wrap:wrap;align-items:flex-start}
+}
+@media(max-width:650px){
+ .iv-events .sectionhead{flex-direction:column;align-items:stretch;gap:10px}
+ .iv-events .sectionhead .underlink{align-self:flex-start;display:block;line-height:1.45}
+}
+/* Editorial daily holiday notice: separate from RSS headlines. */
+.iv-daily-holiday{min-width:0;max-width:100%;margin:0 0 18px;padding:16px 18px;background:#fff3d8;border:1px solid #e4bb73;border-radius:14px;color:#153f35;overflow-wrap:anywhere}
+.iv-daily-holiday .iv-holiday-label{font-size:.875rem;font-weight:800;margin:0 0 6px}
+.iv-daily-holiday h3{font:800 clamp(1.125rem,2.4vw,1.5rem)/1.3 Manrope,Arial,sans-serif;margin:0 0 6px}
+.iv-daily-holiday p{font-size:.875rem;margin:0 0 8px;line-height:1.5}
+.iv-daily-holiday a{color:#17634f;font-size:.875rem;font-weight:800;text-decoration:underline;text-underline-offset:2px}
