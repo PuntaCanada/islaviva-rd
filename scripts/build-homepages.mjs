@@ -7,7 +7,7 @@ const root=process.cwd();
 const source=readFileSync(join(root,'index.html'),'utf8');
 const cfg=JSON.parse(readFileSync(join(root,'home-locales.json'),'utf8'));
 const locales=['de','en','fr','ht'];
-const textPattern=/<([a-z][\w-]*)\b([^>]*\bdata-t(?:-html)?="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/gi;
+const textPattern=/<([a-z][\w-]*)\b([^>]*\b(?:data-t(?:-html)?|data-event-t)="([^"]+)"[^>]*)>([\s\S]*?)<\/\1>/gi;
 const htmlSourceKeys=[...source.matchAll(textPattern)].map(m=>m[3]);
 const headPatterns={
  title:/<title>[^<]*<\/title>/,
