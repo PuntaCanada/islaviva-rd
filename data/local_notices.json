@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-20T22:24:24.178152+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-21T02:05:04.542131+00:00",
+  "sources_checked": 6,
   "sources_configured": 9,
   "failed_feeds": [
+    "https://edenorte.com.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -46,14 +47,14 @@
         "start_date": "2026-12-19",
         "end_date": "2026-12-25",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-20T22:24:24.178152+00:00"
+        "checked": "2026-12-21T02:05:04.542131+00:00"
       }
     ],
     "schedules": [],
     "errors": [
       {
         "source": "EDENORTE",
-        "error": "ValueError"
+        "error": "TimeoutError"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-21-diciembre-2026/",
@@ -72,6 +73,6 @@
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-20T22:24:24.178152+00:00"
+    "checked": "2026-12-21T02:05:04.542131+00:00"
   }
 }
