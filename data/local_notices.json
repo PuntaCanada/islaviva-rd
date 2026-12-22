@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:26:12.409702+00:00",
+  "updated": "2026-12-22T08:54:12.473612+00:00",
   "sources_checked": 7,
   "sources_configured": 9,
   "failed_feeds": [
@@ -58,7 +58,7 @@
         "start_date": "2026-12-19",
         "end_date": "2026-12-25",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-22T01:26:12.409702+00:00"
+        "checked": "2026-12-22T08:54:12.473612+00:00"
       }
     ],
     "schedules": [],
@@ -66,6 +66,10 @@
       {
         "source": "EDENORTE",
         "error": "ValueError"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-23-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-22-diciembre-2026/",
@@ -78,12 +82,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-domingo-20-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-19-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-22T01:26:12.409702+00:00"
+    "checked": "2026-12-22T08:54:12.473612+00:00"
   }
 }
