@@ -3,7 +3,12 @@
   "include": [
     "/api/visitor-country",
     "/api/news-pilot",
-    "/api/news-rotation"
+    "/api/news-rotation",
+    "/noticias/*",
+    "/de/noticias/*",
+    "/en/noticias/*",
+    "/fr/noticias/*",
+    "/ht/noticias/*"
   ],
   "exclude": []
 }
