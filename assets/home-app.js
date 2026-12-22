@@ -506,7 +506,7 @@ document.getElementById('city-chooser-grid')?.addEventListener('click',e=>{
  render();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!cityChooser?.hidden)closeCityChooser()});
-function render(){updateCityQuickSelect();renderCareer();renderWaze();renderFuelPrices();renderShopping();renderPartners();renderExtras();renderLocalPulse();renderRegionalSources();updateCityAccess();renderNewsletter();renderIslandWeather();document.documentElement.lang=lang;/* Keep localized <title> from server-rendered HTML for SEO. */document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));document.querySelectorAll('[data-t-html]').forEach(e=>e.innerHTML=tr(e.dataset.tHtml));document.querySelector('#city-status').textContent=city;document.querySelector('#city').value=city;document.querySelector('#today').textContent=new Intl.DateTimeFormat(lang,{day:'numeric',month:'long',year:'numeric',timeZone:'America/Santo_Domingo'}).format(new Date());document.querySelector('#news-grid').innerHTML=news.map((n,i)=>`<article class="story ${!i?'featured':''}" tabindex="0" role="button" data-news="${i}"><div class="story-img" style="background-image:linear-gradient(0deg,#092f3022,#092f3000),url('${n.image}')"></div><div class="story-content"><span class="tag">${n.emoji} ${n.tag[idx()]}</span><h3>${n.title[idx()]}</h3><p>${n.desc[idx()]}</p><span class="source">${n.source} ↗</span></div></article>`).join('');document.querySelectorAll('[data-news]').forEach(e=>{e.addEventListener('click',()=>showNews(+e.dataset.news));e.addEventListener('keydown',ev=>{if(ev.key==='Enter')showNews(+e.dataset.news)})});if(window.islaRenderNews)window.islaRenderNews();document.querySelector('#servicegrid').innerHTML=services.map((s,i)=>`<button class="service" data-service="${i}"><span class="arrow">↗</span><span class="serviceicon">${s.icon}</span><b>${s.title[idx()]}</b><small>${s.desc[idx()]}</small></button>`).join('');document.querySelectorAll('[data-service]').forEach(e=>e.addEventListener('click',()=>showService(+e.dataset.service)));document.querySelector('#travelgrid').innerHTML=destinations.map((d,i)=>`<div class="destination" tabindex="0" role="button" data-dest="${i}" style="background-image:url('${d.image}')"><span class="dest-arrow">↗</span><div><small>${d.category[idx()]}</small><h3>${d.name}</h3><p>${d.desc[idx()]}</p></div></div>`).join('');document.querySelectorAll('[data-dest]').forEach(e=>{e.addEventListener('click',()=>showDest(+e.dataset.dest));e.addEventListener('keydown',ev=>{if(ev.key==='Enter')showDest(+e.dataset.dest)})})}
+function render(){updateCityQuickSelect();renderCareer();renderWaze();renderFuelPrices();renderShopping();renderPartners();renderExtras();renderLocalPulse();renderRegionalSources();updateCityAccess();renderNewsletter();renderIslandWeather();document.documentElement.lang=lang;/* Keep localized <title> from server-rendered HTML for SEO. */document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));document.querySelectorAll('[data-t-html]').forEach(e=>e.innerHTML=tr(e.dataset.tHtml));document.querySelector('#city-status').textContent=city;document.querySelector('#city').value=city;document.querySelector('#today').textContent=new Intl.DateTimeFormat(lang,{day:'numeric',month:'long',year:'numeric',timeZone:'America/Santo_Domingo'}).format(new Date());if(window.islaRenderNews)window.islaRenderNews();else{document.querySelector('#news-grid').innerHTML='<p class="news-empty">'+esc(({es:'Cargando noticias…',de:'Nachrichten werden geladen…',en:'Loading news…',fr:'Chargement des actualités…',ht:'N ap chaje nouvèl yo…'})[lang]||'Cargando noticias…')+'</p>'}document.querySelector('#servicegrid').innerHTML=services.map((s,i)=>`<button class="service" data-service="${i}"><span class="arrow">↗</span><span class="serviceicon">${s.icon}</span><b>${s.title[idx()]}</b><small>${s.desc[idx()]}</small></button>`).join('');document.querySelectorAll('[data-service]').forEach(e=>e.addEventListener('click',()=>showService(+e.dataset.service)));document.querySelector('#travelgrid').innerHTML=destinations.map((d,i)=>`<div class="destination" tabindex="0" role="button" data-dest="${i}" style="background-image:url('${d.image}')"><span class="dest-arrow">↗</span><div><small>${d.category[idx()]}</small><h3>${d.name}</h3><p>${d.desc[idx()]}</p></div></div>`).join('');document.querySelectorAll('[data-dest]').forEach(e=>{e.addEventListener('click',()=>showDest(+e.dataset.dest));e.addEventListener('keydown',ev=>{if(ev.key==='Enter')showDest(+e.dataset.dest)})})}
 function dialog(kicker,title,body){document.querySelector('#dialog-kicker').textContent=kicker;document.querySelector('#dialog-title').textContent=title;document.querySelector('#dialog-content').innerHTML=body;document.querySelector('#overlay').classList.add('visible');document.body.style.overflow='hidden';document.querySelector('#close').focus()}
 function link(url,label){return `<a class="resource" href="${url}" target="_blank" rel="noopener noreferrer">${esc(label||tr('external'))}</a>`}
 function showNews(i){const n=news[i];dialog(n.tag[idx()],n.title[idx()],`<p>${esc(n.desc[idx()])}</p><p class="demo-notice">${tr('demo')}</p>${link(n.url,n.source+' ↗')}`)}
@@ -625,6 +625,41 @@ async function loadIslandWeather(){
 }
 let liveNews=[];
 let newsScope='all', newsCategory='all', newsSource='all';
+const NEWS_PAGE_SIZE=5;
+let newsLimit=NEWS_PAGE_SIZE;
+const compactNewsUi={
+ es:{all:'Todas',more:'Ver más noticias',less:'Mostrar menos',details:'Detalles y compartir',shown:'Noticias mostradas'},
+ de:{all:'Alle',more:'Weitere Nachrichten anzeigen',less:'Weniger anzeigen',details:'Details & Teilen',shown:'Angezeigte Nachrichten'},
+ en:{all:'All',more:'Show more news',less:'Show fewer',details:'Details & share',shown:'Stories shown'},
+ fr:{all:'Toutes',more:'Afficher plus d’actualités',less:'Afficher moins',details:'Détails et partage',shown:'Actualités affichées'},
+ ht:{all:'Tout',more:'Montre plis nouvèl',less:'Montre mwens',details:'Detay ak pataje',shown:'Nouvèl ki parèt'}
+};
+const newsColors={'Deportes':'blue','Economía':'green','Regionales':'amber','Seguridad':'red','Política':'violet','Salud':'rose','Cultura':'violet','Turismo':'teal','Medioambiente':'green','Tránsito':'amber','Educación':'blue','Ciencia':'blue','Gaming y tecnología':'violet','Vivienda':'amber','Mundo':'teal','Actualidad':'neutral'};
+function compactNewsColor(cat){return Object.hasOwn(newsColors,cat)?newsColors[cat]:'neutral'}
+function newsCategoryButton(cat,label,active){
+ return '<button type="button" class="news-category-chip" data-news-filter="'+esc(cat)+'" data-tone="'+compactNewsColor(cat)+'" aria-pressed="'+String(active)+'">'+esc(label)+'</button>';
+}
+const categoryBar=document.createElement('div');
+categoryBar.className='news-category-bar';categoryBar.id='news-category-bar';categoryBar.setAttribute('role','group');
+document.getElementById('news-controls').append(categoryBar);
+const oldCategorySelect=document.getElementById('news-category');oldCategorySelect.hidden=true;
+const newsPaging=document.createElement('div');newsPaging.className='news-paging';newsPaging.hidden=true;
+newsPaging.innerHTML='<span id="news-count" role="status" aria-live="polite"></span><button type="button" id="news-more"></button><button type="button" id="news-less" hidden></button>';
+document.getElementById('news-grid').after(newsPaging);
+function selectNewsCategory(value){
+ newsCategory=value;newsLimit=NEWS_PAGE_SIZE;renderNewsPortal();
+ const matching=[...categoryBar.querySelectorAll('button')].find(b=>b.dataset.newsFilter===newsCategory);
+ if(matching){matching.focus({preventScroll:true});matching.scrollIntoView({block:'nearest',inline:'nearest',behavior:'auto'})}
+}
+categoryBar.addEventListener('click',e=>{const b=e.target.closest('button[data-news-filter]');if(b)selectNewsCategory(b.dataset.newsFilter)});
+document.getElementById('news-grid').addEventListener('click',e=>{const b=e.target.closest('button[data-news-filter]');if(b)selectNewsCategory(b.dataset.newsFilter)});
+document.getElementById('news-more').addEventListener('click',()=>{
+ const oldCount=document.querySelectorAll('#news-grid .story').length;
+ newsLimit+=NEWS_PAGE_SIZE;renderNewsPortal();
+ const next=document.querySelectorAll('#news-grid .story .isla-story-link')[oldCount];
+ if(next)next.focus({preventScroll:true});
+});
+document.getElementById('news-less').addEventListener('click',()=>{newsLimit=NEWS_PAGE_SIZE;renderNewsPortal();document.getElementById('news-more').focus({preventScroll:true});document.getElementById('news-more').scrollIntoView({block:'nearest'})});
 const NEWS_INTERESTS=['sport','tourism','economy','politics','local','culture','nature','gaming','health','science','education','safety','traffic','general'];
 const NEWS_PREFS_KEY='islaviva-news-interests-v3';
 function getSavedNewsInterests(){
@@ -873,9 +908,11 @@ function renderNewsPortal(){
   // A valid empty RSS snapshot is not an error: remove old articles, filters
   // and local-priority announcements instead of leaving stale news in place.
   const grid=document.getElementById('news-grid');
+  grid.classList.add('compact-news');
   const ui=newsUi[lang]||newsUi.es;
   grid.innerHTML='<div class="news-empty">'+esc(ui.empty)+'</div>';
   document.getElementById('news-controls').hidden=true;
+  newsPaging.hidden=true;
   document.getElementById('news-local-priority').hidden=true;
   const disclaimer=document.querySelector('[data-t="newsdisclaimer"]');
   if(disclaimer)disclaimer.textContent=ui.original;
@@ -901,15 +938,25 @@ function renderNewsPortal(){
  if(!categories.includes(newsCategory))newsCategory='all';
  if(!publishers.includes(newsSource))newsSource='all';
  cat.value=newsCategory;source.value=newsSource;
+ const compact=compactNewsUi[lang]||compactNewsUi.es;
+ categoryBar.setAttribute('aria-label',ui.topics);
+ const newChips=newsCategoryButton('all',compact.all,newsCategory==='all')+categories.map(c=>newsCategoryButton(c,newsCategoryLabel(c),newsCategory===c)).join('');
+ if(categoryBar.innerHTML!==newChips){const left=categoryBar.scrollLeft;categoryBar.innerHTML=newChips;categoryBar.scrollLeft=left;}
  const selected=valid.filter(n=>(newsScope!=='local'||(Array.isArray(n.regions)&&n.regions.includes(city))) &&
    (newsCategory==='all'||effectiveNewsCategory(n)===newsCategory) &&
    (newsSource==='all'||n.source===newsSource));
  // The national and city-filtered views are chronological. Geography must not
  // make yesterday's story displace a newly published headline.
- const picked=rankNewsByDate(selected);
+ const picked=rankNewsByDate(selected,newsLimit);
  const priority=document.getElementById('news-local-priority');
  priority.hidden=true;
  const grid=document.getElementById('news-grid');
+ grid.classList.add('compact-news');
+ newsPaging.hidden=!picked.length;
+ document.getElementById('news-count').textContent=compact.shown+': '+picked.length+' / '+selected.length;
+ const more=document.getElementById('news-more'),less=document.getElementById('news-less');
+ more.textContent=compact.more;more.hidden=picked.length>=selected.length;
+ less.textContent=compact.less;less.hidden=newsLimit<=NEWS_PAGE_SIZE||picked.length<=NEWS_PAGE_SIZE;
  if(!picked.length)grid.innerHTML='<div class="news-empty">'+esc(visibleNewsInterests.size?ui.empty:(interestUi[lang]||interestUi.es).hidden)+'</div>';
  else grid.innerHTML=picked.map((n,i)=>{
    // Check protected movie titles and local place names even for old cached RSS
@@ -939,25 +986,20 @@ function renderNewsPortal(){
    // to mouse, keyboard and assistive-technology users alike.
    const absolutePublished=new Intl.DateTimeFormat(lang,{dateStyle:'medium',timeStyle:'short',timeZone:'America/Santo_Domingo'}).format(new Date(t));
    const places=Array.isArray(n.regions)?n.regions.filter(x=>typeof x==='string').slice(0,2):[];
-   // Publisher photos are disabled until a valid reuse permission is documented.
-   // Once licensed, enable a named source above. A failed load keeps the SVG.
-   let photo='';
-   if(licensedNewsImageSources.has(n.source)){
-     try{const u=new URL(n.image||'');if(u.protocol==='https:'&& !/\.(svg|gif)$/i.test(u.pathname))photo=u.href;}catch(e){}
-   }
-   const art='<span class="news-illustration">'+newsIllustration(n,i)+'</span>';
-   const photoMarkup=photo?'<img src="'+esc(photo)+'" alt="" loading="lazy" decoding="async" onload="this.parentNode.classList.add(\'has-image\')" onerror="this.remove()" />':'';
-   const visualCaption='<span class="news-caption">'+esc(newsVisualLabel())+'</span>';
 
    const teaser=preview?'<div class="news-teaser">'+esc(preview)+'</div>':'';
    const translatedUrl=translatedNewsUrl(n.url,lang);
    const readingUrl=translatedUrl||n.url;
    const readLabel=translatedUrl?newsTranslationLabels[lang].read:ui.read;
    const originalLink=translatedUrl?'<a class="news-original-link" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(newsTranslationLabels[lang].original)+' <span aria-hidden="true">↗</span></a>':'';
-   return '<article class="story '+(!i?'featured':'')+'"><a class="isla-story-link" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer"><div class="news-image">'+art+photoMarkup+visualCaption+(photo?'<span class="news-photo-credit">'+esc(n.source)+'</span>':'')+'</div><div class="story-content"><div class="story-meta"><span class="tag">📰 '+esc(newsCategoryLabel(effectiveNewsCategory(n)))+'</span>'+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><h3>'+esc(title)+'</h3>'+teaser+'<p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><span class="source">'+esc(readLabel)+' <span aria-hidden="true">↗</span></span></div></a>'+originalLink+islaShareMarkup(title,n.url,lang,esc)+'</article>';
+   const category=effectiveNewsCategory(n);
+   return '<article class="story compact-story"><div class="story-content"><div class="story-meta">'+newsCategoryButton(category,newsCategoryLabel(category),newsCategory===category)+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><a class="isla-story-link" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer" title="'+esc(readLabel)+'"><h3>'+esc(title)+' <span class="news-open-arrow" aria-hidden="true">↗</span></h3></a><p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><details class="news-details"><summary>'+esc(compact.details)+'</summary>'+teaser+'<a class="news-read-full" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(readLabel)+' ↗</a>'+originalLink+islaShareMarkup(title,n.url,lang,esc)+'</details></div></article>';
 
  }).join('');
- void permanentNewsLinks();
+ // Resolve share permalinks only for an opened details panel.
+ grid.querySelectorAll('.news-details').forEach(panel=>panel.addEventListener('toggle',()=>{
+  if(panel.open&&!panel.dataset.shareResolved){panel.dataset.shareResolved='1';void permanentNewsLinks([panel.querySelector('.isla-share')].filter(Boolean))}
+ }));
  const notice=document.querySelector('[data-t="newsdisclaimer"]');
  if(notice){
   const hasTranslation=picked.some(n=>lang!=='es'&&n.translations?.[lang]);
@@ -965,8 +1007,7 @@ function renderNewsPortal(){
   notice.textContent=(hasTranslation?ui.translated+' '+mixed:ui.original)+(newsTranslationLabels[lang]?' '+newsTranslationLabels[lang].note:'')+(newsScope==='local'?' '+ui.localNote:'');
  }
 }
-async function permanentNewsLinks(){
- const nodes=[...document.querySelectorAll('#news-grid .isla-share')];
+async function permanentNewsLinks(nodes=[...document.querySelectorAll('#news-grid .isla-share')]){
  if(!globalThis.crypto?.subtle)return;
  await Promise.all(nodes.map(async box=>{
  const copy=box.querySelector('[data-share-copy]');if(!copy)return;
@@ -1091,18 +1132,18 @@ document.getElementById('news-preferences-choices').addEventListener('change',e=
  if(!input||!NEWS_INTERESTS.includes(input.dataset.interest))return;
  if(input.checked)visibleNewsInterests.add(input.dataset.interest);
  else visibleNewsInterests.delete(input.dataset.interest);
- saveNewsInterests();renderNewsPortal();
+ saveNewsInterests();newsLimit=NEWS_PAGE_SIZE;renderNewsPortal();
 });
 document.getElementById('news-preferences-reset').addEventListener('click',()=>{
  visibleNewsInterests=new Set(NEWS_INTERESTS);
- saveNewsInterests();renderNewsPortal();
+ saveNewsInterests();newsLimit=NEWS_PAGE_SIZE;renderNewsPortal();
 });
 document.getElementById('news-tabs').addEventListener('click',e=>{
  const button=e.target.closest('[data-scope]');if(!button)return;
- newsScope=button.dataset.scope;renderNewsPortal();
+ newsScope=button.dataset.scope;newsLimit=NEWS_PAGE_SIZE;renderNewsPortal();
 });
-document.getElementById('news-category').addEventListener('change',e=>{newsCategory=e.target.value;renderNewsPortal()});
-document.getElementById('news-source').addEventListener('change',e=>{newsSource=e.target.value;renderNewsPortal()});
+document.getElementById('news-category').addEventListener('change',e=>{newsCategory=e.target.value;newsLimit=NEWS_PAGE_SIZE;renderNewsPortal()});
+document.getElementById('news-source').addEventListener('change',e=>{newsSource=e.target.value;newsLimit=NEWS_PAGE_SIZE;renderNewsPortal()});
 
 render();
 loadIslandWeather();
