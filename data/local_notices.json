@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-22T08:54:12.473612+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-22T16:47:00.678465+00:00",
+  "sources_checked": 6,
   "sources_configured": 9,
   "failed_feeds": [
+    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -34,20 +35,6 @@
       "status": "published_unverified",
       "resolved_feed_url": "https://edeeste.com.do/feed/",
       "feed_url": "https://edeeste.com.do/feed/"
-    },
-    {
-      "kind": "power",
-      "title": "EDEEste pone en servicio nuevos circuitos para descargar los alimentadores HAMO02 y HAMO06 y mejorar la calidad del servicio eléctrico",
-      "preview": "La intervención, con una inversión superior a RD$14.7 millones, beneficiará a cerca de 19 mil clientes de Santo Domingo Este, al reducir la sobrecarga y fortalecer la capacidad de distr",
-      "url": "https://edeeste.com.do/edeeste-pone-en-servicio-nuevos-circuitos-para-descargar-los-alimentadores-hamo02-y-hamo06-y-mejorar-la-calidad-del-servicio-electrico/",
-      "source": "EDEEste",
-      "published": "2026-12-15T14:45:02+00:00",
-      "regions": [
-        "Santo Domingo"
-      ],
-      "status": "published_unverified",
-      "resolved_feed_url": "https://edeeste.com.do/feed/",
-      "feed_url": "https://edeeste.com.do/feed/"
     }
   ],
   "power_plans": {
@@ -58,7 +45,7 @@
         "start_date": "2026-12-19",
         "end_date": "2026-12-25",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-22T08:54:12.473612+00:00"
+        "checked": "2026-12-22T16:47:00.678465+00:00"
       }
     ],
     "schedules": [],
@@ -84,6 +71,6 @@
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-22T08:54:12.473612+00:00"
+    "checked": "2026-12-22T16:47:00.678465+00:00"
   }
 }
