@@ -1,61 +1,71 @@
 {
-  "updated": "2026-12-24T10:33:36.316619+00:00",
+  "updated": "2026-12-24T17:44:36.697675+00:00",
   "source_status": "ok",
   "source_diagnostics": {
     "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
-      "AlMomento": 20,
-      "Diario Libre": 2,
-      "El Día": 22,
-      "Hoy": 23,
-      "Noticias SIN": 5
+      "AlMomento": 6,
+      "Bávaro Digital": 5,
+      "Diario Libre": 5,
+      "El Día": 24,
+      "El Tiempo": 3,
+      "Hoy": 13,
+      "Noticia.do": 4,
+      "Noticias SIN": 10,
+      "Punta Cana Post": 2
     },
-    "with_image_url": 24,
-    "with_region": 1,
+    "with_image_url": 15,
+    "with_region": 10,
     "by_region": {
-      "Punta Cana": 1
+      "La Romana": 1,
+      "Punta Cana": 7,
+      "Samaná": 2
     },
     "regional_publishers": {
-      "El Día": 1
+      "Bávaro Digital": 5,
+      "Diario Libre": 1,
+      "El Tiempo": 1,
+      "Noticia.do": 1,
+      "Punta Cana Post": 2
     },
     "feeds_reachable": 18,
-    "feeds_with_fresh_headlines": 4
+    "feeds_with_fresh_headlines": 14
   },
   "failed_feeds": [],
   "feed_details": [
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/portada.xml",
-      "usable_items": 35,
-      "newest_published": "2026-12-24T01:00:00+00:00",
-      "status": "delayed"
+      "usable_items": 34,
+      "newest_published": "2026-12-24T12:44:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/actualidad.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-24T00:01:00+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T13:21:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/economia.xml",
-      "usable_items": 13,
-      "newest_published": "2026-12-24T00:05:00+00:00",
-      "status": "delayed"
+      "usable_items": 11,
+      "newest_published": "2026-12-24T11:54:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/deportes.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-24T05:00:00+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-24T10:03:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/politica.xml",
-      "usable_items": 13,
+      "usable_items": 10,
       "newest_published": "2026-12-24T00:01:00+00:00",
       "status": "delayed"
     },
@@ -63,71 +73,71 @@
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/mundo.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-24T00:01:00+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T13:14:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/planeta.xml",
-      "usable_items": 9,
-      "newest_published": "2026-12-24T00:03:00+00:00",
-      "status": "delayed"
+      "usable_items": 10,
+      "newest_published": "2026-12-24T11:48:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/revista.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-24T00:01:00+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T12:06:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Hoy",
       "url": "https://hoy.com.do/rss/home.xml",
-      "usable_items": 33,
-      "newest_published": "2026-12-24T09:20:00+00:00",
+      "usable_items": 32,
+      "newest_published": "2026-12-24T17:29:02+00:00",
       "status": "fresh"
     },
     {
       "source": "El Día",
       "url": "https://eldia.com.do/feed/",
       "usable_items": 15,
-      "newest_published": "2026-12-24T05:11:00+00:00",
+      "newest_published": "2026-12-24T17:29:22+00:00",
       "status": "fresh"
     },
     {
       "source": "AlMomento",
       "url": "https://almomento.net/feed/",
       "usable_items": 20,
-      "newest_published": "2026-12-24T10:00:42+00:00",
+      "newest_published": "2026-12-24T17:30:50+00:00",
       "status": "fresh"
     },
     {
       "source": "Noticias SIN",
       "url": "https://noticiassin.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-24T04:29:13+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T16:59:11+00:00",
+      "status": "fresh"
     },
     {
       "source": "Punta Cana Post",
       "url": "https://puntacanapost.com/feed/",
-      "usable_items": 3,
-      "newest_published": "2026-12-23T16:19:39+00:00",
-      "status": "delayed"
+      "usable_items": 4,
+      "newest_published": "2026-12-24T16:01:51+00:00",
+      "status": "fresh"
     },
     {
       "source": "El Tiempo",
       "url": "https://eltiempo.com.do/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-24T00:04:00+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T16:35:32+00:00",
+      "status": "fresh"
     },
     {
       "source": "Bávaro Digital",
       "url": "https://bavarodigital.net/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-23T20:14:45+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T16:55:04+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario 55",
@@ -140,1474 +150,1642 @@
       "source": "Noticia.do",
       "url": "https://noticia.do/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-23T17:57:34+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-24T16:46:12+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Norte RD",
       "url": "https://diarionorterd.com/feed/",
-      "usable_items": 8,
+      "usable_items": 6,
       "newest_published": "2026-12-24T00:34:32+00:00",
       "status": "delayed"
     }
   ],
-  "last_attempt": "2026-12-24T10:33:36.316619+00:00",
+  "last_attempt": "2026-12-24T17:44:36.697675+00:00",
   "items": [
     {
-      "title": "Mueren dos de RD reclutados por Rusia para guerra Ucrania",
-      "url": "https://almomento.net/mueren-dos-de-rd-reclutados-por-rusia-para-guerra-ucrania/",
+      "title": "Migración deporta a 1,842 haitianos indocumentados",
+      "url": "https://almomento.net/migracion-deporta-a-1842-haitianos-indocumentados/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.- Dos dominicanos reclutados por Rusia para combatir en la guerra contra Ucrania murieron tras aceptar ofertas de trabajo presuntamente engañosas…",
+      "preview": "SANTO DOMINGO.- La Dirección General de Migración (DGM) deportó a 1,842 haitianos indocumentados detenidos este miércoles en una jornada que abarco varias…",
       "image": "",
-      "published": "2026-12-24T10:00:42+00:00"
+      "published": "2026-12-24T17:30:50+00:00"
     },
     {
-      "title": "EEUU: Gran tormenta invernal afecta a 300 millones personas",
-      "url": "https://almomento.net/eeuu-gran-tormenta-invernal-afecta-a-300-millones-personas/",
-      "source": "AlMomento",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "NUEVA YORK.– Una poderosa tormenta que atraviesa Estados Unidos está provocando fuertes nevadas, lluvias torrenciales, vientos intensos y tormentas eléctricas, con…",
-      "image": "",
-      "published": "2026-12-24T10:00:30+00:00"
-    },
-    {
-      "title": "Paraguay declara catástrofe climática El Niño; 26 muertos",
-      "url": "https://almomento.net/paraguay-declara-catastrofe-climatica-el-nino-26-muertos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "ASUNCIÓN.– El presidente de Paraguay, Pedro Alliana, declaró este miércoles el estado de «catástrofe climática» en todo el territorio nacional durante un período de…",
-      "image": "",
-      "published": "2026-12-24T09:30:49+00:00"
-    },
-    {
-      "title": "PERU: Aumentan a 54 muertos y 60 desaparecidos por un alud",
-      "url": "https://almomento.net/peru-aumentan-a-54-muertos-y-60-desaparecidos-por-un-alud/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "LIMA.– El número de fallecidos por un devastador alud de lodo y rocas que cayó sobre una carretera del sur de los Andes peruanos aumentó a 54, mientras otras 60…",
-      "image": "",
-      "published": "2026-12-24T09:30:35+00:00"
-    },
-    {
-      "title": "¡Sin mucho presupuesto! Una cena navideña con sabor dominicano y un toque creativo",
-      "url": "https://hoy.com.do/vivir/presupuesto-cena-navidena-sabor-dominicano-toque-creativo_1112523.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "“Para esta Navidad conservemos las tradiciones, atrevemonos a mejorar las recetas y prestar especial atención a la seguridad alimentaria” invitó el chef.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29bdd5ddda0.r_d.445-409-13888.webp",
-      "published": "2026-12-24T09:20:00+00:00",
-      "translations": {
-        "de": "Nicht mit großem Budget! Ein Weihnachtsessen mit dominikanischem Flair und einem kreativen Touch",
-        "en": "Not on a big budget! A Christmas dinner with Dominican flavor and a creative touch",
-        "fr": "Pas avec un gros budget ! Un dîner de Noël avec une saveur dominicaine et une touche créative",
-        "ht": "Pa sou yon gwo bidjè! Yon dine Nwèl ak gou Dominiken ak yon manyen kreyatif"
-      }
-    },
-    {
-      "title": "Trump celebra tregua navideña acortada entre Rusia y Ucrania",
-      "url": "https://almomento.net/trump-celebra-tregua-navidena-rusia-y-ucrania-como-paso-a-paz/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "WASHINGTON.– El presidente de Estados Unidos, Donald Trump, celebró este miércoles el inicio de una tregua navideña entre Rusia y Ucrania, que calificó como un…",
-      "image": "",
-      "published": "2026-12-24T09:00:37+00:00"
-    },
-    {
-      "title": "Cuba ante el precipicio: ocaso de una tiranía que se resiste a morir",
-      "url": "https://almomento.net/cuba-ante-el-precipicio-ocaso-de-una-tirania-que-se-resiste-a-morir/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Al parecer, la dictadura comunista que durante más de seis décadas ha convertido a Cuba en una especie de infierno en la tierra comienza a acercarse peligrosamente…",
-      "image": "",
-      "published": "2026-12-24T09:00:19+00:00"
-    },
-    {
-      "title": "Economía de la RD creció 4.8% entre enero y noviembre 2026",
-      "url": "https://almomento.net/economia-rd-crece-4-8-entre-enero-y-noviembre-del-2026/",
-      "source": "AlMomento",
-      "category": "Economía",
-      "regions": [],
-      "preview": "SANTO DOMINGO. La economía de República Dominicana registró un crecimiento interanual de 5.1 % en noviembre de 2026, mientras que la expansión acumulada entre enero…",
-      "image": "",
-      "published": "2026-12-24T09:00:03+00:00"
-    },
-    {
-      "title": "Jamaica recibió 6 dominicanos trasladados desde Estados Unidos",
-      "url": "https://almomento.net/jamaica-recibio-6-dominicanos-trasladados-desde-estados-unidos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "KINGSTON, Jamaica.- Seis dominicanos, cuatro hombres y dos mujeres, llegaron a Jamaica tras ser trasladados desde Estados Unidos en el marco del acuerdo migratorio…",
-      "image": "",
-      "published": "2026-12-24T09:00:01+00:00"
-    },
-    {
-      "title": "Trascendencia histórica de la zona colonial",
-      "url": "https://almomento.net/trascendencia-historica-de-la-zona-colonial/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La zona colonial de Santo Domingo dio origen a todas las primacías de América y también a un nuevo concepto urbanístico de la europa medieval que por obra del…",
-      "image": "",
-      "published": "2026-12-24T08:00:56+00:00"
-    },
-    {
-      "title": "Abinader y Raquel felicitan a los dominicanos por la Navidad",
-      "url": "https://almomento.net/abinader-y-raquel-felicitan-a-los-dominicanos-por-navidad/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El presidente Luis Abinader y la primera dama, Raquel Arbaje, enviaron un mensaje de felicitación navideña a la población dominicana, en el que…",
-      "image": "",
-      "published": "2026-12-24T08:00:44+00:00"
-    },
-    {
-      "title": "La seguridad ciudadana como eje de una economía nocturna sostenible",
-      "url": "https://almomento.net/la-seguridad-ciudadana-como-eje-de-una-economia-nocturna-sostenible/",
-      "source": "AlMomento",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "POR JOSE MANUEL LUNA VALIENTE La economía nocturna constituye una dimensión relevante de la actividad económica, social, turística y cultural de República…",
-      "image": "",
-      "published": "2026-12-24T08:00:08+00:00"
-    },
-    {
-      "title": "EEUU anuncia prórroga 6 meses la tregua comercial con China",
-      "url": "https://almomento.net/trump-anuncia-prorroga-seis-meses-a-tregua-comercial-con-china/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "WASHINGTON (EFE).- El presidente de Estados Unidos, Donald Trump, anunció este miércoles un acuerdo con China para extender por seis meses la tregua comercial entre…",
-      "image": "",
-      "published": "2026-12-24T08:00:05+00:00"
-    },
-    {
-      "title": "¿Por qué las dominicanas usan el tubi? Esto explica una estilista de sus beneficios",
-      "url": "https://hoy.com.do/vivir/dominicanas-tubi-esto-explica-estilista-beneficios_1112360.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El famoso “tubi dominicano”, una de las técnicas de belleza más utilizadas por las mujeres dominicanas para conservar el cabello alisado.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29d8b2c893e.r_d.556-557-13888.webp",
-      "published": "2026-12-24T07:25:00+00:00",
-      "translations": {
-        "de": "Warum verwenden dominikanische Frauen Tubi? Das erklärt einem Stylist die Vorteile der Kostüme",
-        "en": "Why do Dominican women use tubi? This explains a stylist about its benefits",
-        "fr": "Pourquoi les femmes dominicaines utilisent-elles du tubi ? Cela explique les avantages d’un styliste",
-        "ht": "Poukisa fanm Dominiken itilize tubi? Sa eksplike yon stilis sou avantaj li yo"
-      }
-    },
-    {
-      "title": "Temístocles Montás advierte que crecimiento no mejora ingresos",
-      "url": "https://almomento.net/temistocles-montas-advierte-que-crecimiento-no-mejora-ingresos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El dirigente del Partido de la Liberación Dominicana (PLD) Temístocles Montás advirtió que el crecimiento económico de República Dominicana debe…",
-      "image": "",
-      "published": "2026-12-24T07:00:55+00:00"
-    },
-    {
-      "title": "534 años de la primera navidad americana",
-      "url": "https://almomento.net/534-anos-de-la-primera-navidad-americana/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Uno de los testimonios más antiguos acerca de las indagaciones sobre la fecha del nacimiento de Jesús procede de tierras egipcias. Clemente de Alejandría, hacia el…",
-      "image": "",
-      "published": "2026-12-24T07:00:41+00:00"
-    },
-    {
-      "title": "PLD opina que alto costo de la vida “apaga la Navidad” en RD",
-      "url": "https://almomento.net/pld-lamento-que-alto-costo-de-la-vida-apague-la-navidad-en-rd/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- El Partido de la Liberación Dominicana (PLD) opina que que el alto costo de la vida ha apagado apague la Navidad de miles de familias dominicanas…",
-      "image": "",
-      "published": "2026-12-24T07:00:14+00:00"
-    },
-    {
-      "title": "Ramfis Domínguez Trujillo cuestiona el alto costo de la vida",
-      "url": "https://almomento.net/ramfis-dominguez-trujillo-cuestiona-el-alto-costo-de-la-vida/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SAN PEDRO DE MACORÍS.– El presidente del Partido Esperanza Democrática (PED), Ramfis Domínguez Trujillo, cuestionó el alto costo de la vida y el aumento de los…",
-      "image": "",
-      "published": "2026-12-24T06:00:49+00:00"
-    },
-    {
-      "title": "Cuál sería el comportamiento de la región ante un ataque militar a Cuba",
-      "url": "https://almomento.net/cual-seria-el-comportamiento-de-la-region-ante-un-ataque-militar-a-cuba/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La madrugada del 3 de enero de 2026 es una fecha que sirvió a la administración estadounidense para tomar la temperatura al continente y medir su capacidad de…",
-      "image": "",
-      "published": "2026-12-24T06:00:38+00:00"
-    },
-    {
-      "title": "Estrellas recibirán a las Águilas y Licey al Escogido en inicio RR",
-      "url": "https://almomento.net/estrellas-recibiran-a-las-aguilas-y-licey-al-escogido-en-inicio-de-rr/",
-      "source": "AlMomento",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– Las Estrellas Orientales recibirán a las Águilas Cibaeñas y los Tigres del Licey enfrentarán a los Leones del Escogido este domingo 27 de diciembre…",
-      "image": "",
-      "published": "2026-12-24T06:00:03+00:00"
-    },
-    {
-      "title": "Leonel atribuye alta demanda de cajas navideñas al costo de vida",
-      "url": "https://almomento.net/leonel-atribuye-alta-demanda-de-cajas-navidenas-al-costo-de-vida/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El expresidente Leonel Fernández estimó que este año aumentó un 40 % la cantidad de personas que acudieron a recibir cajas navideñas y atribuyó el…",
-      "image": "",
-      "published": "2026-12-24T06:00:00+00:00"
-    },
-    {
-      "title": "Estrellas, Licey, Escogido y Águilas seleccionan refuerzos",
-      "url": "https://almomento.net/estrellas-licey-escogido-y-aguilas-seleccionan-refuerzos/",
-      "source": "AlMomento",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– Las Estrellas Orientales, Tigres del Licey, Leones del Escogido y Águilas Cibaeñas seleccionaron este miércoles a 24 jugadores durante el Draft de…",
-      "image": "",
-      "published": "2026-12-24T05:30:02+00:00"
-    },
-    {
-      "title": "Geely y CID Autos estrenan showroom",
-      "url": "https://eldia.com.do/geely-y-cid-autos-estrenan-showroom/",
+      "title": "Choferes reportan flujo lento de pasajeros en las paradas en víspera de Nochebuena",
+      "url": "https://eldia.com.do/choferes-y-pasajeros-reportan-flujo-lento-en-las-paradas-en-vispera-de-nochebuena/",
       "source": "El Día",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Geely Dominicana y CID Autos inauguraron Geely Megacentro, un showroom pensado para acercar la marca a las…",
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Algunos choferes del sector público de las diferentes rutas del país manifestaron su…",
       "image": "",
-      "published": "2026-12-24T05:11:00+00:00",
+      "published": "2026-12-24T17:29:22+00:00",
       "translations": {
-        "de": "Geely und CID Autos eröffnen einen neuen Showroom",
-        "en": "Geely and CID Autos open a new showroom",
-        "fr": "Geely et CID Autos ouvrent un nouveau showroom",
-        "ht": "Geely ak CID Autos louvri yon nouvo sal ekspozisyon"
+        "de": "Fahrer berichten von langsamem Passagierzustrom an Haltestellen am Heiligabend",
+        "en": "Drivers report slow passenger flow at stops on Christmas Eve Eve",
+        "fr": "Les conducteurs signalent un flux de passagers lent lors des arrêts la veille de Noël",
+        "ht": "Chofè yo rapòte yon koule pasaje ki ralanti nan arè nan aswè Nwèl la"
       }
     },
     {
-      "title": "Estrellas y Leones tienen mejoras significativas en raft de reingreso",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso/3757691",
-      "source": "Diario Libre",
-      "category": "Deportes",
+      "title": "Así se vive la Nochebuena en Pedernales en medio del desarrollo turístico",
+      "url": "https://hoy.com.do/el-pais/provincias/asi-vive-nochebuena-pedernales-medio-desarrollo-turistico_1112786.html",
+      "source": "Hoy",
+      "category": "Turismo",
       "regions": [],
-      "preview": "Las Estrellas y los Leones, los dos equipos de mejor desempeño en los enfrentamientos entre los semifinalistas del béisbol invernal dominicano, escogieron caminos…",
-      "image": "https://resources.diariolibre.com/images/2026/12/24/estrellas-y-leones-tienen-mejoras-significativas-en-raft-de-reingreso-4e93ee6e-focus-0.07-0.57-400-300.jpg",
-      "published": "2026-12-24T05:00:00+00:00"
+      "preview": "Residentes de Pedernales, Oviedo, Juancho y otras comunidades denuncian que el desarrollo turístico impulsado por el Gobierno no se refleja en la economía de los…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/24/6b2d55f3d0b72.jpeg",
+      "published": "2026-12-24T17:29:02+00:00"
     },
     {
-      "title": "Curt Flood, el héroe olvidado de la agencia libre",
-      "url": "https://www.diariolibre.com/deportes/columnistas/2026/12/24/curt-flood-el-heroe-olvidado-de-la-agencia-libre/3757396",
-      "source": "Diario Libre",
-      "category": "Deportes",
+      "title": "Los cuatro motivos por los que Félix Hernández pertenece en el Salón de la Fama",
+      "url": "https://eldia.com.do/los-cuatro-motivos-por-los-que-felix-hernandez-pertenece-en-el-salon-de-la-fama/",
+      "source": "El Día",
+      "category": "Actualidad",
       "regions": [],
-      "preview": "\"No puedes preocuparte por lo que la gente diga de ti. Simplemente tienes que salir y hacer tu trabajo.\" Manny Machado Jugador de Grandes Ligas “ Curt Flood vive en…",
+      "preview": "Este artículo fue publicado originalmente en El Día. El venezolano Félix Hernández está de vuelta en la boleta del Salón de la Fama del Béisbol. Tras debutar con el…",
       "image": "",
-      "published": "2026-12-24T05:00:00+00:00"
+      "published": "2026-12-24T17:28:00+00:00",
+      "translations": {
+        "de": "Die vier Gründe, warum Félix Hernández in die Hall of Fame gehört",
+        "en": "The four reasons why Félix Hernández belongs in the Hall of Fame",
+        "fr": "Les quatre raisons pour lesquelles Félix Hernández mérite d’entrer au Temple de la renommée",
+        "ht": "Kat rezon ki fè Félix Hernández merite nan Hall of Fame la"
+      }
     },
     {
-      "title": "China acusa a EEUU de imponer sistema comercial en que «los poderosos dictan las reglas»",
-      "url": "https://noticiassin.com/mundo/2026/12/24/china-acusa-a-eeuu-de-imponer-un-comercio-donde-mandan-poderosos-2195395/",
+      "title": "Intoxicaciones alcohólicas dejan 30 afectados en primera jornada del operativo",
+      "url": "https://hoy.com.do/el-pais/intoxicaciones-alcoholicas-dejan-30-afectados-primera-jornada-operativo_1112785.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El informe también recoge 41 accidentes de tránsito, que dejaron 129 personas afectadas y dos fallecidas.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/04/01/69cdd03298011.jpeg",
+      "published": "2026-12-24T17:23:54+00:00"
+    },
+    {
+      "title": "Familiares reportan desaparecido a Pablo Reyna, de 65 años, en San Pedro de Macorís",
+      "url": "https://eldia.com.do/familiares-reportan-desaparecido-a-pablo-reyna-de-65-anos-en-san-pedro-de-macoris/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Está desaparecido el señor Pablo Reyna, conocido como Julián, de 65 años de edad, residente en la calle Las…",
+      "image": "",
+      "published": "2026-12-24T17:16:55+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Senasa 2.0: Lo que dijo el CMD sobre variación de coerción a médicos imputados",
+      "url": "https://hoy.com.do/el-pais/senasa-2-0-dijo-cmd-sobre-variacion-coercion-medicos-imputados_1112781.html",
+      "source": "Hoy",
+      "category": "Salud",
+      "regions": [],
+      "preview": "El presidente del CMD, doctor Luis Peña Núñez, consideró que la medida de coerción anterior fue drástica y anticipada.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/24/6b2d0c281cb85.jpeg",
+      "published": "2026-12-24T17:15:00+00:00"
+    },
+    {
+      "title": "Carlos Peña lanza plataforma digital contra cobros excesivos",
+      "url": "https://almomento.net/carlos-pena-lanza-plataforma-digital-contra-cobros-excesivos/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El presidente del Partido Generación de Servidores (GenS), Carlos Peña, anunció el lanzamiento de una plataforma digital que permitirá a los…",
+      "image": "",
+      "published": "2026-12-24T17:08:54+00:00"
+    },
+    {
+      "title": "Inaipi aclara no ha pagado a psicólogos porque institución no ha completado los requisitos",
+      "url": "https://eldia.com.do/inaipi-aclara-no-ha-pagado-a-psicologos-porque-institucion-no-ha-completado-los-requisitos/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.— El Instituto Nacional de Atención Integral a la Primera Infancia (Inaipi) respondió a la…",
+      "image": "",
+      "published": "2026-12-24T17:01:23+00:00",
+      "translations": {
+        "de": "Inaipi stellt klar, dass es keine Psychologen bezahlt hat, weil die Institution die Anforderungen nicht erfüllt hat",
+        "en": "Inaipi clarifies it has not paid psychologists because the institution has not met the requirements",
+        "fr": "Inaipi précise qu’elle n’a pas payé de psychologues car l’institution n’a pas rempli les exigences",
+        "ht": "Inaipi klarifye li pa peye sikològ paske enstitisyon an pa satisfè kondisyon yo"
+      }
+    },
+    {
+      "title": "El anafe de Celiné no descansa ni en Nochebuena para sacar adelante a sus hijos",
+      "url": "https://eldia.com.do/el-anafe-de-celine-no-descansa-ni-en-nochebuena-para-sacar-adelante-a-sus-hijos/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Con una lona improvisada, una vitrina para colocar los alimentos y una mesa cubierta con…",
+      "image": "",
+      "published": "2026-12-24T17:00:00+00:00",
+      "translations": {
+        "de": "Celines Anafe ruht nicht einmal an Heiligabend, um ihre Kinder zu unterstützen",
+        "en": "Celine's anafe doesn't rest even on Christmas Eve to support her children",
+        "fr": "L’anafe de Céline ne repose même pas la veille de Noël pour soutenir ses enfants",
+        "ht": "Anafe Celine pa repoze menm nan aswè Nwèl pou sipòte pitit li yo"
+      }
+    },
+    {
+      "title": "Veinte años de prisión para hombre que violó sexualmente a una mujer en Boca Chica",
+      "url": "https://noticiassin.com/pais/nacional/2026/12/24/condenan-a-20-anos-a-hombre-por-violacion-sexual-en-la-caleta-2195514/",
       "source": "Noticias SIN",
       "category": "Actualidad",
       "regions": [],
-      "preview": "China acusa a EEUU de erosionar la OMC con amenazas arancelarias y acuerdos bilaterales que favorecen a los poderosos.",
+      "preview": "Condenan a 20 años de prisión a hombre por violar a una mujer con discapacidad en La Caleta, Boca Chica.",
       "image": "",
-      "published": "2026-12-24T04:29:13+00:00"
+      "published": "2026-12-24T16:59:11+00:00"
     },
     {
-      "title": "Edición impresa 24 de diciembre del 2026",
-      "url": "https://eldia.com.do/edicion-impresa-24-de-diciembre-del-2026/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Edición impresa La publicación Edición impresa 24 de diciembre del 2026 apareció primero en El Día.",
-      "image": "",
-      "published": "2026-12-24T04:21:00+00:00",
-      "translations": {
-        "de": "Printausgabe vom 24. Dezember 2026",
-        "en": "Print edition December 24, 2026",
-        "fr": "Édition imprimée 24 décembre 2026",
-        "ht": "Edisyon enprime 24 desanm 2026"
-      }
-    },
-    {
-      "title": "Consumo combustibles aumenta, pese a altos precios por crisis",
-      "url": "https://eldia.com.do/consumo-de-combustibles-aumenta-5-y-cambia-la-preferencia-entre-gasolinas/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El consumo de combustible incrementó este año pese al recrudecimiento del conflicto en Oriente…",
-      "image": "",
-      "published": "2026-12-24T04:20:00+00:00",
-      "translations": {
-        "de": "Der Kraftstoffverbrauch steigt trotz hoher Preise aufgrund der Krise",
-        "en": "Fuel consumption increases, despite high prices due to the crisis",
-        "fr": "La consommation de carburant augmente, malgré des prix élevés liés à la crise",
-        "ht": "Konsomasyon gaz ogmante, malgre pri ki wo akoz kriz la"
-      }
-    },
-    {
-      "title": "Víspera de Nochebuena dinamiza compras y éxodo viajeros al interior",
-      "url": "https://eldia.com.do/vispera-de-nochebuena-dinamiza-compras-y-exodo-viajeros-al-interior/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-Como reza el estribillo del popular merengue: “Llegó Nochebuena otra vez, el mismo problema otra…",
-      "image": "",
-      "published": "2026-12-24T04:19:00+00:00",
-      "translations": {
-        "de": "Der Heiligabend fördert das Einkaufen und die Abwanderung der Reisenden ins Landesinnere",
-        "en": "Christmas Eve boosts shopping and the exodus of travelers to the interior",
-        "fr": "La veille de Noël stimule le shopping et l’exode des voyageurs vers l’intérieur de l’intérieur",
-        "ht": "Aswè Nwèl la ogmante fè makèt ak egzòd vwayajè yo nan enteryè a"
-      }
-    },
-    {
-      "title": "DGII amplía deducción por gastos educativos y duplica límite para personas con discapacidad",
-      "url": "https://eldia.com.do/dgii-amplia-deduccion-por-gastos-educativos-y-duplica-limite-para-personas-con-discapacidad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – La Dirección General de Impuestos Internos (DGII) amplió el límite máximo de deducción de los…",
-      "image": "",
-      "published": "2026-12-24T04:18:00+00:00",
-      "translations": {
-        "de": "DGII erweitert den Abzug für Bildungskosten und verdoppelt die Obergrenze für Menschen mit Behinderungen",
-        "en": "DGII expands deduction for educational expenses and doubles the limit for people with disabilities",
-        "fr": "La DGII étend la déduction pour les frais d’éducation et double la limite pour les personnes handicapées",
-        "ht": "DGII elaji dediksyon pou depans edikasyon epi double limit pou moun ki gen andikap"
-      }
-    },
-    {
-      "title": "¿Cómo vivir la Navidad sin presión emocional?",
-      "url": "https://eldia.com.do/como-vivir-la-navidad-sin-presion-emocional/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-La llegada de la Nochebuena representa una oportunidad para reencontrarnos, compartir y…",
-      "image": "",
-      "published": "2026-12-24T04:17:00+00:00",
-      "translations": {
-        "de": "Wie erlebt man Weihnachten ohne emotionalen Druck?",
-        "en": "How to experience Christmas without emotional pressure?",
-        "fr": "Comment vivre Noël sans pression émotionnelle ?",
-        "ht": "Kijan pou w viv Nwèl san presyon emosyonèl?"
-      }
-    },
-    {
-      "title": "Macron reafirma compromiso de Francia con la solución de dos Estados tras hablar con Abás",
-      "url": "https://noticiassin.com/mundo/2026/12/24/macron-reafirma-el-apoyo-de-francia-a-la-solucion-de-dos-estados-2195392/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Macron reafirma el apoyo de Francia a la solución de dos Estados y aborda con Abás la ayuda a Gaza y la crisis palestina.",
-      "image": "",
-      "published": "2026-12-24T04:16:13+00:00"
-    },
-    {
-      "title": "El actor Clint Eastwood fue uno de los últimos grandes del cine",
-      "url": "https://eldia.com.do/el-actor-clint-eastwood-fue-uno-de-los-ultimos-grandes-del-cine/",
-      "source": "El Día",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. El fallecimiento de Clint Eastwood a los 96 años supone la desaparición de una de las últimas grandes figuras…",
-      "image": "",
-      "published": "2026-12-24T04:16:00+00:00",
-      "translations": {
-        "de": "Der Schauspieler Clint Eastwood war einer der letzten Großen des Kinos",
-        "en": "Actor Clint Eastwood was one of the last greats of cinema",
-        "fr": "L’acteur Clint Eastwood fut l’un des derniers grands noms du cinéma",
-        "ht": "Aktè Clint Eastwood te youn nan dènye gwo non sinema"
-      }
-    },
-    {
-      "title": "¡Primera selección! Ronny Simón reforzará ofensiva de las Estrellas en el Round Robin",
-      "url": "https://eldia.com.do/primera-seleccion-ronny-simon-reforzara-ofensiva-de-las-estrellas-en-el-round-robin/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Las Estrellas Orientales seleccionaron al infielder Ronny Simón, de los Toros del Este, como el primer pick del…",
-      "image": "",
-      "published": "2026-12-24T04:15:00+00:00",
-      "translations": {
-        "de": "Erste Auswahl! Ronny Simón wird die Offensive der Estrellas in der Rundenrunde stärken",
-        "en": "First selection! Ronny Simón will strengthen the Estrellas' offense in the Round Robin",
-        "fr": "Première sélection ! Ronny Simón renforcera l’attaque des Estrellas lors du Round Robin",
-        "ht": "Premye chwa! Ronny Simón pral ranfòse ofans Estrellas yo nan Round Robin nan"
-      }
-    },
-    {
-      "title": "El Supremo surcoreano avala pago de 707 millones de dólares por el divorcio del jefe de SK",
-      "url": "https://noticiassin.com/mundo/2026/12/24/el-supremo-surcoreano-avala-el-pago-de-707-millones-por-el-divorcio-de-sk-2195389/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El Supremo surcoreano confirma que Chey Tae-won deberá pagar 707 millones de dólares a su exesposa tras nueve años de litigio.",
-      "image": "",
-      "published": "2026-12-24T04:11:45+00:00"
-    },
-    {
-      "title": "China inicia un nuevo operativo de control marítimo en aguas al este de Taiwán",
-      "url": "https://noticiassin.com/mundo/2026/12/24/china-lanza-nuevo-operativo-maritimo-al-este-de-taiwan-por-tensiones-con-japon-y-filipinas-2195386/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "China lanzó un operativo marítimo al este de Taiwán en respuesta a negociaciones entre Japón y Filipinas sobre sus fronteras marítimas.",
-      "image": "",
-      "published": "2026-12-24T04:08:52+00:00"
-    },
-    {
-      "title": "Porque ya llegó la Navidad",
-      "url": "https://hoy.com.do/opinion/editorial/llego-navidad_1112742.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Gracias a nuestros lectores, quienes nos leen por las mañanas mientras toman café y quienes nos encuentran a cualquier hora a través de las pantallas.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c74384853e.r_d.600-593-10000.jpeg",
-      "published": "2026-12-24T04:05:00+00:00",
-      "translations": {
-        "de": "Denn Weihnachten ist gekommen",
-        "en": "Because Christmas has arrived",
-        "fr": "Parce que Noël est arrivé",
-        "ht": "Paske Nwèl rive"
-      }
-    },
-    {
-      "title": "Edición Impresa, jueves 24 de diciembre de 2026",
-      "url": "https://hoy.com.do/suplementos/impreso/edicion-impresa-jueves-24-diciembre-2026_1112770.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c8b1b3e2db.png",
-      "published": "2026-12-24T04:05:00+00:00",
-      "translations": {
-        "de": "Printausgabe, Donnerstag, 24. Dezember 2026",
-        "en": "Print Edition, Thursday, December 24, 2026",
-        "fr": "Édition imprimée, jeudi 24 décembre 2026",
-        "ht": "Edisyon Enprime, Jedi 24 Desanm 2026"
-      }
-    },
-    {
-      "title": "Una queja en Nochebuena",
-      "url": "https://hoy.com.do/opinion/queja-nochebuena_1112756.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Claro está, esas “funditas colorás” evolucionaron junto al clientelismo que los inquilinos del Palacio Nacional, los de antes y los de ahora, han institucionalizado…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c7dd25ad4c.webp",
-      "published": "2026-12-24T04:05:00+00:00",
-      "translations": {
-        "de": "Eine Beschwerde am Heiligabend",
-        "en": "A complaint on Christmas Eve",
-        "fr": "Une plainte la veille de Noël",
-        "ht": "Yon plent nan aswè Nwèl"
-      }
-    },
-    {
-      "title": "Para combatir la tristeza y melancolía en Navidad",
-      "url": "https://hoy.com.do/opinion/combatir-tristeza-melancolia-navidad_1112747.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Personas con posibilidades se consumen en la congoja",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c77d72ca12.png",
-      "published": "2026-12-24T04:05:00+00:00",
-      "translations": {
-        "de": "Um Traurigkeit und Melancholie zu Weihnachten zu bekämpfen",
-        "en": "To combat sadness and melancholy at Christmas",
-        "fr": "Pour combattre la tristesse et la mélancolie à Noël",
-        "ht": "Pou konbat tristès ak melankoli nan Nwèl"
-      }
-    },
-    {
-      "title": "Acompañar es el mejor regalo en la Navidad",
-      "url": "https://hoy.com.do/opinion/acompanar-mejor-regalo-navidad_1112744.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Hace años solía pensar que cada Navidad es igual. Aunque cambien los protagonistas, si viajamos o hemos tenido alguna pérdida",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/22/6b29fea692f9c.jpeg",
-      "published": "2026-12-24T04:05:00+00:00",
-      "translations": {
-        "de": "Begleitend ist das beste Geschenk zu Weihnachten",
-        "en": "Accompanying is the best gift at Christmas",
-        "fr": "Accompagner est le meilleur cadeau à Noël",
-        "ht": "Akonpaye se pi bon kado Nwèl la"
-      }
-    },
-    {
-      "title": "Espejismo de los RD$458 mil millones del gasto tributario",
-      "url": "https://hoy.com.do/opinion/espejismo-rd-458-mil-millones-gasto-tributario_1112743.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Percepción sobre enorme reserva de recursos fiscales por recuperar",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c749b12b3c.r_d.107-101-55813.png",
-      "published": "2026-12-24T04:05:00+00:00",
-      "translations": {
-        "de": "Fata Morgana der 458 Milliarden RD-Dollar an Steuerausgaben",
-        "en": "Mirage of the RD$458 billion in tax spending",
-        "fr": "Mirage des 458 milliards de RD de dépenses fiscales",
-        "ht": "Miraj RD$458 milya nan depans taks"
-      }
-    },
-    {
-      "title": "Noboa no asistirá a reunión del Escudo de las Américas para coordinar respuesta a El Niño",
-      "url": "https://noticiassin.com/mundo/2026/12/24/noboa-no-viajara-a-ee-uu-para-coordinar-la-respuesta-a-el-nino-2195383/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Noboa se queda en Ecuador para coordinar la respuesta a El Niño y enviará al canciller a la cita en EE.UU.",
-      "image": "",
-      "published": "2026-12-24T04:04:55+00:00"
-    },
-    {
-      "title": "2026: sacudidas geopolíticas y giros en las urnas",
-      "url": "https://eldia.com.do/2026-sacudidas-geopoliticas-y-giros-en-las-urnas/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. El año 2026 cierra con la sensación de que el tablero internacional se movió a una velocidad difícil de…",
-      "image": "",
-      "published": "2026-12-24T04:02:00+00:00",
-      "translations": {
-        "de": "2026: geopolitische Schocks und Umbrüche an den Wahlurnen",
-        "en": "2026: geopolitical shocks and shifts at the polls",
-        "fr": "2026 : chocs géopolitiques et changements aux urnes",
-        "ht": "2026: chòk jeyopolitik ak chanjman nan biwo vòt yo"
-      }
-    },
-    {
-      "title": "El Museo de Arte Moderno celebra medio siglo",
-      "url": "https://eldia.com.do/el-museo-de-arte-moderno-celebra-medio-siglo/",
-      "source": "El Día",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.– En el marco de su 50 aniversario del Museo de Arte Moderno, el Ministerio de Cultura y la…",
-      "image": "",
-      "published": "2026-12-24T04:02:00+00:00",
-      "translations": {
-        "de": "Das Museum für Moderne Kunst feiert ein halbes Jahrhundert",
-        "en": "The Museum of Modern Art celebrates half a century",
-        "fr": "Le Musée d’Art Moderne célèbre un demi-siècle",
-        "ht": "Mize Atizay Modèn nan selebre yon demi syèk"
-      }
-    },
-    {
-      "title": "Cementos Cibao celebra tradicional encuentro navideño con clientes",
-      "url": "https://eldia.com.do/cementos-cibao-celebra-tradicional-encuentro-navideno-con-clientes/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.-Cementos Cibao celebró su tradicional encuentro navideño fortaleciendo los lazos de colaboración…",
-      "image": "",
-      "published": "2026-12-24T04:02:00+00:00",
-      "translations": {
-        "de": "Cementos Cibao veranstaltet traditionelle Weihnachtsfeiern mit Kunden",
-        "en": "Cementos Cibao holds traditional Christmas gathering with clients",
-        "fr": "Cementos Cibao organise une traditionnelle réunion de Noël avec ses clients",
-        "ht": "Cementos Cibao òganize rasanbleman tradisyonèl Nwèl ak kliyan yo"
-      }
-    },
-    {
-      "title": "El carrusel de la vida",
-      "url": "https://eldia.com.do/el-carrusel-de-la-vida-3369/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. El carrusel de la vida La publicación El carrusel de la vida apareció primero en El Día.",
-      "image": "",
-      "published": "2026-12-24T04:01:00+00:00",
-      "translations": {
-        "de": "Das Karussell des Lebens",
-        "en": "The carousel of life",
-        "fr": "Le carrousel de la vie",
-        "ht": "Karousèl lavi a"
-      }
-    },
-    {
-      "title": "Hoy es Nochebuena y mañana Navidad",
-      "url": "https://eldia.com.do/hoy-es-nochebuena-y-manana-navidad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Hoy es Nochebuena y mañana Navidad. Son días propicios para reafirmar los valores que nos hacen mejores…",
-      "image": "",
-      "published": "2026-12-24T04:01:00+00:00",
-      "translations": {
-        "de": "Heute ist Heiligabend und morgen Weihnachten",
-        "en": "Today is Christmas Eve and tomorrow Christmas",
-        "fr": "Aujourd’hui, c’est la veille de Noël et demain c’est Noël",
-        "ht": "Jodi a se aswè Nwèl epi demen se Nwèl"
-      }
-    },
-    {
-      "title": "Navidad festiva y poco política",
-      "url": "https://eldia.com.do/navidad-festiva-y-poco-politica/",
-      "source": "El Día",
-      "category": "Política",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Como de costumbre, el activismo político se ha reducido durante las navidades, pues la gente se puso temprano…",
-      "image": "",
-      "published": "2026-12-24T04:01:00+00:00",
-      "translations": {
-        "de": "Festliches und unpolitisches Weihnachten",
-        "en": "Festive and unpolitical Christmas",
-        "fr": "Noël festif et antipolitique",
-        "ht": "Nwèl fèt ak san politik"
-      }
-    },
-    {
-      "title": "Caminar con felicidad",
-      "url": "https://eldia.com.do/caminar-con-felicidad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Pocas cosas en la vida dependen enteramente de nosotros, pero algo que podemos decidir es nuestra actitud ante…",
-      "image": "",
-      "published": "2026-12-24T04:01:00+00:00",
-      "translations": {
-        "de": "Glücklich spazieren",
-        "en": "Walking happily",
-        "fr": "Marcher joyeusement",
-        "ht": "Ap mache avèk kè kontan"
-      }
-    },
-    {
-      "translations": {
-        "de": "Hoffnung erneuern",
-        "en": "Renewing hope",
-        "fr": "Renouveler l’espoir",
-        "ht": "Renouvle espwa"
-      },
-      "title": "Renovar la esperanza",
-      "url": "https://eldia.com.do/renovar-la-esperanza/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Willkommen, Weihnachten",
-        "en": "Welcome, Christmas",
-        "fr": "Bienvenue, Noël",
-        "ht": "Byenveni, Nwèl"
-      },
-      "title": "Bienvenida, Navidad",
-      "url": "https://eldia.com.do/bienvenida-navidad/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Autospot eröffnet Toyotas gebrauchte Filiale",
-        "en": "Autospot opens Toyota's second hand branch",
-        "fr": "Autospot ouvre la succursale d’occasion de Toyota",
-        "ht": "Autospot ouvè branch dezyèm men Toyota a"
-      },
-      "title": "Autospot inaugura segunda sucursal de mano de Toyota",
-      "url": "https://eldia.com.do/autospot-inaugura-segunda-sucursal-de-mano-de-toyota/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Rita's Jewels feiert Weihnachten mit seinen Kunden",
-        "en": "Rita's Jewels celebrates Christmas with its customers",
-        "fr": "Rita’s Jewels célèbre Noël avec ses clients",
-        "ht": "Rita's Jewels selebre Nwèl ak kliyan li yo"
-      },
-      "title": "Rita’s Joyas celebra la Navidad junto a sus clientes",
-      "url": "https://eldia.com.do/ritas-joyas-celebra-la-navidad-junto-a-sus-clientes/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Viva Maya by Wyndham feiert sein 30-jähriges Jubiläum",
-        "en": "Viva Maya by Wyndham celebrates its 30th anniversary",
-        "fr": "Viva Maya by Wyndham célèbre son 30e anniversaire",
-        "ht": "Viva Maya pa Wyndham selebre 30yèm anivèsè li"
-      },
-      "title": "Viva Maya by Wyndham celebra sus 30 años",
-      "url": "https://eldia.com.do/viva-maya-by-wyndham-celebra-sus-30-anos/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Cap Cana feiert Weihnachten mit Journalisten",
-        "en": "Cap Cana celebrates Christmas with journalists",
-        "fr": "Cap Cana célèbre Noël avec des journalistes",
-        "ht": "Cap Cana selebre Nwèl ak jounalis"
-      },
-      "title": "Cap Cana celebra la Navidad junto periodistas",
-      "url": "https://eldia.com.do/cap-cana-celebra-la-navidad-junto-periodistas/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Actualidad",
+      "title": "CEPM comparte cena navideña con comunitarios de Bávaro en un ambiente de alegría y fraternidad",
+      "url": "https://bavarodigital.net/cepm-comparte-cena-navidena-con-comunitarios-de-bavaro-en-un-ambiente-de-alegria-y-fraternidad/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
       "regions": [
         "Punta Cana"
       ],
-      "preview": "",
-      "image": ""
+      "preview": "BÁVARO, LA ALTAGRACIA.– El Consorcio Energético Punta Cana–Macao (CEPM) realizó una cena navideña dedicada a comunitarios de Bávaro, propiciando un espacio de…",
+      "image": "",
+      "published": "2026-12-24T16:55:04+00:00",
+      "translations": {
+        "de": "CEPM teilt das Weihnachtsdinner mit Mitgliedern der Gemeinschaft Bávaro in einer Atmosphäre voller Freude und Brüderlichkeit",
+        "en": "CEPM shares Christmas dinner with Bávaro community members in an atmosphere of joy and brotherhood",
+        "fr": "CEPM partage le dîner de Noël avec les membres de la communauté bávaro dans une atmosphère de joie et de fraternité",
+        "ht": "CEPM pataje dine Nwèl ak manm kominote Bávaro nan yon anbyans jwa ak fratènite"
+      }
     },
     {
-      "translations": {
-        "de": "Zentralbank veranstaltet eine Veranstaltung zum Thema ehrenamtliches Engagement",
-        "en": "Central Bank holds event on volunteering",
-        "fr": "La Banque centrale organise un événement sur le bénévolat",
-        "ht": "Bank Santral la òganize yon evènman sou volontè"
-      },
-      "title": "Banco Central realiza acto sobre voluntariado",
-      "url": "https://eldia.com.do/banco-central-realiza-acto-sobre-voluntariado/",
+      "title": "Ministerio Público acusa a Martín Marleau de narcotráfico y lavado de activos en Samaná",
+      "url": "https://noticia.do/martin-marleau-acusacion-lavado-samana/",
+      "source": "Noticia.do",
+      "category": "Seguridad",
+      "regions": [
+        "Samaná"
+      ],
+      "preview": "El Ministerio Público pide juicio contra Martín Marleau y el decomiso de propiedades en Las Terrenas, una yipeta Suzuki y vehículos Yamaha.",
+      "image": "",
+      "published": "2026-12-24T16:46:12+00:00"
+    },
+    {
+      "title": "Para Dwayne Johnson fue \"muy divertido\" conectar con su lado femenino en 'Jumanji'",
+      "url": "https://eldia.com.do/para-dwayne-johnson-fue-muy-divertido-conectar-con-su-lado-femenino-en-jumanji/",
       "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00",
-      "category": "Economía",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Con sus casi dos metros de altura y un físico imponente por su pasado de luchador, para Dwayne 'The Rock'…",
+      "image": "",
+      "published": "2026-12-24T16:41:27+00:00",
+      "translations": {
+        "de": "Für Dwayne Johnson machte es \"viel Spaß\", in 'Jumanji' mit seiner femininen Seite in Verbindung zu treten",
+        "en": "For Dwayne Johnson, it was \"a lot of fun\" to connect with his feminine side in 'Jumanji'",
+        "fr": "Pour Dwayne Johnson, c’était « très amusant » de se connecter à son côté féminin dans « Jumanji »",
+        "ht": "Pou Dwayne Johnson, li te \"anpil plezi\" pou konekte ak bò feminen li nan 'Jumanji'"
+      }
+    },
+    {
+      "title": "¿Qué no puede faltar en la cena Nochebuena dominicana?",
+      "url": "https://hoy.com.do/economia/faltar-cena-nochebuena-dominicana_1112144.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Los dos testimonios dibujan la misma tradición a dos escalas. Para cinco personas, unos RD$5,000. Para quince, cerca de RD$20,000",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c0969307b7.png",
+      "published": "2026-12-24T16:40:00+00:00",
+      "translations": {
+        "de": "Was darf beim dominikanischen Heiligabendessen nicht fehlen?",
+        "en": "What can't be missing from the Dominican Christmas Eve dinner?",
+        "fr": "Qu’est-ce qui ne pourrait pas manquer au dîner dominicain de la veille de Noël ?",
+        "ht": "Kisa ki pa ka manke nan dine aswè Nwèl Dominiken an?"
+      }
+    },
+    {
+      "title": "Primer balance del operativo navideño: tres muertos y 129 lesionados en 41 accidentes",
+      "url": "https://noticiassin.com/pais/nacional/2026/12/24/coe-reporta-tres-muertos-y-129-heridos-en-41-accidentes-navidenos-2195511/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "COE reporta tres muertos y 129 heridos en 41 accidentes en las primeras 16 horas del operativo navideño.",
+      "image": "",
+      "published": "2026-12-24T16:39:30+00:00"
+    },
+    {
+      "title": "Comipol despliega más de 20 unidades en puntos donde podrían producirse retrasos en las carreteras",
+      "url": "https://eldia.com.do/comipol-despliega-mas-de-20-unidades-en-puntos-donde-podrian-producirse-retrasos-en-las-carreteras/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Más de 20 unidades, entre grúas, ambulancias y vehículos de patrullaje, fueron desplegadas en…",
+      "image": "",
+      "published": "2026-12-24T16:38:00+00:00",
+      "translations": {
+        "de": "Comipol setzt mehr als 20 Einheiten an Stellen ein, an denen Verzögerungen auf den Straßen auftreten könnten",
+        "en": "Comipol deploys more than 20 units at points where delays on the roads could occur",
+        "fr": "Comipol déploie plus de 20 unités à des endroits où des retards sur les routes pourraient survenir",
+        "ht": "Comipol deplwaye plis pase 20 inite kote reta ka rive sou wout yo"
+      }
+    },
+    {
+      "title": "(+VIDEO) Empleados de Tour Point en Bávaro denuncian falta de pago y regalía pascual en plena Navidad",
+      "url": "https://bavarodigital.net/video-empleados-de-tour-point-en-bavaro-denuncian-falta-de-pago-y-regalia-pascual-en-plena-navidad/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "BÁVARO, LA ALTAGRACIA.– En medio de las festividades navideñas, más de 42 empleados de la empresa Tour Point Punta Cana denunciaron una situación de incertidumbre…",
+      "image": "",
+      "published": "2026-12-24T16:36:31+00:00",
+      "translations": {
+        "de": "(+VIDEO) Mitarbeiter von Tour Point in Bávaro melden Nichtzahlung und Osterlizenzgebühren mitten in Weihnachten",
+        "en": "(+VIDEO) Employees of Tour Point in Bávaro report non-payment and Easter royalty in the middle of Christmas",
+        "fr": "(+VIDÉO) Les employés de Tour Point à Bávaro signalent non-paiement et redevances de Pâques en plein milieu de Noël",
+        "ht": "(+VIDEYO) Anplwaye Tour Point nan Bávaro rapòte pa peye ak dwa otè Pak nan mitan Nwèl"
+      }
+    },
+    {
+      "title": "Rusia y Ucrania mantienen tregua navideña de 48 horas",
+      "url": "https://eltiempo.com.do/internacionales/rusia-y-ucrania-mantienen-tregua-navidena-de-48-horas/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Punta Cana. Rusia y Ucrania iniciaron una tregua temporal de 48 horas con motivo de... La entrada Rusia y Ucrania mantienen tregua navideña de 48 horas se publicó…",
+      "image": "",
+      "published": "2026-12-24T16:35:32+00:00",
+      "translations": {
+        "de": "Russland und die Ukraine halten einen 48-stündigen Weihnachtswaffenstillstand",
+        "en": "Russia and Ukraine maintain a 48-hour Christmas truce",
+        "fr": "La Russie et l’Ukraine maintiennent une trêve de Noël de 48 heures",
+        "ht": "Larisi ak Ikrèn kenbe yon traka Nwèl ki dire 48 èdtan"
+      }
+    },
+    {
+      "title": "5 claves de la sexta tregua entre Rusia y Ucrania en casi cinco años de guerra",
+      "url": "https://hoy.com.do/el-mundo/5-claves-sexta-tregua-rusia-ucrania-cinco-anos-guerra_1112782.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La primera tregua de la guerra -6 y 7 de enero de 2023- fue ordenada unilateralmente por el presidente ruso, Vladímir Putin, tras un llamamiento del patriarca de la…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/09/06/6a9e298f74f3b.jpeg",
+      "published": "2026-12-24T16:35:00+00:00",
+      "translations": {
+        "de": "5 Schlüssel zum sechsten Waffenstillstand zwischen Russland und der Ukraine in fast fünf Jahren Krieg",
+        "en": "5 keys to the sixth truce between Russia and Ukraine in almost five years of war",
+        "fr": "5 clés de la sixième trêve entre la Russie et l’Ukraine en près de cinq ans de guerre",
+        "ht": "5 kle pou sizyèm traka ant Larisi ak Ikrèn nan prèske senk ane lagè"
+      }
+    },
+    {
+      "title": "A prisión hombre que agredió a su madre de 90 años de edad en Santiago",
+      "url": "https://noticiassin.com/pais/nacional/2026/12/24/prision-preventiva-para-hombre-que-agredio-a-su-tia-de-90-anos-en-santiago-2195508/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Prisión preventiva a hombre acusado de agredir de forma reiterada a su tía de 90 años en Santiago.",
+      "image": "",
+      "published": "2026-12-24T16:33:09+00:00"
+    },
+    {
+      "title": "Mensaje de Navidad del arzobispo de Santiago: «Que nuestros hogares sean espacios donde Dios encuentre acogida»",
+      "url": "https://noticia.do/mensaje-de-navidad-del-arzobispo/",
+      "source": "Noticia.do",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Unidad en los hogares y cercanía con pobres y enfermos: eso pide el mensaje de Navidad del arzobispo de Santiago, Héctor Rafael Rodríguez.",
+      "image": "",
+      "published": "2026-12-24T16:31:09+00:00"
+    },
+    {
+      "title": "Vaguada generaría aguaceros esta Nochebuena y Navidad",
+      "url": "https://almomento.net/vaguada-generara-aguaceros-esta-nochebuena-y-navidad/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- El Instituto Dominicano de Meteorología (Indomet) pronosticó lluvias para la tarde de este jueves (Nochebuena) y mañana viernes (día de Navidad) en…",
+      "image": "",
+      "published": "2026-12-24T16:30:48+00:00"
+    },
+    {
+      "title": "DIGESETT destaca despliegue de agentes para agilizar el tránsito durante el éxodo navideño",
+      "url": "https://eldia.com.do/digesett-destaca-despliegue-de-agentes-para-agilizar-el-transito-durante-el-exodo-navideno/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.– El desplazamiento masivo de vehículos hacia distintos puntos del país durante la víspera de…",
+      "image": "",
+      "published": "2026-12-24T16:30:44+00:00",
+      "translations": {}
+    },
+    {
+      "title": "La Policía Nacional captura a alias \"Wiky\" en Bonao por presunto homicidio en Santiago y varios antecedentes delictivos",
+      "url": "https://eldia.com.do/la-policia-nacional-captura-a-alias-wiky-en-bonao-por-presunto-homicidio-en-santiago-y-varios-antecedentes-delictivos/",
+      "source": "El Día",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- La Policía Nacional (PN) informó que Wilkin José Vásquez Cruz, alias \"Wiky\", de 36 años de…",
+      "image": "",
+      "published": "2026-12-24T16:26:21+00:00",
+      "translations": {
+        "de": "Die Nationalpolizei verhaftet in Bonao unter dem Namen \"Wiky\" wegen mutmaßlicher Tötung in Santiago und mehrerer Vorstrafen",
+        "en": "The National Police arrest alias \"Wiky\" in Bonao for alleged homicide in Santiago and several criminal records",
+        "fr": "La police nationale arrête le pseudonyme « Wiky » à Bonao pour homicide présumé à Santiago et plusieurs casiers judiciaires",
+        "ht": "Polis Nasyonal la arete alyas \"Wiky\" nan Bonao pou asasinay sipoze nan Santiago ak plizyè dosye kriminèl"
+      }
+    },
+    {
+      "title": "COE reporta 41 accidentes de tránsito y dos fallecidos en primera jornada del operativo navideño",
+      "url": "https://hoy.com.do/el-pais/coe-reporta-41-accidentes-transito-dos-fallecidos-primera-jornada-operativo-navideno_1112784.html",
+      "source": "Hoy",
+      "category": "Tránsito",
+      "regions": [],
+      "preview": "De acuerdo con el primer boletín, emitido la mañana de este jueves 24 de diciembre, los accidentes dejaron 129 personas afectadas.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d4637987d6.r_d.800-534-7500.jpeg",
+      "published": "2026-12-24T16:22:20+00:00",
+      "translations": {
+        "de": "COE meldet 41 Verkehrsunfälle und zwei Todesfälle am ersten Tag der Weihnachtsoperation",
+        "en": "COE reports 41 traffic accidents and two deaths on the first day of the Christmas operation",
+        "fr": "Le COE rapporte 41 accidents de la circulation et deux décès le premier jour de l’opération de Noël",
+        "ht": "COE rapòte 41 aksidan trafik ak de lanmò nan premye jou operasyon Nwèl la"
+      }
+    },
+    {
+      "title": "Decreto suma 50 periodistas pensionados y el CDP espera otro grupo en abril",
+      "url": "https://noticia.do/periodistas-pensionados-decreto-893-26/",
+      "source": "Noticia.do",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Los nuevos periodistas pensionados salieron de una lista de 150. El decreto 893-26 asigna RD$40,000 a cada uno; el CDP espera más en abril.",
+      "image": "",
+      "published": "2026-12-24T16:20:22+00:00"
+    },
+    {
+      "title": "El arte de ser un buen invitado: las reglas de etiqueta para brillar en la cena de Navidad",
+      "url": "https://hoy.com.do/vivir/arte-buen-invitado-reglas-etiqueta-brillar-cena-navidad_1112775.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Ser un buen invitado no comienza cuando se cruza la puerta de una casa.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/24/6b2cfc5ee2b9e.jpeg",
+      "published": "2026-12-24T16:10:00+00:00",
+      "translations": {
+        "de": "Die Kunst, ein guter Gast zu sein: Etiketteregeln, um beim Weihnachtsessen zu glänzen",
+        "en": "The art of being a good guest: etiquette rules to shine at Christmas dinner",
+        "fr": "L’art d’être un bon invité : l’étiquette règle pour briller au dîner de Noël",
+        "ht": "Atizay pou w se yon bon envite: règ etikèt pou briye nan dine Nwèl la"
+      }
+    },
+    {
+      "title": "COE reporta tres fallecidos, 41 accidentes y 30 intoxicaciones alcohólicas en primer boletín navideño",
+      "url": "https://eldia.com.do/coe-reporta-tres-fallecidos-41-accidentes-y-30-intoxicaciones-alcoholicas-en-primer-boletin-navideno/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El Centro de Operaciones de Emergencias (COE) reportó tres fallecimientos, 41 accidentes de…",
+      "image": "",
+      "published": "2026-12-24T16:06:48+00:00",
+      "translations": {
+        "de": "Das COE meldet im ersten Weihnachtsbulletin drei Todesfälle, 41 Unfälle und 30 Alkoholvergiftungen",
+        "en": "COE reports three deaths, 41 accidents, and 30 alcohol poisonings in the first Christmas bulletin",
+        "fr": "Le COE rapporte trois décès, 41 accidents et 30 intoxications alcooliques dans le premier bulletin de Noël",
+        "ht": "COE rapòte twa lanmò, 41 aksidan, ak 30 entoksikasyon alkòl nan premye bilten Nwèl la"
+      }
+    },
+    {
+      "translations": {
+        "de": "Das COE meldet im ersten Weihnachtsbulletin zwei Todesopfer, 41 Unfälle und 129 Betroffene",
+        "en": "COE reports two deaths, 41 accidents, and 129 affected in the first Christmas bulletin",
+        "fr": "Le COE rapporte deux décès, 41 accidents et 129 personnes affectées dans le premier bulletin de Noël",
+        "ht": "COE rapòte de lanmò, 41 aksidan, ak 129 moun afekte nan premye bilten Nwèl la"
+      },
+      "title": "COE reporta dos fallecidos, 41 accidentes y 129 afectados en primer boletín navideño",
+      "url": "https://eldia.com.do/coe-reporta-dos-fallecidos-41-accidentes-y-129-afectados-en-primer-boletin-navideno/",
+      "source": "El Día",
+      "published": "2026-12-24T16:06:48+00:00",
+      "category": "Actualidad",
       "regions": [],
       "preview": "",
       "image": ""
     },
     {
-      "title": "Comerciantes quejan falta de parqueos Zona Colonial",
-      "url": "https://hoy.com.do/el-pais/comerciantes-quejan-falta-parqueos-zona-colonial_1112766.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Tras la entrega de la obra de remodelación de la Ciudad Colonial, ahora el reto reside en garantizar condiciones de acceso y permanencia de los visitantes",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c87aea32fb.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
+      "title": "POLITUR detiene a 106 personas y realiza más de 1,100 asistencias turísticas en Bávaro-Punta Cana",
+      "url": "https://puntacanapost.com/politur-detiene-a-106-personas-y-realiza-mas-de-1100-asistencias-turisticas-en-bavaro-punta-cana/",
+      "source": "Punta Cana Post",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "“Mientras 106 personas terminaron detenidas durante los operativos, miles de visitantes y residentes recibieron asistencia policial en uno de los principales polos…",
+      "image": "",
+      "published": "2026-12-24T16:01:51+00:00",
       "translations": {
-        "de": "Händler beklagen sich über den Mangel an Parkplätzen in der Kolonialzone",
-        "en": "Merchants complain about lack of parking in the Colonial Zone",
-        "fr": "Les commerçants se plaignent du manque de stationnement dans la zone coloniale",
-        "ht": "Machann yo plenyen sou mank pakin nan Zòn Kolonyal la"
+        "de": "POLITUR nimmt 106 Personen fest und führt mehr als 1.100 touristische Hilfsmaßnahmen in Bávaro-Punta Cana durch",
+        "en": "POLITUR detains 106 people and carries out more than 1,100 tourist assistances in Bávaro-Punta Cana",
+        "fr": "POLITUR détient 106 personnes et effectue plus de 1 100 aides touristiques à Bávaro-Punta Cana",
+        "ht": "POLITUR kenbe 106 moun epi li fè plis pase 1,100 asistans touris nan Bávaro-Punta Cana"
       }
     },
     {
-      "title": "La cena del 24 dinamiza el comercio de cerdo y pollo",
-      "url": "https://hoy.com.do/economia/cena-24-dinamiza-comercio-cerdo-pollo_1112729.html",
-      "source": "Hoy",
+      "title": "COE reporta dos fallecidos y 41 accidentes de tránsito en primer boletín del operativo navideño",
+      "url": "https://noticiassin.com/pais/nacional/2026/12/24/coe-reporta-2-fallecidos-y-41-accidentes-en-operativo-navideno-2195504/",
+      "source": "Noticias SIN",
+      "category": "Tránsito",
+      "regions": [],
+      "preview": "COE reporta dos fallecidos, 41 accidentes y 129 afectados en la primera jornada del operativo navideño.",
+      "image": "",
+      "published": "2026-12-24T16:00:48+00:00"
+    },
+    {
+      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+      "url": "https://eldia.com.do/los-consejos-de-expertos-para-mantenerte-en-forma-en-las-fiestas-incluso-si-cortas-la-dieta-y-el-ejercicio/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Diciembre es, para muchos de nosotros, un momento de excesos. Entre las copas con los compañeros de trabajo…",
+      "image": "",
+      "published": "2026-12-24T16:00:00+00:00",
+      "translations": {
+        "de": "Expertentipps, um auf Partys fit zu bleiben (auch wenn du deine Ernährung und Bewegung einschränkst)",
+        "en": "Expert tips for staying fit at parties (even if you cut back on diet and exercise)",
+        "fr": "Conseils d’experts pour rester en forme lors des fêtes (même si vous réduisez votre alimentation et votre activité physique)",
+        "ht": "Konsèy ekspè pou rete anfòm nan fèt (menm si ou diminye rejim alimantè ak egzèsis)"
+      }
+    },
+    {
+      "title": "Bienestar brilló en 2026 con yoga, actividades deportivas y turismo wellness",
+      "url": "https://eldia.com.do/bienestar-brillo-en-2026-con-yoga-actividades-deportivas-y-turismo-wellness/",
+      "source": "El Día",
+      "category": "Turismo",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El año 2026 estuvo marcado por una agenda dedicada al bienestar físico y emocional, la…",
+      "image": "",
+      "published": "2026-12-24T16:00:00+00:00",
+      "translations": {
+        "de": "Wellness glänzte 2026 mit Yoga, Sportaktivitäten und Wellness-Tourismus",
+        "en": "Wellness shone in 2026 with yoga, sports activities, and wellness tourism",
+        "fr": "Le bien-être a brillé en 2026 avec le yoga, les activités sportives et le tourisme bien-être",
+        "ht": "Byennèt te briye an 2026 ak yoga, espò, ak touris byennèt"
+      }
+    },
+    {
+      "title": "Empresa proyecta abrir el primer restaurante inmersivo de hongos en Guerra",
+      "url": "https://eldia.com.do/empresa-proyecta-abrir-el-primer-restaurante-inmersivo-de-hongos-en-guerra/",
+      "source": "El Día",
       "category": "Economía",
       "regions": [],
-      "preview": "Comerciantes aseguran que la demanda se mantiene activa, pese a los aumentos de precios y las limitaciones económicas de algunos hogares",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c671087791.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- ¿Te imaginas vivir una experiencia gastronómica inmersiva en un restaurante dedicado a los…",
+      "image": "",
+      "published": "2026-12-24T16:00:00+00:00",
       "translations": {
-        "de": "Das Abendessen am 24. fördert den Handel mit Schweinefleisch und Hühnchen",
-        "en": "The dinner on the 24th boosts pork and chicken trade",
-        "fr": "Le dîner du 24 favorise le commerce du porc et du poulet",
-        "ht": "Dine 24 la ap ankouraje komès kochon ak poul"
+        "de": "Das Unternehmen plant, das erste immersive Pilzrestaurant in Guerra zu eröffnen",
+        "en": "Company plans to open the first immersive mushroom restaurant in Guerra",
+        "fr": "L’entreprise prévoit d’ouvrir le premier restaurant immersif de champignons à Guerra",
+        "ht": "Konpayi an planifye pou l louvri premye restoran djondjon imèsif nan Guerra"
       }
     },
     {
-      "title": "Miles salen de capital a celebrar Nochebuena y Navidad con familiares",
-      "url": "https://hoy.com.do/el-pais/miles-salen-capital-celebrar-nochebuena-navidad-familiares_1112768.html",
-      "source": "Hoy",
+      "title": "Herencias y divorcios, los pleitos que llevan a los dominicanos al tribunal",
+      "url": "https://eldia.com.do/herencias-y-divorcios-los-pleitos-que-llevan-a-los-dominicanos-al-tribunal/",
+      "source": "El Día",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Viajeros entusiasmados por reencontrarse con seres queridos, choferes aseguran que el flujo de usuarios es menor al acostumbrado",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c8987c3242.r_d.397-287-15113.png",
-      "published": "2026-12-24T04:00:00+00:00",
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Detrás de las grandes estadísticas judiciales y los casos penales de alto perfil, existen…",
+      "image": "",
+      "published": "2026-12-24T16:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Miedo a la soledad lleva a parejas a posponer separaciones durante la Navidad",
+      "url": "https://noticiassin.com/videos/el-despertador/2026/12/24/miedo-a-la-soledad-retrasa-separaciones-en-navidad-2195484/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Muchas parejas aplazan separarse en Navidad por miedo a la soledad y a las críticas familiares, según Virginia Pérez.",
+      "image": "",
+      "published": "2026-12-24T15:40:42+00:00"
+    },
+    {
+      "title": "Patrullaje de POLITUR termina con un detenido por posesión de drogas en playa Los Corales, Bávaro",
+      "url": "https://bavarodigital.net/patrullaje-de-politur-termina-con-un-detenido-por-posesion-de-drogas-en-playa-los-corales-bavaro/",
+      "source": "Bávaro Digital",
+      "category": "Seguridad",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "BÁVARO, LA ALTAGRACIA.– La Dirección Central de Policía de Turismo (POLITUR) informó sobre la detención de un ciudadano dominicano de 31 años, a quien le fueron…",
+      "image": "",
+      "published": "2026-12-24T15:35:49+00:00",
       "translations": {
-        "de": "Tausende verlassen die Hauptstadt, um Heiligabend und Weihnachten mit der Familie zu feiern",
-        "en": "Thousands leave the capital to celebrate Christmas Eve and Christmas with family",
-        "fr": "Des milliers de personnes quittent la capitale pour célébrer la veille de Noël et Noël en famille",
-        "ht": "Milye moun kite kapital la pou selebre aswè Nwèl ak Nwèl ak fanmi"
+        "de": "Die POLITUR-Patrouille endet mit einem Personen, der wegen Drogenbesitzes am Strand von Los Corales, Bávaro, festgenommen wurde",
+        "en": "POLITUR patrol ends with one arrested for drug possession at Los Corales beach, Bávaro",
+        "fr": "La patrouille POLITUR se termine par l’arrestation d’un pour possession de drogue sur la plage de Los Corales, à Bávaro",
+        "ht": "Patwouy POLITUR fini ak yon moun ki arete pou posesyon dwòg nan plaj Los Corales, Bávaro"
       }
     },
     {
-      "title": "Diario impreso del Hoy no circulará los días 25 y 26",
-      "url": "https://hoy.com.do/el-pais/diario-impreso-hoy-circulara-dias-25-26_1112759.html",
+      "title": "Teniente Coronel De León estrecha lazos con comunidad de Bávaro y anuncia más patrullaje en 15 sectores",
+      "url": "https://puntacanapost.com/teniente-coronel-de-leon-estrecha-lazos-con-comunidad-de-bavaro-y-anuncia-mas-patrullaje-en-15-sectores/",
+      "source": "Punta Cana Post",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "“La seguridad de Bávaro vuelve a estar sobre la mesa: residentes reclaman vigilancia en sus calles mientras la Policía promete reforzar los patrullajes y poner…",
+      "image": "",
+      "published": "2026-12-24T15:34:56+00:00",
+      "translations": {
+        "de": "Oberstleutnant De León stärkt die Beziehungen zur Gemeinschaft von Bávaro und kündigt weitere Patrouillen in 15 Sektoren an.",
+        "en": "Lieutenant Colonel De León strengthens ties with the Bávaro community and announces more patrols in 15 sectors",
+        "fr": "Le lieutenant-colonel De León renforce ses liens avec la communauté bávaro et annonce davantage de patrouilles dans 15 secteurs",
+        "ht": "Lyeutenan Kolonèl De León ranfòse lyen ak kominote Bávaro a epi anonse plis patwouy nan 15 sektè"
+      }
+    },
+    {
+      "title": "Asaltaban mensajeros, fueron detenidos y la madre de uno intentó impedir su traslado",
+      "url": "https://hoy.com.do/el-pais/asaltaban-mensajeros-detenidos-madre-intento-impedir-traslado_1112779.html",
       "source": "Hoy",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "La institución también aclaró las circunstancias en que se produjo el traslado de los detenidos, luego de que una multitud supuestamente intentara obstaculizar la…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/24/6b2d05cab7aa6.jpeg",
+      "published": "2026-12-24T15:30:00+00:00",
+      "translations": {
+        "de": "Sie beraubten Boten, wurden verhaftet, und die Mutter eines versuchte, ihre Überführung zu verhindern",
+        "en": "They robbed messengers, they were arrested, and the mother of one tried to prevent their transfer",
+        "fr": "Ils ont volé des messagers, ils ont été arrêtés, et la mère d’un d’eux a tenté d’empêcher leur transfert",
+        "ht": "Yo te vòlè mesaje, yo te arete, epi manman youn te eseye anpeche transfè yo"
+      }
+    },
+    {
+      "title": "Tribunal condena a 20 años de prisión a hombre que violó sexualmente a una mujer con discapacidad",
+      "url": "https://eldia.com.do/tribunal-condena-a-20-anos-de-prision-a-hombre-que-violo-sexualmente-a-una-mujer-con-discapacidad/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.- Los jueces del Segundo Tribunal Colegiado de Santo Domingo Este condenaron a 20 años de prisión…",
+      "image": "",
+      "published": "2026-12-24T15:30:00+00:00",
+      "translations": {
+        "de": "Das Gericht verurteilt einen Mann, der eine Frau mit Behinderung sexuell vergewaltigt hat, zu 20 Jahren Haft",
+        "en": "Court sentences man who sexually raped a woman with a disability to 20 years in prison",
+        "fr": "Le tribunal condamne un homme ayant violé sexuellement une femme handicapée à 20 ans de prison",
+        "ht": "Tribinal kondane yon gason ki te vyole seksyèlman yon fanm ki gen andikap a 20 ane prizon"
+      }
+    },
+    {
+      "title": "En mi cumpleaños 88, sigo en la brega por la vida",
+      "url": "https://noticia.do/cumpleanos-88-si-brega-vida/",
+      "source": "Noticia.do",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "La duda, en ningún momento ni ocasión se ha apoderado de mí; lo indeciso y discutible lo he descartado",
+      "image": "",
+      "published": "2026-12-24T15:23:56+00:00"
+    },
+    {
+      "title": "Sacerdote denuncia que adolescente de 15 años permaneció cuatro días detenida tras cesárea",
+      "url": "https://noticiassin.com/videos/el-despertador/2026/12/24/sacerdote-denuncia-detencion-de-adolescente-tras-cesarea-en-haina-2195477/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Sacerdote denuncia que una menor haitiana estuvo cuatro días detenida tras una cesárea y pide retirar controles migratorios de hospitales.",
+      "image": "",
+      "published": "2026-12-24T15:11:41+00:00"
+    },
+    {
+      "translations": {
+        "de": "Pablo Reyna, 65 Jahre alt, wird vermisst, Verwandte bitten um Hilfe, ihn zu finden",
+        "en": "Pablo Reyna, 65 years old, is missing, relatives ask for help to locate him",
+        "fr": "Pablo Reyna, 65 ans, est porté disparu, des proches demandent de l’aide pour le retrouver",
+        "ht": "Pablo Reyna, 65 an, disparèt, fanmi yo mande èd pou jwenn li"
+      },
+      "title": "Se encuentra desaparecido Pablo Reyna, de 65 años, familiares piden ayuda para localizarlo",
+      "url": "https://eldia.com.do/desaparece-pablo-reyna-julian-65-anos-consuelo-san-pedro-de-macoris/",
+      "source": "El Día",
+      "published": "2026-12-24T15:11:30+00:00",
       "category": "Actualidad",
       "regions": [],
       "preview": "",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c7f86da7ac.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
+      "image": ""
+    },
+    {
       "translations": {
-        "de": "Die gedruckte Zeitung von Hoy wird am 25. und 26. nicht zirkulieren",
-        "en": "The printed newspaper of Hoy will not circulate on the 25th and 26th",
-        "fr": "Le journal imprimé de Hoy ne sera pas diffusé les 25 et 26",
-        "ht": "Jounal enprime Hoy a pap sikile 25 ak 26 la"
+        "de": "Drei Jahrzehnte voller Geschmack und Mühe, die Geschichte einer Familie, die zu Weihnachten Gebäck in Blättern verkauft",
+        "en": "Three decades of flavor and effort, the story of a family selling pastries in sheets at Christmas",
+        "fr": "Trois décennies de saveur et d’efforts, l’histoire d’une famille vendant des pâtisseries en feuilles à Noël",
+        "ht": "Twa deseni gou ak efò, istwa yon fanmi k ap vann patisri nan dra nan Nwèl"
+      },
+      "title": "Tres décadas de sabor y esfuerzo, la historia de una familia que vende pasteles en hoja en Navidad",
+      "url": "https://eldia.com.do/tres-decadas-de-sabor-y-esfuerzo-la-historia-de-una-familia-que-vende-pasteles-en-hoja-en-navidad/",
+      "source": "El Día",
+      "published": "2026-12-24T15:10:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "La ONU denuncia plan de EE.UU. de expulsar a refugiados somalíes sin residencia permanente",
+      "url": "https://noticiassin.com/mundo/mundo-general/2026/12/24/la-onu-condena-plan-de-ee-uu-para-expulsar-a-somalies-refugiados-2195487/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La ONU condena el plan de EE.UU. de expulsar a refugiados somalíes sin residencia permanente.",
+      "image": "",
+      "published": "2026-12-24T15:05:44+00:00"
+    },
+    {
+      "translations": {
+        "de": "\"Weihnachten für dich\" macht aus dem Malecón eine große Feier",
+        "en": "\"Christmas for You\" turns the Malecón into a big celebration",
+        "fr": "« Noël pour toi » transforme le Malecón en une grande fête",
+        "ht": "\"Nwèl pou Ou\" fè Malecón tounen yon gwo selebrasyon"
+      },
+      "title": "\"Navidad para ti\" convierte el Malecón en una gran fiesta",
+      "url": "https://eldia.com.do/navidad-para-ti-convierte-el-malecon-en-una-gran-fiesta/",
+      "source": "El Día",
+      "published": "2026-12-24T15:01:45+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Cuba acusa de «complicidad» a medios de EEUU para crear «sensación de agresión inminente»",
+      "url": "https://noticiassin.com/estados-unidos/2026/12/24/cuba-acusa-a-medios-de-ee-uu-de-agravar-la-tension-bilateral-2195485/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Cuba acusa a medios de EE.UU. de contribuir a una guerra psicológica y a crear temor de una agresión inminente.",
+      "image": "",
+      "published": "2026-12-24T15:01:29+00:00"
+    },
+    {
+      "title": "COE despliega más de 50 mil personas por fiestas Navidad",
+      "url": "https://almomento.net/coe-despliega-mas-de-50-mil-personas-por-fiestas-navidad/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Santo Domingo, 24 dic (Prensa Latina)- El Centro de Operaciones de Emergencias (COE) de República Dominicana inició hoy un operativo nacional con más de 50 mil…",
+      "image": "",
+      "published": "2026-12-24T15:00:43+00:00"
+    },
+    {
+      "translations": {
+        "de": "Franziskus von Assisi, der Heilige, der das erste Weihnachten nachstellen wollte und schließlich die Krippe erfand",
+        "en": "Francis of Assisi, the saint who wanted to recreate the first Christmas and ended up inventing the nativity scene",
+        "fr": "François d’Assise, le saint qui voulait recréer le premier Noël et qui finit par inventer la crèche",
+        "ht": "Franswa Asiz, sen ki te vle rekree premye Nwèl la epi ki te envante sèn nativite a"
+      },
+      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+      "url": "https://eldia.com.do/?p=1996490",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {
+        "de": "Die Risiken, das Heiligabendessen aus dem Kühlschrank zu verzichten",
+        "en": "The risks of leaving Christmas Eve dinner out of the fridge",
+        "fr": "Les risques de laisser le dîner de la veille de Noël hors du frigo",
+        "ht": "Risk pou kite dine aswè Nwèl la deyò nan frijidè a"
+      },
+      "title": "Los riesgos de dejar la cena de Nochebuena fuera de la nevera",
+      "url": "https://eldia.com.do/los-riesgos-de-dejar-la-cena-de-nochebuena-fuera-de-la-nevera/",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {
+        "de": "Wie man das Heiligabendgericht zusammenstellt, ohne die eigene Gesundheit zu beeinträchtigen",
+        "en": "How to assemble the Christmas Eve dish without harming your health",
+        "fr": "Comment assembler le plat de la veille de Noël sans nuire à votre santé",
+        "ht": "Kijan pou rasanble plat Nwèl la san ou pa fè sante ou mal"
+      },
+      "title": "Cómo armar el plato de Nochebuena, sin dañar tu salud",
+      "url": "https://eldia.com.do/como-armar-el-plato-de-nochebuena-evitar-la-resaca-y-recalentar-la-cena-sin-danar-tu-salud/",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {
+        "de": "China zieht den ersten 'Dune'-Film aus dem staatlichen Fernsehen zurück, angesichts der Kontroversen um den dritten Teil",
+        "en": "China withdraws the first 'Dune' movie from state television amid controversy over the third installment",
+        "fr": "La Chine retire le premier film « Dune » de la télévision d’État au milieu de controverses autour du troisième volet",
+        "ht": "Lachin retire premye fim 'Dune' nan televizyon leta nan mitan kontwovès sou twazyèm pati a"
+      },
+      "title": "China retira la primera película de 'Dune' de la televisión estatal en plena polémica por la tercera entrega",
+      "url": "https://hoy.com.do/vivir/alegria/china-retira-primera-pelicula-dune-television-estatal-plena-polemica-tercera-entrega_1112777.html",
+      "source": "Hoy",
+      "published": "2026-12-24T15:00:00+00:00",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Incendio destruye taller de vehículos en La Ciénega y afecta más de 15 automóviles",
+      "url": "https://noticiassin.com/pais/nacional/2026/12/24/incendio-destruye-taller-en-la-cienega-y-afecta-15-autos-2195481/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Incendio en La Ciénega destruyó un taller y dañó más de 15 autos, con pérdidas millonarias.",
+      "image": "",
+      "published": "2026-12-24T14:54:05+00:00"
+    },
+    {
+      "title": "Una potente tormenta invernal amenaza con complicar los viajes navideños en Estados Unidos",
+      "url": "https://noticiassin.com/estados-unidos/2026/12/24/tormenta-invernal-complica-los-viajes-navidenos-en-ee-uu-2195476/",
+      "source": "Noticias SIN",
+      "category": "Medioambiente",
+      "regions": [],
+      "preview": "Tormenta invernal amenaza viajes navideños en EE. UU. con nevadas, lluvias intensas e inundaciones.",
+      "image": "",
+      "published": "2026-12-24T14:36:47+00:00"
+    },
+    {
+      "title": "Ponche navideño: las frutas y especias que aportan nutrientes a esta bebida",
+      "url": "https://hoy.com.do/vivir/ponche-navideno-frutas-especias-aportan-nutrientes-bebida_1112774.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La especialista en nutrición Paulina Elizabeth Ochoa Moreno destaca los aportes de las frutas y especias de esta preparación y explica cómo adaptarla para reducir…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690b8a9597bbd.webp",
+      "published": "2026-12-24T14:30:00+00:00",
+      "translations": {
+        "de": "Weihnachtspunsch: die Früchte und Gewürze, die diesem Getränk Nährstoffe liefern",
+        "en": "Christmas punch: the fruits and spices that provide nutrients to this drink",
+        "fr": "Punch de Noël : les fruits et les épices qui apportent des nutriments à cette boisson",
+        "ht": "Ponch Nwèl: fwi ak epis ki bay nitrisyon nan bwason sa a"
       }
     },
     {
-      "title": "De la opulencia a la pobreza: Boxeadores que amasaron fortunas y cayeron en bancarrota",
-      "url": "https://hoy.com.do/deportes/opulencia-pobreza-boxeadores-amasaron-fortunas-cayeron-bancarrota_1112718.html",
-      "source": "Hoy",
+      "translations": {
+        "de": "LeBron behält Nike und veräußert sein Interesse an der Jugendliga",
+        "en": "LeBron keeps Nike and divests his interest in the youth league",
+        "fr": "LeBron garde Nike et abandonne son intérêt pour la ligue de jeunes",
+        "ht": "LeBron kenbe Nike epi li abandone enterè li nan lig jèn yo"
+      },
+      "title": "LeBron se queda con Nike y se deshace de su interés en la liga juvenil",
+      "url": "https://eldia.com.do/lebron-se-queda-con-nike-y-se-deshace-de-su-interes-en-la-liga-juvenil/",
+      "source": "El Día",
+      "published": "2026-12-24T14:27:03+00:00",
       "category": "Actualidad",
       "regions": [],
-      "preview": "En esa lista se citan nombres como los de Mike Tyson, Floyd Mayweather Jr. y Roberto “Mano de Piedra” Durán",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c57eb96655.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
+      "preview": "",
+      "image": ""
+    },
+    {
       "translations": {
-        "de": "Von Prunk zur Armut: Boxer, die Vermögen anhäuften und bankrottgingen",
-        "en": "From Opulence to Poverty: Boxers Who Amassed Fortunes and Went Bankrupt",
-        "fr": "De l’opulence à la pauvreté : des boxeurs qui ont amassé fortune et ont fait faillite",
-        "ht": "Soti nan Opilans rive nan Povrete: Boksè ki te akimile richès epi ki te fè fayit"
+        "de": "Richter verordnet drei Monate Gefängnis für einen Mann, der seine 90-jährige Mutter angegriffen hat",
+        "en": "Judge orders three months in prison for man who assaulted his 90-year-old mother",
+        "fr": "Le juge ordonne trois mois de prison pour un homme ayant agressé sa mère de 90 ans",
+        "ht": "Jij la bay twa mwa prizon pou yon nonm ki te atake manman li ki gen 90 an"
+      },
+      "title": "Juez dicta tres meses de prisión a hombre que agredió a su madre de 90 años de edad",
+      "url": "https://eldia.com.do/juez-dicta-tres-meses-de-prision-a-hombre-que-agredio-a-su-madre-de-90-anos-de-edad/",
+      "source": "El Día",
+      "published": "2026-12-24T14:23:39+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "DC instala puesto de socorro en el puente Guido Gil, entre San Pedro y La Romana",
+      "url": "https://eltiempo.com.do/en-el-este/dc-instala-puesto-de-socorro-en-el-puente-guido-gil-entre-san-pedro-y-la-romana/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [
+        "La Romana"
+      ],
+      "preview": "SAN PEDRO DE MACORÍS.– La Defensa Civil (DC) instaló un puesto de socorro en el... La entrada DC instala puesto de socorro en el puente Guido Gil, entre San Pedro y…",
+      "image": "",
+      "published": "2026-12-24T14:20:11+00:00",
+      "translations": {
+        "de": "DC richtet eine Erste-Hilfe-Station auf der Guido-Gil-Brücke zwischen San Pedro und La Romana ein",
+        "en": "DC sets up a first aid station on the Guido Gil bridge, between San Pedro and La Romana",
+        "fr": "DC installe un poste de premiers secours sur le pont Guido Gil, entre San Pedro et La Romana",
+        "ht": "DC mete yon estasyon premye swen sou pon Guido Gil, ant San Pedro ak La Romana"
       }
     },
     {
-      "title": "¿Cuánto ha crecido la fortuna de Trump en poder?",
-      "url": "https://hoy.com.do/el-mundo/estados-unidos/cuanto-crecido-fortuna-trump_1112749.html",
+      "translations": {
+        "de": "50 Journalisten erhalten Solidaritätsrenten von 40.000 RD$",
+        "en": "50 journalists receive solidarity pensions of RD$40,000",
+        "fr": "50 journalistes reçoivent des pensions de solidarité de 40 000 RD $",
+        "ht": "50 jounalis resevwa pansyon solidarite RD$40,000"
+      },
+      "title": "50 periodistas reciben pensiones solidarias de RD$40 mil",
+      "url": "https://hoy.com.do/el-pais/50-periodistas-reciben-pensiones-solidarias-rd-40-mil_1112780.html",
       "source": "Hoy",
+      "published": "2026-12-24T14:10:00+00:00",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Según Forbes su patrimonio en septiembre era de 7,000 millones de dólares, 2,700 millones más que cuando ganó",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c79285f4f0.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Rusia prohíbe entrada a 146 representantes europeos",
+      "url": "https://almomento.net/rusia-prohibe-entrada-a-146-representantes-europeos/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MOSCÚ.- El Gobierno de Rusia anunció este jueves la prohibición de entrada al país a 146 representantes de instituciones europeas, incluidos funcionarios de Estados…",
+      "image": "",
+      "published": "2026-12-24T14:00:54+00:00"
+    },
+    {
+      "title": "Punta Cana celebra la Nochebuena en medio de una de las semanas de mayor movimiento turístico del año",
+      "url": "https://bavarodigital.net/punta-cana-celebra-la-nochebuena-en-medio-de-una-de-las-semanas-de-mayor-movimiento-turistico-del-ano/",
+      "source": "Bávaro Digital",
+      "category": "Turismo",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "PUNTA CANA, LA ALTAGRACIA.– Mientras las familias dominicanas se preparan para disfrutar de la tradicional cena de Nochebuena este jueves 24 de diciembre, Punta…",
+      "image": "",
+      "published": "2026-12-24T13:35:39+00:00",
+      "translations": {}
+    },
+    {
       "translations": {
-        "de": "Wie sehr ist Trumps Vermögen an Macht gewachsen?",
-        "en": "How much has Trump's fortune grown in power?",
-        "fr": "Jusqu’où la fortune de Trump a-t-elle grandi en puissance ?",
-        "ht": "Konbyen richès Trump ogmante nan pouvwa?"
+        "de": "Rompeolas-Fall: Gefängnis für 15 und Garantien von 13,1 Millionen RD$ für weitere sechs",
+        "en": "Rompeolas Case: Prison for 15 and guarantees of RD$13.1 million for another six",
+        "fr": "Affaire Rompeolas : prison pour 15 personnes et garanties de 13,1 millions de RD pour six autres",
+        "ht": "Ka Rompeolas: Prizon pou 15 milyon ak garanti RD$13.1 milyon pou yon lòt sis milyon"
+      },
+      "title": "Caso Rompeolas: Prisión para 15 y garantías por RD$13.1 millones a otros seis",
+      "url": "https://hoy.com.do/el-pais/caso-rompeolas-prision-15-garantias-rd-13-1-millones-otros-seis_1112776.html",
+      "source": "Hoy",
+      "published": "2026-12-24T13:30:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Centros de salud ajustan horarios Nochebuena y Navidad",
+      "url": "https://www.diariolibre.com/actualidad/salud/2026/12/24/centros-de-salud-ajustan-horarios-nochebuena-y-navidad/3758087",
+      "source": "Diario Libre",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Los centros de atención primaria y hospitales municipales del Gran Santo Domingo ajustaron sus horarios para las festividades de Nochebuena y Navidad, con jornadas…",
+      "image": "https://resources.diariolibre.com/images/2026/12/24/centros-de-salud-ajustan-horarios-nochebuena-y-navidad-811930cd-focus-0-0-400-300.jpg",
+      "published": "2026-12-24T13:21:00+00:00"
+    },
+    {
+      "title": "Tribunal de Países Bajos prohíbe a Meta la venta lentes inteligentes",
+      "url": "https://www.diariolibre.com/mundo/europa/2026/12/24/tribunal-de-paises-bajos-prohibe-a-meta-la-venta-lentes-inteligentes/3758083",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "Un tribunal de los Países Bajos este jueves prohibió la venta de los lentes inteligentes de Meta en ese país, ya que consideró que estos dispositivos equipados con…",
+      "image": "https://resources.diariolibre.com/images/2026/09/09/afp20260307cros-mobilewo260305np3ttv1highresmobileworldcongress-0bdaedc8-focus-0-0-400-300.jpg",
+      "published": "2026-12-24T13:14:00+00:00"
+    },
+    {
+      "title": "Nochebuena en Barahona: comerciantes reportan bajas ventas",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/24/nochebuena-en-barahona-comerciantes-reportan-bajas-ventas/3758073",
+      "source": "Diario Libre",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este 24 de diciembre, día de Nochebuena, comerciantes y compradores del mercado público de Barahona calificaron estas festividades navideñas como unas de las más…",
+      "image": "https://resources.diariolibre.com/images/2026/12/24/nochebuena-en-barahona-comerciantes-reportan-bajas-ventas-2c61af92-focus-0-0-400-300.jpg",
+      "published": "2026-12-24T13:08:00+00:00"
+    },
+    {
+      "title": "Teniente coronel Juan de León fortalece lazos con comunitarios de Bávaro mediante encuentro de diálogo",
+      "url": "https://bavarodigital.net/teniente-coronel-juan-de-leon-fortalece-lazos-con-comunitarios-de-bavaro-mediante-encuentro-de-dialogo/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana"
+      ],
+      "preview": "BÁVARO, LA ALTAGRACIA.– En un ambiente de cordialidad, acercamiento y disposición al diálogo, representantes de las juntas de vecinos del Polígono III de Bávaro…",
+      "image": "",
+      "published": "2026-12-24T13:04:57+00:00"
+    },
+    {
+      "title": "Narcotráfico en Las Terrenas: juicio a Martín Marleau",
+      "url": "https://www.diariolibre.com/actualidad/justicia/2026/12/24/narcotrafico-en-las-terrenas-juicio-a-martin-marleau/3758067",
+      "source": "Diario Libre",
+      "category": "Seguridad",
+      "regions": [
+        "Samaná"
+      ],
+      "preview": "El Ministerio Público solicitó la apertura a juicio contra el canadiense Martín Marleau, también identificado como Martín Polcari, acusado de utilizar dinero…",
+      "image": "https://resources.diariolibre.com/images/2025/11/03/finjus-tambien-critica-la-forma-y-los-criterios-utilizados-por-cnm-f23298a3-focus-0-0-400-300.jpg",
+      "published": "2026-12-24T13:01:00+00:00"
+    },
+    {
+      "title": "Ministro Defensa de RD destaca compromiso Fuerzas Armadas",
+      "url": "https://almomento.net/ministro-defensa-rd-destacacompromiso-fuerzas-armadas/",
+      "source": "AlMomento",
+      "category": "Política",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- El teniente general Carlos Antonio Fernández Onofre dio seguridades este jueves de que el país “cuenta con unas fuerzas armadas comprometidas con la…",
+      "image": "",
+      "published": "2026-12-24T13:00:58+00:00"
+    },
+    {
+      "title": "Banco Central informa tasas de compra y venta del dólar para Nochebuena",
+      "url": "https://hoy.com.do/economia/banco-central-informa-tasas-compra-venta-dolar-nochebuena_1112773.html",
+      "source": "Hoy",
+      "category": "Economía",
+      "regions": [],
+      "preview": "Las tasas corresponden al promedio ponderado de las transacciones del mercado spot al cierre del 23 de diciembre y servirán de referencia hasta este jueves 24.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/04/01/69cda81404a1d.jpeg",
+      "published": "2026-12-24T13:00:00+00:00",
+      "translations": {
+        "de": "Die Zentralbank meldet Dollar-Kauf- und Verkaufskurse für Heiligabend",
+        "en": "Central Bank reports dollar buying and selling rates for Christmas Eve",
+        "fr": "La Banque centrale annonce les taux d’achat et de vente en dollars pour la veille de Noël",
+        "ht": "Bank Santral la rapòte to achte ak vann dola pou aswè Nwèl la"
       }
     },
     {
-      "title": "¿Cómo disfrutar la cena de Nochebuena sin excesos?",
-      "url": "https://hoy.com.do/opinion/consultorios/disfrutar-cena-nochebuena-excesos_1112767.html",
-      "source": "Hoy",
-      "category": "Actualidad",
+      "title": "Prevén lluvias pasajeras en provincias del Este durante Nochebuena",
+      "url": "https://eltiempo.com.do/nacionales/preven-lluvias-pasajeras-en-provincias-del-este-durante-nochebuena/",
+      "source": "El Tiempo",
+      "category": "Medioambiente",
       "regions": [],
-      "preview": "A la mesa de Nochebuena llevamos recuerdos, además de comida. El olor del cerdo asado y el primer bocado del pastel en hoja tienen algo de regreso a casa. Para…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c8884dac56.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
+      "preview": "HIGÜEY. El Instituto Dominicano de Meteorología (Indomet) pronosticó condiciones mayormente estables durante las horas de... La entrada Prevén lluvias pasajeras en…",
+      "image": "",
+      "published": "2026-12-24T12:59:08+00:00",
       "translations": {
-        "de": "Wie kann man das Heiligabendessen ohne Übermaß genießen?",
-        "en": "How to enjoy Christmas Eve dinner without excess?",
-        "fr": "Comment profiter du dîner de la veille de Noël sans excès ?",
-        "ht": "Kijan pou w jwi dine aswè Nwèl san twòp?"
+        "de": "Kurze Schauer werden in den östlichen Provinzen am Heiligabend erwartet",
+        "en": "Brief showers are expected in Eastern provinces during Christmas Eve",
+        "fr": "De brèves averses sont attendues dans les provinces de l’Est pendant la veille de Noël",
+        "ht": "Yo atann ti lapli kout nan pwovens lès yo pandan aswè Nwèl la"
       }
     },
     {
-      "title": "Una asignación en Haití a la que hay que prestar atención",
-      "url": "https://hoy.com.do/economia/asignacion-haiti-hay-prestar-atencion_1112731.html",
-      "source": "Hoy",
+      "title": "Plan de contingencia del hospital general para Navidad",
+      "url": "https://www.diariolibre.com/actualidad/salud/2026/12/24/plan-de-contingencia-del-hospital-general-para-navidad/3758059",
+      "source": "Diario Libre",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Holmes atribuye importancia a las preferencias comerciales estadounidenses HOPE y HELP, iniciativa de la que es copartícipe República Dominicana",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c69451df0e.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
-      "translations": {
-        "de": "Ein Auftrag in Haiti, dem man Aufmerksamkeit schenken muss",
-        "en": "An assignment in Haiti that must be paid attention to",
-        "fr": "Une mission en Haïti à laquelle il faut prêter attention",
-        "ht": "Yon misyon nan Ayiti ki dwe peye atansyon"
-      }
-    },
-    {
-      "title": "Esgrima de la República Dominicana ganó 3 oro y 14 en total en el Open Season",
-      "url": "https://hoy.com.do/deportes/esgrima-republica-dominicana-gano-3-oro-14-total-open-season_1112727.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El presidente de la Federación de Esgrima, Gilberto Soriano, dijo se concentrarán en la clasificación para Panam 2027",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c6610140aa.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
-      "translations": {
-        "de": "Fechten aus der Dominikanischen Republik gewann in der Open Season 3 Goldmedaille und insgesamt 14",
-        "en": "Fencing from the Dominican Republic won 3 golds and 14 in total in the Open Season",
-        "fr": "L’escrime de la République dominicaine a remporté 3 médailles d’or et 14 au total lors de la saison ouverte",
-        "ht": "Eskrim ki soti nan Repiblik Dominikèn te genyen 3 lò ak 14 an total nan Sezon Ouvè a"
-      }
-    },
-    {
-      "title": "El papa con apretada agenda en Navidad",
-      "url": "https://hoy.com.do/el-mundo/papa-apretada-agenda-navidad_1112751.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "León XIV se prepara para celebrar su segunda Navidad como pontífice con una intensa agenda de actos litúrgicos y celebraciones",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/04/15/69e0594a1cc5a.r_d.643-320-0.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
-      "translations": {
-        "de": "Der Papst mit einem vollen Zeitplan zu Weihnachten",
-        "en": "The pope with a busy schedule at Christmas",
-        "fr": "Le pape avec un emploi du temps chargé à Noël",
-        "ht": "Pap la ki gen yon orè chaje pou Nwèl"
-      }
-    },
-    {
-      "title": "Margarita Cedeño y Pavel Núñez recuerdan la Navidad de su infancia",
-      "url": "https://hoy.com.do/vivir/margarita-cedeno-pavel-nunez-recuerdan-navidad-infancia_1112737.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Remembranzas de sus infancias. Ambos coinciden en las reuniones familiares, la mesa de la Nochebuena, las preparaciones, los rituales…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c6f3f2fec9.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
-      "translations": {
-        "de": "Margarita Cedeño und Pavel Núñez erinnern sich an das Weihnachten ihrer Kindheit",
-        "en": "Margarita Cedeño and Pavel Núñez recall the Christmas of their childhood",
-        "fr": "Margarita Cedeño et Pavel Núñez se souviennent du Noël de leur enfance",
-        "ht": "Margarita Cedeño ak Pavel Núñez sonje Nwèl timoun yo"
-      }
-    },
-    {
-      "title": "¿Sabe de dónde vienen los ritos de la Navidad?",
-      "url": "https://hoy.com.do/vivir/vienen-ritos-navidad_1112738.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Los ritos de la Navidad son diversos, van desde emblemáticos personajes hasta platas provenientes de distintas naciones",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c6faa09d17.jpeg",
-      "published": "2026-12-24T04:00:00+00:00",
-      "translations": {
-        "de": "Weißt du, woher die Weihnachtsriten kommen?",
-        "en": "Do you know where the Christmas rites come from?",
-        "fr": "Sais-tu d’où viennent les rites de Noël ?",
-        "ht": "Èske ou konnen kote rit Nwèl yo soti?"
-      }
-    },
-    {
-      "title": "Se entrega hombre acusado de matar a su expareja",
-      "url": "https://hoy.com.do/el-pais/provincias/entrega-hombre-acusado-matar-expareja_1112769.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La Policía informó que Radhamés de la Rosa Jáquez se presentó a la institución del orden por el crimen de Fiordaliza Disla",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c8a2261e72.r_d.276-304-30769.jpeg",
-      "published": "2026-12-24T04:00:00+00:00"
-    },
-    {
-      "title": "Rescatan 29 pescadores embarcación zozobró",
-      "url": "https://hoy.com.do/el-pais/provincias/rescatan-29-pescadores-embarcacion-zozobro_1112765.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El presidente de la Defensa Civil, Wascar García, informó que los pescadores viajaban en la embarcación Libertador Uno, matrícula BP-L114-2165PP, la cual zozobró a…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c8729dd8fc.r_d.242-260-30690.jpeg",
-      "published": "2026-12-24T04:00:00+00:00"
-    },
-    {
-      "title": "Para fortalecer seguridad alimentaria AL y Caribe",
-      "url": "https://hoy.com.do/el-pais/fortalecer-seguridad-alimentaria-caribe_1112764.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Ese tema fue tratado en la Semana de la Productividad 2026, realizada en Panamá y organizada por el BID, con invitados",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c86b042075.jpeg",
-      "published": "2026-12-24T04:00:00+00:00"
+      "preview": "El Hospital General y de Especialidades Nuestra Señora de la Altagracia (HGENSA) reforzó sus servicios de emergencia y activó su plan de contingencia para las…",
+      "image": "https://resources.diariolibre.com/images/2026/12/24/plan-de-contingencia-del-hospital-general-para-navidad-0ee32415-focus-0-0-400-300.jpg",
+      "published": "2026-12-24T12:46:00+00:00"
     }
   ],
   "pilot_archive": [
     {
       "translations": {
-        "de": "Geely und CID Autos eröffnen einen neuen Showroom",
-        "en": "Geely and CID Autos open a new showroom",
-        "fr": "Geely et CID Autos ouvrent un nouveau showroom",
-        "ht": "Geely ak CID Autos louvri yon nouvo sal ekspozisyon"
+        "de": "Fahrer berichten von langsamem Passagierzustrom an Haltestellen am Heiligabend",
+        "en": "Drivers report slow passenger flow at stops on Christmas Eve Eve",
+        "fr": "Les conducteurs signalent un flux de passagers lent lors des arrêts la veille de Noël",
+        "ht": "Chofè yo rapòte yon koule pasaje ki ralanti nan arè nan aswè Nwèl la"
       },
-      "title": "Geely y CID Autos estrenan showroom",
-      "url": "https://eldia.com.do/geely-y-cid-autos-estrenan-showroom/",
+      "title": "Choferes reportan flujo lento de pasajeros en las paradas en víspera de Nochebuena",
+      "url": "https://eldia.com.do/choferes-y-pasajeros-reportan-flujo-lento-en-las-paradas-en-vispera-de-nochebuena/",
       "source": "El Día",
-      "published": "2026-12-24T05:11:00+00:00"
+      "published": "2026-12-24T17:29:22+00:00"
     },
     {
       "translations": {
-        "de": "Printausgabe vom 24. Dezember 2026",
-        "en": "Print edition December 24, 2026",
-        "fr": "Édition imprimée 24 décembre 2026",
-        "ht": "Edisyon enprime 24 desanm 2026"
+        "de": "Die vier Gründe, warum Félix Hernández in die Hall of Fame gehört",
+        "en": "The four reasons why Félix Hernández belongs in the Hall of Fame",
+        "fr": "Les quatre raisons pour lesquelles Félix Hernández mérite d’entrer au Temple de la renommée",
+        "ht": "Kat rezon ki fè Félix Hernández merite nan Hall of Fame la"
       },
-      "title": "Edición impresa 24 de diciembre del 2026",
-      "url": "https://eldia.com.do/edicion-impresa-24-de-diciembre-del-2026/",
+      "title": "Los cuatro motivos por los que Félix Hernández pertenece en el Salón de la Fama",
+      "url": "https://eldia.com.do/los-cuatro-motivos-por-los-que-felix-hernandez-pertenece-en-el-salon-de-la-fama/",
       "source": "El Día",
-      "published": "2026-12-24T04:21:00+00:00"
+      "published": "2026-12-24T17:28:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Familiares reportan desaparecido a Pablo Reyna, de 65 años, en San Pedro de Macorís",
+      "url": "https://eldia.com.do/familiares-reportan-desaparecido-a-pablo-reyna-de-65-anos-en-san-pedro-de-macoris/",
+      "source": "El Día",
+      "published": "2026-12-24T17:16:55+00:00"
     },
     {
       "translations": {
-        "de": "Der Kraftstoffverbrauch steigt trotz hoher Preise aufgrund der Krise",
-        "en": "Fuel consumption increases, despite high prices due to the crisis",
-        "fr": "La consommation de carburant augmente, malgré des prix élevés liés à la crise",
-        "ht": "Konsomasyon gaz ogmante, malgre pri ki wo akoz kriz la"
+        "de": "Inaipi stellt klar, dass es keine Psychologen bezahlt hat, weil die Institution die Anforderungen nicht erfüllt hat",
+        "en": "Inaipi clarifies it has not paid psychologists because the institution has not met the requirements",
+        "fr": "Inaipi précise qu’elle n’a pas payé de psychologues car l’institution n’a pas rempli les exigences",
+        "ht": "Inaipi klarifye li pa peye sikològ paske enstitisyon an pa satisfè kondisyon yo"
       },
-      "title": "Consumo combustibles aumenta, pese a altos precios por crisis",
-      "url": "https://eldia.com.do/consumo-de-combustibles-aumenta-5-y-cambia-la-preferencia-entre-gasolinas/",
+      "title": "Inaipi aclara no ha pagado a psicólogos porque institución no ha completado los requisitos",
+      "url": "https://eldia.com.do/inaipi-aclara-no-ha-pagado-a-psicologos-porque-institucion-no-ha-completado-los-requisitos/",
       "source": "El Día",
-      "published": "2026-12-24T04:20:00+00:00"
+      "published": "2026-12-24T17:01:23+00:00"
     },
     {
       "translations": {
-        "de": "Der Heiligabend fördert das Einkaufen und die Abwanderung der Reisenden ins Landesinnere",
-        "en": "Christmas Eve boosts shopping and the exodus of travelers to the interior",
-        "fr": "La veille de Noël stimule le shopping et l’exode des voyageurs vers l’intérieur de l’intérieur",
-        "ht": "Aswè Nwèl la ogmante fè makèt ak egzòd vwayajè yo nan enteryè a"
+        "de": "Celines Anafe ruht nicht einmal an Heiligabend, um ihre Kinder zu unterstützen",
+        "en": "Celine's anafe doesn't rest even on Christmas Eve to support her children",
+        "fr": "L’anafe de Céline ne repose même pas la veille de Noël pour soutenir ses enfants",
+        "ht": "Anafe Celine pa repoze menm nan aswè Nwèl pou sipòte pitit li yo"
       },
-      "title": "Víspera de Nochebuena dinamiza compras y éxodo viajeros al interior",
-      "url": "https://eldia.com.do/vispera-de-nochebuena-dinamiza-compras-y-exodo-viajeros-al-interior/",
+      "title": "El anafe de Celiné no descansa ni en Nochebuena para sacar adelante a sus hijos",
+      "url": "https://eldia.com.do/el-anafe-de-celine-no-descansa-ni-en-nochebuena-para-sacar-adelante-a-sus-hijos/",
       "source": "El Día",
-      "published": "2026-12-24T04:19:00+00:00"
+      "published": "2026-12-24T17:00:00+00:00"
     },
     {
       "translations": {
-        "de": "DGII erweitert den Abzug für Bildungskosten und verdoppelt die Obergrenze für Menschen mit Behinderungen",
-        "en": "DGII expands deduction for educational expenses and doubles the limit for people with disabilities",
-        "fr": "La DGII étend la déduction pour les frais d’éducation et double la limite pour les personnes handicapées",
-        "ht": "DGII elaji dediksyon pou depans edikasyon epi double limit pou moun ki gen andikap"
+        "de": "CEPM teilt das Weihnachtsdinner mit Mitgliedern der Gemeinschaft Bávaro in einer Atmosphäre voller Freude und Brüderlichkeit",
+        "en": "CEPM shares Christmas dinner with Bávaro community members in an atmosphere of joy and brotherhood",
+        "fr": "CEPM partage le dîner de Noël avec les membres de la communauté bávaro dans une atmosphère de joie et de fraternité",
+        "ht": "CEPM pataje dine Nwèl ak manm kominote Bávaro nan yon anbyans jwa ak fratènite"
       },
-      "title": "DGII amplía deducción por gastos educativos y duplica límite para personas con discapacidad",
-      "url": "https://eldia.com.do/dgii-amplia-deduccion-por-gastos-educativos-y-duplica-limite-para-personas-con-discapacidad/",
-      "source": "El Día",
-      "published": "2026-12-24T04:18:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Wie erlebt man Weihnachten ohne emotionalen Druck?",
-        "en": "How to experience Christmas without emotional pressure?",
-        "fr": "Comment vivre Noël sans pression émotionnelle ?",
-        "ht": "Kijan pou w viv Nwèl san presyon emosyonèl?"
-      },
-      "title": "¿Cómo vivir la Navidad sin presión emocional?",
-      "url": "https://eldia.com.do/como-vivir-la-navidad-sin-presion-emocional/",
-      "source": "El Día",
-      "published": "2026-12-24T04:17:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Der Schauspieler Clint Eastwood war einer der letzten Großen des Kinos",
-        "en": "Actor Clint Eastwood was one of the last greats of cinema",
-        "fr": "L’acteur Clint Eastwood fut l’un des derniers grands noms du cinéma",
-        "ht": "Aktè Clint Eastwood te youn nan dènye gwo non sinema"
-      },
-      "title": "El actor Clint Eastwood fue uno de los últimos grandes del cine",
-      "url": "https://eldia.com.do/el-actor-clint-eastwood-fue-uno-de-los-ultimos-grandes-del-cine/",
-      "source": "El Día",
-      "published": "2026-12-24T04:16:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Erste Auswahl! Ronny Simón wird die Offensive der Estrellas in der Rundenrunde stärken",
-        "en": "First selection! Ronny Simón will strengthen the Estrellas' offense in the Round Robin",
-        "fr": "Première sélection ! Ronny Simón renforcera l’attaque des Estrellas lors du Round Robin",
-        "ht": "Premye chwa! Ronny Simón pral ranfòse ofans Estrellas yo nan Round Robin nan"
-      },
-      "title": "¡Primera selección! Ronny Simón reforzará ofensiva de las Estrellas en el Round Robin",
-      "url": "https://eldia.com.do/primera-seleccion-ronny-simon-reforzara-ofensiva-de-las-estrellas-en-el-round-robin/",
-      "source": "El Día",
-      "published": "2026-12-24T04:15:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "2026: geopolitische Schocks und Umbrüche an den Wahlurnen",
-        "en": "2026: geopolitical shocks and shifts at the polls",
-        "fr": "2026 : chocs géopolitiques et changements aux urnes",
-        "ht": "2026: chòk jeyopolitik ak chanjman nan biwo vòt yo"
-      },
-      "title": "2026: sacudidas geopolíticas y giros en las urnas",
-      "url": "https://eldia.com.do/2026-sacudidas-geopoliticas-y-giros-en-las-urnas/",
-      "source": "El Día",
-      "published": "2026-12-24T04:02:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Das Museum für Moderne Kunst feiert ein halbes Jahrhundert",
-        "en": "The Museum of Modern Art celebrates half a century",
-        "fr": "Le Musée d’Art Moderne célèbre un demi-siècle",
-        "ht": "Mize Atizay Modèn nan selebre yon demi syèk"
-      },
-      "title": "El Museo de Arte Moderno celebra medio siglo",
-      "url": "https://eldia.com.do/el-museo-de-arte-moderno-celebra-medio-siglo/",
-      "source": "El Día",
-      "published": "2026-12-24T04:02:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Cementos Cibao veranstaltet traditionelle Weihnachtsfeiern mit Kunden",
-        "en": "Cementos Cibao holds traditional Christmas gathering with clients",
-        "fr": "Cementos Cibao organise une traditionnelle réunion de Noël avec ses clients",
-        "ht": "Cementos Cibao òganize rasanbleman tradisyonèl Nwèl ak kliyan yo"
-      },
-      "title": "Cementos Cibao celebra tradicional encuentro navideño con clientes",
-      "url": "https://eldia.com.do/cementos-cibao-celebra-tradicional-encuentro-navideno-con-clientes/",
-      "source": "El Día",
-      "published": "2026-12-24T04:02:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Das Karussell des Lebens",
-        "en": "The carousel of life",
-        "fr": "Le carrousel de la vie",
-        "ht": "Karousèl lavi a"
-      },
-      "title": "El carrusel de la vida",
-      "url": "https://eldia.com.do/el-carrusel-de-la-vida-3369/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Heute ist Heiligabend und morgen Weihnachten",
-        "en": "Today is Christmas Eve and tomorrow Christmas",
-        "fr": "Aujourd’hui, c’est la veille de Noël et demain c’est Noël",
-        "ht": "Jodi a se aswè Nwèl epi demen se Nwèl"
-      },
-      "title": "Hoy es Nochebuena y mañana Navidad",
-      "url": "https://eldia.com.do/hoy-es-nochebuena-y-manana-navidad/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Festliches und unpolitisches Weihnachten",
-        "en": "Festive and unpolitical Christmas",
-        "fr": "Noël festif et antipolitique",
-        "ht": "Nwèl fèt ak san politik"
-      },
-      "title": "Navidad festiva y poco política",
-      "url": "https://eldia.com.do/navidad-festiva-y-poco-politica/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Glücklich spazieren",
-        "en": "Walking happily",
-        "fr": "Marcher joyeusement",
-        "ht": "Ap mache avèk kè kontan"
-      },
-      "title": "Caminar con felicidad",
-      "url": "https://eldia.com.do/caminar-con-felicidad/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Hoffnung erneuern",
-        "en": "Renewing hope",
-        "fr": "Renouveler l’espoir",
-        "ht": "Renouvle espwa"
-      },
-      "title": "Renovar la esperanza",
-      "url": "https://eldia.com.do/renovar-la-esperanza/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Willkommen, Weihnachten",
-        "en": "Welcome, Christmas",
-        "fr": "Bienvenue, Noël",
-        "ht": "Byenveni, Nwèl"
-      },
-      "title": "Bienvenida, Navidad",
-      "url": "https://eldia.com.do/bienvenida-navidad/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Autospot eröffnet Toyotas gebrauchte Filiale",
-        "en": "Autospot opens Toyota's second hand branch",
-        "fr": "Autospot ouvre la succursale d’occasion de Toyota",
-        "ht": "Autospot ouvè branch dezyèm men Toyota a"
-      },
-      "title": "Autospot inaugura segunda sucursal de mano de Toyota",
-      "url": "https://eldia.com.do/autospot-inaugura-segunda-sucursal-de-mano-de-toyota/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Rita's Jewels feiert Weihnachten mit seinen Kunden",
-        "en": "Rita's Jewels celebrates Christmas with its customers",
-        "fr": "Rita’s Jewels célèbre Noël avec ses clients",
-        "ht": "Rita's Jewels selebre Nwèl ak kliyan li yo"
-      },
-      "title": "Rita’s Joyas celebra la Navidad junto a sus clientes",
-      "url": "https://eldia.com.do/ritas-joyas-celebra-la-navidad-junto-a-sus-clientes/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Viva Maya by Wyndham feiert sein 30-jähriges Jubiläum",
-        "en": "Viva Maya by Wyndham celebrates its 30th anniversary",
-        "fr": "Viva Maya by Wyndham célèbre son 30e anniversaire",
-        "ht": "Viva Maya pa Wyndham selebre 30yèm anivèsè li"
-      },
-      "title": "Viva Maya by Wyndham celebra sus 30 años",
-      "url": "https://eldia.com.do/viva-maya-by-wyndham-celebra-sus-30-anos/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Cap Cana feiert Weihnachten mit Journalisten",
-        "en": "Cap Cana celebrates Christmas with journalists",
-        "fr": "Cap Cana célèbre Noël avec des journalistes",
-        "ht": "Cap Cana selebre Nwèl ak jounalis"
-      },
-      "title": "Cap Cana celebra la Navidad junto periodistas",
-      "url": "https://eldia.com.do/cap-cana-celebra-la-navidad-junto-periodistas/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Zentralbank veranstaltet eine Veranstaltung zum Thema ehrenamtliches Engagement",
-        "en": "Central Bank holds event on volunteering",
-        "fr": "La Banque centrale organise un événement sur le bénévolat",
-        "ht": "Bank Santral la òganize yon evènman sou volontè"
-      },
-      "title": "Banco Central realiza acto sobre voluntariado",
-      "url": "https://eldia.com.do/banco-central-realiza-acto-sobre-voluntariado/",
-      "source": "El Día",
-      "published": "2026-12-24T04:01:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "CMD unterstützt Zwangsvariationen im Fall SeNaSa 2.0",
-        "en": "CMD supports coercion variation in the SeNaSa 2.0 case",
-        "fr": "CMD supporte la variation de coercition dans le cas SeNaSa 2.0",
-        "ht": "CMD sipòte varyasyon fòs nan ka SeNaSa 2.0"
-      },
-      "title": "CMD respalda variación de coerción en el caso SeNaSa 2.0",
-      "url": "https://eldia.com.do/cmd-respalda-variacion-de-coercion-en-el-caso-senasa-2-0/",
-      "source": "El Día",
-      "published": "2026-12-24T02:06:21+00:00"
-    },
-    {
-      "translations": {
-        "de": "Ein Verbrechen zu erzählen heißt nicht, es auszuführen",
-        "en": "Narrating a crime is not executing it",
-        "fr": "Narrer un crime n’est pas l’exécuter",
-        "ht": "Rakonte yon krim pa egzekite li"
-      },
-      "title": "Narrar un crimen no es ejecutarlo",
-      "url": "https://eldia.com.do/narrar-un-crimen-no-es-ejecutarlo/",
-      "source": "El Día",
-      "published": "2026-12-24T01:26:40+00:00"
-    },
-    {
-      "translations": {
-        "de": "José De Pool Dominici verlangt vom Staat 200 Millionen RD für Strafverfahren",
-        "en": "José De Pool Dominici demands RD$200 million from the State for criminal proceedings",
-        "fr": "José De Pool Dominici exige 200 millions de RD de l’État pour des poursuites pénales",
-        "ht": "José De Pool Dominici mande RD$200 milyon nan men Leta pou pwosedi kriminèl"
-      },
-      "title": "José De Pool Dominici reclama RD$200 millones al Estado por proceso penal",
-      "url": "https://eldia.com.do/jose-de-pool-dominici-reclama-rd200-millones-al-estado-por-proceso-penal/",
-      "source": "El Día",
-      "published": "2026-12-24T00:45:13+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die dominikanische Wirtschaft erzielt im Zeitraum Januar bis November ein Wachstum von 4,8 %",
-        "en": "The Dominican economy achieves growth of 4.8% in the January-November period",
-        "fr": "L’économie dominicaine enregistre une croissance de 4,8 % sur la période janvier-novembre",
-        "ht": "Ekonomi Dominikèn nan reyalize yon kwasans 4.8% nan peryòd janvye-novanm"
-      },
-      "title": "La economía dominicana alcanza un crecimiento de 4,8 % en el período enero-noviembre",
-      "url": "https://eldia.com.do/la-economia-dominicana-alcanza-un-crecimiento-de-48-en-el-periodo-enero-noviembre/",
-      "source": "El Día",
-      "published": "2026-12-23T23:53:31+00:00"
-    },
-    {
-      "translations": {
-        "de": "Red Star stoppt Chris Duartes Baskonia in Belgrad",
-        "en": "Red Star stops Chris Duarte's Baskonia in Belgrade",
-        "fr": "Red Star arrête Baskonia de Chris Duarte à Belgrade",
-        "ht": "Red Star sispann Baskonia Chris Duarte nan Belgrad"
-      },
-      "title": "Estrella Roja frena al Baskonia de Chris Duarte en Belgrado",
-      "url": "https://eldia.com.do/estrella-roja-frena-al-baskonia-de-chris-duarte-en-belgrado/",
-      "source": "El Día",
-      "published": "2026-12-23T23:04:38+00:00"
-    },
-    {
-      "translations": {
-        "de": "Supermärkte und Plätze wurden durch die Einkäufe am Heiligabend belebt",
-        "en": "Supermarkets and squares were energized by Christmas Eve shopping",
-        "fr": "Les supermarchés et les places ont été dynamisés par les achats de la veille de Noël",
-        "ht": "Makèt ak plas piblik yo te motive pa acha aswè Nwèl la"
-      },
-      "title": "Supermercados y plazas se dinamizaron con las compras de Nochebuena",
-      "url": "https://eldia.com.do/supermercados-y-plazas-se-dinamizaron-con-las-compras-de-nochebuena/",
-      "source": "El Día",
-      "published": "2026-12-23T22:25:01+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die Behörden in Kalifornien bestätigen, dass Clint Eastwood eines natürlichen Todes starb",
-        "en": "California authorities confirm that Clint Eastwood died of natural causes",
-        "fr": "Les autorités californiennes confirment que Clint Eastwood est mort de causes naturelles",
-        "ht": "Otorite Kalifòni yo konfime ke Clint Eastwood mouri natirèlman"
-      },
-      "title": "Autoridades de California confirman que Clint Eastwood murió por causas naturales",
-      "url": "https://eldia.com.do/autoridades-de-california-confirman-que-clint-eastwood-murio-por-causas-naturales/",
-      "source": "El Día",
-      "published": "2026-12-23T21:56:56+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die UN-Generalversammlung ernennt Catherine Pollard zur amtierenden Generalsekretärin",
-        "en": "The UN General Assembly appoints Catherine Pollard as acting secretary-general",
-        "fr": "L’Assemblée générale de l’ONU nomme Catherine Pollard secrétaire générale par intérim",
-        "ht": "Asanble Jeneral Nasyonzini nonmen Catherine Pollard kòm sekretè jeneral pwovizwa"
-      },
-      "title": "La Asamblea General de la ONU nombra a Catherine Pollard secretaria general interina",
-      "url": "https://eldia.com.do/la-asamblea-general-de-la-onu-nombra-a-catherine-pollard-secretaria-general-interina/",
-      "source": "El Día",
-      "published": "2026-12-23T21:35:27+00:00"
-    },
-    {
-      "translations": {
-        "de": "Ephemerides Patrias erinnert an den 171. Jahrestag der Unabhängigkeitsschlachten von Santomé und Cambronal",
-        "en": "Ephemerides Patrias commemorates the 171st anniversary of the Independence Battles of Santomé and Cambronal",
-        "fr": "Ephemerides Patrias commémore le 171e anniversaire des batailles d’indépendance de Santomé et Cambronal",
-        "ht": "Ephemerides Patrias komemore 171yèm anivèsè Batay Endepandans Santomé ak Cambronal"
-      },
-      "title": "Efemérides Patrias conmemora el 171 aniversario de las Batallas Independentistas de Santomé y Cambronal",
-      "url": "https://eldia.com.do/efemerides-celebra-171-anos-de-la-batalla-de-santome/",
-      "source": "El Día",
-      "published": "2026-12-23T21:31:29+00:00"
-    },
-    {
-      "translations": {
-        "de": "Richter ordnet 18 Monate Voruntersuchungshaft für den Anführer des Rompeolas-Drogenhandelsnetzwerks, \"el Pachá\", und andere Beteiligte an",
-        "en": "Judge orders 18 months of pretrial detention for the leader of the Rompeolas drug trafficking network, \"el Pachá,\" and others involved",
-        "fr": "Le juge ordonne 18 mois de détention provisoire pour le chef du réseau de trafic de drogue de Rompeolas, « el Pacha », ainsi que pour d’autres personnes impliquées",
-        "ht": "Jij la bay 18 mwa detansyon anvan jijman pou lidè rezo trafik dwòg Rompeolas la, \"el Pachá,\" ak lòt moun ki enplike"
-      },
-      "title": "Juez dicta 18 meses de prisión preventiva a cabecilla de la red de narcotráfico del caso Rompeolas, “el Pachá”, y otros implicados",
-      "url": "https://eldia.com.do/juez-dicta-18-meses-de-prision-preventiva-a-cabecilla-de-la-red-de-narcotrafico-del-caso-rompeolas-el-pacha-y-otros-implicados/",
-      "source": "El Día",
-      "published": "2026-12-23T21:26:56+00:00"
-    },
-    {
-      "translations": {
-        "de": "Cristiano Ronaldo trifft und nähert sich damit 1.000 Tore, als Al-Nassr den saudischen Supercup gewinnt",
-        "en": "Cristiano Ronaldo scores to approach 1,000 goals as Al-Nassr wins the Saudi Super Cup",
-        "fr": "Cristiano Ronaldo marque pour approcher les 1 000 buts alors qu’Al-Nassr remporte la Supercoupe saoudienne",
-        "ht": "Cristiano Ronaldo make pou pwoche 1,000 gòl pandan Al-Nassr ranpòte Super Koup Saudi a"
-      },
-      "title": "Cristiano Ronaldo marca para acercarse a los 1.000 goles mientras Al-Nassr gana la Supercopa saudí",
-      "url": "https://eldia.com.do/cristiano-ronaldo-rumbo-a-marca-de-los-1-000-goles/",
-      "source": "El Día",
-      "published": "2026-12-23T21:20:24+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die MLB behauptet, sieben aufeinanderfolgende Saisons Verluste zu haben",
-        "en": "MLB claims it has lost money for 7 consecutive seasons",
-        "fr": "La MLB affirme avoir perdu de l’argent pendant 7 saisons consécutives",
-        "ht": "MLB reklame li pèdi lajan pandan 7 sezon youn apre lòt"
-      },
-      "title": "La MLB afirma que ha perdido dinero 7 temporadas seguidas",
-      "url": "https://eldia.com.do/la-mlb-envia-carta-al-conreso-alegando-perdidas/",
-      "source": "El Día",
-      "published": "2026-12-23T21:06:09+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die Passagiere beginnen, sich für Heiligabend und Weihnachten auf den Weg nach drinnen zu machen",
-        "en": "Passengers begin to head inside for Christmas Eve and Christmas",
-        "fr": "Les passagers commencent à entrer pour la veille de Noël et Noël",
-        "ht": "Pasaje yo kòmanse antre andedan pou aswè Nwèl ak Nwèl"
-      },
-      "title": "Pasajeros comienzan a salir al interior con motivo de Nochebuena y Navidad",
-      "url": "https://eldia.com.do/pasajeros-comienzan-a-salir-al-interior-con-motivo-de-nochebuena-y-navidad/",
-      "source": "El Día",
-      "published": "2026-12-23T21:00:50+00:00"
-    },
-    {
-      "translations": {
-        "de": "Abinader und Raquel Arbaje rufen zu Weihnachten dazu auf, Solidarität und Liebe zu stärken",
-        "en": "Abinader and Raquel Arbaje call to strengthen solidarity and love at Christmas",
-        "fr": "Abinader et Raquel Arbaje appellent à renforcer la solidarité et l’amour à Noël",
-        "ht": "Abinader ak Raquel Arbaje rele pou ranfòse solidarite ak lanmou nan Nwèl"
-      },
-      "title": "Abinader y Raquel Arbaje llaman a fortalecer la solidaridad y el amor en Navidad",
-      "url": "https://eldia.com.do/abinader-y-raquel-arbaje-llaman-a-fortalecer-la-solidaridad-y-el-amor-en-navidad/",
-      "source": "El Día",
-      "published": "2026-12-23T20:38:09+00:00"
-    },
-    {
-      "translations": {
-        "de": "Migration hält 106 Ausländer in Operationen im Osten fest, darunter Bávaro und Verón",
-        "en": "Migration detains 106 foreigners in operations in the East, including Bávaro and Verón",
-        "fr": "La migration détient 106 étrangers en activité à l’Est, dont Bávaro et Verón",
-        "ht": "Migrasyon an kenbe 106 etranje k ap opere nan Lès la, tankou Bávaro ak Verón"
-      },
-      "title": "Migración detiene 106 extranjeros en operativos en el Este, incluidos Bávaro y Verón",
-      "url": "https://bavarodigital.net/migracion-detiene-a-106-extranjeros-en-operativos-en-el-este-incluidos-bavaro-y-veron/",
+      "title": "CEPM comparte cena navideña con comunitarios de Bávaro en un ambiente de alegría y fraternidad",
+      "url": "https://bavarodigital.net/cepm-comparte-cena-navidena-con-comunitarios-de-bavaro-en-un-ambiente-de-alegria-y-fraternidad/",
       "source": "Bávaro Digital",
-      "published": "2026-12-23T20:14:45+00:00"
+      "published": "2026-12-24T16:55:04+00:00"
     },
     {
       "translations": {
-        "de": "Voll betriebene Holzöfen in Villa Altagracia, damit Schweine für Heiligabend bereit sind",
-        "en": "Fully powered wood-fired ovens in Villa Altagracia to have pigs ready for Christmas Eve",
-        "fr": "Fours à bois entièrement électriques à Villa Altagracia pour avoir des cochons prêts pour la veille de Noël",
-        "ht": "Fou bwa ki mache ak tout pouvwa nan Villa Altagracia pou gen kochon pare pou aswè Nwèl la"
+        "de": "Für Dwayne Johnson machte es \"viel Spaß\", in 'Jumanji' mit seiner femininen Seite in Verbindung zu treten",
+        "en": "For Dwayne Johnson, it was \"a lot of fun\" to connect with his feminine side in 'Jumanji'",
+        "fr": "Pour Dwayne Johnson, c’était « très amusant » de se connecter à son côté féminin dans « Jumanji »",
+        "ht": "Pou Dwayne Johnson, li te \"anpil plezi\" pou konekte ak bò feminen li nan 'Jumanji'"
       },
-      "title": "Hornos de leña a todo vapor en Villa Altagracia para tener los cerdos listos en Nochebuena",
-      "url": "https://eldia.com.do/hornos-de-lena-no-descansan-para-asar-cerdos-en-nochebuena/",
+      "title": "Para Dwayne Johnson fue \"muy divertido\" conectar con su lado femenino en 'Jumanji'",
+      "url": "https://eldia.com.do/para-dwayne-johnson-fue-muy-divertido-conectar-con-su-lado-femenino-en-jumanji/",
       "source": "El Día",
-      "published": "2026-12-23T20:08:28+00:00"
+      "published": "2026-12-24T16:41:27+00:00"
     },
     {
       "translations": {
-        "de": "Außenministerium bestätigt den Tod von zwei Dominikanern, die nach Russland gereist sind, um Jobangebote zu bekommen",
-        "en": "Foreign Ministry confirms death of two Dominicans who traveled to Russia for job offers",
-        "fr": "Le ministère des Affaires étrangères confirme le décès de deux Dominicains qui se sont rendus en Russie pour des offres d’emploi",
-        "ht": "Ministè Afè Etranjè konfime lanmò de Dominiken ki te vwayaje nan Larisi pou òf travay"
+        "de": "Comipol setzt mehr als 20 Einheiten an Stellen ein, an denen Verzögerungen auf den Straßen auftreten könnten",
+        "en": "Comipol deploys more than 20 units at points where delays on the roads could occur",
+        "fr": "Comipol déploie plus de 20 unités à des endroits où des retards sur les routes pourraient survenir",
+        "ht": "Comipol deplwaye plis pase 20 inite kote reta ka rive sou wout yo"
       },
-      "title": "Cancillería confirma muerte de dos dominicanos que viajaron a Rusia por ofertas laborales",
-      "url": "https://eldia.com.do/mirex-confirma-fallecimiento-de-2-dominicanos-en-rusia-mientras-gestiona-el-regreso-de-otros-ocho-ciudadanos/",
+      "title": "Comipol despliega más de 20 unidades en puntos donde podrían producirse retrasos en las carreteras",
+      "url": "https://eldia.com.do/comipol-despliega-mas-de-20-unidades-en-puntos-donde-podrian-producirse-retrasos-en-las-carreteras/",
       "source": "El Día",
-      "published": "2026-12-23T20:04:17+00:00"
+      "published": "2026-12-24T16:38:00+00:00"
     },
     {
       "translations": {
-        "de": "Bundesbehörden lassen venezolanischen Migranten frei, der von ICE-Agenten in Texas erschossen wurde",
-        "en": "Federal authorities release Venezuelan migrant shot by ICE agent in Texas",
-        "fr": "Les autorités fédérales libèrent un migrant vénézuélien abattu par un agent de l’ICE au Texas",
-        "ht": "Otorite federal yo lage yon migran Venezyelyen ki te tire pa yon ajan ICE nan Texas"
+        "de": "(+VIDEO) Mitarbeiter von Tour Point in Bávaro melden Nichtzahlung und Osterlizenzgebühren mitten in Weihnachten",
+        "en": "(+VIDEO) Employees of Tour Point in Bávaro report non-payment and Easter royalty in the middle of Christmas",
+        "fr": "(+VIDÉO) Les employés de Tour Point à Bávaro signalent non-paiement et redevances de Pâques en plein milieu de Noël",
+        "ht": "(+VIDEYO) Anplwaye Tour Point nan Bávaro rapòte pa peye ak dwa otè Pak nan mitan Nwèl"
       },
-      "title": "Autoridades federales liberan al migrante venezolano baleado por un agente de ICE en Texas",
-      "url": "https://eldia.com.do/autoridades-federales-liberan-al-migrante-venezolano-baleado-por-un-agente-de-ice-en-texas/",
+      "title": "(+VIDEO) Empleados de Tour Point en Bávaro denuncian falta de pago y regalía pascual en plena Navidad",
+      "url": "https://bavarodigital.net/video-empleados-de-tour-point-en-bavaro-denuncian-falta-de-pago-y-regalia-pascual-en-plena-navidad/",
+      "source": "Bávaro Digital",
+      "published": "2026-12-24T16:36:31+00:00"
+    },
+    {
+      "translations": {},
+      "title": "DIGESETT destaca despliegue de agentes para agilizar el tránsito durante el éxodo navideño",
+      "url": "https://eldia.com.do/digesett-destaca-despliegue-de-agentes-para-agilizar-el-transito-durante-el-exodo-navideno/",
       "source": "El Día",
-      "published": "2026-12-23T19:55:25+00:00"
+      "published": "2026-12-24T16:30:44+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die Nationalpolizei verhaftet in Bonao unter dem Namen \"Wiky\" wegen mutmaßlicher Tötung in Santiago und mehrerer Vorstrafen",
+        "en": "The National Police arrest alias \"Wiky\" in Bonao for alleged homicide in Santiago and several criminal records",
+        "fr": "La police nationale arrête le pseudonyme « Wiky » à Bonao pour homicide présumé à Santiago et plusieurs casiers judiciaires",
+        "ht": "Polis Nasyonal la arete alyas \"Wiky\" nan Bonao pou asasinay sipoze nan Santiago ak plizyè dosye kriminèl"
+      },
+      "title": "La Policía Nacional captura a alias \"Wiky\" en Bonao por presunto homicidio en Santiago y varios antecedentes delictivos",
+      "url": "https://eldia.com.do/la-policia-nacional-captura-a-alias-wiky-en-bonao-por-presunto-homicidio-en-santiago-y-varios-antecedentes-delictivos/",
+      "source": "El Día",
+      "published": "2026-12-24T16:26:21+00:00"
+    },
+    {
+      "translations": {
+        "de": "Das COE meldet im ersten Weihnachtsbulletin zwei Todesopfer, 41 Unfälle und 129 Betroffene",
+        "en": "COE reports two deaths, 41 accidents, and 129 affected in the first Christmas bulletin",
+        "fr": "Le COE rapporte deux décès, 41 accidents et 129 personnes affectées dans le premier bulletin de Noël",
+        "ht": "COE rapòte de lanmò, 41 aksidan, ak 129 moun afekte nan premye bilten Nwèl la"
+      },
+      "title": "COE reporta dos fallecidos, 41 accidentes y 129 afectados en primer boletín navideño",
+      "url": "https://eldia.com.do/coe-reporta-dos-fallecidos-41-accidentes-y-129-afectados-en-primer-boletin-navideno/",
+      "source": "El Día",
+      "published": "2026-12-24T16:06:48+00:00"
+    },
+    {
+      "translations": {
+        "de": "Das COE meldet im ersten Weihnachtsbulletin drei Todesfälle, 41 Unfälle und 30 Alkoholvergiftungen",
+        "en": "COE reports three deaths, 41 accidents, and 30 alcohol poisonings in the first Christmas bulletin",
+        "fr": "Le COE rapporte trois décès, 41 accidents et 30 intoxications alcooliques dans le premier bulletin de Noël",
+        "ht": "COE rapòte twa lanmò, 41 aksidan, ak 30 entoksikasyon alkòl nan premye bilten Nwèl la"
+      },
+      "title": "COE reporta tres fallecidos, 41 accidentes y 30 intoxicaciones alcohólicas en primer boletín navideño",
+      "url": "https://eldia.com.do/coe-reporta-tres-fallecidos-41-accidentes-y-30-intoxicaciones-alcoholicas-en-primer-boletin-navideno/",
+      "source": "El Día",
+      "published": "2026-12-24T16:06:48+00:00"
+    },
+    {
+      "translations": {
+        "de": "Expertentipps, um auf Partys fit zu bleiben (auch wenn du deine Ernährung und Bewegung einschränkst)",
+        "en": "Expert tips for staying fit at parties (even if you cut back on diet and exercise)",
+        "fr": "Conseils d’experts pour rester en forme lors des fêtes (même si vous réduisez votre alimentation et votre activité physique)",
+        "ht": "Konsèy ekspè pou rete anfòm nan fèt (menm si ou diminye rejim alimantè ak egzèsis)"
+      },
+      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+      "url": "https://eldia.com.do/los-consejos-de-expertos-para-mantenerte-en-forma-en-las-fiestas-incluso-si-cortas-la-dieta-y-el-ejercicio/",
+      "source": "El Día",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Wellness glänzte 2026 mit Yoga, Sportaktivitäten und Wellness-Tourismus",
+        "en": "Wellness shone in 2026 with yoga, sports activities, and wellness tourism",
+        "fr": "Le bien-être a brillé en 2026 avec le yoga, les activités sportives et le tourisme bien-être",
+        "ht": "Byennèt te briye an 2026 ak yoga, espò, ak touris byennèt"
+      },
+      "title": "Bienestar brilló en 2026 con yoga, actividades deportivas y turismo wellness",
+      "url": "https://eldia.com.do/bienestar-brillo-en-2026-con-yoga-actividades-deportivas-y-turismo-wellness/",
+      "source": "El Día",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Das Unternehmen plant, das erste immersive Pilzrestaurant in Guerra zu eröffnen",
+        "en": "Company plans to open the first immersive mushroom restaurant in Guerra",
+        "fr": "L’entreprise prévoit d’ouvrir le premier restaurant immersif de champignons à Guerra",
+        "ht": "Konpayi an planifye pou l louvri premye restoran djondjon imèsif nan Guerra"
+      },
+      "title": "Empresa proyecta abrir el primer restaurante inmersivo de hongos en Guerra",
+      "url": "https://eldia.com.do/empresa-proyecta-abrir-el-primer-restaurante-inmersivo-de-hongos-en-guerra/",
+      "source": "El Día",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Herencias y divorcios, los pleitos que llevan a los dominicanos al tribunal",
+      "url": "https://eldia.com.do/herencias-y-divorcios-los-pleitos-que-llevan-a-los-dominicanos-al-tribunal/",
+      "source": "El Día",
+      "published": "2026-12-24T16:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die POLITUR-Patrouille endet mit einem Personen, der wegen Drogenbesitzes am Strand von Los Corales, Bávaro, festgenommen wurde",
+        "en": "POLITUR patrol ends with one arrested for drug possession at Los Corales beach, Bávaro",
+        "fr": "La patrouille POLITUR se termine par l’arrestation d’un pour possession de drogue sur la plage de Los Corales, à Bávaro",
+        "ht": "Patwouy POLITUR fini ak yon moun ki arete pou posesyon dwòg nan plaj Los Corales, Bávaro"
+      },
+      "title": "Patrullaje de POLITUR termina con un detenido por posesión de drogas en playa Los Corales, Bávaro",
+      "url": "https://bavarodigital.net/patrullaje-de-politur-termina-con-un-detenido-por-posesion-de-drogas-en-playa-los-corales-bavaro/",
+      "source": "Bávaro Digital",
+      "published": "2026-12-24T15:35:49+00:00"
+    },
+    {
+      "translations": {
+        "de": "Das Gericht verurteilt einen Mann, der eine Frau mit Behinderung sexuell vergewaltigt hat, zu 20 Jahren Haft",
+        "en": "Court sentences man who sexually raped a woman with a disability to 20 years in prison",
+        "fr": "Le tribunal condamne un homme ayant violé sexuellement une femme handicapée à 20 ans de prison",
+        "ht": "Tribinal kondane yon gason ki te vyole seksyèlman yon fanm ki gen andikap a 20 ane prizon"
+      },
+      "title": "Tribunal condena a 20 años de prisión a hombre que violó sexualmente a una mujer con discapacidad",
+      "url": "https://eldia.com.do/tribunal-condena-a-20-anos-de-prision-a-hombre-que-violo-sexualmente-a-una-mujer-con-discapacidad/",
+      "source": "El Día",
+      "published": "2026-12-24T15:30:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Pablo Reyna, 65 Jahre alt, wird vermisst, Verwandte bitten um Hilfe, ihn zu finden",
+        "en": "Pablo Reyna, 65 years old, is missing, relatives ask for help to locate him",
+        "fr": "Pablo Reyna, 65 ans, est porté disparu, des proches demandent de l’aide pour le retrouver",
+        "ht": "Pablo Reyna, 65 an, disparèt, fanmi yo mande èd pou jwenn li"
+      },
+      "title": "Se encuentra desaparecido Pablo Reyna, de 65 años, familiares piden ayuda para localizarlo",
+      "url": "https://eldia.com.do/desaparece-pablo-reyna-julian-65-anos-consuelo-san-pedro-de-macoris/",
+      "source": "El Día",
+      "published": "2026-12-24T15:11:30+00:00"
+    },
+    {
+      "translations": {
+        "de": "Drei Jahrzehnte voller Geschmack und Mühe, die Geschichte einer Familie, die zu Weihnachten Gebäck in Blättern verkauft",
+        "en": "Three decades of flavor and effort, the story of a family selling pastries in sheets at Christmas",
+        "fr": "Trois décennies de saveur et d’efforts, l’histoire d’une famille vendant des pâtisseries en feuilles à Noël",
+        "ht": "Twa deseni gou ak efò, istwa yon fanmi k ap vann patisri nan dra nan Nwèl"
+      },
+      "title": "Tres décadas de sabor y esfuerzo, la historia de una familia que vende pasteles en hoja en Navidad",
+      "url": "https://eldia.com.do/tres-decadas-de-sabor-y-esfuerzo-la-historia-de-una-familia-que-vende-pasteles-en-hoja-en-navidad/",
+      "source": "El Día",
+      "published": "2026-12-24T15:10:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "\"Weihnachten für dich\" macht aus dem Malecón eine große Feier",
+        "en": "\"Christmas for You\" turns the Malecón into a big celebration",
+        "fr": "« Noël pour toi » transforme le Malecón en une grande fête",
+        "ht": "\"Nwèl pou Ou\" fè Malecón tounen yon gwo selebrasyon"
+      },
+      "title": "\"Navidad para ti\" convierte el Malecón en una gran fiesta",
+      "url": "https://eldia.com.do/navidad-para-ti-convierte-el-malecon-en-una-gran-fiesta/",
+      "source": "El Día",
+      "published": "2026-12-24T15:01:45+00:00"
+    },
+    {
+      "translations": {
+        "de": "Franziskus von Assisi, der Heilige, der das erste Weihnachten nachstellen wollte und schließlich die Krippe erfand",
+        "en": "Francis of Assisi, the saint who wanted to recreate the first Christmas and ended up inventing the nativity scene",
+        "fr": "François d’Assise, le saint qui voulait recréer le premier Noël et qui finit par inventer la crèche",
+        "ht": "Franswa Asiz, sen ki te vle rekree premye Nwèl la epi ki te envante sèn nativite a"
+      },
+      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+      "url": "https://eldia.com.do/?p=1996490",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die Risiken, das Heiligabendessen aus dem Kühlschrank zu verzichten",
+        "en": "The risks of leaving Christmas Eve dinner out of the fridge",
+        "fr": "Les risques de laisser le dîner de la veille de Noël hors du frigo",
+        "ht": "Risk pou kite dine aswè Nwèl la deyò nan frijidè a"
+      },
+      "title": "Los riesgos de dejar la cena de Nochebuena fuera de la nevera",
+      "url": "https://eldia.com.do/los-riesgos-de-dejar-la-cena-de-nochebuena-fuera-de-la-nevera/",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Wie man das Heiligabendgericht zusammenstellt, ohne die eigene Gesundheit zu beeinträchtigen",
+        "en": "How to assemble the Christmas Eve dish without harming your health",
+        "fr": "Comment assembler le plat de la veille de Noël sans nuire à votre santé",
+        "ht": "Kijan pou rasanble plat Nwèl la san ou pa fè sante ou mal"
+      },
+      "title": "Cómo armar el plato de Nochebuena, sin dañar tu salud",
+      "url": "https://eldia.com.do/como-armar-el-plato-de-nochebuena-evitar-la-resaca-y-recalentar-la-cena-sin-danar-tu-salud/",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Franziskus von Assisi, der Heilige, der das erste Weihnachten nachstellen wollte und schließlich die Krippe erfand",
+        "en": "Francis of Assisi, the saint who wanted to recreate the first Christmas and ended up inventing the nativity scene",
+        "fr": "François d’Assise, le saint qui voulait recréer le premier Noël et qui finit par inventer la crèche",
+        "ht": "Franswa Asiz, sen ki te vle rekree premye Nwèl la epi ki te envante sèn nativite a"
+      },
+      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+      "url": "https://eldia.com.do/francisco-de-asis-el-santo-que-quiso-recrear-la-primera-navidad-y-termino-inventando-el-pesebre/",
+      "source": "El Día",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "LeBron behält Nike und veräußert sein Interesse an der Jugendliga",
+        "en": "LeBron keeps Nike and divests his interest in the youth league",
+        "fr": "LeBron garde Nike et abandonne son intérêt pour la ligue de jeunes",
+        "ht": "LeBron kenbe Nike epi li abandone enterè li nan lig jèn yo"
+      },
+      "title": "LeBron se queda con Nike y se deshace de su interés en la liga juvenil",
+      "url": "https://eldia.com.do/lebron-se-queda-con-nike-y-se-deshace-de-su-interes-en-la-liga-juvenil/",
+      "source": "El Día",
+      "published": "2026-12-24T14:27:03+00:00"
+    },
+    {
+      "translations": {
+        "de": "Richter verordnet drei Monate Gefängnis für einen Mann, der seine 90-jährige Mutter angegriffen hat",
+        "en": "Judge orders three months in prison for man who assaulted his 90-year-old mother",
+        "fr": "Le juge ordonne trois mois de prison pour un homme ayant agressé sa mère de 90 ans",
+        "ht": "Jij la bay twa mwa prizon pou yon nonm ki te atake manman li ki gen 90 an"
+      },
+      "title": "Juez dicta tres meses de prisión a hombre que agredió a su madre de 90 años de edad",
+      "url": "https://eldia.com.do/juez-dicta-tres-meses-de-prision-a-hombre-que-agredio-a-su-madre-de-90-anos-de-edad/",
+      "source": "El Día",
+      "published": "2026-12-24T14:23:39+00:00"
+    },
+    {
+      "translations": {
+        "de": "Doncic verlässt das Feld der Lakers mit einer Prellung am Quadrizeps",
+        "en": "Doncic leaves the Lakers' field with a quadriceps contusion",
+        "fr": "Doncic quitte le terrain des Lakers avec une contusion au quadriceps",
+        "ht": "Doncic kite teren Lakers yo ak yon blesi nan kwadrisèps"
+      },
+      "title": "Doncic abandona el campo de los Lakers con una contusión en el cuádriceps",
+      "url": "https://eldia.com.do/doncic-abandona-el-campo-de-los-lakers-con-una-contusion-en-el-cuadriceps/",
+      "source": "El Día",
+      "published": "2026-12-24T14:05:47+00:00"
+    },
+    {
+      "translations": {
+        "de": "Drei Jahrzehnte voller Geschmack und Mühe, die Geschichte einer Familie, die zu Weihnachten Gebäck in Blättern verkauft",
+        "en": "Three decades of flavor and effort, the story of a family selling pastries in sheets at Christmas",
+        "fr": "Trois décennies de saveur et d’efforts, l’histoire d’une famille vendant des pâtisseries en feuilles à Noël",
+        "ht": "Twa deseni gou ak efò, istwa yon fanmi k ap vann patisri nan dra nan Nwèl"
+      },
+      "title": "Tres décadas de sabor y esfuerzo, la historia de una familia que vende pasteles en hoja en Navidad",
+      "url": "https://eldia.com.do/?p=1996315",
+      "source": "El Día",
+      "published": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "24. Dezember: Heiligabend, Heiligabend",
+        "en": "December 24: Christmas Eve, Christmas Eve",
+        "fr": "24 décembre : veille de Noël, veille de Noël",
+        "ht": "24 Desanm: Aswè Nwèl, Aswè Nwèl"
+      },
+      "title": "24 de diciembre: Nochebuena, víspera de Navidad",
+      "url": "https://eldia.com.do/?p=1995442",
+      "source": "El Día",
+      "published": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die Telera, ein Muss an Heiligabend und beim Aufwärmen",
+        "en": "The telera, a must-have on Christmas Eve and during reheating",
+        "fr": "La Telera, incontournable la veille de Noël et pendant le réchauffement",
+        "ht": "Telera a, yon bagay ou dwe genyen nan aswè Nwèl ak pandan rechofaj"
+      },
+      "title": "La telera, infaltable en Nochebuena y en el recalentado",
+      "url": "https://eldia.com.do/?p=1995242",
+      "source": "El Día",
+      "published": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "24. Dezember: Heiligabend, Heiligabend",
+        "en": "December 24: Christmas Eve, Christmas Eve",
+        "fr": "24 décembre : veille de Noël, veille de Noël",
+        "ht": "24 Desanm: Aswè Nwèl, Aswè Nwèl"
+      },
+      "title": "24 de diciembre: Nochebuena, víspera de Navidad",
+      "url": "https://eldia.com.do/24-de-diciembre-nochebuena-vispera-de-navidad/",
+      "source": "El Día",
+      "published": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "La telera, infaltable en Nochebuena y en el recalentado",
+      "url": "https://eldia.com.do/la-telera-infaltable-en-nochebuena-y-en-el-recalentado/",
+      "source": "El Día",
+      "published": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Curry, decimoquinto jugador en la historia de la NBA con 27.000 puntos en su carrera",
+      "url": "https://eldia.com.do/curry-decimoquinto-jugador-en-la-historia-de-la-nba-con-27-000-puntos-en-su-carrera/",
+      "source": "El Día",
+      "published": "2026-12-24T13:50:48+00:00"
+    },
+    {
+      "translations": {
+        "de": "Sechs Monate nach dem doppelten venezolanischen Erdbeben: Unsicherheiten, Fortschritte und Herausforderungen",
+        "en": "Six months after the double Venezuelan earthquake: uncertainties, progress, and challenges",
+        "fr": "Six mois après le double tremblement de terre vénézuélien : incertitudes, progrès et défis",
+        "ht": "Sis mwa apre doub tranblemanntè Venezyelyen an: ensètitid, pwogrè, ak defi"
+      },
+      "title": "A seis meses del doble terremoto de Venezuela: incertidumbres, avances y retos",
+      "url": "https://eldia.com.do/a-seis-meses-del-doble-terremoto-de-venezuela-incertidumbres-avances-y-retos/",
+      "source": "El Día",
+      "published": "2026-12-24T13:44:18+00:00"
+    },
+    {
+      "translations": {
+        "de": "Núcleo Extremo beendete ein großartiges Jahr mit einer urbanen Tanzshow, die fast 130 Tänzer zusammenbrachte",
+        "en": "Núcleo Extremo closed a great year with an urban dance show that brought together nearly 130 dancers",
+        "fr": "Núcleo Extremo a clôturé une excellente année avec un spectacle de danse urbaine qui a réuni près de 130 danseurs",
+        "ht": "Núcleo Extremo te fèmen yon bèl ane ak yon spektak dans iben ki te rasanble prèske 130 dansè"
+      },
+      "title": "Núcleo Extremo cerró gran año con show de danza urbana que reunió cerca de 130 bailarines",
+      "url": "https://eldia.com.do/nucleo-extremo-cerro-gran-ano-con-show-de-danza-urbana-que-reunio-cerca-de-130-bailarines/",
+      "source": "El Día",
+      "published": "2026-12-24T13:41:04+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Punta Cana celebra la Nochebuena en medio de una de las semanas de mayor movimiento turístico del año",
+      "url": "https://bavarodigital.net/punta-cana-celebra-la-nochebuena-en-medio-de-una-de-las-semanas-de-mayor-movimiento-turistico-del-ano/",
+      "source": "Bávaro Digital",
+      "published": "2026-12-24T13:35:39+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Manny Manuel habla tras determinación judicial",
+      "url": "https://eldia.com.do/manny-manuel-habla-tras-determinacion-judicial/",
+      "source": "El Día",
+      "published": "2026-12-24T13:33:36+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Wilfrido Vargas despedirá el 2026 en Miami",
+      "url": "https://eldia.com.do/wilfrido-vargas-despedira-el-2026-en-miami/",
+      "source": "El Día",
+      "published": "2026-12-24T13:31:36+00:00"
+    },
+    {
+      "translations": {
+        "de": "Was darf beim dominikanischen Heiligabendessen nicht fehlen?",
+        "en": "What can't be missing from the Dominican Christmas Eve dinner?",
+        "fr": "Qu’est-ce qui ne pourrait pas manquer au dîner dominicain de la veille de Noël ?",
+        "ht": "Kisa ki pa ka manke nan dine aswè Nwèl Dominiken an?"
+      },
+      "title": "¿Qué no puede faltar en la cena Nochebuena dominicana?",
+      "url": "https://hoy.com.do/economia/faltar-cena-nochebuena-dominicana_1112144.html",
+      "source": "Hoy",
+      "published": "2026-12-24T16:40:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Russland und die Ukraine halten einen 48-stündigen Weihnachtswaffenstillstand",
+        "en": "Russia and Ukraine maintain a 48-hour Christmas truce",
+        "fr": "La Russie et l’Ukraine maintiennent une trêve de Noël de 48 heures",
+        "ht": "Larisi ak Ikrèn kenbe yon traka Nwèl ki dire 48 èdtan"
+      },
+      "title": "Rusia y Ucrania mantienen tregua navideña de 48 horas",
+      "url": "https://eltiempo.com.do/internacionales/rusia-y-ucrania-mantienen-tregua-navidena-de-48-horas/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T16:35:32+00:00"
+    },
+    {
+      "translations": {
+        "de": "5 Schlüssel zum sechsten Waffenstillstand zwischen Russland und der Ukraine in fast fünf Jahren Krieg",
+        "en": "5 keys to the sixth truce between Russia and Ukraine in almost five years of war",
+        "fr": "5 clés de la sixième trêve entre la Russie et l’Ukraine en près de cinq ans de guerre",
+        "ht": "5 kle pou sizyèm traka ant Larisi ak Ikrèn nan prèske senk ane lagè"
+      },
+      "title": "5 claves de la sexta tregua entre Rusia y Ucrania en casi cinco años de guerra",
+      "url": "https://hoy.com.do/el-mundo/5-claves-sexta-tregua-rusia-ucrania-cinco-anos-guerra_1112782.html",
+      "source": "Hoy",
+      "published": "2026-12-24T16:35:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "COE meldet 41 Verkehrsunfälle und zwei Todesfälle am ersten Tag der Weihnachtsoperation",
+        "en": "COE reports 41 traffic accidents and two deaths on the first day of the Christmas operation",
+        "fr": "Le COE rapporte 41 accidents de la circulation et deux décès le premier jour de l’opération de Noël",
+        "ht": "COE rapòte 41 aksidan trafik ak de lanmò nan premye jou operasyon Nwèl la"
+      },
+      "title": "COE reporta 41 accidentes de tránsito y dos fallecidos en primera jornada del operativo navideño",
+      "url": "https://hoy.com.do/el-pais/coe-reporta-41-accidentes-transito-dos-fallecidos-primera-jornada-operativo-navideno_1112784.html",
+      "source": "Hoy",
+      "published": "2026-12-24T16:22:20+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die Kunst, ein guter Gast zu sein: Etiketteregeln, um beim Weihnachtsessen zu glänzen",
+        "en": "The art of being a good guest: etiquette rules to shine at Christmas dinner",
+        "fr": "L’art d’être un bon invité : l’étiquette règle pour briller au dîner de Noël",
+        "ht": "Atizay pou w se yon bon envite: règ etikèt pou briye nan dine Nwèl la"
+      },
+      "title": "El arte de ser un buen invitado: las reglas de etiqueta para brillar en la cena de Navidad",
+      "url": "https://hoy.com.do/vivir/arte-buen-invitado-reglas-etiqueta-brillar-cena-navidad_1112775.html",
+      "source": "Hoy",
+      "published": "2026-12-24T16:10:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "POLITUR nimmt 106 Personen fest und führt mehr als 1.100 touristische Hilfsmaßnahmen in Bávaro-Punta Cana durch",
+        "en": "POLITUR detains 106 people and carries out more than 1,100 tourist assistances in Bávaro-Punta Cana",
+        "fr": "POLITUR détient 106 personnes et effectue plus de 1 100 aides touristiques à Bávaro-Punta Cana",
+        "ht": "POLITUR kenbe 106 moun epi li fè plis pase 1,100 asistans touris nan Bávaro-Punta Cana"
+      },
+      "title": "POLITUR detiene a 106 personas y realiza más de 1,100 asistencias turísticas en Bávaro-Punta Cana",
+      "url": "https://puntacanapost.com/politur-detiene-a-106-personas-y-realiza-mas-de-1100-asistencias-turisticas-en-bavaro-punta-cana/",
+      "source": "Punta Cana Post",
+      "published": "2026-12-24T16:01:51+00:00"
+    },
+    {
+      "translations": {
+        "de": "Oberstleutnant De León stärkt die Beziehungen zur Gemeinschaft von Bávaro und kündigt weitere Patrouillen in 15 Sektoren an.",
+        "en": "Lieutenant Colonel De León strengthens ties with the Bávaro community and announces more patrols in 15 sectors",
+        "fr": "Le lieutenant-colonel De León renforce ses liens avec la communauté bávaro et annonce davantage de patrouilles dans 15 secteurs",
+        "ht": "Lyeutenan Kolonèl De León ranfòse lyen ak kominote Bávaro a epi anonse plis patwouy nan 15 sektè"
+      },
+      "title": "Teniente Coronel De León estrecha lazos con comunidad de Bávaro y anuncia más patrullaje en 15 sectores",
+      "url": "https://puntacanapost.com/teniente-coronel-de-leon-estrecha-lazos-con-comunidad-de-bavaro-y-anuncia-mas-patrullaje-en-15-sectores/",
+      "source": "Punta Cana Post",
+      "published": "2026-12-24T15:34:56+00:00"
+    },
+    {
+      "translations": {
+        "de": "Sie beraubten Boten, wurden verhaftet, und die Mutter eines versuchte, ihre Überführung zu verhindern",
+        "en": "They robbed messengers, they were arrested, and the mother of one tried to prevent their transfer",
+        "fr": "Ils ont volé des messagers, ils ont été arrêtés, et la mère d’un d’eux a tenté d’empêcher leur transfert",
+        "ht": "Yo te vòlè mesaje, yo te arete, epi manman youn te eseye anpeche transfè yo"
+      },
+      "title": "Asaltaban mensajeros, fueron detenidos y la madre de uno intentó impedir su traslado",
+      "url": "https://hoy.com.do/el-pais/asaltaban-mensajeros-detenidos-madre-intento-impedir-traslado_1112779.html",
+      "source": "Hoy",
+      "published": "2026-12-24T15:30:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "China zieht den ersten 'Dune'-Film aus dem staatlichen Fernsehen zurück, angesichts der Kontroversen um den dritten Teil",
+        "en": "China withdraws the first 'Dune' movie from state television amid controversy over the third installment",
+        "fr": "La Chine retire le premier film « Dune » de la télévision d’État au milieu de controverses autour du troisième volet",
+        "ht": "Lachin retire premye fim 'Dune' nan televizyon leta nan mitan kontwovès sou twazyèm pati a"
+      },
+      "title": "China retira la primera película de 'Dune' de la televisión estatal en plena polémica por la tercera entrega",
+      "url": "https://hoy.com.do/vivir/alegria/china-retira-primera-pelicula-dune-television-estatal-plena-polemica-tercera-entrega_1112777.html",
+      "source": "Hoy",
+      "published": "2026-12-24T15:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Weihnachtspunsch: die Früchte und Gewürze, die diesem Getränk Nährstoffe liefern",
+        "en": "Christmas punch: the fruits and spices that provide nutrients to this drink",
+        "fr": "Punch de Noël : les fruits et les épices qui apportent des nutriments à cette boisson",
+        "ht": "Ponch Nwèl: fwi ak epis ki bay nitrisyon nan bwason sa a"
+      },
+      "title": "Ponche navideño: las frutas y especias que aportan nutrientes a esta bebida",
+      "url": "https://hoy.com.do/vivir/ponche-navideno-frutas-especias-aportan-nutrientes-bebida_1112774.html",
+      "source": "Hoy",
+      "published": "2026-12-24T14:30:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "DC richtet eine Erste-Hilfe-Station auf der Guido-Gil-Brücke zwischen San Pedro und La Romana ein",
+        "en": "DC sets up a first aid station on the Guido Gil bridge, between San Pedro and La Romana",
+        "fr": "DC installe un poste de premiers secours sur le pont Guido Gil, entre San Pedro et La Romana",
+        "ht": "DC mete yon estasyon premye swen sou pon Guido Gil, ant San Pedro ak La Romana"
+      },
+      "title": "DC instala puesto de socorro en el puente Guido Gil, entre San Pedro y La Romana",
+      "url": "https://eltiempo.com.do/en-el-este/dc-instala-puesto-de-socorro-en-el-puente-guido-gil-entre-san-pedro-y-la-romana/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T14:20:11+00:00"
+    },
+    {
+      "translations": {
+        "de": "50 Journalisten erhalten Solidaritätsrenten von 40.000 RD$",
+        "en": "50 journalists receive solidarity pensions of RD$40,000",
+        "fr": "50 journalistes reçoivent des pensions de solidarité de 40 000 RD $",
+        "ht": "50 jounalis resevwa pansyon solidarite RD$40,000"
+      },
+      "title": "50 periodistas reciben pensiones solidarias de RD$40 mil",
+      "url": "https://hoy.com.do/el-pais/50-periodistas-reciben-pensiones-solidarias-rd-40-mil_1112780.html",
+      "source": "Hoy",
+      "published": "2026-12-24T14:10:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Rompeolas-Fall: Gefängnis für 15 und Garantien von 13,1 Millionen RD$ für weitere sechs",
+        "en": "Rompeolas Case: Prison for 15 and guarantees of RD$13.1 million for another six",
+        "fr": "Affaire Rompeolas : prison pour 15 personnes et garanties de 13,1 millions de RD pour six autres",
+        "ht": "Ka Rompeolas: Prizon pou 15 milyon ak garanti RD$13.1 milyon pou yon lòt sis milyon"
+      },
+      "title": "Caso Rompeolas: Prisión para 15 y garantías por RD$13.1 millones a otros seis",
+      "url": "https://hoy.com.do/el-pais/caso-rompeolas-prision-15-garantias-rd-13-1-millones-otros-seis_1112776.html",
+      "source": "Hoy",
+      "published": "2026-12-24T13:30:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die Zentralbank meldet Dollar-Kauf- und Verkaufskurse für Heiligabend",
+        "en": "Central Bank reports dollar buying and selling rates for Christmas Eve",
+        "fr": "La Banque centrale annonce les taux d’achat et de vente en dollars pour la veille de Noël",
+        "ht": "Bank Santral la rapòte to achte ak vann dola pou aswè Nwèl la"
+      },
+      "title": "Banco Central informa tasas de compra y venta del dólar para Nochebuena",
+      "url": "https://hoy.com.do/economia/banco-central-informa-tasas-compra-venta-dolar-nochebuena_1112773.html",
+      "source": "Hoy",
+      "published": "2026-12-24T13:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Kurze Schauer werden in den östlichen Provinzen am Heiligabend erwartet",
+        "en": "Brief showers are expected in Eastern provinces during Christmas Eve",
+        "fr": "De brèves averses sont attendues dans les provinces de l’Est pendant la veille de Noël",
+        "ht": "Yo atann ti lapli kout nan pwovens lès yo pandan aswè Nwèl la"
+      },
+      "title": "Prevén lluvias pasajeras en provincias del Este durante Nochebuena",
+      "url": "https://eltiempo.com.do/nacionales/preven-lluvias-pasajeras-en-provincias-del-este-durante-nochebuena/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T12:59:08+00:00"
+    },
+    {
+      "translations": {
+        "de": "Das heutige Horoskop, Donnerstag, 24. Dezember: Was haben die Stars an Heiligabend für Sie bereit?",
+        "en": "Today's horoscope, Thursday, December 24: What do the stars have in store for you on Christmas Eve?",
+        "fr": "Horoscope d’aujourd’hui, jeudi 24 décembre : Qu’est-ce que les étoiles vous réservent la veille de Noël ?",
+        "ht": "Orèskòp jodi a, Jedi 24 Desanm: Kisa zetwal yo gen pou ou nan aswè Nwèl la?"
+      },
+      "title": "Horóscopo de hoy, jueves 24 de diciembre: ¿Qué te deparan los astros en Nochebuena?",
+      "url": "https://hoy.com.do/vivir/horoscopo/horoscopo-hoy-jueves-24-diciembre-te-deparan-astros-nochebuena_1112772.html",
+      "source": "Hoy",
+      "published": "2026-12-24T12:35:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Gewinnzahlen für die Lotterien am Mittwoch, 23. Dezember",
+        "en": "Winning numbers for the Wednesday, December 23 lotteries",
+        "fr": "Numéros gagnants pour les loteries du mercredi 23 décembre",
+        "ht": "Nimewo gayan pou lotri Mèkredi 23 Desanm"
+      },
+      "title": "Números ganadores de las loterías del miércoles 23 de diciembre",
+      "url": "https://hoy.com.do/vivir/loterias/numeros-ganadores-loterias-miercoles-23-diciembre_1112771.html",
+      "source": "Hoy",
+      "published": "2026-12-24T12:15:00+00:00"
     },
     {
       "translations": {
@@ -1707,147 +1885,231 @@
     },
     {
       "translations": {
-        "de": "Händler beklagen sich über den Mangel an Parkplätzen in der Kolonialzone",
-        "en": "Merchants complain about lack of parking in the Colonial Zone",
-        "fr": "Les commerçants se plaignent du manque de stationnement dans la zone coloniale",
-        "ht": "Machann yo plenyen sou mank pakin nan Zòn Kolonyal la"
+        "de": "Typische Gerichte und Familienrezepte füllen den dominikanischen Heiligabend mit Geschmack",
+        "en": "Typical dishes and family recipes fill Dominican Christmas Eve with flavor",
+        "fr": "Les plats typiques et les recettes familiales remplissent la nuit de Noël dominicaine de saveur",
+        "ht": "Plat tipik ak resèt fanmi ranpli aswè Nwèl Dominikèn nan ak gou"
       },
-      "title": "Comerciantes quejan falta de parqueos Zona Colonial",
-      "url": "https://hoy.com.do/el-pais/comerciantes-quejan-falta-parqueos-zona-colonial_1112766.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Platos típicos y recetas familiares llenan de sabor la Nochebuena dominicana",
+      "url": "https://eltiempo.com.do/variedades/platos-tipicos-y-recetas-familiares-llenan-de-sabor-la-nochebuena-dominicana/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T00:04:00+00:00"
     },
     {
       "translations": {
-        "de": "Das Abendessen am 24. fördert den Handel mit Schweinefleisch und Hühnchen",
-        "en": "The dinner on the 24th boosts pork and chicken trade",
-        "fr": "Le dîner du 24 favorise le commerce du porc et du poulet",
-        "ht": "Dine 24 la ap ankouraje komès kochon ak poul"
+        "de": "Shakira setzt erneut den Trend mit einem eleganten schwarzen Look und engen Hosen",
+        "en": "Shakira sets the trend again with an elegant black look and tight pants",
+        "fr": "Shakira lance à nouveau la tendance avec un look noir élégant et un pantalon moulant",
+        "ht": "Shakira mete tandans lan ankò ak yon gade nwa elegant ak pantalon sere"
       },
-      "title": "La cena del 24 dinamiza el comercio de cerdo y pollo",
-      "url": "https://hoy.com.do/economia/cena-24-dinamiza-comercio-cerdo-pollo_1112729.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Shakira vuelve a marcar tendencia con elegante look negro y pantalones ajustados",
+      "url": "https://eltiempo.com.do/variedades/shakira-vuelve-a-marcar-tendencia-con-elegante-look-negro-y-pantalones-ajustados/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T00:00:00+00:00"
     },
     {
       "translations": {
-        "de": "Tausende verlassen die Hauptstadt, um Heiligabend und Weihnachten mit der Familie zu feiern",
-        "en": "Thousands leave the capital to celebrate Christmas Eve and Christmas with family",
-        "fr": "Des milliers de personnes quittent la capitale pour célébrer la veille de Noël et Noël en famille",
-        "ht": "Milye moun kite kapital la pou selebre aswè Nwèl ak Nwèl ak fanmi"
+        "de": "Beschädigte Reifen und beschädigte Lichter geben nach Inspektionen des öffentlichen Verkehrs Anlass zur Sorge",
+        "en": "Damaged tires and damaged lights cause concern after inspections of public transport",
+        "fr": "Les pneus endommagés et les lumières endommagées suscitent des inquiétudes après les inspections des transports en commun",
+        "ht": "Kawotchou domaje ak limyè domaje lakòz enkyetid apre enspeksyon transpò piblik"
       },
-      "title": "Miles salen de capital a celebrar Nochebuena y Navidad con familiares",
-      "url": "https://hoy.com.do/el-pais/miles-salen-capital-celebrar-nochebuena-navidad-familiares_1112768.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Neumáticos en mal estado y luces dañadas preocupan tras inspecciones al transporte público",
+      "url": "https://eltiempo.com.do/nacionales/neumaticos-en-mal-estado-y-luces-danadas-preocupan-tras-inspecciones-al-transporte-publico/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T00:00:00+00:00"
     },
     {
       "translations": {
-        "de": "Die gedruckte Zeitung von Hoy wird am 25. und 26. nicht zirkulieren",
-        "en": "The printed newspaper of Hoy will not circulate on the 25th and 26th",
-        "fr": "Le journal imprimé de Hoy ne sera pas diffusé les 25 et 26",
-        "ht": "Jounal enprime Hoy a pap sikile 25 ak 26 la"
+        "de": "Sie fordern Aufmerksamkeit für die emotionale Gesundheit und die Suche nach Hilfe über 711",
+        "en": "They call for attention to emotional health and seeking help through 711",
+        "fr": "Ils appellent à l’attention portée à la santé émotionnelle et à la recherche d’aide via le 711",
+        "ht": "Yo mande atansyon sou sante emosyonèl ak chèche èd atravè 711"
       },
-      "title": "Diario impreso del Hoy no circulará los días 25 y 26",
-      "url": "https://hoy.com.do/el-pais/diario-impreso-hoy-circulara-dias-25-26_1112759.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Llaman a prestar atención a la salud emocional y buscar ayuda a través del 711",
+      "url": "https://eltiempo.com.do/variedades/llaman-a-prestar-atencion-a-la-salud-emocional-y-buscar-ayuda-a-traves-del-711/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T23:00:00+00:00"
     },
     {
       "translations": {
-        "de": "Von Prunk zur Armut: Boxer, die Vermögen anhäuften und bankrottgingen",
-        "en": "From Opulence to Poverty: Boxers Who Amassed Fortunes and Went Bankrupt",
-        "fr": "De l’opulence à la pauvreté : des boxeurs qui ont amassé fortune et ont fait faillite",
-        "ht": "Soti nan Opilans rive nan Povrete: Boksè ki te akimile richès epi ki te fè fayit"
+        "de": "Produzenten versuchen, Engpässe und Erhöhungen der Hühnerpreise zu Weihnachten zu vermeiden",
+        "en": "Producers seek to avoid shortages and increases in chicken prices during Christmas",
+        "fr": "Les producteurs cherchent à éviter les pénuries et la hausse des prix du poulet pendant Noël",
+        "ht": "Pwodiktè yo ap chèche evite mank ak ogmantasyon pri poul pandan Nwèl"
       },
-      "title": "De la opulencia a la pobreza: Boxeadores que amasaron fortunas y cayeron en bancarrota",
-      "url": "https://hoy.com.do/deportes/opulencia-pobreza-boxeadores-amasaron-fortunas-cayeron-bancarrota_1112718.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Productores buscan evitar escasez y aumentos en el precio del pollo durante Navidad",
+      "url": "https://eltiempo.com.do/sin-categoria/productores-buscan-evitar-escasez-y-aumentos-en-el-precio-del-pollo-durante-navidad/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T22:42:00+00:00"
     },
     {
       "translations": {
-        "de": "Wie sehr ist Trumps Vermögen an Macht gewachsen?",
-        "en": "How much has Trump's fortune grown in power?",
-        "fr": "Jusqu’où la fortune de Trump a-t-elle grandi en puissance ?",
-        "ht": "Konbyen richès Trump ogmante nan pouvwa?"
+        "de": "La Altagracia konsolidiert sich als Tourismusmotor mit Krediten in Höhe von mehr als 61 Milliarden RD$",
+        "en": "La Altagracia consolidates itself as a tourism engine with more than RD$61 billion in loans",
+        "fr": "La Altagracia se consolide comme moteur touristique avec plus de 61 milliards de RD $ en prêts",
+        "ht": "La Altagracia konsolide tèt li kòm yon motè touris ak plis pase RD$61 milya nan prè"
       },
-      "title": "¿Cuánto ha crecido la fortuna de Trump en poder?",
-      "url": "https://hoy.com.do/el-mundo/estados-unidos/cuanto-crecido-fortuna-trump_1112749.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "La Altagracia se consolida como motor del turismo con más de RD$61 mil millones en créditos",
+      "url": "https://eltiempo.com.do/en-el-este/la-altagracia-se-consolida-como-motor-del-turismo-con-mas-de-rd61-mil-millones-en-creditos/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T22:26:00+00:00"
     },
     {
       "translations": {
-        "de": "Wie kann man das Heiligabendessen ohne Übermaß genießen?",
-        "en": "How to enjoy Christmas Eve dinner without excess?",
-        "fr": "Comment profiter du dîner de la veille de Noël sans excès ?",
-        "ht": "Kijan pou w jwi dine aswè Nwèl san twòp?"
+        "de": "Brasilianische Polizei ermittelt mögliche gewalttätige Pläne vor Lulas Amtseinführung",
+        "en": "Brazilian police investigate possible violent plans ahead of Lula's inauguration",
+        "fr": "La police brésilienne enquête sur d’éventuels plans violents avant l’investiture de Lula",
+        "ht": "Polis Brezilyen ap mennen ankèt sou posib plan vyolan anvan enogirasyon Lula"
       },
-      "title": "¿Cómo disfrutar la cena de Nochebuena sin excesos?",
-      "url": "https://hoy.com.do/opinion/consultorios/disfrutar-cena-nochebuena-excesos_1112767.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Policía brasileña investiga posibles planes violentos antes de la toma de posesión de Lula",
+      "url": "https://eltiempo.com.do/internacionales/policia-brasilena-investiga-posibles-planes-violentos-antes-de-la-toma-de-posesion-de-lula/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T21:30:00+00:00"
     },
     {
       "translations": {
-        "de": "Ein Auftrag in Haiti, dem man Aufmerksamkeit schenken muss",
-        "en": "An assignment in Haiti that must be paid attention to",
-        "fr": "Une mission en Haïti à laquelle il faut prêter attention",
-        "ht": "Yon misyon nan Ayiti ki dwe peye atansyon"
+        "de": "Águilas, Estrellas, Licey und Escogido bereiten sich darauf vor, das Halbfinale des dominikanischen Baseballs zu starten",
+        "en": "Águilas, Estrellas, Licey, and Escogido prepare to start the semifinal of Dominican baseball",
+        "fr": "Águilas, Estrellas, Licey et Escogido se préparent à entamer la demi-finale du baseball dominicain",
+        "ht": "Águilas, Estrellas, Licey, ak Escogido ap prepare pou kòmanse semifinal bezbòl Dominiken an"
       },
-      "title": "Una asignación en Haití a la que hay que prestar atención",
-      "url": "https://hoy.com.do/economia/asignacion-haiti-hay-prestar-atencion_1112731.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Águilas, Estrellas, Licey y Escogido se preparan para iniciar la semifinal del béisbol dominicano",
+      "url": "https://eltiempo.com.do/deportes/aguilas-estrellas-licey-y-escogido-se-preparan-para-iniciar-la-semifinal-del-beisbol-dominicano/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T21:00:00+00:00"
     },
     {
       "translations": {
-        "de": "Fechten aus der Dominikanischen Republik gewann in der Open Season 3 Goldmedaille und insgesamt 14",
-        "en": "Fencing from the Dominican Republic won 3 golds and 14 in total in the Open Season",
-        "fr": "L’escrime de la République dominicaine a remporté 3 médailles d’or et 14 au total lors de la saison ouverte",
-        "ht": "Eskrim ki soti nan Repiblik Dominikèn te genyen 3 lò ak 14 an total nan Sezon Ouvè a"
+        "de": "Protein, das die Immunantwort gegen Krebs schwächt, identifiziert",
+        "en": "Protein that weakens the immune response against cancer identified",
+        "fr": "Une protéine qui affaiblit la réponse immunitaire contre le cancer identifiée",
+        "ht": "Pwoteyin ki fè repons iminitè a vin pi fèb kont kansè idantifye"
       },
-      "title": "Esgrima de la República Dominicana ganó 3 oro y 14 en total en el Open Season",
-      "url": "https://hoy.com.do/deportes/esgrima-republica-dominicana-gano-3-oro-14-total-open-season_1112727.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Identifican proteína que debilita la respuesta inmunitaria contra el cáncer",
+      "url": "https://eltiempo.com.do/salud/identifican-proteina-que-debilita-la-respuesta-inmunitaria-contra-el-cancer/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T19:08:40+00:00"
     },
     {
       "translations": {
-        "de": "Der Papst mit einem vollen Zeitplan zu Weihnachten",
-        "en": "The pope with a busy schedule at Christmas",
-        "fr": "Le pape avec un emploi du temps chargé à Noël",
-        "ht": "Pap la ki gen yon orè chaje pou Nwèl"
+        "de": "Installierte und reparierte Beleuchtung im Anamelia-Viertel von Higüey",
+        "en": "Lighting fixtures installed and repaired in the Anamelia sector of Higüey",
+        "fr": "Luminaires installés et réparés dans le secteur d’Anamelia à Higüey",
+        "ht": "Enstalasyon limyè enstale ak repare nan sektè Anamelia nan Higüey"
       },
-      "title": "El papa con apretada agenda en Navidad",
-      "url": "https://hoy.com.do/el-mundo/papa-apretada-agenda-navidad_1112751.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Instalan y reparan luminarias en el sector Anamelia de Higüey",
+      "url": "https://eltiempo.com.do/en-el-este/instalan-y-reparan-luminarias-en-el-sector-anamelia-de-higuey/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T18:26:52+00:00"
     },
     {
       "translations": {
-        "de": "Margarita Cedeño und Pavel Núñez erinnern sich an das Weihnachten ihrer Kindheit",
-        "en": "Margarita Cedeño and Pavel Núñez recall the Christmas of their childhood",
-        "fr": "Margarita Cedeño et Pavel Núñez se souviennent du Noël de leur enfance",
-        "ht": "Margarita Cedeño ak Pavel Núñez sonje Nwèl timoun yo"
+        "de": "Explosion vor einer katholischen Kirche auf den Philippinen fordert einen Marine tot",
+        "en": "Explosion in front of Catholic church in the Philippines leaves a marine dead",
+        "fr": "Une explosion devant une église catholique aux Philippines fait un marine mort",
+        "ht": "Eksplozyon devan legliz Katolik nan Filipin kite yon maren mouri"
       },
-      "title": "Margarita Cedeño y Pavel Núñez recuerdan la Navidad de su infancia",
-      "url": "https://hoy.com.do/vivir/margarita-cedeno-pavel-nunez-recuerdan-navidad-infancia_1112737.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "Explosión frente a iglesia católica en Filipinas deja un marine muerto",
+      "url": "https://eltiempo.com.do/internacionales/explosion-frente-a-iglesia-catolica-en-filipinas-deja-un-marine-muerto/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T17:55:59+00:00"
     },
     {
       "translations": {
-        "de": "Weißt du, woher die Weihnachtsriten kommen?",
-        "en": "Do you know where the Christmas rites come from?",
-        "fr": "Sais-tu d’où viennent les rites de Noël ?",
-        "ht": "Èske ou konnen kote rit Nwèl yo soti?"
+        "de": "HGENSA stärkt die medizinischen Leistungen im Vorfeld der Weihnachts- und Neujahrsfeierlichkeiten",
+        "en": "HGENSA strengthens medical services ahead of the Christmas and New Year festivities",
+        "fr": "HGENSA renforce les services médicaux avant les festivités de Noël et du Nouvel An",
+        "ht": "HGENSA ranfòse sèvis medikal yo anvan fèt Nwèl ak Nouvèl Ane yo"
       },
-      "title": "¿Sabe de dónde vienen los ritos de la Navidad?",
-      "url": "https://hoy.com.do/vivir/vienen-ritos-navidad_1112738.html",
-      "source": "Hoy",
-      "published": "2026-12-24T04:00:00+00:00"
+      "title": "HGENSA refuerza servicios médicos ante las festividades de Navidad y Año Nuevo",
+      "url": "https://eltiempo.com.do/en-el-este/hgensa-refuerza-servicios-medicos-ante-las-festividades-de-navidad-y-ano-nuevo/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T16:51:27+00:00"
+    },
+    {
+      "translations": {
+        "de": "Kunden von BM Cargo melden offene Pakete, fehlende Produkte und fragwürdige Handhabung in Punta Cana",
+        "en": "BM Cargo customers report open packages, missing products, and questionable handling in Punta Cana",
+        "fr": "Les clients de BM Cargo signalent des colis ouverts, des produits manquants et une manipulation douteuse à Punta Cana",
+        "ht": "Kliyan BM Cargo rapòte pakè ouvè, pwodwi ki disparèt, ak manyen ki poze kesyon nan Punta Cana"
+      },
+      "title": "Clientes de BM Cargo denuncian paquetes abiertos, productos faltantes y manejo dudoso en Punta Cana",
+      "url": "https://puntacanapost.com/clientes-de-bm-cargo-denuncian-paquetes-abiertos-productos-faltantes-y-presunto-manejo-irregular-de-mercancias-en-punta-cana/",
+      "source": "Punta Cana Post",
+      "published": "2026-12-23T16:19:39+00:00"
+    },
+    {
+      "translations": {
+        "de": "RD Vial wird die Mautgebühren für 24 Stunden an Heiligabend und Silvester abschaffen",
+        "en": "RD Vial will eliminate toll charges for 24 hours on Christmas Eve and New Year's Eve",
+        "fr": "RD Vial éliminera les péages pendant 24 heures sur 24 la veille de Noël et le réveillon du Nouvel An",
+        "ht": "RD Vial pral elimine frè peaj pandan 24 èdtan nan aswè Nwèl ak nwèl Nouvèl Ane"
+      },
+      "title": "RD Vial eliminará el cobro de peajes durante 24 horas en Nochebuena y Fin de Año",
+      "url": "https://eltiempo.com.do/nacionales/rd-vial-eliminara-el-cobro-de-peajes-durante-24-horas-en-nochebuena-y-fin-de-ano/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T15:50:33+00:00"
+    },
+    {
+      "translations": {
+        "de": "Polizeieinsätze beschlagnahmen mutmaßliche Drogen und 24 beschlagnahmte Motorräder in La Romana",
+        "en": "Police operations seize suspected drugs and 24 motorcycles impounded in La Romana",
+        "fr": "Des opérations policières saisissent des drogues suspectes et 24 motos saisies à La Romana",
+        "ht": "Operasyon polis yo sezi dwòg sispèk ak 24 motosiklèt ki te sezi nan La Romana"
+      },
+      "title": "Operativos policiales dejan decomiso de presuntas drogas y 24 motocicletas retenidas en La Romana",
+      "url": "https://eltiempo.com.do/en-el-este/operativos-policiales-dejan-decomiso-de-presuntas-drogas-y-24-motocicletas-retenidas-en-la-romana/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T14:09:33+00:00"
+    },
+    {
+      "translations": {
+        "de": "Leichte und isolierte Regenfälle werden in La Altagracia und anderen Provinzen des Landes prognostiziert",
+        "en": "Light and isolated rains are forecast in La Altagracia and other provinces of the country",
+        "fr": "Des pluies légères et isolées sont prévues à La Altagracia et dans d’autres provinces du pays",
+        "ht": "Lapli lejè ak izole prevwa nan La Altagracia ak lòt pwovens nan peyi a"
+      },
+      "title": "Prevén lluvias débiles y aisladas en La Altagracia y otras provincias del país",
+      "url": "https://eltiempo.com.do/en-el-este/preven-lluvias-debiles-y-aisladas-en-la-altagracia-y-otras-provincias-del-pais/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T13:00:08+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die RIU verleiht die drei Agenturen, die in der DR am meisten verkauft haben, und kündigt die Renovierung des Bamboo River an",
+        "en": "RIU awards the three agencies that sold the most in the DR and announces renovation of the Bamboo River",
+        "fr": "RIU récompense les trois agences ayant le plus vendu en RD et annonce la rénovation de la rivière Bamboo",
+        "ht": "RIU bay twa ajans ki vann plis nan DR epi anonse renovasyon Rivyè Bambou a"
+      },
+      "title": "RIU premia a las tres agencias que más vendieron en RD y anuncia reforma del Riu Bambú",
+      "url": "https://puntacanapost.com/riu-premia-a-las-tres-agencias-que-mas-vendieron-en-rd-y-anuncia-reforma-del-riu-bambu/",
+      "source": "Punta Cana Post",
+      "published": "2026-12-23T01:35:34+00:00"
+    },
+    {
+      "translations": {
+        "de": "Chilenischer Bürgermeister bezeichnet Verschmutzungen von Bergbauunternehmen als Umweltkatastrophe",
+        "en": "Chilean mayor describes mining company spills as an environmental disaster",
+        "fr": "Le maire chilien décrit les déversements d’une entreprise minière comme une catastrophe environnementale",
+        "ht": "Majistra Chili dekri debòde konpayi min kòm yon dezas anviwònman"
+      },
+      "title": "Alcalde de Chile califica de desastre ambiental los derrames de una minera",
+      "url": "https://eltiempo.com.do/salud/alcalde-de-chile-califica-de-desastre-ambiental-los-derrames-de-una-minera/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T01:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Anette Michel kehrt mit einer sinnlichen und anderen Figur zu Telenovelas zurück",
+        "en": "Anette Michel returns to telenovelas with a sensual and different character",
+        "fr": "Anette Michel revient aux telenovelas avec un personnage sensuel et différent",
+        "ht": "Anette Michel retounen nan telenovela ak yon karaktè sansyèl ak diferan"
+      },
+      "title": "Anette Michel regresa a las telenovelas con un personaje sensual y diferente",
+      "url": "https://eltiempo.com.do/variedades/anette-michel-regresa-a-las-telenovelas-con-un-personaje-sensual-y-diferente/",
+      "source": "El Tiempo",
+      "published": "2026-12-22T23:57:00+00:00"
     }
   ]
 }
