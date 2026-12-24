@@ -1,32 +1,31 @@
 {
-  "updated": "2026-12-23T22:56:24.882539+00:00",
+  "updated": "2026-12-24T03:15:26.952868+00:00",
   "source_status": "ok",
   "source_diagnostics": {
     "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
-      "AlMomento": 15,
-      "Bávaro Digital": 1,
+      "AlMomento": 12,
       "Diario 55": 2,
-      "Diario Libre": 2,
-      "El Día": 24,
+      "Diario Libre": 8,
+      "Diario Norte RD": 3,
+      "El Día": 14,
       "El Tiempo": 7,
-      "Hoy": 10,
-      "Noticia.do": 1,
+      "Hoy": 16,
       "Noticias SIN": 10
     },
-    "with_image_url": 12,
-    "with_region": 3,
+    "with_image_url": 20,
+    "with_region": 2,
     "by_region": {
-      "Higüey": 2,
-      "Punta Cana": 1
+      "Higüey": 1,
+      "Puerto Plata": 1
     },
     "regional_publishers": {
-      "Bávaro Digital": 1,
-      "El Tiempo": 2
+      "Diario Norte RD": 1,
+      "El Tiempo": 1
     },
     "feeds_reachable": 18,
-    "feeds_with_fresh_headlines": 12
+    "feeds_with_fresh_headlines": 11
   },
   "failed_feeds": [],
   "feed_details": [
@@ -34,34 +33,34 @@
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/portada.xml",
       "usable_items": 35,
-      "newest_published": "2026-12-23T18:11:00+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-23T20:57:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/actualidad.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-23T16:50:00+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-23T22:50:00+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/economia.xml",
-      "usable_items": 14,
+      "usable_items": 12,
       "newest_published": "2026-12-23T16:51:00+00:00",
       "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/deportes.xml",
-      "usable_items": 28,
-      "newest_published": "2026-12-23T17:44:00+00:00",
+      "usable_items": 27,
+      "newest_published": "2026-12-23T22:04:00+00:00",
       "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/politica.xml",
-      "usable_items": 15,
+      "usable_items": 12,
       "newest_published": "2026-12-23T16:37:00+00:00",
       "status": "delayed"
     },
@@ -69,55 +68,55 @@
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/mundo.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-23T18:30:00+00:00",
+      "newest_published": "2026-12-23T23:07:00+00:00",
       "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/planeta.xml",
-      "usable_items": 10,
-      "newest_published": "2026-12-23T10:49:00+00:00",
+      "usable_items": 9,
+      "newest_published": "2026-12-23T19:36:00+00:00",
       "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/revista.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-23T18:11:00+00:00",
+      "newest_published": "2026-12-23T22:22:00+00:00",
       "status": "fresh"
     },
     {
       "source": "Hoy",
       "url": "https://hoy.com.do/rss/home.xml",
       "usable_items": 32,
-      "newest_published": "2026-12-23T22:41:49+00:00",
+      "newest_published": "2026-12-24T00:38:32+00:00",
       "status": "fresh"
     },
     {
       "source": "El Día",
       "url": "https://eldia.com.do/feed/",
       "usable_items": 15,
-      "newest_published": "2026-12-23T22:25:01+00:00",
+      "newest_published": "2026-12-24T02:06:21+00:00",
       "status": "fresh"
     },
     {
       "source": "AlMomento",
       "url": "https://almomento.net/feed/",
       "usable_items": 20,
-      "newest_published": "2026-12-23T22:51:30+00:00",
+      "newest_published": "2026-12-24T02:09:22+00:00",
       "status": "fresh"
     },
     {
       "source": "Noticias SIN",
       "url": "https://noticiassin.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-23T22:35:18+00:00",
+      "newest_published": "2026-12-24T03:02:17+00:00",
       "status": "fresh"
     },
     {
       "source": "Punta Cana Post",
       "url": "https://puntacanapost.com/feed/",
-      "usable_items": 4,
+      "usable_items": 3,
       "newest_published": "2026-12-23T16:19:39+00:00",
       "status": "delayed"
     },
@@ -125,7 +124,7 @@
       "source": "El Tiempo",
       "url": "https://eltiempo.com.do/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-23T22:42:00+00:00",
+      "newest_published": "2026-12-24T00:04:00+00:00",
       "status": "fresh"
     },
     {
@@ -133,13 +132,13 @@
       "url": "https://bavarodigital.net/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-23T20:14:45+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario 55",
       "url": "https://diario55.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-23T21:50:12+00:00",
+      "newest_published": "2026-12-24T00:12:14+00:00",
       "status": "fresh"
     },
     {
@@ -147,18 +146,596 @@
       "url": "https://noticia.do/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-23T17:57:34+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Norte RD",
       "url": "https://diarionorterd.com/feed/",
-      "usable_items": 5,
-      "newest_published": "2026-12-23T13:12:45+00:00",
-      "status": "delayed"
+      "usable_items": 8,
+      "newest_published": "2026-12-24T00:34:32+00:00",
+      "status": "fresh"
     }
   ],
-  "last_attempt": "2026-12-23T22:56:24.882539+00:00",
+  "last_attempt": "2026-12-24T03:15:26.952868+00:00",
   "items": [
+    {
+      "title": "Abinader otorga pensiones de RD$40,000 a 50 periodistas con enfermedades crónicas",
+      "url": "https://noticiassin.com/pais/nacional/2026/12/24/abinader-otorga-pensiones-de-rd40000-a-50-periodistas-cronicos-2195362/",
+      "source": "Noticias SIN",
+      "category": "Salud",
+      "regions": [],
+      "preview": "Abinader dispuso pensiones de RD$40,000 para 50 periodistas con enfermedades crónicas, informó el CDP.",
+      "image": "",
+      "published": "2026-12-24T03:02:17+00:00"
+    },
+    {
+      "title": "Dos feminicidios elevan a 90 las víctimas de violencia machista en Bolivia este año",
+      "url": "https://noticiassin.com/mundo/2026/12/24/bolivia-registra-90-feminicidios-en-lo-que-va-del-ano-2195359/",
+      "source": "Noticias SIN",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "Dos mujeres fueron asesinadas y Bolivia suma 90 feminicidios en lo que va del año.",
+      "image": "",
+      "published": "2026-12-24T02:47:07+00:00"
+    },
+    {
+      "title": "Piden «prueba de vida» de exvicepresidente ecuatoriano Glas hospitalizado por tuberculosis",
+      "url": "https://noticiassin.com/mundo/2026/12/24/piden-prueba-de-vida-de-jorge-glas-hospitalizado-por-tuberculosis-2195356/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Piden saber si Glas sigue vivo y exigir acceso a su historia clínica tras su hospitalización por tuberculosis.",
+      "image": "",
+      "published": "2026-12-24T02:40:29+00:00"
+    },
+    {
+      "title": "Cristiano Ronaldo llega de penalti a 992 goles y le da a Al Nassr la Supercopa saudí",
+      "url": "https://noticiassin.com/deportes/2026/12/24/cristiano-ronaldo-llega-a-992-goles-y-gana-la-supercopa-saudi-2195352/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Cristiano Ronaldo firmó el 992 y encaminó el 1-3 que dio a Al Nassr la Supercopa saudí.",
+      "image": "",
+      "published": "2026-12-24T02:34:58+00:00"
+    },
+    {
+      "title": "Irán tiene en corredor de muerte a 130 participantes en las manifestaciones de hace un año",
+      "url": "https://noticiassin.com/mundo/2026/12/24/iran-mantiene-a-130-manifestantes-en-el-corredor-de-la-muerte-2195344/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Más de 130 personas están en riesgo de ejecución en Irán por su vínculo con las protestas de hace un año.",
+      "image": "",
+      "published": "2026-12-24T02:30:32+00:00"
+    },
+    {
+      "title": "De separaciones a enfrentamientos: las figuras públicas dominicanas que protagonizaron controversias en 2026",
+      "url": "https://noticiassin.com/vida-y-estilo/de-las-redes/2026/12/24/controversias-de-figuras-publicas-dominicanas-que-marcaron-2026-2195291/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Figuras públicas dominicanas protagonizaron en 2026 separaciones, enfrentamientos y casos judiciales que dominaron el entretenimiento.",
+      "image": "",
+      "published": "2026-12-24T02:30:26+00:00"
+    },
+    {
+      "title": "Especialistas advierten que una invasión de EEUU a Cuba sería larga y sangrienta",
+      "url": "https://noticiassin.com/mundo/2026/12/24/especialistas-una-invasion-de-eeuu-a-cuba-seria-larga-y-sangrienta-2195338/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Especialistas prevén que una eventual intervención de EEUU en Cuba sería prolongada, violenta y sin fácil desenlace.",
+      "image": "",
+      "published": "2026-12-24T02:28:18+00:00"
+    },
+    {
+      "title": "Residentes de Los Praditos valoran nuevas vías y piden mayor vigilancia",
+      "url": "https://noticiassin.com/videos/noticias-sin-emision-estelar/2026/12/24/los-praditos-valora-nuevas-calles-y-pide-mas-vigilancia-2195334/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El proyecto, denominado «Los Praditos se Conecta», fue inaugurado durante un acto encabezado por el presidente Luis Abinader y representó una inversión superior a…",
+      "image": "",
+      "published": "2026-12-24T02:28:00+00:00"
+    },
+    {
+      "title": "Los judíos creen que Israel es una democracia también para los ciudadanos árabes, ellos no",
+      "url": "https://noticiassin.com/mundo/2026/12/24/el-675-de-judios-ve-democratica-israel-para-arabes-no-ellos-2195335/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El 67,5% de los judíos ve democrático a Israel para los árabes; solo el 37% de los árabes comparte esa visión.",
+      "image": "",
+      "published": "2026-12-24T02:26:39+00:00"
+    },
+    {
+      "title": "Francia adelanta una semana las 2 jornadas de las presidenciales para evitar el 1 de mayo",
+      "url": "https://noticiassin.com/mundo/2026/12/24/francia-adelanta-las-presidenciales-para-evitar-el-1-de-mayo-2195328/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Francia adelanta una semana la presidencial para evitar que la jornada de reflexión coincida con el 1 de mayo.",
+      "image": "",
+      "published": "2026-12-24T02:20:45+00:00"
+    },
+    {
+      "title": "EEUU: Tres muertos y heridos al desplomarse almacén en Texas",
+      "url": "https://almomento.net/eeuu-tres-muertos-y-heridos-al-desplomarse-almacen-en-texas/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "LAREDO, Texas.– Al menos tres personas murieron y otras tres resultaron heridas este miércoles al desplomarse un almacén que se encontraba en construcción en las…",
+      "image": "",
+      "published": "2026-12-24T02:09:22+00:00"
+    },
+    {
+      "title": "CMD respalda variación de coerción en el caso SeNaSa 2.0",
+      "url": "https://eldia.com.do/cmd-respalda-variacion-de-coercion-en-el-caso-senasa-2-0/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.- El Colegio Médico Dominicano (CMD) saludó la decisión del juez del Primer Juzgado de la…",
+      "image": "",
+      "published": "2026-12-24T02:06:21+00:00",
+      "translations": {
+        "de": "CMD unterstützt Zwangsvariationen im Fall SeNaSa 2.0",
+        "en": "CMD supports coercion variation in the SeNaSa 2.0 case",
+        "fr": "CMD supporte la variation de coercition dans le cas SeNaSa 2.0",
+        "ht": "CMD sipòte varyasyon fòs nan ka SeNaSa 2.0"
+      }
+    },
+    {
+      "title": "Trump celebra tregua navideña Rusia y Ucrania como paso a paz",
+      "url": "https://almomento.net/trump-celebra-tregua-navidena-rusia-y-ucrania-como-paso-a-paz/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "WASHINGTON.– El presidente de Estados Unidos, Donald Trump, celebró este miércoles el inicio de una tregua navideña entre Rusia y Ucrania, que calificó como un…",
+      "image": "",
+      "published": "2026-12-24T02:04:37+00:00"
+    },
+    {
+      "title": "Narrar un crimen no es ejecutarlo",
+      "url": "https://eldia.com.do/narrar-un-crimen-no-es-ejecutarlo/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Durante más de una década, los ejemplares de la novela de terror Expediente Is 34:14, escrita por Sergio Jesús…",
+      "image": "",
+      "published": "2026-12-24T01:26:40+00:00",
+      "translations": {
+        "de": "Ein Verbrechen zu erzählen heißt nicht, es auszuführen",
+        "en": "Narrating a crime is not executing it",
+        "fr": "Narrer un crime n’est pas l’exécuter",
+        "ht": "Rakonte yon krim pa egzekite li"
+      }
+    },
+    {
+      "title": "José De Pool Dominici reclama RD$200 millones al Estado por proceso penal",
+      "url": "https://eldia.com.do/jose-de-pool-dominici-reclama-rd200-millones-al-estado-por-proceso-penal/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.– El empresario José De Pool Dominici reclama al Estado dominicano una indemnización de RD$200…",
+      "image": "",
+      "published": "2026-12-24T00:45:13+00:00",
+      "translations": {
+        "de": "José De Pool Dominici verlangt vom Staat 200 Millionen RD für Strafverfahren",
+        "en": "José De Pool Dominici demands RD$200 million from the State for criminal proceedings",
+        "fr": "José De Pool Dominici exige 200 millions de RD de l’État pour des poursuites pénales",
+        "ht": "José De Pool Dominici mande RD$200 milyon nan men Leta pou pwosedi kriminèl"
+      }
+    },
+    {
+      "title": "Más de 300 estudiantes de La Guáyiga estrenan baños remodelados en la Escuela Flérida de Nolasco",
+      "url": "https://hoy.com.do/el-pais/300-estudiantes-guayiga-estrenan-banos-remodelados-escuela-flerida-nolasco_1112715.html",
+      "source": "Hoy",
+      "category": "Educación",
+      "regions": [],
+      "preview": "“Quiero expresar nuestro agradecimiento por los grandes trabajos que han venido realizando aquí, para que la escuela se encuentre en mejores condiciones y podamos…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c4ef505fbc.jpeg",
+      "published": "2026-12-24T00:38:32+00:00",
+      "translations": {
+        "de": "Mehr als 300 Schüler von La Guáyiga weihen renovierte Badezimmer der Flérida-Schule in Nolasco ein",
+        "en": "More than 300 students from La Guáyiga inaugurate renovated bathrooms at the Flérida School in Nolasco",
+        "fr": "Plus de 300 élèves de La Guáyiga inaugurent des salles de bains rénovées à l’école Flérida à Nolasco",
+        "ht": "Plis pase 300 elèv nan La Guáyiga inogire twalèt renove nan Lekòl Flérida nan Nolasco"
+      }
+    },
+    {
+      "title": "DGII amplía límites para deducir gastos educativos en el Impuesto sobre la Renta",
+      "url": "https://hoy.com.do/el-pais/dgii-amplia-limites-deducir-gastos-educativos-impuesto-sobre-renta_1112701.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La Norma General 05-2026 aumenta los topes de deducción y establece un beneficio adicional para personas con discapacidad o trastornos del neurodesarrollo.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c15db85fa5.jpeg",
+      "published": "2026-12-24T00:36:59+00:00",
+      "translations": {
+        "de": "DGII erweitert die Grenzen für den Abzug von Bildungskosten in der Einkommensteuer",
+        "en": "DGII expands limits to deduct educational expenses in the Income Tax",
+        "fr": "La DGII étend les limites pour déduire les frais d’études dans l’impôt sur le revenu",
+        "ht": "DGII elaji limit pou dedwi depans edikasyon nan Taks sou Revni"
+      }
+    },
+    {
+      "title": "“Buscamos sembrar semillas de inclusión y esperanza”: Fundación Althus celebra Fiesta de Ángeles",
+      "url": "https://hoy.com.do/vivir/buscamos-sembrar-semillas-inclusion-esperanza-fundacion-althus-celebra-fiesta-angeles_1112703.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "De acuerdo con la organización, la Fiesta de Ángeles es la base de su trayectoria social. Nació con la idea de que cada niño y niña merece crecer sintiéndose visto…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2025/12/20/694706d4b4e43.r_d.551-246-0.jpeg",
+      "published": "2026-12-24T00:35:13+00:00",
+      "translations": {
+        "de": "\"Wir streben danach, Samen von Inklusion und Hoffnung zu säen\": Althus Foundation feiert Angel Festival",
+        "en": "\"We seek to sow seeds of inclusion and hope\": Althus Foundation celebrates Angel Festival",
+        "fr": "« Nous cherchons à semer les graines d’inclusion et d’espoir » : Althus Foundation célèbre le Festival des Anges",
+        "ht": "\"Nou chèche simen grenn enklizyon ak espwa\": Fondasyon Althus selebre Festival Zanj lan"
+      }
+    },
+    {
+      "title": "David Collado: «un privilegio poder contribuir a la recuperación de este patrimonio»",
+      "url": "https://diarionorterd.com/david-collado-un-privilegio-poder-contribuir-a-la-recuperacion-de-este-patrimonio/",
+      "source": "Diario Norte RD",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "El ministro de Turismo entregó las obras que estaban componían el programa de remozamiento de la Ciudad Colonial de Santo Domingo. 1. Ministro, ¿qué significa para…",
+      "image": "",
+      "published": "2026-12-24T00:34:32+00:00"
+    },
+    {
+      "title": "Retiran 138 postes y ocho kilómetros de cables aéreos en 12 calles de la Ciudad Colonial",
+      "url": "https://hoy.com.do/el-pais/retiran-138-postes-ocho-kilometros-cables-aereos-12-calles-ciudad-colonial_1112709.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Según la distribuidora, el retiro de los postes y cables devuelve protagonismo a las fachadas, balcones y monumentos de la zona, declarada Patrimonio Mundial.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c38d1c4387.jpeg",
+      "published": "2026-12-24T00:33:53+00:00",
+      "translations": {
+        "de": "138 Masten und acht Kilometer Oberleitungen wurden von 12 Straßen der Kolonialstadt entfernt",
+        "en": "138 poles and eight kilometers of overhead cables removed from 12 streets of the Colonial City",
+        "fr": "138 poteaux et huit kilomètres de câbles aériens retirés de 12 rues de la Cité Coloniale",
+        "ht": "138 poto ak uit kilomèt kab anlè retire nan 12 lari Vil Kolonyal la"
+      }
+    },
+    {
+      "title": "¿Cómo disfrutar la Nochebuena sin excesos?",
+      "url": "https://hoy.com.do/el-pais/nochebuena-posible-disfrutar-excesos-expresa-salud-publica_1112710.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El ministro Víctor Atallah aseguró que los platos tradicionales dominicanos pueden formar parte de una alimentación equilibrada y sugirió acompañarlos con frutas y…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/12/17/6942ba255b0f6.jpeg",
+      "published": "2026-12-24T00:32:25+00:00",
+      "translations": {
+        "de": "Wie kann man Heiligabend ohne Übermaß genießen?",
+        "en": "How to enjoy Christmas Eve without excess?",
+        "fr": "Comment profiter de la veille de Noël sans excès ?",
+        "ht": "Kijan pou w jwi Nwèl san twòp?"
+      }
+    },
+    {
+      "title": "Bukele anuncia nuevo relevo de 293 militares salvadoreños desplegados en Haití",
+      "url": "https://diarionorterd.com/bukele-anuncia-nuevo-relevo-de-293-militares-salvadorenos-desplegados-en-haiti/",
+      "source": "Diario Norte RD",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Bukele informó el relevo voluntario de 293 militares salvadoreños en Haití, tras su regreso al país. El presidente de El Salvador, Nayib Bukele, informó este…",
+      "image": "",
+      "published": "2026-12-24T00:31:03+00:00"
+    },
+    {
+      "title": "Escritor mexicano transforma la enfermedad de su perro en novela",
+      "url": "https://almomento.net/escritor-mexicano-transforma-la-enfermedad-de-su-perro-en-novela/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "MADRID.– Lo que comenzó como un registro cotidiano para documentar los problemas de salud de su perro terminó convirtiéndose en una obra literaria sobre el tiempo…",
+      "image": "",
+      "published": "2026-12-24T00:30:20+00:00"
+    },
+    {
+      "title": "293 soldados salvadoreños abandonan misión en Haití y Bukele anuncia su reemplazo",
+      "url": "https://hoy.com.do/el-mundo/293-soldados-salvadorenos-abandonan-mision-haiti-bukele-anuncia-reemplazo_1112726.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Explicó que este relevo se produjo tras ofrecer a sus tropas desplegadas en Haití la posibilidad de regresar \"sin enfrentar ningún tipo de sanción\".",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/26/6b08e147acf18.jpeg",
+      "published": "2026-12-24T00:13:19+00:00",
+      "translations": {
+        "de": "293 salvadorianische Soldaten verlassen die Mission in Haiti und Bukele kündigt ihren Nachfolger an",
+        "en": "293 Salvadoran soldiers leave mission in Haiti and Bukele announces their replacement",
+        "fr": "293 soldats salvadoriens quittent la mission en Haïti et Bukele annonce leur remplaçant",
+        "ht": "293 sòlda Salvadoren kite misyon an Ayiti epi Bukele anonse ranplasman yo"
+      }
+    },
+    {
+      "title": "Accidente de autobús de Javilla Tours deja varios heridos en la autopista Joaquín Balaguer",
+      "url": "https://diario55.com/accidente-de-autobus-de-javilla-tours-deja-varios-heridos-en-la-autopista-joaquin-balaguer/",
+      "source": "Diario 55",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Santiago, República Dominicana.– Un accidente de tránsito que involucró a un autobús de transporte de pasajeros de la empresa Javilla Tours dejó varias personas…",
+      "image": "",
+      "published": "2026-12-24T00:12:14+00:00"
+    },
+    {
+      "title": "Viajeros se preparan para celebrar Navidad en sus pueblos, pero transportistas no ven el movimiento",
+      "url": "https://hoy.com.do/el-pais/viajeros-preparan-celebrar-navidad-pueblos-transportistas-ven-movimiento_1112725.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Transportistas de Santiago reportan flujo de pasajeros por debajo de lo habitual",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c659c33c40.jpeg",
+      "published": "2026-12-24T00:07:53+00:00",
+      "translations": {
+        "de": "Reisende bereiten sich darauf vor, Weihnachten in ihren Städten zu feiern, doch Transporteure sehen die Bewegung nicht",
+        "en": "Travelers prepare to celebrate Christmas in their towns, but transporters don't see the movement",
+        "fr": "Les voyageurs se préparent à célébrer Noël dans leurs villes, mais les transporteurs ne voient pas le mouvement",
+        "ht": "Vwayajè yo prepare pou selebre Nwèl nan vil yo, men transpòtè yo pa wè mouvman an"
+      }
+    },
+    {
+      "title": "Platos típicos y recetas familiares llenan de sabor la Nochebuena dominicana",
+      "url": "https://eltiempo.com.do/variedades/platos-tipicos-y-recetas-familiares-llenan-de-sabor-la-nochebuena-dominicana/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Punta Cana. Cuando llega diciembre, las cocinas dominicanas comienzan a llenarse de movimiento y buenos... La entrada Platos típicos y recetas familiares llenan de…",
+      "image": "",
+      "published": "2026-12-24T00:04:00+00:00",
+      "translations": {
+        "de": "Typische Gerichte und Familienrezepte füllen den dominikanischen Heiligabend mit Geschmack",
+        "en": "Typical dishes and family recipes fill Dominican Christmas Eve with flavor",
+        "fr": "Les plats typiques et les recettes familiales remplissent la nuit de Noël dominicaine de saveur",
+        "ht": "Plat tipik ak resèt fanmi ranpli aswè Nwèl Dominikèn nan ak gou"
+      }
+    },
+    {
+      "title": "Economía de la RD creció 4.8% entre enero y noviembre 2026",
+      "url": "https://almomento.net/economia-rd-crece-4-8-entre-enero-y-noviembre-del-2026/",
+      "source": "AlMomento",
+      "category": "Economía",
+      "regions": [],
+      "preview": "SANTO DOMINGO. La economía de República Dominicana registró un crecimiento interanual de 5.1 % en noviembre de 2026, mientras que la expansión acumulada entre enero…",
+      "image": "",
+      "published": "2026-12-24T00:00:03+00:00"
+    },
+    {
+      "title": "Shakira vuelve a marcar tendencia con elegante look negro y pantalones ajustados",
+      "url": "https://eltiempo.com.do/variedades/shakira-vuelve-a-marcar-tendencia-con-elegante-look-negro-y-pantalones-ajustados/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Punta Cana. La cantante colombiana Shakira volvió a llamar la atención por su estilo y... La entrada Shakira vuelve a marcar tendencia con elegante look negro y…",
+      "image": "",
+      "published": "2026-12-24T00:00:00+00:00",
+      "translations": {
+        "de": "Shakira setzt erneut den Trend mit einem eleganten schwarzen Look und engen Hosen",
+        "en": "Shakira sets the trend again with an elegant black look and tight pants",
+        "fr": "Shakira lance à nouveau la tendance avec un look noir élégant et un pantalon moulant",
+        "ht": "Shakira mete tandans lan ankò ak yon gade nwa elegant ak pantalon sere"
+      }
+    },
+    {
+      "title": "Neumáticos en mal estado y luces dañadas preocupan tras inspecciones al transporte público",
+      "url": "https://eltiempo.com.do/nacionales/neumaticos-en-mal-estado-y-luces-danadas-preocupan-tras-inspecciones-al-transporte-publico/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Punta Cana. Cristales rotos, neumáticos en mal estado y luces dañadas fueron algunas de las... La entrada Neumáticos en mal estado y luces dañadas preocupan tras…",
+      "image": "",
+      "published": "2026-12-24T00:00:00+00:00",
+      "translations": {
+        "de": "Beschädigte Reifen und beschädigte Lichter geben nach Inspektionen des öffentlichen Verkehrs Anlass zur Sorge",
+        "en": "Damaged tires and damaged lights cause concern after inspections of public transport",
+        "fr": "Les pneus endommagés et les lumières endommagées suscitent des inquiétudes après les inspections des transports en commun",
+        "ht": "Kawotchou domaje ak limyè domaje lakòz enkyetid apre enspeksyon transpò piblik"
+      }
+    },
+    {
+      "title": "La sorpresa que Francheska Peralta no pudo recibir: esto planeaba su familia por sus 23 años",
+      "url": "https://hoy.com.do/el-pais/sorpresa-francheska-peralta-pudo-recibir-esto-planeaba-familia-23-anos_1112724.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "En medio de la desesperación, la madre de la joven pidió al presidente Luis Abinader que se mantengan los esfuerzos para localizar el cuerpo de Francheska, cuya…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/09/6b19f4b33c928.jpeg",
+      "published": "2026-12-23T23:55:41+00:00",
+      "translations": {
+        "de": "Die Überraschung, die Francheska Peralta nicht erhalten konnte: Das war das, was ihre Familie für ihren 23. Geburtstag geplant hatte",
+        "en": "The surprise Francheska Peralta couldn't receive: this is what her family planned for her 23rd birthday",
+        "fr": "La surprise que Francheska Peralta n’a pas pu recevoir : voici ce que sa famille avait prévu pour son 23e anniversaire",
+        "ht": "Sipriz Francheska Peralta pa t ka resevwa: se sa fanmi li te planifye pou 23yèm anivèsè nesans li"
+      }
+    },
+    {
+      "title": "EEUU anuncia prórroga 6 meses la tregua comercial con China",
+      "url": "https://almomento.net/trump-anuncia-prorroga-seis-meses-a-tregua-comercial-con-china/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "WASHINGTON (EFE).- El presidente de Estados Unidos, Donald Trump, anunció este miércoles un acuerdo con China para extender por seis meses la tregua comercial entre…",
+      "image": "",
+      "published": "2026-12-23T23:55:05+00:00"
+    },
+    {
+      "title": "La economía dominicana alcanza un crecimiento de 4,8 % en el período enero-noviembre",
+      "url": "https://eldia.com.do/la-economia-dominicana-alcanza-un-crecimiento-de-48-en-el-periodo-enero-noviembre/",
+      "source": "El Día",
+      "category": "Economía",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- La economía de la República Dominicana registró un crecimiento de 4,8 % en el período…",
+      "image": "",
+      "published": "2026-12-23T23:53:31+00:00",
+      "translations": {
+        "de": "Die dominikanische Wirtschaft erzielt im Zeitraum Januar bis November ein Wachstum von 4,8 %",
+        "en": "The Dominican economy achieves growth of 4.8% in the January-November period",
+        "fr": "L’économie dominicaine enregistre une croissance de 4,8 % sur la période janvier-novembre",
+        "ht": "Ekonomi Dominikèn nan reyalize yon kwasans 4.8% nan peryòd janvye-novanm"
+      }
+    },
+    {
+      "title": "Ramón Orlando despedirá el 2026 con una fiesta en Hard Rock Café",
+      "url": "https://almomento.net/ramon-orlando-despedira-el-2026-con-una-fiesta-en-hard-rock-cafe/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El merenguero dominicano Ramón Orlando despedirá el año 2026 con un concierto junto a toda su orquesta en Hard Rock Café Santo Domingo, ubicado en…",
+      "image": "",
+      "published": "2026-12-23T23:40:43+00:00"
+    },
+    {
+      "translations": {
+        "de": "Wie kann man Gewalt während der Weihnachtsferien verhindern? Das Frauenministerium bietet Leitlinien",
+        "en": "How to prevent violence during the Christmas holidays? Ministry of Women offers guidelines",
+        "fr": "Comment prévenir la violence pendant les vacances de Noël ? Le ministère de la Femme propose des lignes directrices",
+        "ht": "Kijan pou anpeche vyolans pandan fèt Nwèl yo? Ministè Fanm yo ofri direktiv"
+      },
+      "title": "¿Cómo prevenir violencia durante festividades navideñas? Ministerio de la Mujer ofrece pautas",
+      "url": "https://hoy.com.do/vivir/prevenir-violencia-festividades-navidenas-ministerio-mujer-ofrece-pautas_1112719.html",
+      "source": "Hoy",
+      "published": "2026-12-23T23:24:33+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Ayuntamiento de Puerto Plata continúa celebrando la Navidad con sus colaboradores; agasaja a miembros de la Policía Municipal",
+      "url": "https://diarionorterd.com/ayuntamiento-de-puerto-plata-continua-celebrando-la-navidad-con-sus-colaboradores-agasaja-a-miembros-de-la-policia-municipal/",
+      "source": "Diario Norte RD",
+      "category": "Seguridad",
+      "regions": [
+        "Puerto Plata"
+      ],
+      "preview": "PUERTO PLATA.– El Ayuntamiento Municipal de San Felipe de Puerto Plata continúa desarrollando sus tradicionales celebraciones navideñas en reconocimiento a sus…",
+      "image": "",
+      "published": "2026-12-23T23:17:57+00:00"
+    },
+    {
+      "title": "Autoridades federales liberan migrante venezolano baleado por ICE",
+      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/23/autoridades-federales-liberan-migrante-venezolano-baleado-por-ice/3757692",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "Las autoridades federales de Estados Unidos liberaron este miércoles a Wilber Garcés, el migrante venezolano que resultó herido de bala en la espalda en septiembre…",
+      "image": "https://resources.diariolibre.com/images/2026/08/13/asi-funcionan-los-guantes-con-descargas-electricas-que-tendra-ice-e2608cef-focus-0-0-400-300.jpg",
+      "published": "2026-12-23T23:07:00+00:00"
+    },
+    {
+      "title": "Laura Castellanos y su pareja se separan tras 21 años de relación",
+      "url": "https://almomento.net/laura-castellanos-y-su-pareja-se-separan-tras-21-anos-de-relacion/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La periodista y presentadora de televisión Laura Castellanos y el empresario Rodolfo Pérez pusieron fin a su relación sentimental después de 21 años…",
+      "image": "",
+      "published": "2026-12-23T23:05:49+00:00"
+    },
+    {
+      "translations": {
+        "de": "País Posible liefert Tausende von Weihnachtsboxen und Lebensmittelrationen an dominikanische Familien",
+        "en": "País Posible delivers thousands of Christmas boxes and food rations to Dominican families",
+        "fr": "País Posible livre des milliers de boîtes de Noël et de rations alimentaires aux familles dominicaines",
+        "ht": "País Posible delivre dè milye bwat Nwèl ak rasyon manje bay fanmi Dominiken yo"
+      },
+      "title": "País Posible entrega miles de cajas navideñas y raciones alimenticias a familias dominicanas",
+      "url": "https://hoy.com.do/vivir/pais-posible-entrega-miles-cajas-navidenas-raciones-alimenticias-familias-dominicanas_1112717.html",
+      "source": "Hoy",
+      "published": "2026-12-23T23:04:52+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Estrella Roja frena al Baskonia de Chris Duarte en Belgrado",
+      "url": "https://eldia.com.do/estrella-roja-frena-al-baskonia-de-chris-duarte-en-belgrado/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. En cinco triunfos se quedó la racha europea del Baskonia. Belgrado rompió la dinámica (82-73). Un Estrella Roja…",
+      "image": "",
+      "published": "2026-12-23T23:04:38+00:00",
+      "translations": {
+        "de": "Red Star stoppt Chris Duartes Baskonia in Belgrad",
+        "en": "Red Star stops Chris Duarte's Baskonia in Belgrade",
+        "fr": "Red Star arrête Baskonia de Chris Duarte à Belgrade",
+        "ht": "Red Star sispann Baskonia Chris Duarte nan Belgrad"
+      }
+    },
+    {
+      "title": "Trump dice que tregua navideña entre Moscú y Kiev es un regalo",
+      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/23/trump-dice-que-tregua-navidena-entre-moscu-y-kiev-es-un-regalo/3757689",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "El presidente de Estados Unidos, Donald Trump, destacó este miércoles la entrada en vigor de la primera de las treguas navideñas acordada por Ucrania y Rusia y…",
+      "image": "https://resources.diariolibre.com/images/2026/12/18/trump-asegura-que-habra-cambios-en-cuba-bajo-presion-05c24b50-focus-0-0-400-300.jpg",
+      "published": "2026-12-23T23:04:00+00:00"
+    },
+    {
+      "title": "Abinader y Raquel felicitan a los dominicanos por la Navidad",
+      "url": "https://almomento.net/abinader-y-raquel-felicitan-a-los-dominicanos-por-navidad/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El presidente Luis Abinader y la primera dama, Raquel Arbaje, enviaron un mensaje de felicitación navideña a la población dominicana, en el que…",
+      "image": "",
+      "published": "2026-12-23T23:00:44+00:00"
+    },
+    {
+      "title": "Llaman a prestar atención a la salud emocional y buscar ayuda a través del 711",
+      "url": "https://eltiempo.com.do/variedades/llaman-a-prestar-atencion-a-la-salud-emocional-y-buscar-ayuda-a-traves-del-711/",
+      "source": "El Tiempo",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "Con la llegada de Nochebuena y las celebraciones navideñas, es importante que las familias disfruten... La entrada Llaman a prestar atención a la salud emocional y…",
+      "image": "",
+      "published": "2026-12-23T23:00:00+00:00",
+      "translations": {
+        "de": "Sie fordern Aufmerksamkeit für die emotionale Gesundheit und die Suche nach Hilfe über 711",
+        "en": "They call for attention to emotional health and seeking help through 711",
+        "fr": "Ils appellent à l’attention portée à la santé émotionnelle et à la recherche d’aide via le 711",
+        "ht": "Yo mande atansyon sou sante emosyonèl ak chèche èd atravè 711"
+      }
+    },
+    {
+      "translations": {
+        "de": "Luis Abinader kündigt 2027 RD$10.000 Millionen für Gemeinden an: Wie werden diese eingesetzt?",
+        "en": "Luis Abinader announces RD$10,000 million for municipalities in 2027: How will they be used?",
+        "fr": "Luis Abinader annonce 10 000 millions de RD$ pour les municipalités en 2027 : comment seront-ils utilisés ?",
+        "ht": "Luis Abinader anonse RD$10,000 milyon pou minisipalite yo an 2027: Kijan yo pral itilize yo?"
+      },
+      "title": "Luis Abinader anuncia RD$10,000 millones para ayuntamientos en 2027: ¿En qué se utilizarán?",
+      "url": "https://hoy.com.do/el-pais/abinader-anuncia-rd-10-000-millones-ayuntamientos-distritos-municipales-2027_1112706.html",
+      "source": "Hoy",
+      "published": "2026-12-23T22:56:43+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "El emotivo mensaje navideño de Luis Abinader y Raquel Arbaje para las familias dominicanas",
+      "url": "https://hoy.com.do/vivir/luis-abinader-raquel-arbaje-dedican-mensaje-navideno-familias-dominicanas_1112716.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El presidente y la primera dama enviaron un mensaje de unión, esperanza y buenos deseos a las familias dominicanas, tanto en el país como en el exterior, con motivo…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/23/6b2c4f49d699a.r_d.281-404-28639.png",
+      "published": "2026-12-23T22:52:49+00:00",
+      "translations": {
+        "de": "Die emotionale Weihnachtsbotschaft von Luis Abinader und Raquel Arbaje für dominikanische Familien",
+        "en": "The emotional Christmas message from Luis Abinader and Raquel Arbaje for Dominican families",
+        "fr": "Le message de Noël émouvant de Luis Abinader et Raquel Arbaje pour les familles dominicaines",
+        "ht": "Mesaj Nwèl emosyonèl soti nan Luis Abinader ak Raquel Arbaje pou fanmi Dominiken yo"
+      }
+    },
     {
       "title": "Desconocen paradero rehenes autobús secuestrado en Haití",
       "url": "https://almomento.net/desconocen-paradero-rehenes-autobus-secuestrado-en-haiti/",
@@ -168,6 +745,16 @@
       "preview": "Puerto Príncipe, 23 dic.- El paradero de los pasajeros de un autobús secuestrados por hombres armados en Haití se desconocía hasta hoy, sin que las autoridades…",
       "image": "",
       "published": "2026-12-23T22:51:30+00:00"
+    },
+    {
+      "title": "Poder Ejecutivo pensiona a 50 periodistas",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/23/poder-ejecutivo-pensiona-a-50-periodistas/3757682",
+      "source": "Diario Libre",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El Poder Ejecutivo otorgó pensiones solidarias a 50 periodistas por un monto de 40,000 mil pesos mensuales para cada beneficiario, mediante el decreto 893-26…",
+      "image": "https://resources.diariolibre.com/images/2026/05/08/encuesta-gallup-diario-libre-sera-publicada-este-lunes-3bf26ffd-focus-min0.15-0.18-400-300.jpg",
+      "published": "2026-12-23T22:50:00+00:00"
     },
     {
       "title": "Productores buscan evitar escasez y aumentos en el precio del pollo durante Navidad",
@@ -202,70 +789,20 @@
       }
     },
     {
-      "title": "Milei afirma que Israel actúa en «legítima defensa» y que los palestinos son «neonazis»",
-      "url": "https://noticiassin.com/mundo/2026/12/23/milei-afirma-que-israel-actua-en-legitima-defensa-y-acusa-a-palestinos-de-neonazis-2195191/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Milei sostuvo que Israel actúa en legítima defensa y acusó a los palestinos de ser “neonazis”.",
-      "image": "",
-      "published": "2026-12-23T22:35:18+00:00"
-    },
-    {
-      "title": "Trump dice que EEUU conservará los chips más avanzados pero exportará los de «menor nivel»",
-      "url": "https://noticiassin.com/estados-unidos/2026/12/23/trump-dice-que-eeuu-conservara-los-chips-de-ia-mas-avanzados-2195200/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "EE.UU. se quedará con los chips de IA más avanzados y exportará otros de menor nivel, según Trump.",
-      "image": "",
-      "published": "2026-12-23T22:33:17+00:00"
-    },
-    {
-      "title": "¿Con cuántos millones de visualizaciones cerró Faia Group en 2026?",
-      "url": "https://hoy.com.do/vivir/cuantos-millones-visualizaciones-cerro-faia-group-2026_1112713.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El grupo de medios fortaleció su presencia en el ámbito deportivo y del entretenimiento, participó en eventos internacionales y amplió su oferta con nuevos…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c4abada3cc.jpeg",
-      "published": "2026-12-23T22:32:35+00:00",
       "translations": {
         "de": "Mit wie vielen Millionen Aufrufen wurde die Faia Group 2026 abgeschlossen?",
         "en": "How many millions of views did Faia Group close with in 2026?",
         "fr": "Combien de millions de vues le groupe Faia a-t-il clôturé en 2026 ?",
         "ht": "Konbyen milyon vizyon Faia Group te fini avèk yo an 2026?"
-      }
-    },
-    {
-      "title": "Ronny Simón encabeza el Draft de Reingreso como primera selección de las Estrellas",
-      "url": "https://noticiassin.com/deportes/2026/12/23/ronny-simon-primera-seleccion-de-las-estrellas-en-el-draft-de-reingreso-2195141/",
-      "source": "Noticias SIN",
+      },
+      "title": "¿Con cuántos millones de visualizaciones cerró Faia Group en 2026?",
+      "url": "https://hoy.com.do/vivir/cuantos-millones-visualizaciones-cerro-faia-group-2026_1112713.html",
+      "source": "Hoy",
+      "published": "2026-12-23T22:32:35+00:00",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Ronny Simón fue elegido primero por las Estrellas en el Draft de Reingreso de LIDOM.",
-      "image": "",
-      "published": "2026-12-23T22:30:13+00:00"
-    },
-    {
-      "title": "Licey elige a Noelvi Marte y suma cuatro lanzadores para el Round Robin",
-      "url": "https://noticiassin.com/deportes/mas-deportes/2026/12/23/licey-suma-a-noelvi-marte-y-cuatro-lanzadores-para-el-round-robin-2195182/",
-      "source": "Noticias SIN",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Licey reforzó su roster con Noelvi Marte, cuatro lanzadores y Wilmer Difo para el Round Robin.",
-      "image": "",
-      "published": "2026-12-23T22:29:52+00:00"
-    },
-    {
-      "title": "Líderes partido gobernante de Uganda respaldan candidatura del hijo del presidente en 2031",
-      "url": "https://noticiassin.com/mundo/2026/12/23/lideres-del-nrm-respaldan-a-muhoozi-kainerugaba-para-2031-2195189/",
-      "source": "Noticias SIN",
-      "category": "Política",
-      "regions": [],
-      "preview": "El partido gobernante de Uganda respaldó a Muhoozi Kainerugaba como su candidato presidencial para 2031.",
-      "image": "",
-      "published": "2026-12-23T22:29:42+00:00"
+      "preview": "",
+      "image": ""
     },
     {
       "title": "La Altagracia se consolida como motor del turismo con más de RD$61 mil millones en créditos",
@@ -310,63 +847,58 @@
       "preview": "El siniestro provocó un largo entaponamiento en la zona, afectando la circulación vehicular por esa vía.",
       "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/23/6b2c48065054c.jpeg",
       "published": "2026-12-23T22:23:31+00:00",
-      "translations": {}
+      "translations": {
+        "de": "Der mit Passagiere beladene Bus erleidet einen Unfall auf der Autobahn Joaquín Balaguer",
+        "en": "Bus loaded with passengers suffers accident on Joaquín Balaguer highway",
+        "fr": "Un bus chargé de passagers subit un accident sur l’autoroute Joaquín Balaguer",
+        "ht": "Yon otobis chaje ak pasaje sibi aksidan sou otowout Joaquín Balaguer"
+      }
     },
     {
-      "title": "Un ciberataque a la energética austríaca Kelag compromete unos 240.000 datos de clientes",
-      "url": "https://noticiassin.com/mundo/2026/12/23/ciberataque-a-kelag-expone-datos-de-240-000-clientes-2195186/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
+      "title": "¿Cómo afecta la violencia vicaria?",
+      "url": "https://www.diariolibre.com/revista/buena-vida/2026/12/23/como-afecta-la-violencia-vicaria/3757481",
+      "source": "Diario Libre",
+      "category": "Cultura",
       "regions": [],
-      "preview": "Kelag investiga un ciberataque que expuso hasta 240.000 datos de clientes y los bancarios de 121 personas.",
-      "image": "",
-      "published": "2026-12-23T22:22:56+00:00"
+      "preview": "La violencia no siempre termina cuando una relación de pareja llega a su fin. En ocasiones, el maltrato continúa a través de los hijos, quienes son utilizados como…",
+      "image": "https://resources.diariolibre.com/images/2026/12/23/como-afecta-la-violencia-vicaria-dc4d811b-focus-0.39-0.77-400-300.jpg",
+      "published": "2026-12-23T22:22:00+00:00"
     },
     {
-      "title": "Ciudadanos de China ingresarán sin visa a Uruguay desde el 1 de enero",
-      "url": "https://noticiassin.com/mundo/2026/12/23/uruguay-exime-de-visa-a-chinos-con-pasaporte-electronico-desde-enero-2195179/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
+      "title": "Tiger Woods recurre seguirá como jugador activo del PGA Tour",
+      "url": "https://www.diariolibre.com/deportes/golf/2026/12/23/tiger-woods-recurre-seguira-como-jugador-activo-del-pga-tour/3757668",
+      "source": "Diario Libre",
+      "category": "Deportes",
       "regions": [],
-      "preview": "China podrá ingresar sin visa a Uruguay desde el 1 de enero, solo por ciertos puntos de entrada y por 90 días.",
-      "image": "",
-      "published": "2026-12-23T22:19:13+00:00"
+      "preview": "Tiger Woods encontró una vía para mantener abiertas sus posibilidades de competir en el PGA Tour durante las próximas dos temporadas. El legendario golfista decidió…",
+      "image": "https://resources.diariolibre.com/images/2026/04/03/tiger-woods-hablo-con-el-presidente-justo-despues-de-su-accidente-55a8861c-focus-0.12-0.61-400-300.jpg",
+      "published": "2026-12-23T22:04:00+00:00"
     },
     {
-      "title": "CMD respalda decisión de juez de variar coerción a médicos en caso Senasa 2.0",
-      "url": "https://noticiassin.com/pais/nacional/2026/12/23/cmd-respalda-cambio-de-coercion-a-medicos-en-caso-senasa-2-0-2195171/",
-      "source": "Noticias SIN",
-      "category": "Salud",
-      "regions": [],
-      "preview": "CMD respalda que juez sustituyera prisión preventiva por garantías económicas a médicos del caso Senasa 2.0.",
-      "image": "",
-      "published": "2026-12-23T22:05:31+00:00"
-    },
-    {
-      "title": "Abinader y Raquel felicitan a los dominicanos por la Navidad",
-      "url": "https://almomento.net/abinader-y-raquel-felicitan-a-los-dominicanos-por-navidad/",
+      "title": "PLD opina que alto costo de la vida “apaga la Navidad” en RD",
+      "url": "https://almomento.net/pld-lamento-que-alto-costo-de-la-vida-apague-la-navidad-en-rd/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.– El presidente Luis Abinader y la primera dama, Raquel Arbaje, enviaron un mensaje de felicitación navideña a la población dominicana, en el que…",
+      "preview": "SANTO DOMINGO.- El Partido de la Liberación Dominicana (PLD) opina que que el alto costo de la vida ha apagado apague la Navidad de miles de familias dominicanas…",
       "image": "",
-      "published": "2026-12-23T22:00:44+00:00"
+      "published": "2026-12-23T22:00:14+00:00"
     },
     {
-      "title": "¡Primera selección! Ronny Simón reforzará ofensiva de las Estrellas en el Round Robin",
-      "url": "https://eldia.com.do/primera-seleccion-ronny-simon-reforzara-ofensiva-de-las-estrellas-en-el-round-robin/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Las Estrellas Orientales seleccionaron al infielder Ronny Simón, de los Toros del Este, como el primer pick del…",
-      "image": "",
-      "published": "2026-12-23T21:59:42+00:00",
       "translations": {
         "de": "Erste Auswahl! Ronny Simón wird die Offensive der Estrellas in der Rundenrunde stärken",
         "en": "First selection! Ronny Simón will strengthen the Estrellas' offense in the Round Robin",
         "fr": "Première sélection ! Ronny Simón renforcera l’attaque des Estrellas lors du Round Robin",
         "ht": "Premye chwa! Ronny Simón pral ranfòse ofans Estrellas yo nan Round Robin nan"
-      }
+      },
+      "title": "¡Primera selección! Ronny Simón reforzará ofensiva de las Estrellas en el Round Robin",
+      "url": "https://eldia.com.do/primera-seleccion-ronny-simon-reforzara-ofensiva-de-las-estrellas-en-el-round-robin/",
+      "source": "El Día",
+      "published": "2026-12-23T21:59:42+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
     },
     {
       "title": "Francheska Peralta habría cumplido 23 años hoy: \"Te amo mi bebé, estoy quebrado\"",
@@ -383,26 +915,6 @@
         "fr": "Francheska Peralta aurait fêté ses 23 ans aujourd’hui : « Je t’aime, mon bébé, je suis brisée »",
         "ht": "Francheska Peralta ta gen 23 an jodi a: \"Mwen renmen ou, pitit mwen, mwen kraze\""
       }
-    },
-    {
-      "title": "Águilas eligen a Wily Peralta y refuerzan su pitcheo para el Round Robin",
-      "url": "https://noticiassin.com/deportes/mas-deportes/2026/12/23/aguilas-eligen-a-wily-peralta-y-refuerzan-su-pitcheo-2195163/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Águilas refuerzan su pitcheo con Wily Peralta y cuatro brazos más para el Round Robin.",
-      "image": "",
-      "published": "2026-12-23T21:57:34+00:00"
-    },
-    {
-      "title": "Vacante con trinchera",
-      "url": "https://noticiassin.com/me-lo-dijo-adela/2026/12/23/dominicanos-viajan-a-rusia-por-empleo-ligado-a-la-guerra-2195165/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Dominicanos viajaron a Rusia por empleo ligado a la guerra en Ucrania; Cancillería reporta 63 casos, con dos muertes.",
-      "image": "",
-      "published": "2026-12-23T21:57:23+00:00"
     },
     {
       "title": "Autoridades de California confirman que Clint Eastwood murió por causas naturales",
@@ -441,6 +953,16 @@
       "published": "2026-12-23T21:50:12+00:00"
     },
     {
+      "title": "Sergio Jesús Rodríguez Méndez queda libre de cargos por feminicidio",
+      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/23/sergio-jesus-rodriguez-mendez-queda-libre-de-cargos-por-feminicidio/3757660",
+      "source": "Diario Libre",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "El escritor mexicano Sergio Jesús Rodríguez Méndez quedó libre de los cargos por apología del delito por escribir una novela de terror que, según las autoridades…",
+      "image": "https://resources.diariolibre.com/images/2026/12/24/sergio-jesus-rodriguez-mendez-queda-libre-de-cargos-por-feminicidio-d4aa886c-focus-min0.32-0.34-400-300.jpg",
+      "published": "2026-12-23T21:50:00+00:00"
+    },
+    {
       "title": "La Asamblea General de la ONU nombra a Catherine Pollard secretaria general interina",
       "url": "https://eldia.com.do/la-asamblea-general-de-la-onu-nombra-a-catherine-pollard-secretaria-general-interina/",
       "source": "El Día",
@@ -455,6 +977,16 @@
         "fr": "L’Assemblée générale de l’ONU nomme Catherine Pollard secrétaire générale par intérim",
         "ht": "Asanble Jeneral Nasyonzini nonmen Catherine Pollard kòm sekretè jeneral pwovizwa"
       }
+    },
+    {
+      "title": "Cristiano Ronaldo conquista la Supercopa de Arabia y queda a 8 goles",
+      "url": "https://www.diariolibre.com/deportes/futbol/2026/12/23/cristiano-ronaldo-conquista-la-supercopa-de-arabia-y-queda-a-8-goles/3757652",
+      "source": "Diario Libre",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "El portugués Cristiano Ronaldo marcó de penalti el segundo tanto de Al Nassr en la final de la Supercopa de Arabia Saudí (1-3), disputada en Kuwait, contra el Al…",
+      "image": "https://resources.diariolibre.com/images/2026/12/24/afp20261223e3bp98gv1midresfblkuwksasupercupahlinassrpodium-837a9e2a-focus-0.05-0.61-400-300.jpg",
+      "published": "2026-12-23T21:32:00+00:00"
     },
     {
       "title": "Efemérides Patrias conmemora el 171 aniversario de las Batallas Independentistas de Santomé y Cambronal",
@@ -505,26 +1037,6 @@
       }
     },
     {
-      "title": "EEUU: Gran tormenta invernal afecta a 300 millones personas",
-      "url": "https://almomento.net/eeuu-gran-tormenta-invernal-afecta-a-300-millones-personas/",
-      "source": "AlMomento",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "NUEVA YORK.– Una poderosa tormenta que atraviesa Estados Unidos está provocando fuertes nevadas, lluvias torrenciales, vientos intensos y tormentas eléctricas, con…",
-      "image": "",
-      "published": "2026-12-23T21:25:30+00:00"
-    },
-    {
-      "title": "Rusia amenaza con fulminar a Ucrania si rompe tregua navideña",
-      "url": "https://almomento.net/rusia-amenaza-con-fulminar-a-ucrania-si-rompe-tregua-navidena/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "MOSCU.- El portavoz del Kremlin, Dmitri Peskov, advirtió este miércoles que las fuerzas militares rusas responderán de manera inmediata y a gran escala ante…",
-      "image": "",
-      "published": "2026-12-23T21:20:41+00:00"
-    },
-    {
       "title": "Cristiano Ronaldo marca para acercarse a los 1.000 goles mientras Al-Nassr gana la Supercopa saudí",
       "url": "https://eldia.com.do/cristiano-ronaldo-rumbo-a-marca-de-los-1-000-goles/",
       "source": "El Día",
@@ -539,6 +1051,16 @@
         "fr": "Cristiano Ronaldo marque pour approcher les 1 000 buts alors qu’Al-Nassr remporte la Supercoupe saoudienne",
         "ht": "Cristiano Ronaldo make pou pwoche 1,000 gòl pandan Al-Nassr ranpòte Super Koup Saudi a"
       }
+    },
+    {
+      "title": "El Estrella Roja frena al Baskonia; Duarte encestó 10 puntos",
+      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/23/el-estrella-roja-frena-al-baskonia-duarte-encesto-10-puntos/3757639",
+      "source": "Diario Libre",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "Chris Jones y Chima Moneke frenaron en seco a Kosner Baskonia este miércoles y fueron fundamentales en la victoria de Estrella Roja por 82-73, en la jornada 19 de…",
+      "image": "https://resources.diariolibre.com/images/2026/10/11/laliga-chris-duarte-y-rodions-kurucs-se-destacan-en-el-triunfo-da032f9e-focus-min0.09-0.52-400-300.jpg",
+      "published": "2026-12-23T21:17:00+00:00"
     },
     {
       "title": "La MLB afirma que ha perdido dinero 7 temporadas seguidas",
@@ -573,567 +1095,77 @@
       }
     },
     {
-      "title": "Anuncia inversión RD$10,000 millones en gobiernos locales",
-      "url": "https://almomento.net/anuncia-inversion-rd10000-millones-gobiernos-locales-2027/",
-      "source": "AlMomento",
-      "category": "Economía",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El presidente Luis Abinader anunció este miércoles que el Gobierno destinará RD$10,000 millones adicionales a los gobiernos locales durante 2027…",
-      "image": "",
-      "published": "2026-12-23T21:00:35+00:00"
-    },
-    {
-      "title": "PLD opina que alto costo de la vida “apaga la Navidad” en RD",
-      "url": "https://almomento.net/pld-lamento-que-alto-costo-de-la-vida-apague-la-navidad-en-rd/",
+      "title": "Hipólito no descarta una alianza entre PRM y PLD para el 2028",
+      "url": "https://almomento.net/hipolito-mejia-no-descarta-alianza-entre-prm-y-pld-para-el-2028/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.- El Partido de la Liberación Dominicana (PLD) opina que que el alto costo de la vida ha apagado apague la Navidad de miles de familias dominicanas…",
+      "preview": "SANTO DOMINGO.- El expresidente Hipólito Mejía no descartó la posibilidad de una alianza electoral entre el Partido Revolucionario Moderno (PRM) y el Partido de la…",
       "image": "",
-      "published": "2026-12-23T21:00:14+00:00"
-    },
-    {
-      "title": "Águilas, Estrellas, Licey y Escogido se preparan para iniciar la semifinal del béisbol dominicano",
-      "url": "https://eltiempo.com.do/deportes/aguilas-estrellas-licey-y-escogido-se-preparan-para-iniciar-la-semifinal-del-beisbol-dominicano/",
-      "source": "El Tiempo",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Punta Cana. La Liga de Béisbol Profesional de la República Dominicana (LIDOM) anunció el calendario... La entrada Águilas, Estrellas, Licey y Escogido se preparan…",
-      "image": "",
-      "published": "2026-12-23T21:00:00+00:00",
-      "translations": {
-        "de": "Águilas, Estrellas, Licey und Escogido bereiten sich darauf vor, das Halbfinale des dominikanischen Baseballs zu starten",
-        "en": "Águilas, Estrellas, Licey, and Escogido prepare to start the semifinal of Dominican baseball",
-        "fr": "Águilas, Estrellas, Licey et Escogido se préparent à entamer la demi-finale du baseball dominicain",
-        "ht": "Águilas, Estrellas, Licey, ak Escogido ap prepare pou kòmanse semifinal bezbòl Dominiken an"
-      }
-    },
-    {
-      "title": "El precio del petróleo cae tras las palabras de Donald Trump: ¿Qué dijo y a cómo se sitúa?",
-      "url": "https://hoy.com.do/el-mundo/precio-petroleo-cae-palabras-donald-trump-dijo-situa_1112708.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El brent reaccionó a la baja, y perdió prácticamente todas las ganancias de la sesión anterior, tras las palabras del jefe de la Casa Blanca después de su primera…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/09/14/6aa859f19698a.webp",
-      "published": "2026-12-23T20:45:02+00:00",
-      "translations": {
-        "de": "Der Ölpreis fällt nach Donald Trumps Worten: Was hat er gesagt und wie steht er dazu?",
-        "en": "The price of oil falls after Donald Trump's words: What did he say and how does he stand?",
-        "fr": "Le prix du pétrole baisse après les propos de Donald Trump : Qu’a-t-il dit et quelle est sa position ?",
-        "ht": "Pri lwil oliv la bese apre pawòl Donald Trump yo: Kisa li te di e kijan li kanpe?"
-      }
-    },
-    {
-      "title": "Comerciantes de Dajabón temen impacto por apertura Puerto Seco",
-      "url": "https://almomento.net/comerciantes-de-dajabon-temen-impacto-por-apertura-puerto-seco/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "DAJABÓN.– El presidente de la Asociación de Comerciantes de Dajabón, Abigail Bueno, denunció el desplazamiento de la actividad comercial fronteriza y expresó…",
-      "image": "",
-      "published": "2026-12-23T20:40:00+00:00"
-    },
-    {
-      "title": "Abinader y Raquel Arbaje llaman a fortalecer la solidaridad y el amor en Navidad",
-      "url": "https://eldia.com.do/abinader-y-raquel-arbaje-llaman-a-fortalecer-la-solidaridad-y-el-amor-en-navidad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.– El presidente Luis Abinader y la primera dama, Raquel Arbaje, exhortaron a los dominicanos a…",
-      "image": "",
-      "published": "2026-12-23T20:38:09+00:00",
-      "translations": {
-        "de": "Abinader und Raquel Arbaje rufen zu Weihnachten dazu auf, Solidarität und Liebe zu stärken",
-        "en": "Abinader and Raquel Arbaje call to strengthen solidarity and love at Christmas",
-        "fr": "Abinader et Raquel Arbaje appellent à renforcer la solidarité et l’amour à Noël",
-        "ht": "Abinader ak Raquel Arbaje rele pou ranfòse solidarite ak lanmou nan Nwèl"
-      }
-    },
-    {
-      "title": "Fallecen dos dominicanos que viajaron a Rusia por ofertas de trabajo en medio de la guerra",
-      "url": "https://hoy.com.do/el-pais/fallecen-dos-dominicanos-viajaron-rusia-ofertas-trabajo-medio-guerra_1112707.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Hasta la fecha, 63 dominicanos habrían viajado a ese país bajo estas circunstancias",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/10/20/6ad7973b88e63.jpeg",
-      "published": "2026-12-23T20:31:07+00:00",
-      "translations": {
-        "de": "Zwei Dominikaner, die während des Krieges wegen Jobangeboten nach Russland gereist sind, sind gestorben",
-        "en": "Two Dominicans who traveled to Russia for job offers amid the war have died",
-        "fr": "Deux Dominicains qui se sont rendus en Russie pour des offres d’emploi pendant la guerre sont décédés",
-        "ht": "De Dominiken ki te vwayaje nan Larisi pou mande òf travay pandan lagè a mouri"
-      }
-    },
-    {
-      "title": "Migración detiene 106 extranjeros en operativos en el Este, incluidos Bávaro y Verón",
-      "url": "https://bavarodigital.net/migracion-detiene-a-106-extranjeros-en-operativos-en-el-este-incluidos-bavaro-y-veron/",
-      "source": "Bávaro Digital",
-      "category": "Regionales",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "Bávaro, La Altagracia. – La Dirección General de Migración (DGM) intensificó sus operativos de control migratorio en la región Este del país, registrando un total…",
-      "image": "",
-      "published": "2026-12-23T20:14:45+00:00",
-      "translations": {
-        "de": "Migration hält 106 Ausländer in Operationen im Osten fest, darunter Bávaro und Verón",
-        "en": "Migration detains 106 foreigners in operations in the East, including Bávaro and Verón",
-        "fr": "La migration détient 106 étrangers en activité à l’Est, dont Bávaro et Verón",
-        "ht": "Migrasyon an kenbe 106 etranje k ap opere nan Lès la, tankou Bávaro ak Verón"
-      }
-    },
-    {
-      "title": "DGM dice detiene 1,130 ilegales y deporta a 1.059 haitianos",
-      "url": "https://almomento.net/dgm-dice-detiene-1130-ilegales-y-deporta-a-1-059-haitianos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO. La Dirección General de Migración (DGM) detuvo a 1,130 extranjeros en situación migratoria irregular y procesó a otros 1,059 para su deportación…",
-      "image": "",
-      "published": "2026-12-23T20:08:29+00:00"
-    },
-    {
-      "title": "Hornos de leña a todo vapor en Villa Altagracia para tener los cerdos listos en Nochebuena",
-      "url": "https://eldia.com.do/hornos-de-lena-no-descansan-para-asar-cerdos-en-nochebuena/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Villa Altagracia.- Mientras muchas familias organizan los últimos detalles de la cena de Nochebuena, en la…",
-      "image": "",
-      "published": "2026-12-23T20:08:28+00:00",
-      "translations": {
-        "de": "Voll betriebene Holzöfen in Villa Altagracia, damit Schweine für Heiligabend bereit sind",
-        "en": "Fully powered wood-fired ovens in Villa Altagracia to have pigs ready for Christmas Eve",
-        "fr": "Fours à bois entièrement électriques à Villa Altagracia pour avoir des cochons prêts pour la veille de Noël",
-        "ht": "Fou bwa ki mache ak tout pouvwa nan Villa Altagracia pou gen kochon pare pou aswè Nwèl la"
-      }
-    },
-    {
-      "title": "Cancillería confirma muerte de dos dominicanos que viajaron a Rusia por ofertas laborales",
-      "url": "https://eldia.com.do/mirex-confirma-fallecimiento-de-2-dominicanos-en-rusia-mientras-gestiona-el-regreso-de-otros-ocho-ciudadanos/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El Ministerio de Relaciones Exteriores (MIREX) confirmó el fallecimiento de un ciudadano…",
-      "image": "",
-      "published": "2026-12-23T20:04:17+00:00",
-      "translations": {
-        "de": "Außenministerium bestätigt den Tod von zwei Dominikanern, die nach Russland gereist sind, um Jobangebote zu bekommen",
-        "en": "Foreign Ministry confirms death of two Dominicans who traveled to Russia for job offers",
-        "fr": "Le ministère des Affaires étrangères confirme le décès de deux Dominicains qui se sont rendus en Russie pour des offres d’emploi",
-        "ht": "Ministè Afè Etranjè konfime lanmò de Dominiken ki te vwayaje nan Larisi pou òf travay"
-      }
-    },
-    {
-      "title": "Luis Abinader inaugura calles renovadas sector Los Praditos",
-      "url": "https://almomento.net/luis-abinader-inaugura-calles-renovadas-sector-los-praditos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- El presidente Luis Abinader encabezó este miércoles la inauguración de la primera etapa del Plan de Integración Urbana y Vial en el sector Los…",
-      "image": "",
-      "published": "2026-12-23T20:00:24+00:00"
-    },
-    {
-      "title": "Someten a consulta pública el “Proyecto de Reglamento del Registro Nacional de Agresores Sexuales”",
-      "url": "https://hoy.com.do/el-pais/ministerio-publico-somete-consulta-publica-proyecto-reglamento-registro-nacional-agresores-sexuales_1112705.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El Consejo Superior del órgano de justicia recibirá sugerencias hasta el 10 de enero de 2027, a través del portal institucional",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/09/07/6a9f16eb2d4df.r_d.500-339-0.jpeg",
-      "published": "2026-12-23T19:59:19+00:00",
-      "translations": {
-        "de": "Der \"Entwurf der Verordnung des Nationalen Registers sexueller Straftäter\" wird der öffentlichen Anhörung vorgelegt",
-        "en": "The \"Draft Regulation of the National Registry of Sexual Offenders\" is submitted for public consultation",
-        "fr": "Le « projet de règlement du registre national des délinquants sexuels » est soumis à consultation publique",
-        "ht": "\"Pwojè Regilasyon Rejis Nasyonal Ofansè Seksyèl yo\" soumèt pou konsiltasyon piblik"
-      }
-    },
-    {
-      "title": "Autoridades federales liberan al migrante venezolano baleado por un agente de ICE en Texas",
-      "url": "https://eldia.com.do/autoridades-federales-liberan-al-migrante-venezolano-baleado-por-un-agente-de-ice-en-texas/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Austin.- Las autoridades federales de Estados Unidos liberaron este miércoles a Wilber Garcés, el migrante…",
-      "image": "",
-      "published": "2026-12-23T19:55:25+00:00",
-      "translations": {
-        "de": "Bundesbehörden lassen venezolanischen Migranten frei, der von ICE-Agenten in Texas erschossen wurde",
-        "en": "Federal authorities release Venezuelan migrant shot by ICE agent in Texas",
-        "fr": "Les autorités fédérales libèrent un migrant vénézuélien abattu par un agent de l’ICE au Texas",
-        "ht": "Otorite federal yo lage yon migran Venezyelyen ki te tire pa yon ajan ICE nan Texas"
-      }
-    },
-    {
-      "title": "Así puedes consultar y proponer cambios al reglamento del Registro de Agresores Sexuales",
-      "url": "https://eldia.com.do/asi-puedes-consultar-y-proponer-cambios-al-reglamento-del-registro-de-agresores-sexuales/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El Proyecto de Reglamento del Registro Nacional de Agresores Sexuales se encuentra disponible…",
-      "image": "",
-      "published": "2026-12-23T19:48:08+00:00",
-      "translations": {
-        "de": "So können Sie die Vorschriften zum Sexualstraftäterregister konsultieren und Änderungen vorschlagen",
-        "en": "This is how you can consult and propose changes to the Sexual Offenders Registry regulations",
-        "fr": "C’est ainsi que vous pouvez consulter et proposer des modifications au règlement du registre des délinquants sexuels",
-        "ht": "Se konsa ou ka konsilte epi pwopoze chanjman nan règleman Rejis Ofansè Seksyèl yo"
-      }
-    },
-    {
-      "title": "La última superluna del año iluminará el cielo de diciembre: ¿a qué hora verla en RD?",
-      "url": "https://hoy.com.do/vivir/ultima-superluna-ano-iluminara-cielo-diciembre-hora-verla-rd_1112704.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "En su punto más próximo a la Tierra, una Luna llena puede parecer hasta un 14 % más grande y un 30 % más brillante",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/08/28/6a917fcc535bf.webp",
-      "published": "2026-12-23T19:45:23+00:00",
-      "translations": {
-        "de": "Der letzte Supermond des Jahres wird den Dezemberhimmel erhellen: Wann sollte man ihn in der DR Kongo sehen?",
-        "en": "The last supermoon of the year will light up the December sky: what time to see it in the DRC?",
-        "fr": "La dernière superlune de l’année illuminera le ciel de décembre : à quelle heure la voir en RDC ?",
-        "ht": "Dènye superlalin ane a pral limen syèl Desanm nan: ki lè pou wè li nan RDC?"
-      }
-    },
-    {
-      "title": "La Policía de Brasil denuncia a un exministro de Jair Bolsonaro por presunta estafa de criptoactivos",
-      "url": "https://eldia.com.do/la-policia-de-brasil-denuncia-a-un-exministro-de-jair-bolsonaro-por-presunta-estafa-de-criptoactivos/",
-      "source": "El Día",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. São Paulo.- La Policía Federal de Brasil denunció al exministro de Hacienda durante el Gobierno de Jair…",
-      "image": "",
-      "published": "2026-12-23T19:38:29+00:00",
-      "translations": {
-        "de": "Die brasilianische Polizei meldet einen ehemaligen Minister unter Jair Bolsonaro wegen mutmaßlichen Betrugs mit Krypto-Vermögenswerten",
-        "en": "The Brazilian Police report a former minister under Jair Bolsonaro for alleged crypto asset fraud",
-        "fr": "La police brésilienne signale un ancien ministre sous Jair Bolsonaro pour fraude présumée sur les actifs crypto",
-        "ht": "Polis Brezilyen rapòte yon ansyen minis anba Jair Bolsonaro pou yon akizasyon fwod byen kripto"
-      }
-    },
-    {
-      "translations": {
-        "de": "Ein gefährlicher Wintersturm trifft große Teile der USA und erschwert das Reisen zu Weihnachten",
-        "en": "A dangerous winter storm affects much of the U.S. and complicates Christmas travel",
-        "fr": "Une tempête hivernale dangereuse affecte une grande partie des États-Unis et complique les déplacements de Noël",
-        "ht": "Yon tanpèt ivè danjere afekte anpil nan Etazini epi konplike vwayaj Nwèl"
-      },
-      "title": "Una peligrosa tormenta invernal afecta a gran parte de EE.UU. y complica los viajes navideños",
-      "url": "https://eldia.com.do/una-peligrosa-tormenta-invernal-afecta-a-gran-parte-de-ee-uu-y-complica-los-viajes-navidenos/",
-      "source": "El Día",
-      "published": "2026-12-23T19:34:48+00:00",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Die Dominikanische Republik verkaufte bis November Produkte im Wert von 1.277 Millionen US-Dollar an Haiti",
-        "en": "The Dominican Republic sold US$1,277 million in products to Haiti through November",
-        "fr": "La République dominicaine a vendu 1 277 millions de dollars US en produits à Haïti jusqu’en novembre",
-        "ht": "Repiblik Dominikèn te vann pwodwi US$1,277 milyon bay Ayiti jiska mwa novanm"
-      },
-      "title": "RD vendió US$1,277 millones en productos a Haití hasta noviembre",
-      "url": "https://eldia.com.do/rd-vende-us1277-millones-en-productos-a-haiti/",
-      "source": "El Día",
-      "published": "2026-12-23T19:30:12+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Ein Mann, dem vorgeworfen wird, in San Juan 210.000 RD$ durch illegale Überweisungen erhalten zu haben, wird festgenommen",
-        "en": "A man accused of receiving RD$210,000 through illicit transfers in San Juan is arrested",
-        "fr": "Un homme accusé d’avoir reçu 210 000 RD$ via des transferts illicites à San Juan est arrêté",
-        "ht": "Yon nonm ki akize pou resevwa RD$210,000 atravè transfè ilegal nan San Juan arete"
-      },
-      "title": "Detienen a un hombre acusado de recibir RD$210 mil mediante transferencias ilícitas en San Juan",
-      "url": "https://eldia.com.do/detienen-a-un-hombre-acusado-de-recibir-rd210-mil-mediante-transferencias-ilicitas-en-san-juan/",
-      "source": "El Día",
-      "published": "2026-12-23T19:28:28+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "PERU: Aumentan a 54 muertos y 60 desaparecidos por un alud",
-      "url": "https://almomento.net/peru-aumentan-a-54-muertos-y-60-desaparecidos-por-un-alud/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "LIMA.– El número de fallecidos por un devastador alud de lodo y rocas que cayó sobre una carretera del sur de los Andes peruanos aumentó a 54, mientras otras 60…",
-      "image": "",
-      "published": "2026-12-23T19:22:35+00:00"
-    },
-    {
-      "title": "Paraguay declara catástrofe climática El Niño; 26 muertos",
-      "url": "https://almomento.net/paraguay-declara-catastrofe-climatica-el-nino-26-muertos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "ASUNCIÓN.– El presidente de Paraguay, Pedro Alliana, declaró este miércoles el estado de «catástrofe climática» en todo el territorio nacional durante un período de…",
-      "image": "",
-      "published": "2026-12-23T19:19:49+00:00"
-    },
-    {
-      "title": "Brasil lanza operación contra sospechosos atentados a Lula",
-      "url": "https://almomento.net/brasil-lanza-operacion-contra-sospechosos-atentados-a-lula/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "BRASILIA.– Las autoridades de Brasil pusieron en marcha este miércoles una operación policial contra 15 personas sospechosas de organizar atentados y acciones…",
-      "image": "",
-      "published": "2026-12-23T19:18:18+00:00"
-    },
-    {
-      "translations": {
-        "de": "BCRD prognostiziert bis Ende 2026 Deviseneinnahmen von mehr als 50,7 Milliarden US-Dollar",
-        "en": "BCRD projects foreign exchange income exceeding US$50.7 billion by the end of 2026",
-        "fr": "BCRD prévoit que les revenus de devises dépasseront 50,7 milliards de dollars US d’ici fin 2026",
-        "ht": "BCRD prevwa revni lajan etranje depase US$50.7 milya dola anvan fen ane 2026"
-      },
-      "title": "BCRD proyecta ingresos de divisas superiores a US$50,700 millones al cierre de 2026",
-      "url": "https://eldia.com.do/bcrd-proyecta-ingresos-de-divisas-us50700-millones/",
-      "source": "El Día",
-      "published": "2026-12-23T19:15:44+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "UN-Generalsekretär fordert einen Dialog \"angesichts zunehmender Rhetorik über Kuba\"",
-        "en": "UN Secretary-General calls for dialogue \"in the face of escalating rhetoric about Cuba\"",
-        "fr": "Le Secrétaire général de l’ONU appelle au dialogue « face à la rhétorique croissante à propos de Cuba »",
-        "ht": "Sekretè Jeneral Nasyonzini mande dyalòg \"fas ak retorik ki ap ogmante sou Kiba\""
-      },
-      "title": "Secretario general de la ONU pide diálogo «ante la escalada de la retórica sobre Cuba»",
-      "url": "https://eldia.com.do/secretario-general-de-la-onu-pide-dialogo-ante-la-escalada-de-la-retorica-sobre-cuba/",
-      "source": "El Día",
-      "published": "2026-12-23T19:14:20+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "Identifican proteína que debilita la respuesta inmunitaria contra el cáncer",
-      "url": "https://eltiempo.com.do/salud/identifican-proteina-que-debilita-la-respuesta-inmunitaria-contra-el-cancer/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta Cana. Un equipo internacional de investigadores identificó una proteína que puede interferir en la... La entrada Identifican proteína que debilita la…",
-      "image": "",
-      "published": "2026-12-23T19:08:40+00:00",
-      "translations": {
-        "de": "Protein, das die Immunantwort gegen Krebs schwächt, identifiziert",
-        "en": "Protein that weakens the immune response against cancer identified",
-        "fr": "Une protéine qui affaiblit la réponse immunitaire contre le cancer identifiée",
-        "ht": "Pwoteyin ki fè repons iminitè a vin pi fèb kont kansè idantifye"
-      }
-    },
-    {
-      "title": "Tribunal ordena liberar los fondos de la ADP tras levantar embargo a sus cuentas",
-      "url": "https://hoy.com.do/el-pais/tribunal-ordena-liberar-fondos-adp-levantar-embargo-cuentas_1112702.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "En sus motivaciones, el tribunal determinó que el embargo no reunía los requisitos necesarios para ser aplicado, debido a que no se presentó un título auténtico ni…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/11/6b1c603468160.webp",
-      "published": "2026-12-23T19:06:54+00:00",
-      "translations": {
-        "de": "Das Gericht ordnet die Freigabe von ADP-Geldern nach Aufhebung der Beschlagnahmung seiner Konten an",
-        "en": "Court orders release of ADP funds after lifting seizure on its accounts",
-        "fr": "Le tribunal ordonne la libération des fonds d’ADP après la levée de la saisie de ses comptes",
-        "ht": "Tribinal la bay lòd pou lage fon ADP apre yo fin leve sezi kont li yo"
-      }
-    },
-    {
-      "title": "Mirex retorna 12 de 63 casos de dominicanos en combates rusos",
-      "url": "https://almomento.net/cancilleria-logra-retornar-a-12-dominicanos-combatian-en-rusia/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- El Ministerio de Relaciones Exteriores (Mirex) informó que ha recibido formalmente 63 casos de dominicanos que viajaron a Rusia tras aceptar ofertas…",
-      "image": "",
-      "published": "2026-12-23T19:00:06+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die Regierung verurteilt viele dominikanische Familien zu einem traurigen und langweiligen Weihnachtsfest, sagt die PLD",
-        "en": "Government condemns many Dominican families to a sad and dull Christmas, says PLD",
-        "fr": "Le gouvernement condamne de nombreuses familles dominicaines à un Noël triste et terne, affirme PLD",
-        "ht": "Gouvènman an kondane anpil fanmi Dominiken pou yon Nwèl tris ak raz, dapre PLD"
-      },
-      "title": "Gobierno condena a muchas familias dominicanas a una Navidad triste y apagada, afirma PLD",
-      "url": "https://eldia.com.do/gobierno-condena-a-muchas-familias-dominicanas-a-una-navidad-triste-y-apagada-afirma-pld/",
-      "source": "El Día",
-      "published": "2026-12-23T18:59:13+00:00",
-      "category": "Política",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Richter, Anforderungsprüfer?: Das utilitaristische Dilemma nach dem Francheska-Fall",
-        "en": "Judge, requirements checker?: The utilitarian dilemma after the Francheska case",
-        "fr": "Juge, vérificateur des exigences ? : Le dilemme utilitariste après l’affaire Francheska",
-        "ht": "Jij, verifikatè kondisyon?: Dilemm itilitaris apre ka Francheska a"
-      },
-      "title": "¿Juez, cotejador de requisitos?: El dilema utilitario tras el caso Francheska",
-      "url": "https://eldia.com.do/juez-cotejador-de-requisitos-el-dilema-utilitario-tras-el-caso-francheska/",
-      "source": "El Día",
-      "published": "2026-12-23T18:57:00+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "Sie sagen, dass RD im Jahr 2026 einen neuen Rekord für Luftfahrtbetriebe und Passagierverkehr aufstellen wird",
-        "en": "They say RD will set a new record for air operations and passengers moved in 2026",
-        "fr": "Ils affirment que RD établira un nouveau record d’opérations aériennes et de passagers déplacés en 2026",
-        "ht": "Yo di RD pral mete yon nouvo rekò pou operasyon ayeryen ak pasaje ki deplase an 2026"
-      },
-      "title": "Aseguran RD establecerá en 2026 nuevo récord de operaciones aéreas y pasajeros movilizados",
-      "url": "https://eldia.com.do/aseguran-rd-establecera-en-2026-nuevo-record-de-operaciones-aereas-y-pasajeros-movilizados/",
-      "source": "El Día",
-      "published": "2026-12-23T18:47:35+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {
-        "de": "EDEESTE hilft, die Pracht der Kolonialstadt durch die Modernisierung ihrer Stromnetze wiederherzustellen",
-        "en": "EDEESTE helps restore splendor to the Colonial City with the modernization of its electrical networks",
-        "fr": "EDEESTE contribue à redonner de la splendeur à la Ville Coloniale grâce à la modernisation de ses réseaux électriques",
-        "ht": "EDEESTE ede retabli bèlte nan Vil Kolonyal la ak modènizasyon rezo elektrik li yo"
-      },
-      "title": "EDEESTE contribuye a devolver el esplendor a la Ciudad Colonial con la modernización de sus redes eléctricas",
-      "url": "https://eldia.com.do/edeeste-contribuye-a-devolver-el-esplendor-a-la-ciudad-colonial-con-la-modernizacion-de-sus-redes-electricas/",
-      "source": "El Día",
-      "published": "2026-12-23T18:47:32+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "Catherine Pollard asume como secretaria general interina de la ONU",
-      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/23/catherine-pollard-asume-como-secretaria-general-interina-de-la-onu/3757555",
-      "source": "Diario Libre",
-      "category": "Mundo",
-      "regions": [],
-      "preview": "La guyanesa Catherine Pollard, nombrada este miércoles secretaria general interina de Naciones Unidas, se comprometió a garantizar la estabilidad y el…",
-      "image": "https://resources.diariolibre.com/images/2026/12/23/ticia-68-4949f050-focus-0-0-400-300.jpg",
-      "published": "2026-12-23T18:30:00+00:00"
-    },
-    {
-      "title": "Instalan y reparan luminarias en el sector Anamelia de Higüey",
-      "url": "https://eltiempo.com.do/en-el-este/instalan-y-reparan-luminarias-en-el-sector-anamelia-de-higuey/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [
-        "Higüey"
-      ],
-      "preview": "HIGÜEY. La Alcaldía de Higüey desarrolla trabajos de instalación y reparación de luminarias en el... La entrada Instalan y reparan luminarias en el sector Anamelia…",
-      "image": "",
-      "published": "2026-12-23T18:26:52+00:00",
-      "translations": {
-        "de": "Installierte und reparierte Beleuchtung im Anamelia-Viertel von Higüey",
-        "en": "Lighting fixtures installed and repaired in the Anamelia sector of Higüey",
-        "fr": "Luminaires installés et réparés dans le secteur d’Anamelia à Higüey",
-        "ht": "Enstalasyon limyè enstale ak repare nan sektè Anamelia nan Higüey"
-      }
-    },
-    {
-      "title": "Papá Noel podría quedarse sin renos por el calentamiento del Ártico",
-      "url": "https://hoy.com.do/vivir/papa-noel-podria-quedarse-renos-calentamiento-artico_1112688.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Adaptados al frío extremo, las pezuñas de los renos actúan como palas que les permiten excavar en la nieve hasta alcanzar los líquenes, uno de sus principales…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690be9f77bea0.jpeg",
-      "published": "2026-12-23T18:20:00+00:00",
-      "translations": {
-        "de": "Dem Weihnachtsmann könnten wegen der Erwärmung der Arktis die Rentiere ausgehen",
-        "en": "Santa Claus could run out of reindeer due to Arctic warming",
-        "fr": "Le Père Noël pourrait manquer de rennes à cause du réchauffement arctique",
-        "ht": "Papa Nwèl ka fini ren yo akoz chofaj Arktik la"
-      }
-    },
-    {
-      "title": "CUBA LA INDOMABLE",
-      "url": "https://diario55.com/cuba-la-indomable/",
-      "source": "Diario 55",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Hay que recordarles a los gringos la historia gloriosa del pueblo cubano. El final bélico del imperio español en el continente americano fue en Cuba, con la Guerra…",
-      "image": "",
-      "published": "2026-12-23T18:11:20+00:00"
-    },
-    {
-      "title": "Clint Eastwood: sus ocho hijos y sus dos matrimonios",
-      "url": "https://www.diariolibre.com/revista/cine/2026/12/23/clint-eastwood-sus-ocho-hijos-y-sus-dos-matrimonios/3757259",
-      "source": "Diario Libre",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "Clint Eastwood, que murió el 22 de diciembre en su casa de Carmel, California, dejó ocho hijos, seis mujeres y dos hombres, nacidos de seis relaciones. Tres de…",
-      "image": "https://resources.diariolibre.com/images/binrepository/clinteastwoodcriticas_14910014_20201004120958-focus-0-0-400-300.jpg",
-      "published": "2026-12-23T18:11:00+00:00"
-    },
-    {
-      "title": "Yaxel Lendeborg brilla con 26 puntos en victoria Golden State",
-      "url": "https://almomento.net/yaxel-lendeborg-brilla-con-26-puntos-en-victoria-golden-state/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El baloncestista de ascendencia dominicana Yaxel Lendeborg recuperó su mejor versión ofensiva al encestar 26 puntos en la victoria de los Warriors…",
-      "image": "",
-      "published": "2026-12-23T18:00:24+00:00"
-    },
-    {
-      "title": "A 3 meses de su desaparición, Mary Pili mantiene la esperanza de encontrar a su papá",
-      "url": "https://noticia.do/nelson-paulino-desaparecido-mirador-sur/",
-      "source": "Noticia.do",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Mary Pili sigue buscando a su padre, Nelson Paulino, desaparecido desde el 19 de septiembre en Bella Vista, y reclama avances en la investigación.",
-      "image": "",
-      "published": "2026-12-23T17:57:34+00:00"
-    },
-    {
-      "title": "Explosión frente a iglesia católica en Filipinas deja un marine muerto",
-      "url": "https://eltiempo.com.do/internacionales/explosion-frente-a-iglesia-catolica-en-filipinas-deja-un-marine-muerto/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta Cana. Un ataque con explosivos frente a una iglesia católica en el sur de... La entrada Explosión frente a iglesia católica en Filipinas deja un marine muerto…",
-      "image": "",
-      "published": "2026-12-23T17:55:59+00:00",
-      "translations": {
-        "de": "Explosion vor einer katholischen Kirche auf den Philippinen fordert einen Marine tot",
-        "en": "Explosion in front of Catholic church in the Philippines leaves a marine dead",
-        "fr": "Une explosion devant une église catholique aux Philippines fait un marine mort",
-        "ht": "Eksplozyon devan legliz Katolik nan Filipin kite yon maren mouri"
-      }
+      "published": "2026-12-23T21:00:06+00:00"
     }
   ],
   "pilot_archive": [
+    {
+      "translations": {
+        "de": "CMD unterstützt Zwangsvariationen im Fall SeNaSa 2.0",
+        "en": "CMD supports coercion variation in the SeNaSa 2.0 case",
+        "fr": "CMD supporte la variation de coercition dans le cas SeNaSa 2.0",
+        "ht": "CMD sipòte varyasyon fòs nan ka SeNaSa 2.0"
+      },
+      "title": "CMD respalda variación de coerción en el caso SeNaSa 2.0",
+      "url": "https://eldia.com.do/cmd-respalda-variacion-de-coercion-en-el-caso-senasa-2-0/",
+      "source": "El Día",
+      "published": "2026-12-24T02:06:21+00:00"
+    },
+    {
+      "translations": {
+        "de": "Ein Verbrechen zu erzählen heißt nicht, es auszuführen",
+        "en": "Narrating a crime is not executing it",
+        "fr": "Narrer un crime n’est pas l’exécuter",
+        "ht": "Rakonte yon krim pa egzekite li"
+      },
+      "title": "Narrar un crimen no es ejecutarlo",
+      "url": "https://eldia.com.do/narrar-un-crimen-no-es-ejecutarlo/",
+      "source": "El Día",
+      "published": "2026-12-24T01:26:40+00:00"
+    },
+    {
+      "translations": {
+        "de": "José De Pool Dominici verlangt vom Staat 200 Millionen RD für Strafverfahren",
+        "en": "José De Pool Dominici demands RD$200 million from the State for criminal proceedings",
+        "fr": "José De Pool Dominici exige 200 millions de RD de l’État pour des poursuites pénales",
+        "ht": "José De Pool Dominici mande RD$200 milyon nan men Leta pou pwosedi kriminèl"
+      },
+      "title": "José De Pool Dominici reclama RD$200 millones al Estado por proceso penal",
+      "url": "https://eldia.com.do/jose-de-pool-dominici-reclama-rd200-millones-al-estado-por-proceso-penal/",
+      "source": "El Día",
+      "published": "2026-12-24T00:45:13+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die dominikanische Wirtschaft erzielt im Zeitraum Januar bis November ein Wachstum von 4,8 %",
+        "en": "The Dominican economy achieves growth of 4.8% in the January-November period",
+        "fr": "L’économie dominicaine enregistre une croissance de 4,8 % sur la période janvier-novembre",
+        "ht": "Ekonomi Dominikèn nan reyalize yon kwasans 4.8% nan peryòd janvye-novanm"
+      },
+      "title": "La economía dominicana alcanza un crecimiento de 4,8 % en el período enero-noviembre",
+      "url": "https://eldia.com.do/la-economia-dominicana-alcanza-un-crecimiento-de-48-en-el-periodo-enero-noviembre/",
+      "source": "El Día",
+      "published": "2026-12-23T23:53:31+00:00"
+    },
+    {
+      "translations": {
+        "de": "Red Star stoppt Chris Duartes Baskonia in Belgrad",
+        "en": "Red Star stops Chris Duarte's Baskonia in Belgrade",
+        "fr": "Red Star arrête Baskonia de Chris Duarte à Belgrade",
+        "ht": "Red Star sispann Baskonia Chris Duarte nan Belgrad"
+      },
+      "title": "Estrella Roja frena al Baskonia de Chris Duarte en Belgrado",
+      "url": "https://eldia.com.do/estrella-roja-frena-al-baskonia-de-chris-duarte-en-belgrado/",
+      "source": "El Día",
+      "published": "2026-12-23T23:04:38+00:00"
+    },
     {
       "translations": {
         "de": "Supermärkte und Plätze wurden durch die Einkäufe am Heiligabend belebt",
@@ -1556,63 +1588,195 @@
     },
     {
       "translations": {
-        "de": "CEPM gehört zu den besten Stromunternehmen in LATAM mit vier internationalen Auszeichnungen",
-        "en": "CEPM ranks among the best electric companies in LATAM with four international recognitions",
-        "fr": "CEPM figure parmi les meilleures entreprises d’électricité de LATAM avec quatre distinctions internationales",
-        "ht": "CEPM klase pami pi bon konpayi elektrisite nan LATAM ak kat rekonesans entènasyonal"
+        "de": "Mehr als 300 Schüler von La Guáyiga weihen renovierte Badezimmer der Flérida-Schule in Nolasco ein",
+        "en": "More than 300 students from La Guáyiga inaugurate renovated bathrooms at the Flérida School in Nolasco",
+        "fr": "Plus de 300 élèves de La Guáyiga inaugurent des salles de bains rénovées à l’école Flérida à Nolasco",
+        "ht": "Plis pase 300 elèv nan La Guáyiga inogire twalèt renove nan Lekòl Flérida nan Nolasco"
       },
-      "title": "CEPM se posiciona entre las mejores empresas eléctricas de LATAM con cuatro reconocimientos internacionales",
-      "url": "https://bavarodigital.net/cepm-se-posiciona-entre-las-mejores-empresas-electricas-de-latam-con-cuatro-reconocimientos-internacionales/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-23T16:27:35+00:00"
+      "title": "Más de 300 estudiantes de La Guáyiga estrenan baños remodelados en la Escuela Flérida de Nolasco",
+      "url": "https://hoy.com.do/el-pais/300-estudiantes-guayiga-estrenan-banos-remodelados-escuela-flerida-nolasco_1112715.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:38:32+00:00"
     },
     {
       "translations": {
-        "de": "Die DGII warnt, dass die im Jahr 2025 genehmigten Steuereinnahmen am 31. Dezember 2026 auslaufen werden",
-        "en": "DGII warns that tax receipts authorized in 2025 will expire on December 31, 2026",
-        "fr": "La DGII avertit que les recettes fiscales autorisées en 2025 expireront le 31 décembre 2026",
-        "ht": "DGII avèti ke resi taks ki otorize an 2025 ap ekspire 31 desanm 2026"
+        "de": "DGII erweitert die Grenzen für den Abzug von Bildungskosten in der Einkommensteuer",
+        "en": "DGII expands limits to deduct educational expenses in the Income Tax",
+        "fr": "La DGII étend les limites pour déduire les frais d’études dans l’impôt sur le revenu",
+        "ht": "DGII elaji limit pou dedwi depans edikasyon nan Taks sou Revni"
       },
-      "title": "DGII advierte que comprobantes fiscales autorizados en 2025 vencerán el 31 de diciembre de 2026",
-      "url": "https://eldia.com.do/dgii-advierte-que-comprobantes-fiscales-autorizados-en-2025-venceran-el-31-de-diciembre-de-2026/",
-      "source": "El Día",
-      "published": "2026-12-23T16:25:29+00:00"
+      "title": "DGII amplía límites para deducir gastos educativos en el Impuesto sobre la Renta",
+      "url": "https://hoy.com.do/el-pais/dgii-amplia-limites-deducir-gastos-educativos-impuesto-sobre-renta_1112701.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:36:59+00:00"
     },
     {
       "translations": {
-        "de": "Die Mautgebühren im ganzen Land sind ab dem 24. und 31. Dezember ab 6:00 Uhr morgens kostenlos",
-        "en": "Tolls across the country will be free on December 24 and 31 starting at 6:00 a.m. each day",
-        "fr": "Les péages seront gratuits à travers tout le pays les 24 et 31 décembre à partir de 6h00 chaque jour",
-        "ht": "Peaj atravè peyi a ap gratis 24 ak 31 desanm apati 6:00 a.m. chak jou"
+        "de": "\"Wir streben danach, Samen von Inklusion und Hoffnung zu säen\": Althus Foundation feiert Angel Festival",
+        "en": "\"We seek to sow seeds of inclusion and hope\": Althus Foundation celebrates Angel Festival",
+        "fr": "« Nous cherchons à semer les graines d’inclusion et d’espoir » : Althus Foundation célèbre le Festival des Anges",
+        "ht": "\"Nou chèche simen grenn enklizyon ak espwa\": Fondasyon Althus selebre Festival Zanj lan"
       },
-      "title": "Peajes de todo el país serán gratis el 24 y el 31 de diciembre desde las 6:00 de la mañana de cada día",
-      "url": "https://eldia.com.do/peajes-de-todo-el-pais-seran-gratis-el-24-y-el-31-de-diciembre-desde-las-600-de-la-manana-de-cada-dia/",
-      "source": "El Día",
-      "published": "2026-12-23T16:24:56+00:00"
+      "title": "“Buscamos sembrar semillas de inclusión y esperanza”: Fundación Althus celebra Fiesta de Ángeles",
+      "url": "https://hoy.com.do/vivir/buscamos-sembrar-semillas-inclusion-esperanza-fundacion-althus-celebra-fiesta-angeles_1112703.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:35:13+00:00"
     },
     {
       "translations": {
-        "de": "Der traditionelle politische Wechsel zu Weihnachten; Geschenke, Partys und Boni",
-        "en": "The traditional change of politics at Christmas; gifts, parties, and bonuses",
-        "fr": "Le changement traditionnel de politique à Noël ; cadeaux, fêtes et primes",
-        "ht": "Chanjman tradisyonèl nan politik nan Nwèl; kado, fèt, ak bonis"
+        "de": "138 Masten und acht Kilometer Oberleitungen wurden von 12 Straßen der Kolonialstadt entfernt",
+        "en": "138 poles and eight kilometers of overhead cables removed from 12 streets of the Colonial City",
+        "fr": "138 poteaux et huit kilomètres de câbles aériens retirés de 12 rues de la Cité Coloniale",
+        "ht": "138 poto ak uit kilomèt kab anlè retire nan 12 lari Vil Kolonyal la"
       },
-      "title": "El tradicional cambio de la política en Navidad; regalos, fiestas y bonos",
-      "url": "https://eldia.com.do/el-tradicional-cambio-de-la-politica-en-navidad-regalos-fiestas-y-bonos/",
-      "source": "El Día",
-      "published": "2026-12-23T16:23:18+00:00"
+      "title": "Retiran 138 postes y ocho kilómetros de cables aéreos en 12 calles de la Ciudad Colonial",
+      "url": "https://hoy.com.do/el-pais/retiran-138-postes-ocho-kilometros-cables-aereos-12-calles-ciudad-colonial_1112709.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:33:53+00:00"
     },
     {
       "translations": {
-        "de": "DNCD fängt 18 mit Kokain gefüllte Tuben ab und die in die Vereinigten Staaten geschickt werden sollten",
-        "en": "DNCD intercepts 18 tubes filled with cocaine that would be sent to the United States",
-        "fr": "Le DNCD intercepte 18 tubes remplis de cocaïne qui seraient envoyés aux États-Unis",
-        "ht": "DNCD entèsepte 18 tib plen kokayin ki ta voye Ozetazini"
+        "de": "Wie kann man Heiligabend ohne Übermaß genießen?",
+        "en": "How to enjoy Christmas Eve without excess?",
+        "fr": "Comment profiter de la veille de Noël sans excès ?",
+        "ht": "Kijan pou w jwi Nwèl san twòp?"
       },
-      "title": "DNCD intercepta 18 tubos rellenos de cocaína que serían enviados a Estados Unidos",
-      "url": "https://eldia.com.do/dncd-intercepta-18-tubos-rellenos-de-cocaina-que-serian-enviados-a-estados-unidos/",
-      "source": "El Día",
-      "published": "2026-12-23T16:10:59+00:00"
+      "title": "¿Cómo disfrutar la Nochebuena sin excesos?",
+      "url": "https://hoy.com.do/el-pais/nochebuena-posible-disfrutar-excesos-expresa-salud-publica_1112710.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:32:25+00:00"
+    },
+    {
+      "translations": {
+        "de": "293 salvadorianische Soldaten verlassen die Mission in Haiti und Bukele kündigt ihren Nachfolger an",
+        "en": "293 Salvadoran soldiers leave mission in Haiti and Bukele announces their replacement",
+        "fr": "293 soldats salvadoriens quittent la mission en Haïti et Bukele annonce leur remplaçant",
+        "ht": "293 sòlda Salvadoren kite misyon an Ayiti epi Bukele anonse ranplasman yo"
+      },
+      "title": "293 soldados salvadoreños abandonan misión en Haití y Bukele anuncia su reemplazo",
+      "url": "https://hoy.com.do/el-mundo/293-soldados-salvadorenos-abandonan-mision-haiti-bukele-anuncia-reemplazo_1112726.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:13:19+00:00"
+    },
+    {
+      "translations": {
+        "de": "Reisende bereiten sich darauf vor, Weihnachten in ihren Städten zu feiern, doch Transporteure sehen die Bewegung nicht",
+        "en": "Travelers prepare to celebrate Christmas in their towns, but transporters don't see the movement",
+        "fr": "Les voyageurs se préparent à célébrer Noël dans leurs villes, mais les transporteurs ne voient pas le mouvement",
+        "ht": "Vwayajè yo prepare pou selebre Nwèl nan vil yo, men transpòtè yo pa wè mouvman an"
+      },
+      "title": "Viajeros se preparan para celebrar Navidad en sus pueblos, pero transportistas no ven el movimiento",
+      "url": "https://hoy.com.do/el-pais/viajeros-preparan-celebrar-navidad-pueblos-transportistas-ven-movimiento_1112725.html",
+      "source": "Hoy",
+      "published": "2026-12-24T00:07:53+00:00"
+    },
+    {
+      "translations": {
+        "de": "Typische Gerichte und Familienrezepte füllen den dominikanischen Heiligabend mit Geschmack",
+        "en": "Typical dishes and family recipes fill Dominican Christmas Eve with flavor",
+        "fr": "Les plats typiques et les recettes familiales remplissent la nuit de Noël dominicaine de saveur",
+        "ht": "Plat tipik ak resèt fanmi ranpli aswè Nwèl Dominikèn nan ak gou"
+      },
+      "title": "Platos típicos y recetas familiares llenan de sabor la Nochebuena dominicana",
+      "url": "https://eltiempo.com.do/variedades/platos-tipicos-y-recetas-familiares-llenan-de-sabor-la-nochebuena-dominicana/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T00:04:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Shakira setzt erneut den Trend mit einem eleganten schwarzen Look und engen Hosen",
+        "en": "Shakira sets the trend again with an elegant black look and tight pants",
+        "fr": "Shakira lance à nouveau la tendance avec un look noir élégant et un pantalon moulant",
+        "ht": "Shakira mete tandans lan ankò ak yon gade nwa elegant ak pantalon sere"
+      },
+      "title": "Shakira vuelve a marcar tendencia con elegante look negro y pantalones ajustados",
+      "url": "https://eltiempo.com.do/variedades/shakira-vuelve-a-marcar-tendencia-con-elegante-look-negro-y-pantalones-ajustados/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Beschädigte Reifen und beschädigte Lichter geben nach Inspektionen des öffentlichen Verkehrs Anlass zur Sorge",
+        "en": "Damaged tires and damaged lights cause concern after inspections of public transport",
+        "fr": "Les pneus endommagés et les lumières endommagées suscitent des inquiétudes après les inspections des transports en commun",
+        "ht": "Kawotchou domaje ak limyè domaje lakòz enkyetid apre enspeksyon transpò piblik"
+      },
+      "title": "Neumáticos en mal estado y luces dañadas preocupan tras inspecciones al transporte público",
+      "url": "https://eltiempo.com.do/nacionales/neumaticos-en-mal-estado-y-luces-danadas-preocupan-tras-inspecciones-al-transporte-publico/",
+      "source": "El Tiempo",
+      "published": "2026-12-24T00:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die Überraschung, die Francheska Peralta nicht erhalten konnte: Das war das, was ihre Familie für ihren 23. Geburtstag geplant hatte",
+        "en": "The surprise Francheska Peralta couldn't receive: this is what her family planned for her 23rd birthday",
+        "fr": "La surprise que Francheska Peralta n’a pas pu recevoir : voici ce que sa famille avait prévu pour son 23e anniversaire",
+        "ht": "Sipriz Francheska Peralta pa t ka resevwa: se sa fanmi li te planifye pou 23yèm anivèsè nesans li"
+      },
+      "title": "La sorpresa que Francheska Peralta no pudo recibir: esto planeaba su familia por sus 23 años",
+      "url": "https://hoy.com.do/el-pais/sorpresa-francheska-peralta-pudo-recibir-esto-planeaba-familia-23-anos_1112724.html",
+      "source": "Hoy",
+      "published": "2026-12-23T23:55:41+00:00"
+    },
+    {
+      "translations": {
+        "de": "Wie kann man Gewalt während der Weihnachtsferien verhindern? Das Frauenministerium bietet Leitlinien",
+        "en": "How to prevent violence during the Christmas holidays? Ministry of Women offers guidelines",
+        "fr": "Comment prévenir la violence pendant les vacances de Noël ? Le ministère de la Femme propose des lignes directrices",
+        "ht": "Kijan pou anpeche vyolans pandan fèt Nwèl yo? Ministè Fanm yo ofri direktiv"
+      },
+      "title": "¿Cómo prevenir violencia durante festividades navideñas? Ministerio de la Mujer ofrece pautas",
+      "url": "https://hoy.com.do/vivir/prevenir-violencia-festividades-navidenas-ministerio-mujer-ofrece-pautas_1112719.html",
+      "source": "Hoy",
+      "published": "2026-12-23T23:24:33+00:00"
+    },
+    {
+      "translations": {
+        "de": "País Posible liefert Tausende von Weihnachtsboxen und Lebensmittelrationen an dominikanische Familien",
+        "en": "País Posible delivers thousands of Christmas boxes and food rations to Dominican families",
+        "fr": "País Posible livre des milliers de boîtes de Noël et de rations alimentaires aux familles dominicaines",
+        "ht": "País Posible delivre dè milye bwat Nwèl ak rasyon manje bay fanmi Dominiken yo"
+      },
+      "title": "País Posible entrega miles de cajas navideñas y raciones alimenticias a familias dominicanas",
+      "url": "https://hoy.com.do/vivir/pais-posible-entrega-miles-cajas-navidenas-raciones-alimenticias-familias-dominicanas_1112717.html",
+      "source": "Hoy",
+      "published": "2026-12-23T23:04:52+00:00"
+    },
+    {
+      "translations": {
+        "de": "Sie fordern Aufmerksamkeit für die emotionale Gesundheit und die Suche nach Hilfe über 711",
+        "en": "They call for attention to emotional health and seeking help through 711",
+        "fr": "Ils appellent à l’attention portée à la santé émotionnelle et à la recherche d’aide via le 711",
+        "ht": "Yo mande atansyon sou sante emosyonèl ak chèche èd atravè 711"
+      },
+      "title": "Llaman a prestar atención a la salud emocional y buscar ayuda a través del 711",
+      "url": "https://eltiempo.com.do/variedades/llaman-a-prestar-atencion-a-la-salud-emocional-y-buscar-ayuda-a-traves-del-711/",
+      "source": "El Tiempo",
+      "published": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Luis Abinader kündigt 2027 RD$10.000 Millionen für Gemeinden an: Wie werden diese eingesetzt?",
+        "en": "Luis Abinader announces RD$10,000 million for municipalities in 2027: How will they be used?",
+        "fr": "Luis Abinader annonce 10 000 millions de RD$ pour les municipalités en 2027 : comment seront-ils utilisés ?",
+        "ht": "Luis Abinader anonse RD$10,000 milyon pou minisipalite yo an 2027: Kijan yo pral itilize yo?"
+      },
+      "title": "Luis Abinader anuncia RD$10,000 millones para ayuntamientos en 2027: ¿En qué se utilizarán?",
+      "url": "https://hoy.com.do/el-pais/abinader-anuncia-rd-10-000-millones-ayuntamientos-distritos-municipales-2027_1112706.html",
+      "source": "Hoy",
+      "published": "2026-12-23T22:56:43+00:00"
+    },
+    {
+      "translations": {
+        "de": "Die emotionale Weihnachtsbotschaft von Luis Abinader und Raquel Arbaje für dominikanische Familien",
+        "en": "The emotional Christmas message from Luis Abinader and Raquel Arbaje for Dominican families",
+        "fr": "Le message de Noël émouvant de Luis Abinader et Raquel Arbaje pour les familles dominicaines",
+        "ht": "Mesaj Nwèl emosyonèl soti nan Luis Abinader ak Raquel Arbaje pou fanmi Dominiken yo"
+      },
+      "title": "El emotivo mensaje navideño de Luis Abinader y Raquel Arbaje para las familias dominicanas",
+      "url": "https://hoy.com.do/vivir/luis-abinader-raquel-arbaje-dedican-mensaje-navideno-familias-dominicanas_1112716.html",
+      "source": "Hoy",
+      "published": "2026-12-23T22:52:49+00:00"
     },
     {
       "translations": {
@@ -1663,7 +1827,12 @@
       "published": "2026-12-23T22:26:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Der mit Passagiere beladene Bus erleidet einen Unfall auf der Autobahn Joaquín Balaguer",
+        "en": "Bus loaded with passengers suffers accident on Joaquín Balaguer highway",
+        "fr": "Un bus chargé de passagers subit un accident sur l’autoroute Joaquín Balaguer",
+        "ht": "Yon otobis chaje ak pasaje sibi aksidan sou otowout Joaquín Balaguer"
+      },
       "title": "Autobús cargado de pasajeros sufre accidente en autopista Joaquín Balaguer",
       "url": "https://hoy.com.do/el-pais/autobus-cargado-pasajeros-sufre-accidente-autopista-joaquin-balaguer_1112712.html",
       "source": "Hoy",
@@ -1767,18 +1936,6 @@
     },
     {
       "translations": {
-        "de": "Das Gericht ordnet die Freigabe von ADP-Geldern nach Aufhebung der Beschlagnahmung seiner Konten an",
-        "en": "Court orders release of ADP funds after lifting seizure on its accounts",
-        "fr": "Le tribunal ordonne la libération des fonds d’ADP après la levée de la saisie de ses comptes",
-        "ht": "Tribinal la bay lòd pou lage fon ADP apre yo fin leve sezi kont li yo"
-      },
-      "title": "Tribunal ordena liberar los fondos de la ADP tras levantar embargo a sus cuentas",
-      "url": "https://hoy.com.do/el-pais/tribunal-ordena-liberar-fondos-adp-levantar-embargo-cuentas_1112702.html",
-      "source": "Hoy",
-      "published": "2026-12-23T19:06:54+00:00"
-    },
-    {
-      "translations": {
         "de": "Installierte und reparierte Beleuchtung im Anamelia-Viertel von Higüey",
         "en": "Lighting fixtures installed and repaired in the Anamelia sector of Higüey",
         "fr": "Luminaires installés et réparés dans le secteur d’Anamelia à Higüey",
@@ -1788,18 +1945,6 @@
       "url": "https://eltiempo.com.do/en-el-este/instalan-y-reparan-luminarias-en-el-sector-anamelia-de-higuey/",
       "source": "El Tiempo",
       "published": "2026-12-23T18:26:52+00:00"
-    },
-    {
-      "translations": {
-        "de": "Dem Weihnachtsmann könnten wegen der Erwärmung der Arktis die Rentiere ausgehen",
-        "en": "Santa Claus could run out of reindeer due to Arctic warming",
-        "fr": "Le Père Noël pourrait manquer de rennes à cause du réchauffement arctique",
-        "ht": "Papa Nwèl ka fini ren yo akoz chofaj Arktik la"
-      },
-      "title": "Papá Noel podría quedarse sin renos por el calentamiento del Ártico",
-      "url": "https://hoy.com.do/vivir/papa-noel-podria-quedarse-renos-calentamiento-artico_1112688.html",
-      "source": "Hoy",
-      "published": "2026-12-23T18:20:00+00:00"
     },
     {
       "translations": {
@@ -1815,30 +1960,6 @@
     },
     {
       "translations": {
-        "de": "Der belgische Postdienst stellt seine Systeme nach einem Cyberangriff wieder her und bestätigt Datendiebstahl",
-        "en": "Belgian postal service restores its systems after a cyberattack and confirms data theft",
-        "fr": "Le service postal belge restaure ses systèmes après une cyberattaque et confirme le vol de données",
-        "ht": "Sèvis postal Bèlj la retabli sistèm li apre yon atak sibè epi konfime vòl done"
-      },
-      "title": "Servicio postal belga restablece sus sistemas tras un ciberataque y confirma robo de datos",
-      "url": "https://hoy.com.do/el-mundo/europa/servicio-postal-belga-restablece-sistemas-ciberataque-confirma-robo-datos_1112687.html",
-      "source": "Hoy",
-      "published": "2026-12-23T17:50:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die großen Persönlichkeiten des Kinos, der Musik und der Kultur, die uns 2026 verlassen haben",
-        "en": "The great figures of cinema, music, and culture who left us in 2026",
-        "fr": "Les grandes figures du cinéma, de la musique et de la culture qui nous ont quittés en 2026",
-        "ht": "Gran figi sinema, mizik, ak kilti ki kite nou an 2026"
-      },
-      "title": "Las grandes figuras del cine, la música y la cultura que nos dejaron en 2026",
-      "url": "https://hoy.com.do/vivir/alegria/grandes-figuras-cine-musica-cultura-dejaron-2026_1112684.html",
-      "source": "Hoy",
-      "published": "2026-12-23T17:20:00+00:00"
-    },
-    {
-      "translations": {
         "de": "HGENSA stärkt die medizinischen Leistungen im Vorfeld der Weihnachts- und Neujahrsfeierlichkeiten",
         "en": "HGENSA strengthens medical services ahead of the Christmas and New Year festivities",
         "fr": "HGENSA renforce les services médicaux avant les festivités de Noël et du Nouvel An",
@@ -1848,30 +1969,6 @@
       "url": "https://eltiempo.com.do/en-el-este/hgensa-refuerza-servicios-medicos-ante-las-festividades-de-navidad-y-ano-nuevo/",
       "source": "El Tiempo",
       "published": "2026-12-23T16:51:27+00:00"
-    },
-    {
-      "translations": {
-        "de": "Senasa 2.0: Verzögerung bei der Freilassung von Dr. Ysabel Heredia wird verurteilt",
-        "en": "Senasa 2.0: Delay in the execution of Dr. Ysabel Heredia's release is denounced",
-        "fr": "Senasa 2.0 : Le retard dans l’exécution de la libération du Dr Ysabel Heredia est dénoncé",
-        "ht": "Senasa 2.0: Reta nan egzekisyon lage Doktè Ysabel Heredia denonse"
-      },
-      "title": "Senasa 2.0: Denuncian retraso en la ejecución de libertad de la doctora Ysabel Heredia",
-      "url": "https://hoy.com.do/el-pais/senasa-2-0-denuncian-retraso-ejecucion-libertad-doctora-ysabel-heredia_1112700.html",
-      "source": "Hoy",
-      "published": "2026-12-23T16:45:16+00:00"
-    },
-    {
-      "translations": {
-        "de": "COE entsandt mehr als 50.000 Mitarbeiter für den Weihnachts- und Neujahrsbetrieb",
-        "en": "COE deploys more than 50,000 employees for the Christmas and New Year operation",
-        "fr": "COE déploie plus de 50 000 employés pour les opérations de Noël et du Nouvel An",
-        "ht": "COE deplwaye plis pase 50,000 anplwaye pou operasyon Nwèl ak Nouvèl Ane"
-      },
-      "title": "COE despliega más de 50 mil colaboradores para operativo de Navidad y Año Nuevo",
-      "url": "https://hoy.com.do/el-pais/coe-despliega-50-mil-colaboradores-operativo-navidad-ano-nuevo_1112699.html",
-      "source": "Hoy",
-      "published": "2026-12-23T16:37:18+00:00"
     },
     {
       "translations": {
@@ -1887,66 +1984,6 @@
     },
     {
       "translations": {
-        "de": "Die Dominikanische Republik wird die Bewertung biologisch abbaubarer Kunststoffe durch eine DOCAL-Vereinbarung stärken",
-        "en": "The Dominican Republic will strengthen the evaluation of biodegradable plastics through an INDOCAL agreement",
-        "fr": "La République dominicaine renforcera l’évaluation des plastiques biodégradables via un accord INDOCAL",
-        "ht": "Repiblik Dominikèn pral ranfòse evalyasyon plastik biodégradab atravè yon akò INDOCAL"
-      },
-      "title": "República Dominicana fortalecerá la evaluación de plásticos biodegradables mediante un acuerdo del INDOCAL",
-      "url": "https://hoy.com.do/economia/republica-dominicana-fortalecera-evaluacion-plasticos-biodegradables-mediante-acuerdo-indocal_1112698.html",
-      "source": "Hoy",
-      "published": "2026-12-23T14:58:02+00:00"
-    },
-    {
-      "translations": {
-        "de": "Elías Piña fügt mit der Bereitstellung von zwei Bildungszentren 31 Klassenräume hinzu",
-        "en": "Elías Piña adds 31 classrooms with the delivery of two educational centers",
-        "fr": "Elías Piña ajoute 31 salles de classe avec la mise en place de deux centres éducatifs",
-        "ht": "Elías Piña ajoute 31 sal klas ak de sant edikatif"
-      },
-      "title": "Elías Piña suma 31 aulas con la entrega de dos centros educativos",
-      "url": "https://hoy.com.do/el-pais/provincias/elias-pina-suma-31-aulas-entrega-dos-centros-educativos_1112697.html",
-      "source": "Hoy",
-      "published": "2026-12-23T14:49:38+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die Mautgebühren im ganzen Land sind am 24. und 31. Dezember kostenlos: Fahrpläne und Details",
-        "en": "Tolls across the country will be free on December 24 and 31: schedules and details",
-        "fr": "Les péages seront gratuits à travers le pays les 24 et 31 décembre : horaires et détails",
-        "ht": "Peaj atravè peyi a ap gratis 24 ak 31 Desanm: orè ak detay"
-      },
-      "title": "Peajes de todo el país serán gratis el 24 y el 31 de diciembre: horarios y detalles",
-      "url": "https://hoy.com.do/el-pais/peajes-pais-seran-gratis-24-31-diciembre-horarios-detalles_1112696.html",
-      "source": "Hoy",
-      "published": "2026-12-23T14:46:57+00:00"
-    },
-    {
-      "translations": {
-        "de": "LIDOM wird heute den Re-Entry Draft veranstalten, um die vier Round-Robin-Teams zu stärken",
-        "en": "LIDOM will hold the Re-Entry Draft today to strengthen the four Round Robin teams",
-        "fr": "LIDOM organisera aujourd’hui le repêchage de réintégration pour renforcer les quatre équipes en rond",
-        "ht": "LIDOM pral òganize Re-Entry Draft jodi a pou ranfòse kat ekip Round Robin yo"
-      },
-      "title": "LIDOM celebrará hoy el Draft de Reingreso para reforzar a los cuatro equipos del Round Robin",
-      "url": "https://hoy.com.do/deportes/lidom-celebrara-miercoles-draft-reingreso-reforzar-cuatro-equipos-round-robin_1112695.html",
-      "source": "Hoy",
-      "published": "2026-12-23T14:18:25+00:00"
-    },
-    {
-      "translations": {
-        "de": "Lernen, die Straße durch Spielen zu lesen: Das Kartenspiel, das darauf abzielt, die Verkehrssicherheitsbildung in der Dominikanischen Republik neu zu erfinden",
-        "en": "Learning to read the road by playing: the card game that aims to reinvent road safety education in the Dominican Republic",
-        "fr": "Apprendre à lire la route en jouant : le jeu de cartes qui vise à réinventer l’éducation à la sécurité routière en République dominicaine",
-        "ht": "Aprann li wout la lè w ap jwe: jwèt kat ki vize reenvante edikasyon sekirite wout nan Repiblik Dominikèn"
-      },
-      "title": "Aprender a leer la vía jugando: el juego de cartas que busca reinventar la educación vial en RD",
-      "url": "https://hoy.com.do/vivir/aprender-leer-via-jugando-juego-cartas-busca-reinventar-educacion-vial-rd_1112694.html",
-      "source": "Hoy",
-      "published": "2026-12-23T14:10:52+00:00"
-    },
-    {
-      "translations": {
         "de": "Polizeieinsätze beschlagnahmen mutmaßliche Drogen und 24 beschlagnahmte Motorräder in La Romana",
         "en": "Police operations seize suspected drugs and 24 motorcycles impounded in La Romana",
         "fr": "Des opérations policières saisissent des drogues suspectes et 24 motos saisies à La Romana",
@@ -1956,18 +1993,6 @@
       "url": "https://eltiempo.com.do/en-el-este/operativos-policiales-dejan-decomiso-de-presuntas-drogas-y-24-motocicletas-retenidas-en-la-romana/",
       "source": "El Tiempo",
       "published": "2026-12-23T14:09:33+00:00"
-    },
-    {
-      "translations": {
-        "de": "Was ist in Santiago passiert? Drei Tote, einer Verletzter und drei Flüchtige",
-        "en": "What happened in Santiago? Three dead, one injured, and three fugitives",
-        "fr": "Que s’est-il passé à Santiago ? Trois morts, un blessé et trois fugitifs",
-        "ht": "Kisa ki te pase nan Santiago? Twa mouri, youn blese, ak twa kouri kite kay"
-      },
-      "title": "¿Qué pasó en Santiago? Tres muertos, un herido y tres prófugos",
-      "url": "https://hoy.com.do/el-pais/provincias/paso-santiago-tres-muertes-herido-tres-profugos_1112693.html",
-      "source": "Hoy",
-      "published": "2026-12-23T14:06:45+00:00"
     },
     {
       "translations": {
@@ -2040,54 +2065,6 @@
       "url": "https://eltiempo.com.do/internacionales/bebes-palestinos-mueren-por-falta-de-proteccion-contra-el-frio/",
       "source": "El Tiempo",
       "published": "2026-12-22T21:30:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Gewalt raubt Tausenden Minderjährigen in Lateinamerika und der Karibik die Kindheit",
-        "en": "Violence takes away the childhood of thousands of minors in Latin America and the Caribbean",
-        "fr": "La violence enlève l’enfance de milliers de mineurs en Amérique latine et dans les Caraïbes",
-        "ht": "Vyolans pran timoun dè milye minè nan Amerik Latin ak Karayib la"
-      },
-      "title": "La violencia les arrebata la infancia a miles de menores en América Latina y el Caribe",
-      "url": "https://eltiempo.com.do/variedades/la-violencia-les-arrebata-la-infancia-a-miles-de-menores-en-america-latina-y-el-caribe/",
-      "source": "El Tiempo",
-      "published": "2026-12-22T20:54:11+00:00"
-    },
-    {
-      "translations": {
-        "de": "Regenfälle im Zusammenhang mit El Niño fordern in Ecuador 86 Todesopfer und mehr als 310.000 Menschen betroffen",
-        "en": "Rains associated with El Niño leave 86 dead and more than 310,000 people affected in Ecuador",
-        "fr": "Les pluies liées à El Niño font 86 morts et plus de 310 000 personnes touchées en Équateur",
-        "ht": "Lapli ki asosye ak El Niño kite 86 moun mouri ak plis pase 310,000 moun afekte nan Ekwatè"
-      },
-      "title": "Lluvias asociadas a El Niño dejan 86 muertos y más de 310 mil personas afectadas en Ecuador",
-      "url": "https://eltiempo.com.do/internacionales/lluvias-asociadas-a-el-nino-dejan-86-muertos-y-mas-de-310-mil-personas-afectadas-en-ecuador/",
-      "source": "El Tiempo",
-      "published": "2026-12-22T20:09:01+00:00"
-    },
-    {
-      "translations": {
-        "de": "UCE beteiligt sich an internationaler Forschung zur Immunantwort im Zusammenhang mit Dengue bei Kindern",
-        "en": "UCE participates in international research on the immune response associated with dengue in children",
-        "fr": "L’UCE participe à des recherches internationales sur la réponse immunitaire associée à la dengue chez les enfants",
-        "ht": "UCE patisipe nan rechèch entènasyonal sou repons iminitè ki asosye ak deng lakay timoun"
-      },
-      "title": "La UCE participa en investigación internacional sobre la respuesta inmunológica asociada al dengue en niños",
-      "url": "https://eltiempo.com.do/en-el-este/la-uce-participa-en-investigacion-internacional-sobre-la-respuesta-inmunologica-asociada-al-dengue-en-ninos/",
-      "source": "El Tiempo",
-      "published": "2026-12-22T19:47:38+00:00"
-    },
-    {
-      "translations": {
-        "de": "Gefangen von Ablenkung",
-        "en": "Trapped by distraction",
-        "fr": "Piégé par la distraction",
-        "ht": "Bloke pa distraksyon"
-      },
-      "title": "Atrapados por la distracción",
-      "url": "https://eltiempo.com.do/editorial/atrapados-por-la-distraccion/",
-      "source": "El Tiempo",
-      "published": "2026-12-22T18:38:25+00:00"
     }
   ]
 }
