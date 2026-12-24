@@ -1,8 +1,10 @@
 {
-  "updated": "2026-12-24T03:15:31.874577+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-24T10:33:40.492789+00:00",
+  "sources_checked": 5,
   "sources_configured": 9,
   "failed_feeds": [
+    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
+    "https://ayuntamientohiguey.gob.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -44,7 +46,7 @@
         "start_date": "2026-12-19",
         "end_date": "2026-12-25",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-24T03:15:31.874577+00:00"
+        "checked": "2026-12-24T10:33:40.492789+00:00"
       }
     ],
     "schedules": [],
@@ -52,6 +54,10 @@
       {
         "source": "EDENORTE",
         "error": "ValueError"
+      },
+      {
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-25-diciembre-2026/",
+        "error": "NoRecognizedCircuitRows"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-24-diciembre-2026/",
@@ -64,12 +70,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-22-diciembre-2026/",
         "error": "NoRecognizedCircuitRows"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-21-diciembre-2026/",
-        "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-24T03:15:31.874577+00:00"
+    "checked": "2026-12-24T10:33:40.492789+00:00"
   }
 }
