@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-24T03:15:55.395376+00:00",
+  "checked": "2026-12-25T10:33:42.191417+00:00",
   "policy": "Candidate validation only; no production import or reuse-rights clearance.",
   "results": [
     {
@@ -26,18 +26,18 @@
       "source": "Diario Altagraciano",
       "region": "Higüey / La Altagracia",
       "url": "https://diarioaltagraciano.com/feed/",
-      "status": "candidate_xml_verified",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "entries_sampled": 10,
-      "recent_72h": 4,
-      "https_links": 10
+      "status": "not_verified",
+      "error": "HTTPError: HTTP Error 415: Unsupported Media Type"
     },
     {
       "source": "FP Noticias",
       "region": "Higüey / La Altagracia",
       "url": "https://fernandoplaceres.com/category/higuey/feed/",
-      "status": "not_verified",
-      "error": "ValueError: No recently dated articles in sampled feed"
+      "status": "candidate_xml_verified",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "entries_sampled": 10,
+      "recent_72h": 2,
+      "https_links": 10
     }
   ]
 }
