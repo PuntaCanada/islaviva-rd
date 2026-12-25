@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-25T10:33:15.910676+00:00",
+  "updated": "2026-12-25T17:46:34.886349+00:00",
   "sources_checked": 6,
   "sources_configured": 9,
   "failed_feeds": [
-    "https://ayuntamientohiguey.gob.do/feed/",
+    "https://ayuntamientohiguey.gob.do/category/noticias/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -21,20 +21,6 @@
       "status": "published_unverified",
       "resolved_feed_url": "https://edenorte.com.do/feed/",
       "feed_url": "https://edenorte.com.do/feed/"
-    },
-    {
-      "kind": "power",
-      "title": "EDEEste fortalece el servicio eléctrico en Higüey con la puesta en servicio de un nuevo circuito.",
-      "preview": "La nueva infraestructura beneficia a 7,585 clientes, elimina las condiciones de congestión del circuito HI3804 y fortalece la capacidad y confiabilidad de la red eléctrica del municipio",
-      "url": "https://edeeste.com.do/edeeste-fortalece-el-servicio-electrico-en-higuey-con-la-puesta-en-servicio-de-un-nuevo-circuito/",
-      "source": "EDEEste",
-      "published": "2026-12-18T14:03:14+00:00",
-      "regions": [
-        "Higüey"
-      ],
-      "status": "published_unverified",
-      "resolved_feed_url": "https://edeeste.com.do/feed/",
-      "feed_url": "https://edeeste.com.do/feed/"
     }
   ],
   "power_plans": {
@@ -45,7 +31,7 @@
         "start_date": "2026-12-19",
         "end_date": "2026-12-25",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-25T10:33:15.910676+00:00"
+        "checked": "2026-12-25T17:46:34.886349+00:00"
       }
     ],
     "schedules": [],
@@ -71,6 +57,6 @@
         "error": "NoRecognizedCircuitRows"
       }
     ],
-    "checked": "2026-12-25T10:33:15.910676+00:00"
+    "checked": "2026-12-25T17:46:34.886349+00:00"
   }
 }
