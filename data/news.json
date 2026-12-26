@@ -1,36 +1,32 @@
 {
-  "updated": "2026-12-26T03:00:19.859544+00:00",
+  "updated": "2026-12-26T09:58:57.022162+00:00",
   "source_status": "ok",
   "source_diagnostics": {
     "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
-      "AlMomento": 13,
+      "AlMomento": 20,
       "Bávaro Digital": 1,
-      "Diario Libre": 13,
+      "Diario 55": 1,
+      "Diario Libre": 9,
       "Diario Norte RD": 4,
-      "El Día": 11,
-      "El Tiempo": 2,
-      "Hoy": 15,
-      "Noticia.do": 4,
-      "Noticias SIN": 9
+      "El Día": 7,
+      "Hoy": 21,
+      "Noticia.do": 3,
+      "Noticias SIN": 6
     },
-    "with_image_url": 28,
-    "with_region": 4,
+    "with_image_url": 27,
+    "with_region": 2,
     "by_region": {
-      "Higüey": 1,
-      "La Romana": 1,
       "Punta Cana": 1,
       "Santo Domingo": 2
     },
     "regional_publishers": {
       "Bávaro Digital": 1,
-      "El Tiempo": 1,
-      "Hoy": 1,
       "Noticias SIN": 1
     },
     "feeds_reachable": 18,
-    "feeds_with_fresh_headlines": 11
+    "feeds_with_fresh_headlines": 4
   },
   "failed_feeds": [],
   "feed_details": [
@@ -39,27 +35,27 @@
       "url": "https://www.diariolibre.com/rss/portada.xml",
       "usable_items": 30,
       "newest_published": "2026-12-25T21:10:00+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/actualidad.xml",
       "usable_items": 30,
       "newest_published": "2026-12-25T21:10:00+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/economia.xml",
-      "usable_items": 15,
+      "usable_items": 14,
       "newest_published": "2026-12-25T21:10:00+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/deportes.xml",
       "usable_items": 25,
-      "newest_published": "2026-12-25T21:00:00+00:00",
+      "newest_published": "2026-12-26T01:00:00+00:00",
       "status": "delayed"
     },
     {
@@ -67,7 +63,7 @@
       "url": "https://www.diariolibre.com/rss/politica.xml",
       "usable_items": 2,
       "newest_published": "2026-12-25T21:10:00+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
@@ -79,7 +75,7 @@
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/planeta.xml",
-      "usable_items": 9,
+      "usable_items": 8,
       "newest_published": "2026-12-25T17:16:00+00:00",
       "status": "delayed"
     },
@@ -88,27 +84,27 @@
       "url": "https://www.diariolibre.com/rss/revista.xml",
       "usable_items": 30,
       "newest_published": "2026-12-25T22:18:00+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Hoy",
       "url": "https://hoy.com.do/rss/home.xml",
-      "usable_items": 32,
-      "newest_published": "2026-12-26T02:35:00+00:00",
+      "usable_items": 31,
+      "newest_published": "2026-12-26T07:50:00+00:00",
       "status": "fresh"
     },
     {
       "source": "El Día",
       "url": "https://eldia.com.do/feed/",
       "usable_items": 15,
-      "newest_published": "2026-12-26T00:05:59+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-26T03:40:05+00:00",
+      "status": "delayed"
     },
     {
       "source": "AlMomento",
       "url": "https://almomento.net/feed/",
       "usable_items": 20,
-      "newest_published": "2026-12-26T01:00:28+00:00",
+      "newest_published": "2026-12-26T09:00:32+00:00",
       "status": "fresh"
     },
     {
@@ -116,7 +112,7 @@
       "url": "https://noticiassin.com/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-26T00:30:00+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Punta Cana Post",
@@ -136,43 +132,354 @@
       "source": "Bávaro Digital",
       "url": "https://bavarodigital.net/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-25T19:36:20+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-26T09:50:44+00:00",
+      "status": "fresh"
     },
     {
       "source": "Diario 55",
       "url": "https://diario55.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-25T17:43:07+00:00",
-      "status": "delayed"
+      "newest_published": "2026-12-26T04:54:49+00:00",
+      "status": "fresh"
     },
     {
       "source": "Noticia.do",
       "url": "https://noticia.do/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-26T02:29:07+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Norte RD",
       "url": "https://diarionorterd.com/feed/",
       "usable_items": 6,
       "newest_published": "2026-12-26T01:12:53+00:00",
-      "status": "fresh"
+      "status": "delayed"
     }
   ],
-  "last_attempt": "2026-12-26T03:00:19.859544+00:00",
+  "last_attempt": "2026-12-26T09:58:57.022162+00:00",
   "items": [
     {
-      "title": "Cómo las autocracias petroleras buscan debilitar a las democracias en Occidente",
-      "url": "https://hoy.com.do/el-mundo/autocracias-petroleras-buscan-debilitar-democracias-occidente_1112831.html",
+      "title": "Haitiano mató a su pareja en Bávaro y fue apresado en Santo Domingo cuando intentaba huir hacia Haití",
+      "url": "https://bavarodigital.net/haitiano-mato-a-su-pareja-en-bavaro-y-fue-apresado-en-santo-domingo-cuando-intentaba-huir-hacia-haiti/",
+      "source": "Bávaro Digital",
+      "category": "Regionales",
+      "regions": [
+        "Punta Cana",
+        "Santo Domingo"
+      ],
+      "preview": "BÁVARO, LA ALTAGRACIA.– Una joven haitiana de apenas 20 años de edad perdió la vida tras recibir múltiples heridas de arma blanca presuntamente ocasionadas por su…",
+      "image": "",
+      "published": "2026-12-26T09:50:44+00:00"
+    },
+    {
+      "title": "Proyecto de Ley Mirabal: innecesario e inconstitucional",
+      "url": "https://almomento.net/proyecto-de-ley-mirabal-innecesario-e-inconstitucional/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El feminismo es el principio de igualdad de derechos entre mujeres y hombres. Procura igualdad efectiva en la vida cotidiana, la ley y la cultura. Igualdad de…",
+      "image": "",
+      "published": "2026-12-26T09:00:32+00:00"
+    },
+    {
+      "title": "Omar Fernández cuestiona situación del país en Navidad",
+      "url": "https://almomento.net/omar-fernandez-cuestiona-situacion-del-pais-en-navidad/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El senador del Distrito Nacional, Omar Fernández, señaló los apagones, el alto costo de la vida y la inseguridad ciudadana entre las dificultades…",
+      "image": "",
+      "published": "2026-12-26T09:00:23+00:00"
+    },
+    {
+      "title": "Gonzalo Castillo apuesta al retorno del PLD en 2028",
+      "url": "https://almomento.net/gonzalo-castillo-apuesta-al-retorno-del-pld-en-2028/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El dirigente del Partido de la Liberación Dominicana (PLD), Gonzalo Castillo, expresó su confianza en que esa organización volverá al Gobierno en…",
+      "image": "",
+      "published": "2026-12-26T08:00:36+00:00"
+    },
+    {
+      "title": "EE.UU pretende acabar con el ejemplo cubano",
+      "url": "https://almomento.net/ee-uu-pretende-acabar-con-el-ejemplo-cubano/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Cuba no es un país grande, de un inmenso territorio, ni de grandes recursos naturales, con una población desbordante. ¿Por qué entonces mantener una política de…",
+      "image": "",
+      "published": "2026-12-26T08:00:30+00:00"
+    },
+    {
+      "title": "Apuntes: balance salud 2026",
+      "url": "https://hoy.com.do/opinion/apuntes-balance-salud-2026_1112836.html",
       "source": "Hoy",
       "category": "Actualidad",
       "regions": [],
-      "preview": "Para muchos totalitarismos debilitar a las democracias es un objetivo de política exterior. Rusia, Irán y Venezuela cuentan con un arma adicional: usan su renta…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/25/6b2e8c260e5be.jpeg",
-      "published": "2026-12-26T02:35:00+00:00",
+      "preview": "Valoramos los esfuerzos por fortalecer la red pública, ampliando la infraestructura hospitalaria y los centros de atención primaria",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/09/26/6ab7fa0d5a022.png",
+      "published": "2026-12-26T07:50:00+00:00",
       "translations": {}
+    },
+    {
+      "title": "Hay que identificar los mojones",
+      "url": "https://almomento.net/hay-que-identificar-los-mojones/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La frontera entre la República Dominicana y Haití no es una línea abstracta ni una noción política difusa, sino un trazado físico, jurídico y geográfico definido…",
+      "image": "",
+      "published": "2026-12-26T07:00:38+00:00"
+    },
+    {
+      "title": "Dos legados musicales entrelazados, ADM y CEMM",
+      "url": "https://hoy.com.do/opinion/dos-legados-musicales-entrelazados-adm-cemm_1112840.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La Academia Dominicana de Música fue fundada en el año 1976 por Edith Hernández De Windt y Milagros Beras Dalmasí",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/25/6b2ea2fc2fe9b.jpeg",
+      "published": "2026-12-26T06:10:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "BRAIN ROT: cuando el exceso de contenido digital amenaza nuestra capacidad de pensar",
+      "url": "https://hoy.com.do/vivir/brain-rot-exceso-contenido-digital-amenaza-nuestra-capacidad-pensar_1112825.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Superar esta tendencia no implica abandonar la tecnología, sino aprender a utilizarla con criterio.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/25/6b2e77f11e8cf.jpeg",
+      "published": "2026-12-26T06:10:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "La verdadera amenaza del cooperativismo: falta de unidad de sus dirigentes",
+      "url": "https://almomento.net/la-verdadera-amenaza-del-cooperativismo-falta-de-unidad-de-sus-dirigentes/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Por CLAUDIO RAMIREZ Durante décadas, el movimiento cooperativo ha señalado al sistema financiero tradicional, a la banca comercial y a las presiones del mercado…",
+      "image": "",
+      "published": "2026-12-26T06:00:17+00:00"
+    },
+    {
+      "title": "Comienza este domingo Round Robin del beisbol dominicano",
+      "url": "https://almomento.net/comienza-este-domingo-round-robin-del-beisbol-dominicano/",
+      "source": "AlMomento",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La emoción de la pelota invernal dominicana entra en su etapa decisiva este domingo, con el inicio del Round Robin de la temporada 2026-2027, en el…",
+      "image": "",
+      "published": "2026-12-26T06:00:10+00:00"
+    },
+    {
+      "title": "Colombia superó la primera prueba tras el terremoto, pero aún no llega a quienes más perdieron",
+      "url": "https://hoy.com.do/el-mundo/colombia-supero-primera-prueba-terremoto-aun-llega-quienes-perdieron_1112854.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La segunda prueba es más difícil y consiste en llegar a quienes más perdieron. Aquí las cifras son menos alentadoras.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/08/13/6a7db570c5471.png",
+      "published": "2026-12-26T05:55:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "«Navidad para Ti» convierte el Malecón en gran fiesta familiar",
+      "url": "https://almomento.net/navidad-para-ti-convierte-el-malecon-en-gran-fiesta-familiar/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El Malecón Deportivo de Santo Domingo se convirtió el domingo 20 de diciembre en escenario de una gran celebración navideña con la llegada de…",
+      "image": "",
+      "published": "2026-12-26T05:30:35+00:00"
+    },
+    {
+      "title": "¿Cómo saber si es una indigestión o algo más grave?",
+      "url": "https://hoy.com.do/vivir/nutricion/indigestion-grave_1112363.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La gastroenteróloga indicó que, si las molestias no mejoran durante las primeras 24 a 48 horas, se debe buscar orientación médica",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/18/6b25e68ec1481.jpeg",
+      "published": "2026-12-26T05:25:00+00:00",
+      "translations": {}
+    },
+    {
+      "translations": {},
+      "title": "¿Cómo eliminar el olor a comida y grasa de la casa después de las celebraciones?",
+      "url": "https://hoy.com.do/vivir/eliminar-olor-comida-grasa-casa-despues-celebraciones_1112528.html",
+      "source": "Hoy",
+      "published": "2026-12-26T05:20:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "Obesidad: por qué preservar músculo es clave al perder peso",
+      "url": "https://hoy.com.do/vivir/obesidad-preservar-musculo-clave-perder-peso_1112826.html",
+      "source": "Hoy",
+      "published": "2026-12-26T05:15:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "El regalo del gobierno del PRM para navidad (OPINION)",
+      "url": "https://almomento.net/el-regalo-del-gobierno-del-prm-para-navidad-opinion/",
+      "source": "AlMomento",
+      "category": "Política",
+      "regions": [],
+      "preview": "Termina el 2026, y como siempre, en diciembre celebramos la tradición cristiana de la navidad; eso sucede en todo el mundo del calendario gregoriano, el cual fue…",
+      "image": "",
+      "published": "2026-12-26T05:00:55+00:00"
+    },
+    {
+      "title": "Locutores celebran Navidad con gran fiesta de confraternidad",
+      "url": "https://almomento.net/locutores-celebran-navidad-con-gran-fiesta-de-confraternidad/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El Círculo de Locutores Dominicanos (CLD) celebró su tradicional fiesta de Navidad con una concurrida actividad en el Salón Restauración del…",
+      "image": "",
+      "published": "2026-12-26T05:00:49+00:00"
+    },
+    {
+      "title": "Anthony García conquista la cuarta parada Tour Canita Golf",
+      "url": "https://almomento.net/anthony-garcia-conquista-la-cuarta-parada-tour-canita-golf/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "LA ROMANA.– El golfista profesional Anthony García se proclamó campeón de la cuarta parada del Tour Canita Mastercard Banreservas, correspondiente a la temporada…",
+      "image": "",
+      "published": "2026-12-26T05:00:48+00:00"
+    },
+    {
+      "title": "Canasta familiar: agonia de clase media y sepultura de pobres (OPINION)",
+      "url": "https://almomento.net/canasta-familiar-agonia-de-clase-media-y-sepultura-de-pobres-opinion/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Por Marcelino Lara La canasta familiar es un concepto económico que contiene el costo promedio de los bienes y servicios que consume una familia dominicana. Para…",
+      "image": "",
+      "published": "2026-12-26T05:00:44+00:00"
+    },
+    {
+      "title": "La «Brisita de Navidad» no llega a los más necesitados (OPINION)",
+      "url": "https://almomento.net/la-brisita-de-navidad-no-llega-a-los-mas-necesitados-opinion/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Desde la época del Imperio Romano hasta nuestros días, casi en todos los gobiernos populistas, sobre todo, los que utilizan el clientelismo y el paternalismo para…",
+      "image": "",
+      "published": "2026-12-26T05:00:43+00:00"
+    },
+    {
+      "title": "Llaman reforzar la prevención de enfermedades infantiles RD",
+      "url": "https://almomento.net/llaman-reforzar-la-prevencion-de-enfermedades-infantiles-rd/",
+      "source": "AlMomento",
+      "category": "Salud",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La Sociedad Dominicana de Pediatras Neumólogos (SDPN) exhortó a las familias dominicanas a reforzar las medidas de prevención durante las…",
+      "image": "",
+      "published": "2026-12-26T05:00:42+00:00"
+    },
+    {
+      "title": "Ivan Gakhov y Sofia Johnson ganan torneos M25 y W50 Tenis",
+      "url": "https://almomento.net/ivan-gakhov-y-sofia-johnson-ganan-torneos-m25-y-w50-tenis/",
+      "source": "AlMomento",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "PUNTA CANA.– El ruso Ivan Gakhov y la británica Sofia Johnson se proclamaron campeones de los torneos M25 y W50 Punta Cana, respectivamente, correspondientes al ITF…",
+      "image": "",
+      "published": "2026-12-26T05:00:40+00:00"
+    },
+    {
+      "title": "Región Este mantiene dominio Campeonato U23 de Pesas 2026",
+      "url": "https://almomento.net/region-este-mantiene-dominio-campeonato-u23-de-pesas-2026/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La selección de la Región Este ratificó su supremacía en el levantamiento de pesas dominicano al conquistar el Campeonato Nacional U23, tras…",
+      "image": "",
+      "published": "2026-12-26T05:00:35+00:00"
+    },
+    {
+      "title": "LeBron James y sus múltiples récords en el Día de Navidad",
+      "url": "https://almomento.net/lebron-james-y-sus-multiples-records-en-el-dia-de-navidad/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "NUEVA YORK.– LeBron James continúa ampliando su legado en la NBA y mantiene una relación especial con los partidos del Día de Navidad, una de las fechas más…",
+      "image": "",
+      "published": "2026-12-26T05:00:18+00:00"
+    },
+    {
+      "title": "Las víctimas y la lucha contra la impunidad",
+      "url": "https://almomento.net/las-victimas-y-la-lucha-contra-la-impunidad-2/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Por Rommel Santos Diaz El sistema penal internacional establecido por la Corte Penal Internacional reconoce la importancia del papel de las víctimas en la lucha…",
+      "image": "",
+      "published": "2026-12-26T05:00:09+00:00"
+    },
+    {
+      "title": "Sorteando la otra rifa",
+      "url": "https://diario55.com/sorteando-la-otra-rifa/",
+      "source": "Diario 55",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "La vecina lleva de un lado al otro un pavo abrazado a su pecho. Lo estaba rifando. Vendía los números en el vecindario, una práctica común. La familia, el club o el…",
+      "image": "",
+      "published": "2026-12-26T04:54:49+00:00"
+    },
+    {
+      "title": "La economía dominicana: el balance de 2026",
+      "url": "https://hoy.com.do/opinion/economia-dominicana-balance-2026_1112835.html",
+      "source": "Hoy",
+      "category": "Economía",
+      "regions": [],
+      "preview": "Pero no todos los sectores muestran el mismo dinamismo.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/04/08/69d6ed9df250b.jpeg",
+      "published": "2026-12-26T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Abinader considera 2027 tendrá grandes retos; confía apoyo PRM",
+      "url": "https://almomento.net/abinader-considera-el-2027-sera-de-retos-y-confia-apoyo-de-prm/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El presidente de la República y del Partido Revolucionario Moderno (PRM), Luis Abinader, afirmó que el año 2027 estará cargado de desafíos y expresó…",
+      "image": "",
+      "published": "2026-12-26T03:59:28+00:00"
+    },
+    {
+      "title": "Tiempo en familia en Navidad: LeBron y Bronny James se marcan mutuamente en otro hito de la NBA",
+      "url": "https://eldia.com.do/tiempo-en-familia-en-navidad-lebron-y-bronny-james-se-marcan-mutuamente-en-otro-hito-de-la-nba/",
+      "source": "El Día",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Nadie ha pasado tiempo en familia en Navidad como lo hicieron LeBron y Bronny James el viernes. Padre e hijo…",
+      "image": "",
+      "published": "2026-12-26T03:40:05+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Cómo las autocracias petroleras buscan debilitar a las democracias en Occidente",
+      "url": "https://hoy.com.do/el-mundo/autocracias-petroleras-buscan-debilitar-democracias-occidente_1112831.html",
+      "source": "Hoy",
+      "published": "2026-12-26T02:35:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
     },
     {
       "title": "Operación Rompeolas: dictan 18 meses de prisión preventiva a otros 15 imputados.",
@@ -248,14 +555,14 @@
       "published": "2026-12-26T01:02:40+00:00"
     },
     {
-      "title": "Abinader considera 2027 tendrá grandes retos; confía apoyo PRM",
-      "url": "https://almomento.net/abinader-considera-el-2027-sera-de-retos-y-confia-apoyo-de-prm/",
-      "source": "AlMomento",
-      "category": "Actualidad",
+      "title": "Towns sacrificará US1$56 millones para hacer a Knicks más competitivos",
+      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/26/towns-sacrificara-us156-millones-para-hacer-a-knicks-mas-competitivos/3758719",
+      "source": "Diario Libre",
+      "category": "Deportes",
       "regions": [],
-      "preview": "SANTO DOMINGO.– El presidente de la República y del Partido Revolucionario Moderno (PRM), Luis Abinader, afirmó que el año 2027 estará cargado de desafíos y expresó…",
-      "image": "",
-      "published": "2026-12-26T01:00:28+00:00"
+      "preview": "En medio de una de las temporadas más productivas de su carrera y con apenas unos meses de distancia del título que rompió una sequía de 53 años en Nueva York…",
+      "image": "https://resources.diariolibre.com/images/2026/12/25/towns-sacrificara-us156-millones-para-hacer-a-knicks-mas-competitivos-1a1e0938-focus-0-0-400-300.jpg",
+      "published": "2026-12-26T01:00:00+00:00"
     },
     {
       "title": "Dos hombres mueren tras impactar yipeta contra un árbol en Dajabón",
@@ -388,6 +695,26 @@
       "published": "2026-12-25T23:00:00+00:00"
     },
     {
+      "title": "LeBron amarga la Navidad a los Lakers en su regreso a California",
+      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/lebron-amarga-la-navidad-a-los-lakers-en-su-regreso-a-california/3758784",
+      "source": "Diario Libre",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "LeBron James amargó este viernes la Navidad a Los Angeles Lakers con la camiseta de los Philadelphia 76ers y aprovechó la ausencia por lesión de Luka Doncic para…",
+      "image": "https://resources.diariolibre.com/images/2026/12/26/lebron-amarga-la-navidad-a-los-lakers-en-su-regreso-a-california-26268b85-focus-0-0-400-300.jpg",
+      "published": "2026-12-25T22:47:00+00:00"
+    },
+    {
+      "title": "\"Uno ni siquiera sueña con algo así\": LeBron sobre enfrentar a hijo",
+      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo/3758779",
+      "source": "Diario Libre",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA, cuando ambos coincidieron…",
+      "image": "https://resources.diariolibre.com/images/2026/12/26/uno-ni-siquiera-suena-con-algo-asi-lebron-sobre-enfrentar-a-hijo-e6e4bb39-focus-min0.06-0.51-400-300.jpg",
+      "published": "2026-12-25T22:35:00+00:00"
+    },
+    {
       "title": "Denuncian presuntos maltratos y destrucción de motocicletas por agentes de Migración en Espaillat",
       "url": "https://hoy.com.do/el-pais/provincias/denuncian-presuntos-maltratos-destruccion-motocicletas-agentes-migracion-espaillat_1112858.html",
       "source": "Hoy",
@@ -430,26 +757,6 @@
       "published": "2026-12-25T22:08:49+00:00"
     },
     {
-      "title": "Pedirán acciones legales por 5 menores intoxicados por alcohol",
-      "url": "https://almomento.net/pedira-acciones-judiciales-por-intoxicacion-alcoholica-menores/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO. – El Centro de Operaciones de Emergencias (COE) anunció hoy que solicitará acciones judiciales por la intoxicación alcohólica de cinco menores…",
-      "image": "",
-      "published": "2026-12-25T22:00:44+00:00"
-    },
-    {
-      "title": "Catalina resalta la unión y la solidaridad en época de Navidad",
-      "url": "https://almomento.net/catalina-resalta-la-union-y-la-solidaridad-en-epoca-de-navidad/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "LONDRES.– La princesa de Gales, Catalina, destacó la importancia de los vínculos humanos, la amabilidad y el acompañamiento durante las festividades navideñas, al…",
-      "image": "",
-      "published": "2026-12-25T22:00:03+00:00"
-    },
-    {
       "title": "El espíritu navideño empapa el regreso de LeBron a Los Ángeles para el duelo contra Lakers",
       "url": "https://noticiassin.com/deportes/baloncesto/2026/12/25/el-regreso-de-lebron-a-los-angeles-se-tine-de-espiritu-navideno-2195802/",
       "source": "Noticias SIN",
@@ -469,27 +776,6 @@
       "image": "",
       "published": "2026-12-25T21:51:38+00:00",
       "translations": {}
-    },
-    {
-      "translations": {},
-      "title": "Una muerte que obliga a revisar la libertad condicional",
-      "url": "https://eldia.com.do/una-muerte-que-obliga-a-revisar-la-libertad-condicional-2/",
-      "source": "El Día",
-      "published": "2026-12-25T21:51:38+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "Suben 73 muertos y 71 heridos por alud lodo y rocas en Perú",
-      "url": "https://almomento.net/suben-73-muertos-y-71-heridos-por-alud-de-lodo-y-rocas-en-peru/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "LIMA.- El número de fallecidos por el alud de lodo y rocas que cayó el lunes sobre una carretera del sur de los Andes peruanos aumentó a 73, mientras que otras 71…",
-      "image": "",
-      "published": "2026-12-25T21:49:26+00:00"
     },
     {
       "title": "Difunden video de buque de guerra estadounidense frente a las costas de Cuba",
@@ -586,16 +872,6 @@
       "published": "2026-12-25T21:11:00+00:00"
     },
     {
-      "title": "Vladímir Putin envió mensaje por la Navidad a Donald Trump",
-      "url": "https://almomento.net/vladimir-putin-envio-mensaje-por-la-navidad-a-donald-trump/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "MOSCÚ.– El presidente de Rusia, Vladímir Putin, envió un mensaje de felicitación por la Navidad a su homólogo estadounidense, Donald Trump, informó este viernes el…",
-      "image": "",
-      "published": "2026-12-25T21:10:31+00:00"
-    },
-    {
       "title": "Luis Abinader otorga 5,000 pensiones solidarias en diciembre",
       "url": "https://www.diariolibre.com/politica/gobierno/2026/12/25/luis-abinader-otorga-5000-pensiones-solidarias-en-diciembre/3758650",
       "source": "Diario Libre",
@@ -634,574 +910,64 @@
       "preview": "Para los dominicanos que disfrutan de un trago social o digestivo, la mesa familiar estaría incompleta sin una botella de vino que acompañe el almuerzo o la cena en…",
       "image": "https://resources.diariolibre.com/images/2026/10/29/imagen-cervezas-64b5752b-focus-0-0-400-300.jpg",
       "published": "2026-12-25T21:10:00+00:00"
-    },
-    {
-      "title": "El Ártico es la nueva zona de cooperación entre Rusia y EEUU",
-      "url": "https://almomento.net/el-artico-es-la-nueva-zona-de-cooperacion-entre-rusia-y-eeuu/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Una de las regiones más inhóspitas y codiciadas del planeta, el Ártico, podría convertirse en un nuevo escenario de cooperación entre Rusia y Estados Unidos, debido…",
-      "image": "",
-      "published": "2026-12-25T21:02:16+00:00"
-    },
-    {
-      "title": "Serie “Emily in Paris” llega a su fin con sexta temporada",
-      "url": "https://almomento.net/serie-emily-in-paris-llega-a-su-conclusion-con-sexta-temporada/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "MADRID, España. – La serie Emily in Paris, protagonizada por Lily Collins, dice adiós a la televisión con una sexta temporada que lleva su historia por París…",
-      "image": "",
-      "published": "2026-12-25T21:00:31+00:00"
-    },
-    {
-      "title": "Redes sociales: ¿Es la decencia un estigma?",
-      "url": "https://www.diariolibre.com/opinion/agora/2026/12/25/redes-sociales-es-la-decencia-un-estigma/3758695",
-      "source": "Diario Libre",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Retórico y paradójico, este es un grito de alarma que brota de lo más profundo de mi alma, una pregunta lanzada a voz en cuello que refleja una sensación de…",
-      "image": "https://resources.diariolibre.com/images/2026/12/25/group-diverse-men-using-mobile-phone-social-media-internet-concept-copy-c9340130-focus-0-0-400-300.jpg",
-      "published": "2026-12-25T21:00:00+00:00"
-    },
-    {
-      "title": "LeBron James y su hijo Bronny James en la NBA",
-      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/25/lebron-james-y-su-hijo-bronny-james-en-la-nba/3758751",
-      "source": "Diario Libre",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "LeBron James y su hijo Bronny James se convirtieron este viernes en el primer dúo padre-hijo en enfrentarse en un partido de la NBA, cuando ambos coincidieron…",
-      "image": "https://resources.diariolibre.com/images/2026/12/26/lebron-james-y-su-hijo-bronny-james-en-la-nba-6db5fd58-focus-min0.04-0.23-400-300.png",
-      "published": "2026-12-25T21:00:00+00:00"
-    },
-    {
-      "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-      "url": "https://eldia.com.do/china-advierte-de-un-caos-economico-mundial-por-la-ley-estadounidense-sobre-chips/",
-      "source": "El Día",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. China ha advertido que los nuevos controles estadounidenses sobre las exportaciones de chips provocarán \"una…",
-      "image": "",
-      "published": "2026-12-25T20:59:27+00:00",
-      "translations": {}
-    },
-    {
-      "title": "¿Cómo beneficia a todos jugar en Navidad?",
-      "url": "https://www.diariolibre.com/revista/buena-vida/2026/12/25/como-beneficia-a-todos-jugar-en-navidad/3758648",
-      "source": "Diario Libre",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "Durante la mecánica navideña, los niños se entusiasman, los adultos organizan la partida y los abuelos, en ocasiones, se quedan mirando. Quizás pensemos que las…",
-      "image": "https://resources.diariolibre.com/images/2026/12/25/como-beneficia-a-todos-jugar-en-navidad-601f8771-focus-0-0-400-300.jpg",
-      "published": "2026-12-25T20:49:00+00:00"
-    },
-    {
-      "title": "Japón se rearma con la mira en China, Rusia y Corea del Norte",
-      "url": "https://almomento.net/japon-acelera-rearme-militar-y-sumaria-submarinos-de-propulsion-nuclear/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "TOKIO.– Japón acelera su transformación militar y coloca a China, Rusia y Corea del Norte en el centro de sus preocupaciones estratégicas, en medio de las…",
-      "image": "",
-      "published": "2026-12-25T20:30:50+00:00"
-    },
-    {
-      "title": "Barbero brasileño crea prótesis capilares gratuitas para más de 200 niños",
-      "url": "https://eltiempo.com.do/variedades/barbero-brasileno-crea-protesis-capilares-gratuitas-para-mas-de-200-ninos/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta Cana. Un barbero brasileño ha beneficiado a más de 200 niños mediante la elaboración... La entrada Barbero brasileño crea prótesis capilares gratuitas para…",
-      "image": "",
-      "published": "2026-12-25T20:30:00+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Buscan a joven desaparecido tras lanzarse al río Ozama en Santo Domingo Este",
-      "url": "https://hoy.com.do/el-pais/buscan-joven-desaparecido-lanzarse-rio-ozama-santo-domingo_1112851.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [
-        "Santo Domingo"
-      ],
-      "preview": "La Defensa Civil indicó que sus equipos continúan en el lugar realizando las labores de búsqueda.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2ecec510e43.r_d.309-412-19417.png",
-      "published": "2026-12-25T20:18:33+00:00",
-      "translations": {}
-    },
-    {
-      "title": "El comando Europeo de EE UU confirma que tregua entre Rusia y Ucrania se cumple",
-      "url": "https://noticiassin.com/estados-unidos/2026/12/25/eucom-confirma-que-el-alto-el-fuego-entre-rusia-y-ucrania-se-mantiene-2195785/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "EUCOM confirma que el alto el fuego entre Rusia y Ucrania se mantiene y no hubo ataques importantes en 24 horas.",
-      "image": "",
-      "published": "2026-12-25T20:15:48+00:00"
-    },
-    {
-      "title": "Hipólito no descarta una alianza entre PRM y PLD para el 2028",
-      "url": "https://almomento.net/hipolito-mejia-no-descarta-alianza-entre-prm-y-pld-para-el-2028/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- El expresidente Hipólito Mejía no descartó la posibilidad de una alianza electoral entre los partidos Revolucionario Moderno (PRM) y de la…",
-      "image": "",
-      "published": "2026-12-25T20:15:06+00:00"
-    },
-    {
-      "title": "Explosiones en Kiev tras tregua entre Ucrania y Rusia",
-      "url": "https://www.diariolibre.com/mundo/europa/2026/12/25/explosiones-en-kiev-tras-tregua-entre-ucrania-y-rusia/3758735",
-      "source": "Diario Libre",
-      "category": "Mundo",
-      "regions": [],
-      "preview": "Fuertes explosiones se escucharon en la capital de Ucrania la noche del viernes al sábado tras una alerta por misiles rusos, poco después del fin del alto el fuego…",
-      "image": "https://resources.diariolibre.com/images/2026/12/26/explosiones-en-kiev-tras-tregua-entre-ucrania-y-rusia-98954ce6-focus-0-0-400-300.jpg",
-      "published": "2026-12-25T20:10:00+00:00"
-    },
-    {
-      "title": "Refuerzan labores de limpieza tras celebraciones navideñas en Higüey",
-      "url": "https://eltiempo.com.do/en-el-este/refuerzan-labores-de-limpieza-tras-celebraciones-navidenas-en-higuey/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [
-        "Higüey"
-      ],
-      "preview": "Higüey. La Alcaldía de Higüey mantiene desplegado al personal del Departamento de Saneamiento Ambiental en... La entrada Refuerzan labores de limpieza tras…",
-      "image": "",
-      "published": "2026-12-25T20:03:22+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Justicia Social llama a celebrar Navidad en unión y solidaridad",
-      "url": "https://almomento.net/justicia-social-llama-a-celebrar-la-navidad-con-union-y-solidaridad/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.- El partido Justicia Social (JS) exhortó a la población dominicana a celebrar la Navidad con unión familiar, esperanza y solidaridad. Asimismo, llamó…",
-      "image": "",
-      "published": "2026-12-25T20:00:38+00:00"
-    },
-    {
-      "title": "Cuba despide a Pedro Chávez, una de las grandes figuras de su béisbol",
-      "url": "https://noticiassin.com/mundo/cuba/2026/12/25/cuba-despide-a-pedro-chavez-leyenda-del-beisbol-nacional-2195778/",
-      "source": "Noticias SIN",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Cuba despide a Pedro Chávez, leyenda del béisbol, fallecido a los 90 años tras una enfermedad renal.",
-      "image": "",
-      "published": "2026-12-25T20:00:05+00:00"
-    },
-    {
-      "title": "Vuelos cancelados y cortes de luz en Estados Unidos por una potente tormenta en Navidad",
-      "url": "https://noticiassin.com/mundo/2026/12/25/tormenta-de-navidad-en-ee-uu-provoca-vuelos-cancelados-y-cortes-de-luz-2195777/",
-      "source": "Noticias SIN",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "Tormenta navideña causa más de 2.000 vuelos retrasados y cortes de luz en miles de hogares en EE.UU.",
-      "image": "",
-      "published": "2026-12-25T19:55:46+00:00"
-    },
-    {
-      "title": "Merenguero Ala Jazá fue sometido a una cirugía: esto se sabe sobre su estado de salud",
-      "url": "https://hoy.com.do/vivir/alegria/ala-jaza-sometido-cirugia-esto-sobre-salud_1112850.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Ala Jazá también agradeció las muestras de cariño y las oraciones recibidas durante este proceso.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690b67e5a9285.jpeg",
-      "published": "2026-12-25T19:50:43+00:00",
-      "translations": {}
-    },
-    {
-      "title": "¿Cuánto se ha enriquecido Trump en la Casa Blanca?",
-      "url": "https://eldia.com.do/cuanto-se-ha-enriquecido-trump-en-la-casa-blanca/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Washington.- «Soy el más honesto, ni siquiera cobro mi salario», declaró irritado la semana pasada el…",
-      "image": "",
-      "published": "2026-12-25T19:50:10+00:00",
-      "translations": {}
-    },
-    {
-      "title": "LEGO lanzará un set propio inspirado en Lamine Yamal",
-      "url": "https://www.diariolibre.com/deportes/futbol/2026/12/25/lego-lanzara-un-set-propio-inspirado-en-lamine-yamal/3758737",
-      "source": "Diario Libre",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "El grupo danés LEGO anunció el lanzamiento de un nuevo set inspirado en el delantero español del Barcelona Lamine Yamal dentro de su edición \"Fenómenos del Fútbol\"…",
-      "image": "https://resources.diariolibre.com/images/2026/12/25/a9ae7528d760d97f8283f592bd4c89b20417d25ew-f755b4c1-focus-0-0-400-300.jpg",
-      "published": "2026-12-25T19:49:00+00:00"
-    },
-    {
-      "title": "Carlos III, en su discurso de Navidad: La IA nunca debe eclipsar «la luz de la humanidad»",
-      "url": "https://eldia.com.do/carlos-iii-en-su-discurso-de-navidad-la-ia-nunca-debe-eclipsar-la-luz-de-la-humanidad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Londres.- El rey británico, Carlos III, centró su tradicional discurso de Navidad en la inteligencia artificial…",
-      "image": "",
-      "published": "2026-12-25T19:43:49+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Un Barça de récord amenaza al Real Madrid con otro año sin corona",
-      "url": "https://www.diariolibre.com/deportes/futbol/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona/3758734",
-      "source": "Diario Libre",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "La marcha imparable del Barcelona (23 triunfos en 25 partidos esta temporada) está resucitando todos los fantasmas del Real Madrid, principalmente el de una…",
-      "image": "https://resources.diariolibre.com/images/2026/12/25/un-barca-de-record-amenaza-al-real-madrid-con-otro-ano-sin-corona-26d9a4ff-focus-0-0-400-300.jpg",
-      "published": "2026-12-25T19:39:00+00:00"
-    },
-    {
-      "title": "Doce figuras icónicas de la cultura que fallecieron en 2026",
-      "url": "https://almomento.net/doce-figuras-iconicas-de-la-cultura-que-fallecieron-en-2026/",
-      "source": "AlMomento",
-      "category": "Cultura",
-      "regions": [],
-      "preview": "LOS ÁNGELES, Estados Unidos. – El cine, la música, las artes plásticas, la moda y el cómic despidieron en 2026 a destacadas personalidades cuyas obras dejaron…",
-      "image": "",
-      "published": "2026-12-25T19:38:13+00:00"
-    },
-    {
-      "title": "Residente de Verón denuncia secuestro en La Romana, donde lo habrían obligado a transferir RD$250 mil",
-      "url": "https://bavarodigital.net/residente-de-veron-denuncia-secuestro-en-la-romana-donde-lo-habrian-obligado-a-transferir-rd250-mil/",
-      "source": "Bávaro Digital",
-      "category": "Seguridad",
-      "regions": [
-        "Punta Cana",
-        "La Romana"
-      ],
-      "preview": "Verón–Punta Cana, La Altagracia. – Un residente y nativo de Verón acudió a Bávaro Digital para denunciar que habría sido víctima de un secuestro a mano armada en La…",
-      "image": "",
-      "published": "2026-12-25T19:36:20+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Intervienen semáforos para agilizar el tránsito en Navidad",
-      "url": "https://eldia.com.do/intervienen-semaforos-para-agilizar-el-transito-en-navidad/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El Instituto Nacional de Tránsito y Transporte Terrestre (Intrant) informó este viernes que…",
-      "image": "",
-      "published": "2026-12-25T19:25:02+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Muertes en protestas Irán: informe revela 7,068 víctimas",
-      "url": "https://www.diariolibre.com/mundo/medio-oriente/2026/12/25/muertes-en-protestas-iran-informe-revela-7068-victimas/3758725",
-      "source": "Diario Libre",
-      "category": "Mundo",
-      "regions": [],
-      "preview": "La organización Activistas de Derechos Humanos en Irán (HRA, por su sigla en inglés) dio a conocer este viernes su informe preliminar anual que revela que 7,068…",
-      "image": "https://resources.diariolibre.com/images/2026/06/18/soldados-israel-en-libano-efe-37eea87874266c344c6e27e8dbb2259e6bacbb36w-c49f77ec-focus-0-0-400-300.jpg",
-      "published": "2026-12-25T19:25:00+00:00"
-    },
-    {
-      "title": "Recuperan en la laguna de La Delgada, en Santiago, el cuerpo de un hombre desaparecido",
-      "url": "https://noticia.do/laguna-de-la-delgada-santiago/",
-      "source": "Noticia.do",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Defensa Civil recuperó el cuerpo de Balcout Dalinx, de 34 años, en la laguna de La Delgada, Santiago. La autopsia determinará la causa de muerte.",
-      "image": "",
-      "published": "2026-12-25T19:08:21+00:00"
-    },
-    {
-      "title": "China amenaza EEUU si Trump restringe exportaciones chips IA",
-      "url": "https://almomento.net/china-amenaza-eeuu-si-trump-restringe-exportaciones-chips-ia/",
-      "source": "AlMomento",
-      "category": "Economía",
-      "regions": [],
-      "preview": "BEIJING.– El Gobierno de China advirtió este viernes que adoptará «contramedidas firmes» si Estados Unidos pone en vigor una legislación que endurece las…",
-      "image": "",
-      "published": "2026-12-25T19:00:50+00:00"
     }
   ],
   "pilot_archive": [
     {
       "translations": {},
-      "title": "Cada año, Mariah Carey recibe US$2.5 millones por los derechos de “All I Want for Christmas Is You”",
-      "url": "https://eldia.com.do/cada-ano-mariah-carey-recibe-us2-5-millones-por-los-derechos-de-all-i-want-for-christmas-is-you/",
-      "source": "El Día",
-      "published": "2026-12-26T00:05:59+00:00"
+      "title": "Apuntes: balance salud 2026",
+      "url": "https://hoy.com.do/opinion/apuntes-balance-salud-2026_1112836.html",
+      "source": "Hoy",
+      "published": "2026-12-26T07:50:00+00:00"
     },
     {
       "translations": {},
-      "title": "Los Bucks rescinden el contrato de Gary Trent Jr. tras una investigación sobre la elusión del límite salarial de la NBA",
-      "url": "https://eldia.com.do/los-bucks-rescinden-el-contrato-de-gary-trent-jr-tras-una-investigacion-sobre-la-elusion-del-limite-salarial-de-la-nba/",
-      "source": "El Día",
-      "published": "2026-12-25T23:16:21+00:00"
+      "title": "Dos legados musicales entrelazados, ADM y CEMM",
+      "url": "https://hoy.com.do/opinion/dos-legados-musicales-entrelazados-adm-cemm_1112840.html",
+      "source": "Hoy",
+      "published": "2026-12-26T06:10:00+00:00"
     },
     {
       "translations": {},
-      "title": "Tatum anotó 30 puntos para llevar a los Celtics a una contundente victoria sobre el Heat",
-      "url": "https://eldia.com.do/tatum-anoto-30-puntos-para-llevar-a-los-celtics-a-una-contundente-victoria-sobre-el-heat/",
-      "source": "El Día",
-      "published": "2026-12-25T23:11:23+00:00"
+      "title": "BRAIN ROT: cuando el exceso de contenido digital amenaza nuestra capacidad de pensar",
+      "url": "https://hoy.com.do/vivir/brain-rot-exceso-contenido-digital-amenaza-nuestra-capacidad-pensar_1112825.html",
+      "source": "Hoy",
+      "published": "2026-12-26T06:10:00+00:00"
     },
     {
       "translations": {},
-      "title": "Una muerte que obliga a revisar la libertad condicional",
-      "url": "https://eldia.com.do/una-muerte-que-obliga-a-revisar-la-libertad-condicional-2/",
-      "source": "El Día",
-      "published": "2026-12-25T21:51:38+00:00"
+      "title": "Colombia superó la primera prueba tras el terremoto, pero aún no llega a quienes más perdieron",
+      "url": "https://hoy.com.do/el-mundo/colombia-supero-primera-prueba-terremoto-aun-llega-quienes-perdieron_1112854.html",
+      "source": "Hoy",
+      "published": "2026-12-26T05:55:00+00:00"
     },
     {
       "translations": {},
-      "title": "Juzgar sin miedo",
-      "url": "https://eldia.com.do/juzgar-sin-miedo/",
-      "source": "El Día",
-      "published": "2026-12-25T21:51:38+00:00"
+      "title": "¿Cómo saber si es una indigestión o algo más grave?",
+      "url": "https://hoy.com.do/vivir/nutricion/indigestion-grave_1112363.html",
+      "source": "Hoy",
+      "published": "2026-12-26T05:25:00+00:00"
     },
     {
       "translations": {},
-      "title": "Oscar de la Cruz abrirá primer juego Estrellas en Round Robin",
-      "url": "https://eldia.com.do/oscar-de-la-cruz-abrira-primer-juego-estrellas-en-round-robin/",
-      "source": "El Día",
-      "published": "2026-12-25T21:22:13+00:00"
+      "title": "¿Cómo eliminar el olor a comida y grasa de la casa después de las celebraciones?",
+      "url": "https://hoy.com.do/vivir/eliminar-olor-comida-grasa-casa-despues-celebraciones_1112528.html",
+      "source": "Hoy",
+      "published": "2026-12-26T05:20:00+00:00"
     },
     {
       "translations": {},
-      "title": "Wembanyama anotó 41 puntos y capturó 13 rebotes para liderar a los Spurs en su victoria sobre los Knicks",
-      "url": "https://eldia.com.do/wembanyama-anoto-41-puntos-y-capturo-13-rebotes-para-liderar-a-los-spurs-en-su-victoria-sobre-los-knicks/",
-      "source": "El Día",
-      "published": "2026-12-25T21:15:20+00:00"
+      "title": "Obesidad: por qué preservar músculo es clave al perder peso",
+      "url": "https://hoy.com.do/vivir/obesidad-preservar-musculo-clave-perder-peso_1112826.html",
+      "source": "Hoy",
+      "published": "2026-12-26T05:15:00+00:00"
     },
     {
       "translations": {},
-      "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-      "url": "https://eldia.com.do/china-advierte-de-un-caos-economico-mundial-por-la-ley-estadounidense-sobre-chips/",
-      "source": "El Día",
-      "published": "2026-12-25T20:59:27+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Dos hombres mueren al estrellarse yipeta contra un árbol en Dajabón",
-      "url": "https://eldia.com.do/dos-hombres-mueren-al-estrellarse-yipeta-contra-un-arbol-en-dajabon/",
-      "source": "El Día",
-      "published": "2026-12-25T20:24:41+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Cuánto se ha enriquecido Trump en la Casa Blanca?",
-      "url": "https://eldia.com.do/cuanto-se-ha-enriquecido-trump-en-la-casa-blanca/",
-      "source": "El Día",
-      "published": "2026-12-25T19:50:10+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Carlos III, en su discurso de Navidad: La IA nunca debe eclipsar «la luz de la humanidad»",
-      "url": "https://eldia.com.do/carlos-iii-en-su-discurso-de-navidad-la-ia-nunca-debe-eclipsar-la-luz-de-la-humanidad/",
-      "source": "El Día",
-      "published": "2026-12-25T19:43:49+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Residente de Verón denuncia secuestro en La Romana, donde lo habrían obligado a transferir RD$250 mil",
-      "url": "https://bavarodigital.net/residente-de-veron-denuncia-secuestro-en-la-romana-donde-lo-habrian-obligado-a-transferir-rd250-mil/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T19:36:20+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Intervienen semáforos para agilizar el tránsito en Navidad",
-      "url": "https://eldia.com.do/intervienen-semaforos-para-agilizar-el-transito-en-navidad/",
-      "source": "El Día",
-      "published": "2026-12-25T19:25:02+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Estos fueron los conciertos más importantes que marcaron los escenarios de RD en 2026",
-      "url": "https://eldia.com.do/estos-fueron-los-conciertos-mas-importantes-que-marcaron-los-escenarios-de-rd-en-2026/",
-      "source": "El Día",
-      "published": "2026-12-25T18:30:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Buscan a joven desaparecido tras lanzarse a las aguas del río Ozama",
-      "url": "https://eldia.com.do/buscan-a-joven-desaparecido-tras-lanzarse-a-las-aguas-del-rio-ozama/",
-      "source": "El Día",
-      "published": "2026-12-25T18:29:07+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Julio Iglesias reúne a sus ocho hijos en Bahamas para celebrar la Navidad",
-      "url": "https://eldia.com.do/julio-iglesias-reune-a-sus-ocho-hijos-en-bahamas-para-celebrar-la-navidad/",
-      "source": "El Día",
-      "published": "2026-12-25T17:57:49+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Irán amenaza con paralizar la producción regional de petróleo y gas si es atacado de nuevo",
-      "url": "https://eldia.com.do/iran-amenaza-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/",
-      "source": "El Día",
-      "published": "2026-12-25T17:57:11+00:00"
-    },
-    {
-      "translations": {},
-      "title": "“Luces de Navidad” regresa este viernes con invitados especiales",
-      "url": "https://eldia.com.do/luces-de-navidad-regresa-este-viernes-con-invitados-especiales/",
-      "source": "El Día",
-      "published": "2026-12-25T17:45:13+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Rosalía dona sus zapatillas de ballet de la gira 'Lux' a una subasta benéfica navideña",
-      "url": "https://eldia.com.do/rosalia-dona-sus-zapatillas-de-ballet-de-la-gira-lux-a-una-subasta-benefica-navidena/",
-      "source": "El Día",
-      "published": "2026-12-25T17:34:41+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Gaby Puche proyecta nuevos retos para 2027 y evalúa como positivo 2026",
-      "url": "https://eldia.com.do/gaby-puche-proyecta-nuevos-retos-para-2027-y-evalua-como-positivo-2026/",
-      "source": "El Día",
-      "published": "2026-12-25T17:32:40+00:00"
-    },
-    {
-      "translations": {},
-      "title": "De Avengers a Gollum, Scorsese, Sean Baker o Greta Gerwig: 22 títulos de cine para 2027",
-      "url": "https://eldia.com.do/de-avengers-a-gollum-scorsese-sean-baker-o-greta-gerwig-22-titulos-de-cine-para-2027/",
-      "source": "El Día",
-      "published": "2026-12-25T16:57:21+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Motocicletas fueron ocho de las nueve muertes y 79% de accidentes de Nochebuena",
-      "url": "https://eldia.com.do/motocicletas-fueron-ocho-de-las-nueve-muertes-y-79-de-accidentes-de-nochebuena/",
-      "source": "El Día",
-      "published": "2026-12-25T16:55:16+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Trece detenidos en Jerusalén en disturbios pro Netanyahu con ataques a policía y medios",
-      "url": "https://eldia.com.do/trece-detenidos-en-jerusalen-en-disturbios-pro-netanyahu-con-ataques-a-policia-y-medios/",
-      "source": "El Día",
-      "published": "2026-12-25T16:28:31+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
-      "url": "https://eldia.com.do/al-menos-dos-muertos-y-10-heridos-en-ucrania-durante-la-primera-jornada-de-tregua/",
-      "source": "El Día",
-      "published": "2026-12-25T16:24:53+00:00"
-    },
-    {
-      "translations": {},
-      "title": "El papa dice en misa de Navidad que la raíz de las guerras es el \"desprecio de la persona\"",
-      "url": "https://eldia.com.do/el-papa-dice-en-misa-de-navidad-que-la-raiz-de-las-guerras-es-el-desprecio-de-la-persona/",
-      "source": "El Día",
-      "published": "2026-12-25T16:20:20+00:00"
-    },
-    {
-      "translations": {},
-      "title": "COE someterá a la justicia a tutores de cinco menores intoxicados con alcohol en Nochebuena",
-      "url": "https://eldia.com.do/coe-sometera-a-la-justicia-a-tutores-de-cinco-menores-intoxicados-con-alcohol-en-nochebuena/",
-      "source": "El Día",
-      "published": "2026-12-25T16:12:39+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Tragedia en El Seibo deja un niño de tres años fallecido y a sus padres con quemaduras graves",
-      "url": "https://bavarodigital.net/tragedia-en-el-seibo-deja-un-nino-de-tres-anos-fallecido-y-a-sus-padres-con-quemaduras-graves/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T16:01:08+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Nueve personas mueren durante primera fase del operativo de Navidad",
-      "url": "https://eldia.com.do/nueve-personas-mueren-durante-primera-fase-del-operativo-de-navidad/",
-      "source": "El Día",
-      "published": "2026-12-25T15:59:07+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Hombre buscado por homicidio en Higüey se entregó voluntariamente a la Policía Nacional",
-      "url": "https://bavarodigital.net/hombre-buscado-por-homicidio-en-higuey-se-entrego-voluntariamente-a-la-policia-nacional/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T15:57:05+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Savica y Antonio Guzmán sellaron su pase a la gran final del baloncesto superior de Higüey",
-      "url": "https://bavarodigital.net/savica-y-antonio-guzman-sellaron-su-pase-a-la-gran-final-del-baloncesto-superior-de-higuey/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T15:54:42+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Buscan familiares de hombre ingresado en el Hospital Municipal de Verón",
-      "url": "https://bavarodigital.net/buscan-familiares-de-hombre-ingresado-en-el-hospital-municipal-de-veron/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T15:49:28+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Erdwin Olivares vive su primera Navidad al frente del COE con el tradicional operativo que busca preservar vidas",
-      "url": "https://eldia.com.do/erdwin-olivares-vive-su-primera-navidad-al-frente-del-coe-con-el-tradicional-operativo-que-busca-preservar-vidas/",
-      "source": "El Día",
-      "published": "2026-12-25T15:30:11+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Dejó la escuela para sobrevivir y lleva 20 años empujando un triciclo con frutas",
-      "url": "https://eldia.com.do/dejo-la-escuela-para-sobrevivir-y-lleva-20-anos-empujando-un-triciclo-con-frutas/",
-      "source": "El Día",
-      "published": "2026-12-25T15:30:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "(+VIDEO) Seguridad del Bravo de Punta Cana retiene hombre señalado por robar la cartera de una mujer",
-      "url": "https://bavarodigital.net/video-seguridad-del-bravo-de-punta-cana-retiene-hombre-senalado-por-robar-la-cartera-de-una-mujer/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T15:29:31+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Las lluvias alcanzan Bávaro–Punta Cana durante la mañana de Navidad",
-      "url": "https://bavarodigital.net/las-lluvias-alcanzan-bavaro-punta-cana-durante-la-manana-de-navidad/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T15:19:50+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Siete de cada diez turistas extranjeros que llegan por vía aérea a RD entran por Punta Cana",
-      "url": "https://bavarodigital.net/siete-de-cada-diez-turistas-extranjeros-que-llegan-por-via-aerea-a-rd-entran-por-punta-cana/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-25T15:12:36+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Los puestos de uvas, manzanas y peras anuncian que llegó la Navidad",
-      "url": "https://eldia.com.do/los-puestos-de-uvas-manzanas-y-peras-anuncian-que-llego-la-navidad/",
-      "source": "El Día",
-      "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cómo evitar emborracharse en las fiestas navideñas y amanecer sin resaca",
-      "url": "https://eldia.com.do/como-evitar-emborracharse-en-las-fiestas-navidenas-y-amanecer-sin-resaca/",
-      "source": "El Día",
-      "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Por qué se llamó Jesús si Isaías había anunciado a Emmanuel?",
-      "url": "https://eldia.com.do/por-que-se-llamo-jesus-si-isaias-habia-anunciado-a-emmanuel/",
-      "source": "El Día",
-      "published": "2026-12-25T13:47:28+00:00"
-    },
-    {
-      "translations": {},
-      "title": "La forma correcta de preparar el \"recalentao\" navideño según un especialista en nutrición",
-      "url": "https://eldia.com.do/la-forma-correcta-de-preparar-el-recalentao-navideno-segun-un-especialista-en-nutricion-2/",
-      "source": "El Día",
-      "published": "2026-12-25T13:30:03+00:00"
+      "title": "La economía dominicana: el balance de 2026",
+      "url": "https://hoy.com.do/opinion/economia-dominicana-balance-2026_1112835.html",
+      "source": "Hoy",
+      "published": "2026-12-26T04:05:00+00:00"
     },
     {
       "translations": {},
@@ -1286,62 +1052,6 @@
       "url": "https://hoy.com.do/vivir/alegria/cine/peliculas-esperadas-2027-vuelve-star-wars-llegan-nuevas-entregas-avengers-superman_1112853.html",
       "source": "Hoy",
       "published": "2026-12-25T21:47:23+00:00"
-    },
-    {
-      "translations": {},
-      "title": "TC rechaza incluir la orientación sexual como motivo de discriminación en el Código Penal",
-      "url": "https://hoy.com.do/el-pais/tc-rechaza-incluir-orientacion-sexual-motivo-discriminacion-codigo-penal_1112852.html",
-      "source": "Hoy",
-      "published": "2026-12-25T21:39:07+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Buscan a joven desaparecido tras lanzarse al río Ozama en Santo Domingo Este",
-      "url": "https://hoy.com.do/el-pais/buscan-joven-desaparecido-lanzarse-rio-ozama-santo-domingo_1112851.html",
-      "source": "Hoy",
-      "published": "2026-12-25T20:18:33+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Merenguero Ala Jazá fue sometido a una cirugía: esto se sabe sobre su estado de salud",
-      "url": "https://hoy.com.do/vivir/alegria/ala-jaza-sometido-cirugia-esto-sobre-salud_1112850.html",
-      "source": "Hoy",
-      "published": "2026-12-25T19:50:43+00:00"
-    },
-    {
-      "translations": {},
-      "title": "COE advierte que llevará ante la justicia a tutores de menores intoxicados con alcohol",
-      "url": "https://hoy.com.do/el-pais/coe-advierte-llevara-justicia-tutores-menores-intoxicados-alcohol_1112849.html",
-      "source": "Hoy",
-      "published": "2026-12-25T18:49:02+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Cuáles negocios han engordado la fortuna de Donald Trump desde que llegó a la Casa Blanca?",
-      "url": "https://hoy.com.do/el-mundo/estados-unidos/negocios-han-engordado-fortuna-donald-trump-llego-casa-blanca_1112848.html",
-      "source": "Hoy",
-      "published": "2026-12-25T18:19:03+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Navidad: lo que los niños deben aprender al recibir regalos",
-      "url": "https://hoy.com.do/vivir/navidad-ninos-deben-aprender-recibir-regalos_1112843.html",
-      "source": "Hoy",
-      "published": "2026-12-25T17:24:16+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Triunfos íntimos",
-      "url": "https://hoy.com.do/opinion/triunfos-intimos_1112839.html",
-      "source": "Hoy",
-      "published": "2026-12-25T17:02:16+00:00"
-    },
-    {
-      "translations": {},
-      "title": "El perro huevero y la responsabilidad del Estado",
-      "url": "https://hoy.com.do/opinion/perro-huevero-responsabilidad_1112838.html",
-      "source": "Hoy",
-      "published": "2026-12-25T16:55:45+00:00"
     }
   ]
 }
