@@ -11,6 +11,15 @@ SOURCES = {
  "EDESUR": "https://www.edesur.com.do/enlaces-empresa/mantenimientos-programados/",
 }
 MONTHS = dict(zip("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(), range(1,13)))
+class NoCurrentDatedPlan(ValueError):
+ pass
+
+class PressRedirectToHomepage(ValueError):
+ pass
+
+class UnexpectedPressRedirect(ValueError):
+ pass
+
 class Page(HTMLParser):
  def __init__(self):
   super().__init__(convert_charrefs=True)
@@ -57,7 +66,7 @@ def collect(now):
    for row in rows:
     row.update(source=provider,url=url,checked=now.isoformat())
     schedules.append(row)
-   if not ranges and not rows: raise ValueError("no current dated plan recognized")
+   if not ranges and not rows: raise NoCurrentDatedPlan("no current dated plan recognized")
    for start,end in ranges:
     plans.append({"source":provider,"url":url,"start_date":start,"end_date":end,"status":"plan_reference_not_live","checked":now.isoformat()})
   except (OSError,ValueError) as exc:
@@ -337,7 +346,11 @@ def fetch_press_page(url):
  req=urllib.request.Request(url,headers={"User-Agent":"IslaVivaRD/1.0"})
  with urllib.request.urlopen(req,timeout=8) as response:
   final=urlsplit(response.geturl())
-  if final.scheme!="https" or final.netloc!="atardecer.com.do": raise ValueError("redirect")
+  if final.scheme!="https" or final.netloc!="atardecer.com.do": raise UnexpectedPressRedirect("unexpected host")
+  requested=urlsplit(url)
+  if final.path.rstrip("/") != requested.path.rstrip("/"):
+   if not final.path.rstrip("/"): raise PressRedirectToHomepage("source redirected to homepage")
+   raise UnexpectedPressRedirect("unexpected path")
   raw=response.read(2000001)
   if len(raw)>2000000: raise ValueError("size")
  return raw.decode("utf-8")

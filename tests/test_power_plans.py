@@ -2,6 +2,7 @@ import datetime as dt
 import pathlib
 import sys
 import unittest
+from unittest.mock import patch, MagicMock
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"scripts"))
 from power_plans import parse_ranges, parse_explicit_rows, parse_press, discover_press_links, parse_press_window
 
@@ -187,5 +188,33 @@ class InlineCircuitPressTest(unittest.TestCase):
    "En el CAPO10, en el mismo horario, la interrupción abarcará Sector A."):
    self.assertEqual(parse_press(self.prefix+"<p>"+value+"</p>",self.day,self.url),[])
 
-if __name__=="__main__": unittest.main()
 
+
+
+
+class SourceDiagnosticsTest(unittest.TestCase):
+ def response(self, url, body):
+  response=MagicMock()
+  response.__enter__.return_value=response
+  response.geturl.return_value=url
+  response.read.return_value=body.encode()
+  return response
+ def test_homepage_redirect_is_not_an_article(self):
+  from power_plans import fetch_press_page, PressRedirectToHomepage
+  with patch("power_plans.urllib.request.urlopen",return_value=self.response("https://atardecer.com.do/","<html>homepage</html>")):
+   with self.assertRaises(PressRedirectToHomepage):
+    fetch_press_page("https://atardecer.com.do/cortes-luz-edeeste-domingo-27-diciembre-2026/")
+ def test_same_path_trailing_slash(self):
+  from power_plans import fetch_press_page
+  with patch("power_plans.urllib.request.urlopen",return_value=self.response("https://atardecer.com.do/republica/","listing")):
+   self.assertEqual(fetch_press_page("https://atardecer.com.do/republica"),"listing")
+ def test_no_current_plan_remains_visible(self):
+  from power_plans import collect
+  response=self.response("https://edenorte.com.do/interrupciones-programadas/","<p>del 14 al 18 de diciembre 2026</p>")
+  with patch("power_plans.SOURCES",{"EDENORTE":"https://edenorte.com.do/interrupciones-programadas/"}), patch("power_plans.urllib.request.urlopen",return_value=response), patch("power_plans.press_schedules",return_value=([],[])):
+   result=collect(dt.datetime(2026,12,27,15))
+  self.assertEqual(result["items"],[])
+  self.assertEqual(result["schedules"],[])
+  self.assertEqual(result["errors"],[{"source":"EDENORTE","error":"NoCurrentDatedPlan"}])
+
+if __name__=="__main__": unittest.main()
