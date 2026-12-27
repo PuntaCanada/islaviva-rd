@@ -30,7 +30,7 @@ export function upcomingHoliday(day){
 const text={es:['Feriado hoy en RD','Próximo feriado','Fecha original'],de:['Heute Feiertag in der DomRep','Nächster Feiertag','Ursprüngliches Datum'],en:['Public holiday today in the DR','Next public holiday','Original date'],fr:['Jour férié aujourd’hui en RD','Prochain jour férié','Date d’origine'],ht:['Jodi a se jou ferye nan RD','Pwochen jou ferye','Dat orijinal']};
 export function initQuality(doc,storage){
  const root=doc.documentElement,locale=holidayLocales.includes(root.lang)?root.lang:'es';
- const buttons=[...doc.querySelectorAll('[data-reading]')];
+ const buttons=[...doc.querySelectorAll('button[data-reading]')];
  const levels=['normal','large','xlarge'];
  const key='islaviva-reading-size';
  const setSize=value=>{const level=levels.includes(value)?value:'normal';root.dataset.reading=level;buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.reading===level)));};

@@ -444,7 +444,7 @@ body.city-chooser-open{overflow:hidden}
 .iv-related{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}.iv-related a{display:inline-flex;align-items:center;min-height:44px;border-radius:8px;background:#edf6ef;color:#155b47;border:1px solid #c9ded0;padding:8px 12px;font-weight:700;font-size:13px;overflow-wrap:anywhere}
 .iv-reading button:focus-visible,.iv-local-button:focus-visible,.iv-related a:focus-visible,.iv-mobile-nav :is(a,summary):focus-visible{outline:3px solid #c07a24;outline-offset:2px}
 html[data-reading="large"]{--iv-reading-factor:1.15}html[data-reading="xlarge"]{--iv-reading-factor:1.28}
-html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story h3{font-size:calc(18px * var(--iv-reading-factor));line-height:1.35}
+html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story h3{font-size:calc(clamp(17px,1.5vw,19px) * var(--iv-reading-factor));line-height:1.35}
 html:is([data-reading="large"],[data-reading="xlarge"]) :is(main p,main .disclaimer,main .news-byline,main small,main .iv-event-meta,main .iv-safety-meta){font-size:calc(14px * var(--iv-reading-factor));line-height:1.55;overflow-wrap:anywhere}
 html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story :is(.news-details,.news-read-full,.news-original-link){font-size:calc(13px * var(--iv-reading-factor));line-height:1.45}
 html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story .news-details summary{line-height:1.5;padding:6px 0}
@@ -468,4 +468,4 @@ html:is([data-reading="large"],[data-reading="xlarge"]) main :is(.iv-safety-grid
 #news-grid .iv-lead-story{border-color:#9bbf9e;background:#f5fbf4;grid-column:1/-1}
 #news-grid .iv-lead-story .iv-latest{font-size:11px;color:#145843;font-weight:850;text-transform:uppercase;letter-spacing:.045em}
 #news-grid .iv-lead-story h3{font-size:clamp(18px,2vw,24px)}
-html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .iv-lead-story h3{font-size:calc(20px * var(--iv-reading-factor))}
+html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .iv-lead-story h3{font-size:calc(clamp(18px,2vw,24px) * var(--iv-reading-factor))}

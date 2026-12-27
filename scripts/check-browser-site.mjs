@@ -118,11 +118,14 @@ async function verify(lang){
   await page.locator('#iv-mobile-more[open] .iv-mobile-menu a[href="#iv-reading"]').click();
   if(await page.locator('#iv-mobile-more').getAttribute('open')!==null)throw Error('Quick menu did not close');
   const before=await page.locator('#news-grid .compact-story h3').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize));
-  await page.locator('[data-reading="xlarge"]').click();
+  await page.locator('button[data-reading="large"]').click();
+  const middle=await page.locator('#news-grid .compact-story h3').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize));
+  if(!(middle>before))throw Error('Large reader setting did not enlarge news');
+  await page.locator('button[data-reading="xlarge"]').click();
   const after=await page.locator('#news-grid .compact-story h3').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize));
-  if(!(after>before))throw Error('Reader setting did not enlarge news');
+  if(!(after>middle))throw Error('Reader setting did not enlarge news');
   if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Horizontal mobile overflow');
-  await page.locator('[data-reading="normal"]').click();
+  await page.locator('button[data-reading="normal"]').click();
   if(originalViewport)await page.setViewportSize(originalViewport);
   if(errors.length)throw Error('Uncaught browser errors: '+errors.slice(0,3).join('; '));
   console.log('OK',lang,'weather',temp,'news, merchant cards, city choice, guide link');
