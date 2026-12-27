@@ -10,6 +10,18 @@ from news_quality import (category_for, region_mentions, canonical_url,
                           is_near_duplicate, select_stories, validate_news, quality_rank, cached_title_translations, trustworthy_regions, reliable_title_translation, filter_title_translations, feed_health, news_diagnostics)
 
 class NewsQualityTests(unittest.TestCase):
+    def test_quality_upgrade_topics(self):
+        for title, initial, expected in (
+            ("Detienen a un ciudadano tras riña mortal", "Actualidad", "Seguridad"),
+            ("Hospital atiende a 466 pacientes", "Actualidad", "Salud"),
+            ("Camioneta tras aparatoso accidente", "Regionales", "Tránsito"),
+            ("Ministro explica ley a artistas menores", "Política", "Cultura"),
+            ("Towns quiere mantener a los Knicks unidos", "Actualidad", "Deportes"),
+            ("Gafas inteligentes generan preocupación", "Actualidad", "Gaming y tecnología"),
+        ):
+            with self.subTest(title=title):
+                self.assertEqual(category_for(title, initial), expected)
+
     def test_subjects(self):
         cases = [
             ("Jonrón de Ángel Ortiz deja tendidas a las Águilas y da victoria al Licey", "Actualidad", "Deportes"),

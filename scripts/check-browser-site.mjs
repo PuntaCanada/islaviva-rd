@@ -110,6 +110,20 @@ async function verify(lang){
   await page.locator('#city').selectOption('Punta Cana');
   await page.waitForFunction(()=>document.querySelector('#weather-temp')?.textContent?.includes('°'));
   if(!(await page.locator('#shopping-guide-link').getAttribute('href'))?.includes((lang==='es'?'/':'/'+lang+'/')+'ofertas-supermercados-rd.html'))throw Error('Wrong localized shopping link');
+  stage="mobile reader and quick navigation";
+  const originalViewport=page.viewportSize();
+  await page.setViewportSize({width:390,height:844});
+  const nav=page.locator('.iv-mobile-nav');await nav.waitFor({state:'visible'});
+  await page.locator('#iv-mobile-more summary').click();
+  await page.locator('#iv-mobile-more[open] .iv-mobile-menu a[href="#iv-reading"]').click();
+  if(await page.locator('#iv-mobile-more').getAttribute('open')!==null)throw Error('Quick menu did not close');
+  const before=await page.locator('#news-grid .compact-story h3').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize));
+  await page.locator('[data-reading="xlarge"]').click();
+  const after=await page.locator('#news-grid .compact-story h3').first().evaluate(e=>parseFloat(getComputedStyle(e).fontSize));
+  if(!(after>before))throw Error('Reader setting did not enlarge news');
+  if(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+3))throw Error('Horizontal mobile overflow');
+  await page.locator('[data-reading="normal"]').click();
+  if(originalViewport)await page.setViewportSize(originalViewport);
   if(errors.length)throw Error('Uncaught browser errors: '+errors.slice(0,3).join('; '));
   console.log('OK',lang,'weather',temp,'news, merchant cards, city choice, guide link');
   if(lang==='es'){

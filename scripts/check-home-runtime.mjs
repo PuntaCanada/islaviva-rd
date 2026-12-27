@@ -65,3 +65,5 @@ for(const lang of languages){
  if(!html.includes('data-excursion-t="navexcursions"'))throw Error('Excursion navigation must retain static translated label '+lang);
 }
 console.log('PASS: five localized excursion shortcuts and persistent navigation labels');
+
+import "./test-home-quality.mjs";

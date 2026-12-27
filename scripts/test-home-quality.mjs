@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import vm from 'node:vm';
+import {holidayCalendar,holidayLocales,dateInRD,upcomingHoliday,initQuality} from '../assets/home-quality.mjs';
+assert.equal(holidayCalendar.length,12);
+assert.equal(new Set(holidayCalendar.map(x=>x[0])).size,12);
+assert.ok(holidayCalendar.every(x=>x[2].length===5&&x[2].every(Boolean)));
+assert.equal(dateInRD(new Date('2027-01-01T02:00:00Z')),'2026-12-31');
+assert.equal(upcomingHoliday('2026-12-27').date,'2027-01-01');
+assert.equal(upcomingHoliday('2027-01-01').days,0);
+assert.equal(upcomingHoliday('2027-01-04').commemoration,'2027-01-06');
+assert.equal(upcomingHoliday('2027-01-06'),null);
+assert.equal(upcomingHoliday('2027-02-27').days,0);
+assert.equal(upcomingHoliday('2027-12-26'),null);
+for(const lang of holidayLocales){
+ const h=readFileSync((lang==='es'?'':lang+'/')+'index.html','utf8');
+ for(const id of ['iv-mobile-more','iv-holiday','iv-reading','iv-sport-related'])assert.ok(h.includes('id="'+id+'"'));
+ for(const link of ['#inicio','#actualidad','#alltag','#eventos','#iv-reading'])assert.ok(h.includes('href="'+link+'"'));
+ assert.equal([...h.matchAll(/data-reading="(?:normal|large|xlarge)"/g)].length,3);
+ assert.ok(h.includes('src="/assets/home-quality.mjs"'));
+ const storage=new Map([['islaviva-reading-size','large']]);
+ const buttons=['normal','large','xlarge'].map(reading=>({dataset:{reading},setAttribute(k,v){this[k]=v},addEventListener(k,f){this[k]=f}}));
+ const doc={documentElement:{lang,dataset:{}},querySelectorAll:()=>buttons,getElementById:()=>null,addEventListener(){}};
+ initQuality(doc,{getItem:key=>storage.get(key),setItem:(key,value)=>storage.set(key,value)});
+ assert.equal(doc.documentElement.dataset.reading,'large');assert.equal(buttons[1]['aria-pressed'],'true');
+ buttons[2].click();assert.equal(storage.get('islaviva-reading-size'),'xlarge');assert.equal(buttons[2]['aria-pressed'],'true');
+ buttons[0].click();assert.equal(doc.documentElement.dataset.reading,'normal');
+}
+const js=readFileSync('assets/home-app.js','utf8');
+const ctx=vm.createContext({Date});
+vm.runInContext(js.slice(js.indexOf('function rankNewsByDate('),js.indexOf('// External, opt-in website translation.')),ctx);
+vm.runInContext(js.slice(js.indexOf('function newsInterest('),js.indexOf('function renderNewsPreferences(')),ctx);
+const story={title:'Gobierno anuncia nuevas medidas para el sector turístico',published:'2026-12-27T18:00:00Z',source:'A',url:'https://example.com/a'};
+const grouped=ctx.groupNewsHeadlines([story,{...story,source:'B',url:'https://example.org/b',published:'2026-12-27T17:00:00Z'},{...story,title:'Gobierno anuncia otras medidas para el sector turístico',source:'C'}]);
+assert.equal(grouped.length,2);assert.equal(grouped[0].otherSources[0].source,'B');
+assert.equal(ctx.groupNewsHeadlines([story,{...story,source:'B',published:'2026-12-26T17:00:00Z'}]).length,2);
+for(const [title,category,interest] of [['Detienen a un ciudadano tras riña mortal','Actualidad','safety'],['Hospital atiende a 466 pacientes','Actualidad','health'],['Camioneta tras aparatoso accidente','Regionales','traffic'],['Ministro explica ley a artistas menores','Política','culture'],['Towns quiere mantener a los Knicks unidos','Actualidad','sport']])assert.equal(ctx.newsInterest({title,category}),interest,title);
+console.log('PASS: 2027 holiday calendar, Santo Domingo date, 5 locales, persistent reader settings, conservative headline grouping and topic fixes.');

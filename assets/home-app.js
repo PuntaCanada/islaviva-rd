@@ -506,6 +506,8 @@ document.getElementById('city-chooser-grid')?.addEventListener('click',e=>{
  render();
 });
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!cityChooser?.hidden)closeCityChooser()});
+const ivQualityText={"es":{"qHome":"Inicio","qNews":"Noticias","qCity":"Mi ciudad","qEvents":"Eventos","qMore":"Más","qNav":"Navegación rápida","qText":"Tamaño de letra","qNormal":"Normal","qLarge":"Grande","qXL":"Muy grande","qServices":"Servicios y avisos","qTraffic":"Tráfico y combustibles","qSafety":"Seguridad","qTrips":"Excursiones","qHealth":"Salud","qJobs":"Empleo","qOffers":"Ofertas","qHousing":"Vivienda y obras","qBaseball":"Béisbol dominicano","qInternet":"Comparar internet y móvil","qTrades":"Oficios y servicios","qHoliday":"Feriado en RD","qNextHoliday":"Próximo feriado","qCalendar":"Calendario oficial 2027","qToday":"Hoy","qLocal":"En tu zona","qLocalLink":"Ver noticias locales","qCityServices":"Sectores y servicios","qOwn":"Proyectos propios","qOtherSource":"Otra fuente","qLatest":"Última noticia"},"de":{"qHome":"Start","qNews":"News","qCity":"Meine Stadt","qEvents":"Events","qMore":"Mehr","qNav":"Schnellnavigation","qText":"Schriftgröße","qNormal":"Normal","qLarge":"Groß","qXL":"Sehr groß","qServices":"Dienste und Hinweise","qTraffic":"Verkehr und Kraftstoff","qSafety":"Sicherheit","qTrips":"Ausflüge","qHealth":"Gesundheit","qJobs":"Jobs","qOffers":"Angebote","qHousing":"Wohnen und Baustellen","qBaseball":"Dominikanischer Baseball","qInternet":"Internet und Mobilfunk vergleichen","qTrades":"Handwerk und Dienste","qHoliday":"Feiertag in der DomRep","qNextHoliday":"Nächster Feiertag","qCalendar":"Offizieller Kalender 2027","qToday":"Heute","qLocal":"In deiner Region","qLocalLink":"Lokalnachrichten anzeigen","qCityServices":"Stadt und Dienste","qOwn":"Eigene Projekte","qOtherSource":"Weitere Quelle","qLatest":"Neueste Meldung"},"en":{"qHome":"Home","qNews":"News","qCity":"My city","qEvents":"Events","qMore":"More","qNav":"Quick navigation","qText":"Text size","qNormal":"Normal","qLarge":"Large","qXL":"Extra large","qServices":"Services and notices","qTraffic":"Traffic and fuel","qSafety":"Safety","qTrips":"Excursions","qHealth":"Health","qJobs":"Jobs","qOffers":"Offers","qHousing":"Housing and roadworks","qBaseball":"Dominican baseball","qInternet":"Compare internet and mobile","qTrades":"Trades and services","qHoliday":"Public holiday in the DR","qNextHoliday":"Next public holiday","qCalendar":"Official 2027 calendar","qToday":"Today","qLocal":"In your area","qLocalLink":"View local news","qCityServices":"City and services","qOwn":"Our own projects","qOtherSource":"Another source","qLatest":"Latest headline"},"fr":{"qHome":"Accueil","qNews":"Infos","qCity":"Ma ville","qEvents":"Événements","qMore":"Plus","qNav":"Navigation rapide","qText":"Taille du texte","qNormal":"Normale","qLarge":"Grande","qXL":"Très grande","qServices":"Services et avis","qTraffic":"Trafic et carburant","qSafety":"Sécurité","qTrips":"Excursions","qHealth":"Santé","qJobs":"Emploi","qOffers":"Offres","qHousing":"Logement et travaux","qBaseball":"Baseball dominicain","qInternet":"Comparer internet et mobile","qTrades":"Artisans et services","qHoliday":"Jour férié en RD","qNextHoliday":"Prochain jour férié","qCalendar":"Calendrier officiel 2027","qToday":"Aujourd’hui","qLocal":"Dans votre région","qLocalLink":"Voir les infos locales","qCityServices":"Ville et services","qOwn":"Nos propres projets","qOtherSource":"Autre source","qLatest":"Dernière actualité"},"ht":{"qHome":"Akèy","qNews":"Nouvèl","qCity":"Vil mwen","qEvents":"Evènman","qMore":"Plis","qNav":"Navigasyon rapid","qText":"Gwosè tèks","qNormal":"Nòmal","qLarge":"Gwo","qXL":"Trè gwo","qServices":"Sèvis ak avi","qTraffic":"Trafik ak gaz","qSafety":"Sekirite","qTrips":"Ekskirsyon","qHealth":"Sante","qJobs":"Travay","qOffers":"Òf","qHousing":"Lojman ak travay wout","qBaseball":"Bezbol dominiken","qInternet":"Konpare entènèt ak mobil","qTrades":"Metye ak sèvis","qHoliday":"Jou ferye nan RD","qNextHoliday":"Pwochen jou ferye","qCalendar":"Kalandriye ofisyèl 2027","qToday":"Jodi a","qLocal":"Nan zòn ou","qLocalLink":"Gade nouvèl lokal","qCityServices":"Vil ak sèvis","qOwn":"Pwòp pwojè nou","qOtherSource":"Lòt sous","qLatest":"Dènye nouvèl"}};
+for(const locale of Object.keys(ivQualityText))Object.assign(texts[locale],ivQualityText[locale]);
 function render(){updateCityQuickSelect();renderCareer();renderWaze();renderFuelPrices();renderShopping();renderPartners();renderExtras();renderLocalPulse();renderRegionalSources();updateCityAccess();renderNewsletter();renderIslandWeather();document.documentElement.lang=lang;/* Keep localized <title> from server-rendered HTML for SEO. */document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));document.querySelectorAll('[data-t-html]').forEach(e=>e.innerHTML=tr(e.dataset.tHtml));document.querySelector('#city-status').textContent=city;document.querySelector('#city').value=city;document.querySelector('#today').textContent=new Intl.DateTimeFormat(lang,{day:'numeric',month:'long',year:'numeric',timeZone:'America/Santo_Domingo'}).format(new Date());if(window.islaRenderNews)window.islaRenderNews();else{document.querySelector('#news-grid').innerHTML='<p class="news-empty">'+esc(({es:'Cargando noticias…',de:'Nachrichten werden geladen…',en:'Loading news…',fr:'Chargement des actualités…',ht:'N ap chaje nouvèl yo…'})[lang]||'Cargando noticias…')+'</p>'}document.querySelector('#servicegrid').innerHTML=services.map((s,i)=>`<button class="service" data-service="${i}"><span class="arrow">↗</span><span class="serviceicon">${s.icon}</span><b>${s.title[idx()]}</b><small>${s.desc[idx()]}</small></button>`).join('');document.querySelectorAll('[data-service]').forEach(e=>e.addEventListener('click',()=>showService(+e.dataset.service)));document.querySelector('#travelgrid').innerHTML=destinations.map((d,i)=>`<div class="destination" tabindex="0" role="button" data-dest="${i}" style="background-image:url('${d.image}')"><span class="dest-arrow">↗</span><div><small>${d.category[idx()]}</small><h3>${d.name}</h3><p>${d.desc[idx()]}</p></div></div>`).join('');document.querySelectorAll('[data-dest]').forEach(e=>{e.addEventListener('click',()=>showDest(+e.dataset.dest));e.addEventListener('keydown',ev=>{if(ev.key==='Enter')showDest(+e.dataset.dest)})})}
 function dialog(kicker,title,body){document.querySelector('#dialog-kicker').textContent=kicker;document.querySelector('#dialog-title').textContent=title;document.querySelector('#dialog-content').innerHTML=body;document.querySelector('#overlay').classList.add('visible');document.body.style.overflow='hidden';document.querySelector('#close').focus()}
 function link(url,label){return `<a class="resource" href="${url}" target="_blank" rel="noopener noreferrer">${esc(label||tr('external'))}</a>`}
@@ -689,6 +691,14 @@ function newsInterest(n){
  // Older cached RSS entries can receive a non-destructive, strong title-only fallback.
  const gamingTitle=(n.title||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
  if(/\b(?:gta\s*(?:vi|6|v|5)|grand\s+theft\s+auto|videojuegos?|gaming|playstation|xbox|nintendo|ciberseguridad|inteligencia\s+artificial)\b/.test(gamingTitle))return 'gaming';
+ const headline=gamingTitle.replace(/[^\w\s]/g," ").replace(/\s+/g," ").trim();
+ if(/\b(?:peliculas?|cine|documental)\b/.test(headline)&&cat==='cultura')return 'culture';
+ if(/\b(?:detienen? a|apresan? a|rina mortal|presunt[oa] (?:intento de )?asalto)\b/.test(headline))return 'safety';
+ if(/\b(?:pacientes?|virus respiratorios|contagios? de influenza|hospitales?)\b/.test(headline))return 'health';
+ if(/\b(?:accidente vehicular|accidente de transito|aparatoso accidente|choque entre (?:vehiculos|carros|camiones))\b/.test(headline))return 'traffic';
+ if(/\b(?:artistas? menores|conciertos? y fiestas)\b/.test(headline))return 'culture';
+ if(/\b(?:knicks|round robin|lidom|jonrones?)\b/.test(headline))return 'sport';
+ if(/\b(?:gafas inteligentes|ciberseguridad)\b/.test(headline))return 'gaming';
  const known={salud:'health',ciencia:'science',educacion:'education',seguridad:'safety',transito:'traffic','gaming y tecnologia':'gaming',deportes:'sport',turismo:'tourism',vivienda:'economy',economia:'economy',politica:'politics',cultura:'culture',medioambiente:'nature',regionales:'local'};
  if(known[cat])return known[cat];
  const t=(n.title||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -845,7 +855,7 @@ function newsActive(){
 }
 function effectiveNewsCategory(n){
  const interest=newsInterest(n);
- return ({gaming:'Gaming y tecnología',sport:'Deportes',health:'Salud',science:'Ciencia',education:'Educación',safety:'Seguridad',traffic:'Tránsito'})[interest]||(n.category||({tourism:'Turismo',economy:'Economía',politics:'Política',culture:'Cultura',nature:'Medioambiente',local:'Regionales'})[interest]||'Actualidad');
+ return ({gaming:'Gaming y tecnología',sport:'Deportes',health:'Salud',science:'Ciencia',education:'Educación',safety:'Seguridad',traffic:'Tránsito',culture:'Cultura'})[interest]||(n.category||({tourism:'Turismo',economy:'Economía',politics:'Política',nature:'Medioambiente',local:'Regionales'})[interest]||'Actualidad');
 }
 const newsCategoryLabels={
  es:{Salud:'Salud',Ciencia:'Ciencia',Educación:'Educación',Seguridad:'Seguridad',Tránsito:'Tránsito','Gaming y tecnología':'Gaming y tecnología',Cultura:'Cultura',Medioambiente:'Medioambiente',Vivienda:'Vivienda',Mundo:'Mundo',Deportes:'Deportes',Actualidad:'Actualidad',Turismo:'Turismo',Economía:'Economía',Regionales:'Regionales',Política:'Política'},
@@ -883,6 +893,18 @@ document.getElementById('news-grid').addEventListener('click',async e=>{
 function rankNewsByDate(items,limit=12){
  return [...items].filter(n=>Number.isFinite(Date.parse(n.published))).sort((a,b)=>Date.parse(b.published)-Date.parse(a.published)).slice(0,limit);
 }
+// Group only exact normalized, sufficiently distinctive titles from different
+// sources within 12 hours. The latest item remains first; all alternate links remain.
+function groupNewsHeadlines(items){
+ const groups=[],seen=new Map();
+ for(const n of rankNewsByDate(items,items.length)){
+  const key=(n.title||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const earlier=key.split(/\s+/).length>=6?seen.get(key):null;
+  if(earlier&&earlier.source!==n.source&&Math.abs(Date.parse(earlier.published)-Date.parse(n.published))<=12*3600000){earlier.otherSources.push(n);continue;}
+  const group={...n,otherSources:[]};groups.push(group);if(key.split(/\s+/).length>=6)seen.set(key,group);
+ }
+ return groups;
+}
 // External, opt-in website translation. Do not fetch or copy publisher bodies.
 const newsTranslationLabels={
  de:{read:'Auf Deutsch lesen · Google Übersetzer',original:'Original auf Spanisch',note:'Vollständige Artikel werden extern durch Google übersetzt; Original bleibt verlinkt. Übersetzungen können fehlerhaft oder nicht verfügbar sein.'},
@@ -914,6 +936,7 @@ function renderNewsPortal(){
   document.getElementById('news-controls').hidden=true;
   newsPaging.hidden=true;
   document.getElementById('news-local-priority').hidden=true;
+  const related=document.getElementById('iv-sport-related');if(related)related.hidden=true;
   const disclaimer=document.querySelector('[data-t="newsdisclaimer"]');
   if(disclaimer)disclaimer.textContent=ui.original;
   return;
@@ -947,15 +970,24 @@ function renderNewsPortal(){
    (newsSource==='all'||n.source===newsSource));
  // The national and city-filtered views are chronological. Geography must not
  // make yesterday's story displace a newly published headline.
- const picked=rankNewsByDate(selected,newsLimit);
+ const grouped=groupNewsHeadlines(selected);
+ const picked=grouped.slice(0,newsLimit);
  const priority=document.getElementById('news-local-priority');
  priority.hidden=true;
+ const related=document.getElementById('iv-sport-related');if(related)related.hidden=newsCategory!=='Deportes';
+ const countLocal=groupNewsHeadlines(valid.filter(n=>Array.isArray(n.regions)&&n.regions.includes(city))).length;
+ if(countLocal&&newsScope==='all'&&newsCategory==='all'&&newsSource==='all'){
+  const button=document.createElement('button');button.type='button';button.className='iv-local-button';
+  button.textContent='📍 '+city+' · '+countLocal+' · '+tr('qLocalLink');
+  button.addEventListener('click',()=>{newsScope='local';newsLimit=NEWS_PAGE_SIZE;renderNewsPortal();controls.querySelector('[data-scope="local"]').focus({preventScroll:true})});
+  priority.replaceChildren(button);priority.hidden=false;
+ }
  const grid=document.getElementById('news-grid');
  grid.classList.add('compact-news');
  newsPaging.hidden=!picked.length;
- document.getElementById('news-count').textContent=compact.shown+': '+picked.length+' / '+selected.length;
+ document.getElementById('news-count').textContent=compact.shown+': '+picked.length+' / '+grouped.length;
  const more=document.getElementById('news-more'),less=document.getElementById('news-less');
- more.textContent=compact.more;more.hidden=picked.length>=selected.length;
+ more.textContent=compact.more;more.hidden=picked.length>=grouped.length;
  less.textContent=compact.less;less.hidden=newsLimit<=NEWS_PAGE_SIZE||picked.length<=NEWS_PAGE_SIZE;
  if(!picked.length)grid.innerHTML='<div class="news-empty">'+esc(visibleNewsInterests.size?ui.empty:(interestUi[lang]||interestUi.es).hidden)+'</div>';
  else grid.innerHTML=picked.map((n,i)=>{
@@ -993,7 +1025,9 @@ function renderNewsPortal(){
    const readLabel=translatedUrl?newsTranslationLabels[lang].read:ui.read;
    const originalLink=translatedUrl?'<a class="news-original-link" href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(newsTranslationLabels[lang].original)+' <span aria-hidden="true">↗</span></a>':'';
    const category=effectiveNewsCategory(n);
-   return '<article class="story compact-story"><div class="story-content"><div class="story-meta">'+newsCategoryButton(category,newsCategoryLabel(category),newsCategory===category)+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><a class="isla-story-link" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer" title="'+esc(readLabel)+'"><h3>'+esc(title)+' <span class="news-open-arrow" aria-hidden="true">↗</span></h3></a><p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><details class="news-details"><summary>'+esc(compact.details)+'</summary>'+teaser+'<a class="news-read-full" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(readLabel)+' ↗</a>'+originalLink+islaShareMarkup(title,n.url,lang,esc)+'</details></div></article>';
+   const alternate=(n.otherSources||[]).map(other=>'<a class="news-original-link" href="'+esc(other.url)+'" target="_blank" rel="noopener noreferrer">'+esc(tr('qOtherSource'))+': '+esc(other.source)+' ↗</a>').join('');
+   const lead=i===0&&newsScope==='all'&&newsCategory==='all'&&newsSource==='all';
+   return '<article class="story compact-story'+(lead?' iv-lead-story':'')+'"><div class="story-content"><div class="story-meta">'+(lead?'<span class="iv-latest">'+esc(tr('qLatest'))+'</span>':'')+newsCategoryButton(category,newsCategoryLabel(category),newsCategory===category)+(places.length?'<span class="story-local">📍 '+esc(places.join(' · '))+'</span>':'')+'</div><a class="isla-story-link" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer" title="'+esc(readLabel)+'"><h3>'+esc(title)+' <span class="news-open-arrow" aria-hidden="true">↗</span></h3></a><p class="news-byline">'+esc(n.source)+' · <time datetime="'+esc(n.published)+'" title="'+esc(absolutePublished)+'" aria-label="'+esc(absolutePublished)+'">'+esc(date)+'</time> · '+esc(hasTranslation?translatedLabel[lang]:'ES')+'</p><details class="news-details"><summary>'+esc(compact.details)+'</summary>'+teaser+'<a class="news-read-full" href="'+esc(readingUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(readLabel)+' ↗</a>'+alternate+originalLink+islaShareMarkup(title,n.url,lang,esc)+'</details></div></article>';
 
  }).join('');
  // Resolve share permalinks only for an opened details panel.

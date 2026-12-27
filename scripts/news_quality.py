@@ -140,6 +140,19 @@ def category_for(title, default="Actualidad", summary="", feed_categories=None):
         return "Gaming y tecnología"
     if FILM_TITLE_RE.search(t):
         return "Cultura"
+    # Specific high-confidence headlines take precedence over broad publisher labels.
+    if re.search(r"\b(?:detienen? a|apresan? a|rina mortal|presunt[oa] (?:intento de )?asalto)\b", t):
+        return "Seguridad"
+    if re.search(r"\b(?:pacientes?|virus respiratorios|contagios? de influenza|hospitales?)\b", t):
+        return "Salud"
+    if re.search(r"\b(?:accidente vehicular|accidente de transito|aparatoso accidente|choque entre (?:vehiculos|carros|camiones))\b", t):
+        return "Tránsito"
+    if re.search(r"\b(?:artistas? menores|conciertos? y fiestas)\b", t):
+        return "Cultura"
+    if re.search(r"\b(?:knicks|round robin|lidom|jonrones?)\b", t):
+        return "Deportes"
+    if re.search(r"\b(?:gafas inteligentes|ciberseguridad)\b", t):
+        return "Gaming y tecnología"
     for topic, expression in SPECIAL_TOPIC_RULES:
         if expression.search(t):
             return topic

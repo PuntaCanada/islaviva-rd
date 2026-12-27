@@ -429,3 +429,43 @@ body.city-chooser-open{overflow:hidden}
 @media(max-width:720px){#news-grid.compact-news{grid-template-columns:minmax(0,1fr);gap:6px}#news-grid .compact-story .story-content{padding:8px 11px 5px}#news-grid .compact-story h3{font-size:17px}#news-grid .compact-story .news-category-chip{min-height:32px}#actualidad .news-controls{gap:7px}.news-category-bar{padding-bottom:5px}}
 
 #news-grid.compact-news .news-empty{grid-column:1/-1}
+
+/* Shared quality upgrade: fixed mobile navigation and reading size preference. */
+.iv-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+.iv-mobile-nav{display:none}
+.iv-reading{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0 0 16px;padding:8px 0;border-bottom:1px solid #dfe8df;color:#244e42;font-weight:700;font-size:14px;scroll-margin-top:130px}
+.iv-reading>div{display:flex;gap:4px;flex-wrap:wrap}
+.iv-reading button,.iv-local-button{font:700 14px/1.3 Manrope,system-ui,sans-serif;min-height:44px;background:white;color:#174e40;border:1px solid #a6c5b6;border-radius:8px;padding:7px 12px;cursor:pointer}
+.iv-reading button[aria-pressed="true"]{background:#155b47;color:white;border-color:#155b47}
+.iv-holiday{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 17px;border-radius:12px;background:#fff3dc;border:1px solid #e3c587;color:#604016;margin-bottom:12px}
+.iv-holiday>div{min-width:0;display:grid;gap:4px}.iv-holiday-kicker{font:750 12px/1.3 Manrope,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.04em}.iv-holiday strong{font-size:20px;line-height:1.25}.iv-holiday time{font-size:13px;font-weight:600}.iv-holiday a{color:#684210;font-size:13px;text-decoration:underline;min-height:44px;display:flex;align-items:center;max-width:45%;overflow-wrap:anywhere}
+.iv-holiday[hidden],.iv-related[hidden],#news-local-priority[hidden]{display:none!important}
+#news-local-priority{margin:0 0 6px;padding:0;border:0;background:none;min-height:0}.iv-local-button{width:100%;text-align:left;background:#e8f4ec;overflow-wrap:anywhere}
+.iv-related{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 14px}.iv-related a{display:inline-flex;align-items:center;min-height:44px;border-radius:8px;background:#edf6ef;color:#155b47;border:1px solid #c9ded0;padding:8px 12px;font-weight:700;font-size:13px;overflow-wrap:anywhere}
+.iv-reading button:focus-visible,.iv-local-button:focus-visible,.iv-related a:focus-visible,.iv-mobile-nav :is(a,summary):focus-visible{outline:3px solid #c07a24;outline-offset:2px}
+html[data-reading="large"]{--iv-reading-factor:1.15}html[data-reading="xlarge"]{--iv-reading-factor:1.28}
+html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story h3{font-size:calc(18px * var(--iv-reading-factor));line-height:1.35}
+html:is([data-reading="large"],[data-reading="xlarge"]) :is(main p,main .disclaimer,main .news-byline,main small,main .iv-event-meta,main .iv-safety-meta){font-size:calc(14px * var(--iv-reading-factor));line-height:1.55;overflow-wrap:anywhere}
+html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story :is(.news-details,.news-read-full,.news-original-link){font-size:calc(13px * var(--iv-reading-factor));line-height:1.45}
+html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .compact-story .news-details summary{line-height:1.5;padding:6px 0}
+html:is([data-reading="large"],[data-reading="xlarge"]) main :is(.iv-safety-grid h3,.iv-event-results h3,.pulse-card b,.service b){font-size:calc(16px * var(--iv-reading-factor));overflow-wrap:anywhere}
+@media(max-width:720px){
+ body{padding-bottom:calc(67px + env(safe-area-inset-bottom,0px))}
+ .iv-mobile-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:35;padding:3px 4px calc(5px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #cbded2;box-shadow:0 -4px 24px #0f352a16;min-width:0;text-align:center}
+ .iv-mobile-nav>a,.iv-mobile-nav summary{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:54px;padding:4px 2px;color:#205547;font:750 11px/1.2 Manrope,system-ui,sans-serif;white-space:normal;overflow-wrap:anywhere;cursor:pointer;list-style:none}
+ .iv-mobile-nav summary::-webkit-details-marker{display:none}.iv-nav-icon{font:700 24px/1 system-ui,sans-serif;color:#075b4b}
+ .iv-mobile-nav details[open] summary{background:#dfefe4;border-radius:9px}
+ .iv-mobile-menu{position:absolute;bottom:calc(100% + 6px);left:8px;right:8px;border:1px solid #bcd5c7;border-radius:14px;box-shadow:0 8px 25px #0c302a35;padding:8px;background:white;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;text-align:left;max-height:55dvh;overflow-y:auto}
+ .iv-mobile-menu a{min-height:44px;border:1px solid #e2eee6;background:#f4f9f5;border-radius:8px;padding:9px;color:#205547;display:flex;align-items:center;overflow-wrap:anywhere;font-weight:700;font-size:14px}
+ .iv-holiday{flex-direction:column;align-items:flex-start;padding:12px 14px;gap:2px}.iv-holiday a{max-width:100%;min-height:36px}
+ .iv-reading{margin-bottom:13px;gap:6px}.iv-reading button{padding:7px 10px;font-size:12px}
+ #news-grid .compact-story .story-content{padding:8px 10px 6px}#news-grid .compact-story h3{line-height:1.3}
+ main>section:is(.section,.city-area,.extra-section,.career-section,.shopping-spot,.regional-sources,.featurestrip){padding-top:27px;padding-bottom:27px}
+ main>section[id],#kraftstoff{scroll-margin-top:130px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.iv-own-label{align-self:center;font-size:12px;color:#577165;font-weight:650}
+#news-grid .iv-lead-story{border-color:#9bbf9e;background:#f5fbf4;grid-column:1/-1}
+#news-grid .iv-lead-story .iv-latest{font-size:11px;color:#145843;font-weight:850;text-transform:uppercase;letter-spacing:.045em}
+#news-grid .iv-lead-story h3{font-size:clamp(18px,2vw,24px)}
+html:is([data-reading="large"],[data-reading="xlarge"]) #news-grid .iv-lead-story h3{font-size:calc(20px * var(--iv-reading-factor))}
