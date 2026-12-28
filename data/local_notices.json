@@ -1,8 +1,10 @@
 {
-  "updated": "2026-12-27T23:55:06.880425+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-28T06:33:37.408511+00:00",
+  "sources_checked": 5,
   "sources_configured": 9,
   "failed_feeds": [
+    "https://edeeste.com.do/category/noticias/feed/",
+    "https://edeeste.com.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -23,7 +25,16 @@
     }
   ],
   "power_plans": {
-    "items": [],
+    "items": [
+      {
+        "source": "EDESUR",
+        "url": "https://www.edesur.com.do/enlaces-empresa/mantenimientos-programados/",
+        "start_date": "2026-12-26",
+        "end_date": "2027-01-01",
+        "status": "plan_reference_not_live",
+        "checked": "2026-12-28T06:33:37.408511+00:00"
+      }
+    ],
     "schedules": [],
     "errors": [
       {
@@ -31,8 +42,8 @@
         "error": "NoCurrentDatedPlan"
       },
       {
-        "source": "EDESUR",
-        "error": "NoCurrentDatedPlan"
+        "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-29-diciembre-2026/",
+        "error": "PressRedirectToHomepage"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-lunes-28-diciembre-2026/",
@@ -45,12 +56,8 @@
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-sabado-26-diciembre-2026/",
         "error": "PressRedirectToHomepage"
-      },
-      {
-        "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-25-diciembre-2026/",
-        "error": "PressRedirectToHomepage"
       }
     ],
-    "checked": "2026-12-27T23:55:06.880425+00:00"
+    "checked": "2026-12-28T06:33:37.408511+00:00"
   }
 }
