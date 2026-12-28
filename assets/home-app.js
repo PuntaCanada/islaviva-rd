@@ -90,6 +90,8 @@ function renderLocalPulse(){
  renderLocalHealth();
  const guides={es:'⚡ Guía: cortes de luz en Higüey',de:'⚡ Ratgeber: Stromausfälle in Higüey',en:'⚡ Guide: power outages in Higüey',fr:'⚡ Guide : coupures de courant à Higüey',ht:'⚡ Gid: kouran koupe nan Higüey'};
  document.getElementById('power-guide-link').textContent=(guides[lang]||guides.es)+' ↗';
+ const solarGuide=document.getElementById('solar-guide-link');
+ if(solarGuide){const solar=solarPreviewLinks[lang]||solarPreviewLinks.es;solarGuide.href=solar.url;solarGuide.textContent=solar.label+' ('+solar.tag+') ↗';}
  document.getElementById('pulse-kicker').textContent=t.kicker;
  document.getElementById('pulse-title').textContent=t.title;
  document.getElementById('pulse-subtitle').textContent=t.subtitle;
@@ -357,6 +359,7 @@ function renderCareer(){
   '<article class="career-card"><span class="career-card-icon" aria-hidden="true">'+entry.icon+'</span><b>'+esc(t.cards[i][0])+'</b><p>'+esc(t.cards[i][1])+'</p><a href="'+esc(entry.href)+'" target="_blank" rel="noopener noreferrer">'+esc(t.cards[i][2])+' ↗</a></article>').join('');
 }
 
+const solarPreviewLinks={"es":{"url":"https://solarradar-rd.pages.dev/","label":"☀ SolarRadar RD: energía solar y respaldo eléctrico","tag":"Proyecto propio · vista previa","desc":"Calculadora solar, empresas y baterías (vista previa)"},"de":{"url":"https://solarradar-rd.pages.dev/en","label":"☀ SolarRadar RD: Solarenergie und Notstrom (EN)","tag":"Eigenes Projekt · Vorabversion","desc":"Solarrechner, Anbieter und Batteriespeicher (EN, Vorabversion)"},"en":{"url":"https://solarradar-rd.pages.dev/en","label":"☀ SolarRadar RD: solar energy and backup power","tag":"Our own project · preview","desc":"Solar calculator, providers and batteries (preview)"},"fr":{"url":"https://solarradar-rd.pages.dev/","label":"☀ SolarRadar RD : énergie solaire et secours électrique (ES)","tag":"Notre projet · aperçu","desc":"Calculateur solaire, fournisseurs et batteries (ES, aperçu)"},"ht":{"url":"https://solarradar-rd.pages.dev/","label":"☀ SolarRadar RD: enèji solè ak kouran sekou (ES)","tag":"Pwojè pa nou · vèsyon anvan lansman","desc":"Kalkilatè solè, founisè ak batri (ES, vèsyon anvan lansman)"}};
 const partnerUi={
  es:{kicker:'DESCUBRE TAMBIÉN',title:'Otros proyectos útiles',disclosure:'Proyectos relacionados · Promoción propia',items:[["VuelosRD","Aeropuertos y vuelos"],["AhorroRD","Ofertas de supermercados y comparación de precios"],["TransporteRD","Transporte público en República Dominicana"]]},
  de:{kicker:'AUCH INTERESSANT',title:'Weitere nützliche Angebote',disclosure:'Verwandte Projekte · Eigenwerbung',items:[["VuelosRD","Flughäfen und Fluginformationen"],["AhorroRD","Supermarktangebote und Preisvergleich"],["TransporteRD","Öffentliche Verkehrsmittel in der Dominikanischen Republik"]]},
@@ -369,9 +372,11 @@ function renderPartners(){
  document.getElementById('partner-kicker').textContent=t.kicker;
  document.getElementById('partner-title').textContent=t.title;
  document.getElementById('partner-disclosure').textContent=t.disclosure;
- const sites=[{"icon":"✈️","href":"https://vuelosrd.pages.dev/"},{"icon":"🛒","href":"https://ahorrord.pages.dev/"},{"icon":"🚌","href":"https://transporterd.pages.dev/"}];
+ const solar=solarPreviewLinks[lang]||solarPreviewLinks.es;
+ const sites=[{"icon":"✈️","href":"https://vuelosrd.pages.dev/"},{"icon":"🛒","href":"https://ahorrord.pages.dev/"},{"icon":"🚌","href":"https://transporterd.pages.dev/"},{icon:'☀️',href:solar.url,preview:true}];
+ const items=[...t.items,['SolarRadar RD',solar.desc]];
  document.getElementById('site-partners-grid').innerHTML=sites.map((p,i)=>
-  '<a class="site-partner-card" href="'+esc(p.href)+'" target="_blank" rel="noopener noreferrer"><span class="site-partner-icon" aria-hidden="true">'+p.icon+'</span><span><b>'+esc(t.items[i][0])+'</b><small>'+esc(t.items[i][1])+'</small></span><span class="site-partner-arrow" aria-hidden="true">↗</span></a>').join('');
+  '<a class="site-partner-card" href="'+esc(p.href)+'" target="_blank" rel="noopener noreferrer'+(p.preview?' nofollow':'')+'"><span class="site-partner-icon" aria-hidden="true">'+p.icon+'</span><span><b>'+esc(items[i][0])+'</b><small>'+esc(items[i][1])+'</small></span><span class="site-partner-arrow" aria-hidden="true">↗</span></a>').join('');
 }
 
 let propertyMode='rent';
