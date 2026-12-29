@@ -130,20 +130,37 @@ async function verify(lang){
   if(errors.length)throw Error('Uncaught browser errors: '+errors.slice(0,3).join('; '));
   console.log('OK',lang,'weather',temp,'news, merchant cards, city choice, guide link');
   if(lang==='es'){
+   // The language switch intentionally preserves the active section and query.
+   const initialURL=new URL(page.url());
+   if(initialURL.hash!=='#iv-reading')throw Error('Quick navigation did not preserve the reading anchor');
+   const suffix=initialURL.search+initialURL.hash;
+   async function ready(expected){
+    await page.waitForURL(home(expected)+suffix,{waitUntil:'domcontentloaded',timeout:15000});
+    if((await page.locator('html').getAttribute('lang'))!==expected)throw Error('Wrong language after switch to '+expected);
+    await page.locator('#city-quick-select').waitFor({state:'visible'});
+    await page.waitForFunction(()=>document.querySelector('#city-status')?.textContent==='Punta Cana');
+    await page.waitForFunction(isFixtureReading);
+    await page.waitForFunction(()=>document.querySelectorAll('#news-grid .story').length>0);
+    await page.waitForFunction(()=>[...document.querySelectorAll('.language-flag')].every(img=>img.complete&&img.naturalWidth>0),null,{timeout:12000});
+   }
+   stage='switching Spanish to English';
    await page.locator('[data-set-language="en"]').click();
-   await page.waitForURL(BASE+'/en/',{timeout:15000});
-   if((await page.locator('html').getAttribute('lang'))!=='en')throw Error('Direct English flag failed');
+   await ready('en');
+   stage='switching English to Spanish';
    await page.locator('[data-set-language="es"]').click();
-   await page.waitForURL(BASE+'/',{timeout:15000});
+   await ready('es');
+   stage='switching Spanish to German';
    await page.locator('#language summary').click();
    await page.locator('#language [data-set-language="de"]').click();
-   await page.waitForURL(BASE+'/de/',{timeout:15000});
-   if((await page.locator('html').getAttribute('lang'))!=='de')throw Error('Language switch did not preserve German');
-   console.log('OK language navigation es → de');
+   await ready('de');
+   if(errors.length)throw Error('Uncaught browser errors: '+errors.slice(0,3).join('; '));
+   console.log('OK language navigation es → en → es → de, anchor, city, weather and news retained');
   }
  }catch(e){
   failures++;
   const snapshot=await page.evaluate(()=>({
+    url:location.href,
+    ready:document.readyState,
     path:location.pathname,
     city:document.querySelector('#city-status')?.textContent,
     temperature:document.querySelector('#weather-temp')?.textContent,
