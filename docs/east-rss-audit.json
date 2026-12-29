@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-27T19:47:51.357859+00:00",
+  "checked": "2026-12-29T01:54:39.584867+00:00",
   "policy": "Candidate validation only; no production import or reuse-rights clearance.",
   "results": [
     {
@@ -16,25 +16,28 @@
       "source": "PH Noticias",
       "region": "Higüey / La Altagracia",
       "url": "https://phnoticias.com.do/feed/",
-      "status": "not_verified",
-      "error": "ValueError: No recently dated articles in sampled feed"
+      "status": "candidate_xml_verified",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "entries_sampled": 10,
+      "recent_72h": 10,
+      "https_links": 10
     },
     {
       "source": "Diario Altagraciano",
       "region": "Higüey / La Altagracia",
       "url": "https://diarioaltagraciano.com/feed/",
-      "status": "not_verified",
-      "error": "ValueError: No recently dated articles in sampled feed"
+      "status": "candidate_xml_verified",
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "entries_sampled": 10,
+      "recent_72h": 2,
+      "https_links": 10
     },
     {
       "source": "FP Noticias",
       "region": "Higüey / La Altagracia",
       "url": "https://fernandoplaceres.com/category/higuey/feed/",
-      "status": "candidate_xml_verified",
-      "content_type": "application/rss+xml; charset=UTF-8",
-      "entries_sampled": 10,
-      "recent_72h": 1,
-      "https_links": 10
+      "status": "not_verified",
+      "error": "ValueError: No recently dated articles in sampled feed"
     }
   ]
 }
