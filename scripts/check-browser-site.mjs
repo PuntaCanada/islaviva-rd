@@ -34,6 +34,10 @@ async function verify(lang){
  const page=await context.newPage();
  page.setDefaultTimeout(8000);
  const errors=[];
+ const newsRequests={};
+ const newsPath=url=>{const u=new URL(url);return u.origin===BASE&&['/data/news.json','/api/news-pilot','/api/news-rotation'].includes(u.pathname)?u.pathname:null;};
+ page.on('response',r=>{const path=newsPath(r.url());if(path)newsRequests[path]={status:r.status()};});
+ page.on('requestfailed',r=>{const path=newsPath(r.url());if(path)newsRequests[path]={error:r.failure()?.errorText||'request failed'};});
  let stage='loading';
  page.on('pageerror',e=>errors.push(e.message));
  try{
@@ -67,7 +71,8 @@ async function verify(lang){
   const temp=await page.locator('#weather-temp').innerText();
   const renderedLang=await page.locator('html').getAttribute('lang');
   if(renderedLang!==lang)throw Error('Wrong rendered language '+renderedLang);
-  if((await page.locator('#news-grid .story').count())<1)throw Error('News cards missing (neither preview nor live entries)');
+  stage='waiting for news';
+  await page.waitForFunction(()=>document.querySelectorAll('#news-grid .story').length>0,null,{timeout:10000}).catch(()=>{throw Error('News cards missing (neither preview nor live entries)');});
   await page.locator('#news-personalize-button').click();
   const gamingInterest=page.locator('#news-preferences-choices [data-interest="gaming"]');
   if((await gamingInterest.count())!==1)throw Error('Gaming & Tech news interest missing');
@@ -165,9 +170,10 @@ async function verify(lang){
     city:document.querySelector('#city-status')?.textContent,
     temperature:document.querySelector('#weather-temp')?.textContent,
     regionalCards:document.querySelectorAll('#regional-sources-grid .regional-source-card').length,
-    newsCards:document.querySelectorAll('#news-grid .story').length
+    newsCards:document.querySelectorAll('#news-grid .story').length,
+    newsEmpty:document.querySelectorAll('#news-grid .news-empty').length
   })).catch(()=>({}));
-  console.error('FAIL',lang,'stage='+stage,e.message,'state='+JSON.stringify(snapshot),'browserErrors='+errors.join('; '));
+  console.error('FAIL',lang,'stage='+stage,e.message,'state='+JSON.stringify(snapshot),'newsRequests='+JSON.stringify(newsRequests),'browserErrors='+errors.join('; '));
  }
  finally{await context.close()}
 }
