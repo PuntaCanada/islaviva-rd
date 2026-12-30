@@ -1,33 +1,21 @@
 {
-  "updated": "2026-12-29T23:38:55.402018+00:00",
+  "updated": "2026-12-30T06:27:36.246017+00:00",
   "source_status": "ok",
   "source_diagnostics": {
     "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
-      "AlMomento": 15,
-      "Bávaro Digital": 4,
-      "Diario 55": 1,
-      "El Día": 18,
-      "El Tiempo": 7,
-      "Hoy": 13,
-      "Noticia.do": 2,
-      "Noticias SIN": 10,
-      "Punta Cana Post": 2
+      "AlMomento": 20,
+      "El Día": 23,
+      "Hoy": 24,
+      "Noticias SIN": 5
     },
-    "with_image_url": 7,
-    "with_region": 3,
-    "by_region": {
-      "La Romana": 1,
-      "Punta Cana": 2
-    },
-    "regional_publishers": {
-      "Bávaro Digital": 1,
-      "El Tiempo": 1,
-      "Punta Cana Post": 1
-    },
+    "with_image_url": 24,
+    "with_region": 0,
+    "by_region": {},
+    "regional_publishers": {},
     "feeds_reachable": 18,
-    "feeds_with_fresh_headlines": 15
+    "feeds_with_fresh_headlines": 8
   },
   "failed_feeds": [],
   "feed_details": [
@@ -35,98 +23,98 @@
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/portada.xml",
       "usable_items": 35,
-      "newest_published": "2026-12-29T18:28:00+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-30T00:15:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/actualidad.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-29T17:49:00+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-30T00:02:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/economia.xml",
-      "usable_items": 12,
-      "newest_published": "2026-12-29T15:58:00+00:00",
+      "usable_items": 14,
+      "newest_published": "2026-12-30T00:03:00+00:00",
       "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/deportes.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-29T18:12:00+00:00",
+      "newest_published": "2026-12-30T01:00:00+00:00",
       "status": "fresh"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/politica.xml",
-      "usable_items": 11,
-      "newest_published": "2026-12-29T18:28:00+00:00",
-      "status": "fresh"
+      "usable_items": 15,
+      "newest_published": "2026-12-30T00:01:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/mundo.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-29T17:24:00+00:00",
+      "newest_published": "2026-12-30T00:01:00+00:00",
       "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/planeta.xml",
       "usable_items": 9,
-      "newest_published": "2026-12-29T17:32:00+00:00",
+      "newest_published": "2026-12-30T00:01:00+00:00",
       "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/revista.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-29T18:38:00+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-30T00:01:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Hoy",
       "url": "https://hoy.com.do/rss/home.xml",
-      "usable_items": 32,
-      "newest_published": "2026-12-29T22:57:51+00:00",
+      "usable_items": 34,
+      "newest_published": "2026-12-30T04:05:00+00:00",
       "status": "fresh"
     },
     {
       "source": "El Día",
       "url": "https://eldia.com.do/feed/",
       "usable_items": 15,
-      "newest_published": "2026-12-29T23:09:59+00:00",
+      "newest_published": "2026-12-30T04:22:00+00:00",
       "status": "fresh"
     },
     {
       "source": "AlMomento",
       "url": "https://almomento.net/feed/",
       "usable_items": 20,
-      "newest_published": "2026-12-29T22:53:12+00:00",
+      "newest_published": "2026-12-30T06:00:35+00:00",
       "status": "fresh"
     },
     {
       "source": "Noticias SIN",
       "url": "https://noticiassin.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-29T23:22:17+00:00",
+      "newest_published": "2026-12-30T04:19:11+00:00",
       "status": "fresh"
     },
     {
       "source": "Punta Cana Post",
       "url": "https://puntacanapost.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-29T21:25:43+00:00",
+      "newest_published": "2026-12-30T01:26:13+00:00",
       "status": "fresh"
     },
     {
       "source": "El Tiempo",
       "url": "https://eltiempo.com.do/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-29T22:47:00+00:00",
+      "newest_published": "2026-12-30T00:30:00+00:00",
       "status": "fresh"
     },
     {
@@ -134,803 +122,1000 @@
       "url": "https://bavarodigital.net/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-29T22:50:25+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario 55",
       "url": "https://diario55.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-29T22:23:58+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-30T00:10:34+00:00",
+      "status": "delayed"
     },
     {
       "source": "Noticia.do",
       "url": "https://noticia.do/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-29T19:33:14+00:00",
+      "newest_published": "2026-12-30T03:01:34+00:00",
       "status": "fresh"
     },
     {
       "source": "Diario Norte RD",
       "url": "https://diarionorterd.com/feed/",
-      "usable_items": 5,
+      "usable_items": 4,
       "newest_published": "2026-12-29T18:45:47+00:00",
-      "status": "fresh"
+      "status": "delayed"
     }
   ],
-  "last_attempt": "2026-12-29T23:38:55.402018+00:00",
+  "last_attempt": "2026-12-30T06:27:36.246017+00:00",
   "items": [
     {
-      "title": "Ministerio Público presenta acusación formal contra red que desfalcó al Senasa",
-      "url": "https://noticiassin.com/pais/justicia/2026/12/29/ministerio-publico-acusa-a-red-que-desvio-miles-de-millones-del-senasa-2197690/",
-      "source": "Noticias SIN",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "A través de la Procuraduría Especializada de Persecución de la Corrupción Administrativa (Pepca), el órgano acusador solicitó la apertura a juicio contra Hazim…",
-      "image": "",
-      "published": "2026-12-29T23:22:17+00:00"
-    },
-    {
-      "title": "Ministerio del Interior de Kirguistán desmantela una red de tráfico de bebés al extranjero",
-      "url": "https://noticiassin.com/mundo/2026/12/29/kirguistan-desmantela-red-de-trafico-de-bebes-al-extranjero-2197698/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Kirguistán detuvo a una sospechosa y halló decenas de bebés presuntamente destinados a tráfico al extranjero.",
-      "image": "",
-      "published": "2026-12-29T23:22:10+00:00"
-    },
-    {
-      "title": "Irán decomisa dos barcos extranjeros con diésel de contrabando y detiene a 39 personas",
-      "url": "https://noticiassin.com/mundo/2026/12/29/iran-decomisa-dos-barcos-extranjeros-con-60-000-litros-de-diesel-ilegal-2197692/",
-      "source": "Noticias SIN",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "Irán incautó dos barcos con 60.000 litros de diésel de contrabando y detuvo a 39 personas en el mar de Omán.",
-      "image": "",
-      "published": "2026-12-29T23:19:22+00:00"
-    },
-    {
-      "title": "Gonzalo Castillo respalda liberación de Cuba y se distancia de postura de Gustavo Sánchez",
-      "url": "https://eldia.com.do/gonzalo-castillo-respalda-liberacion-de-cuba-y-se-distancia-de-postura-de-gustavo-sanchez/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.– El precandidato presidencial del Partido de la Liberación Dominicana (PLD), Gonzalo Castillo…",
-      "image": "",
-      "published": "2026-12-29T23:09:59+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Amenaza de bomba obliga a desalojar avión de Frontier en aeropuerto LaGuardia de Nueva York",
-      "url": "https://noticiassin.com/mundo/2026/12/29/amenaza-de-bomba-evacua-avion-de-frontier-en-laguardia-nueva-york-2197682/",
-      "source": "Noticias SIN",
-      "category": "Turismo",
-      "regions": [],
-      "preview": "Amenaza de bomba en un vuelo de Frontier en LaGuardia obligó a evacuar pasajeros y activar un operativo de emergencia.",
-      "image": "",
-      "published": "2026-12-29T23:09:55+00:00"
-    },
-    {
-      "title": "El actor mexicano Pablo Lyle sale de prisión, pero queda en manos del ICE",
-      "url": "https://eldia.com.do/el-actor-mexicano-pablo-lyle-sale-de-prision-pero-queda-en-manos-del-ice/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Miami (EE.UU.).- El actor mexicano Pablo Lyle salió este martes del sistema de prisiones de Florida tras más de…",
-      "image": "",
-      "published": "2026-12-29T23:09:40+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Tres décadas de posguerra en Guatemala: hitos y deudas del Acuerdo de Paz de 1996",
-      "url": "https://noticiassin.com/mundo/2026/12/29/guatemala-cumple-30-anos-de-paz-con-justicia-pendiente-2197683/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Guatemala conmemora 30 años de paz con avances humanitarios, pero con justicia y desigualdad aún pendientes.",
-      "image": "",
-      "published": "2026-12-29T23:08:08+00:00"
-    },
-    {
-      "title": "Gonzalo Castillo se desmarca de Gustavo Sánchez y respalda la liberación de Cuba",
-      "url": "https://noticiassin.com/pais/nacional/2026/12/29/gonzalo-castillo-respalda-la-liberacion-del-pueblo-cubano-2197677/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Castillo se desmarca de Sánchez y apoya la liberación del pueblo cubano.",
-      "image": "",
-      "published": "2026-12-29T23:00:04+00:00"
-    },
-    {
-      "title": "MP deposita acusación formal contra red de corrupción que sustrajo fondos en perjuicio del SeNaSa",
-      "url": "https://hoy.com.do/el-pais/mp-deposita-acusacion-formal-red-corrupcion-sustrajo-fondos-perjuicio-senasa_1113105.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El Ministerio Público establece en la acusación que busca condena contra los responsables de sustraer fondos del SeNaSa, así como el decomiso y recuperación de…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b343a1d9b015.jpeg",
-      "published": "2026-12-29T22:57:51+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Erik González logra por segundo año seguido el premio Caballero del Año",
-      "url": "https://noticiassin.com/deportes/beisbol/2026/12/29/erik-gonzalez-repite-como-caballero-del-ano-de-lidom-2197669/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Erik González es el primer jugador en repetir como Caballero del Año de LIDOM.",
-      "image": "",
-      "published": "2026-12-29T22:53:21+00:00"
-    },
-    {
-      "title": "Migración detiene a 1,301 indocumentados; deporta 1,258",
-      "url": "https://almomento.net/migracion-detiene-a-1301-indocumentados-deporta-1258/",
-      "source": "AlMomento",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– La Dirección General de Migración (DGM) detuvo a 1,301 extranjeros en condición migratoria irregular y deportó a otros 1,258 durante los operativos…",
-      "image": "",
-      "published": "2026-12-29T22:53:12+00:00"
-    },
-    {
-      "title": "Abogado presenta obra sobre 40 años en el ejercicio del Derecho",
-      "url": "https://almomento.net/abogado-presenta-obra-sobre-40-anos-en-el-ejercicio-del-derecho/",
+      "title": "Doña Sina, escriba sus memorias..!!",
+      "url": "https://almomento.net/dona-sina-escriba-sus-memorias-2/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "LA VEGA.– El abogado José Gilberto Núñez Brún puso en circulación su libro Memorias de un abogado irreverente: Bajo la sombra de la toga, una obra autobiográfica en…",
+      "preview": "Transcurrían las horas de aquella tarde calurosa de abril, cuando arropados por el bullicio de los asistentes a la Feria Internacional del Libro, la amable señora…",
       "image": "",
-      "published": "2026-12-29T22:52:22+00:00"
+      "published": "2026-12-30T06:00:35+00:00"
     },
     {
-      "title": "«Ciega, sorda y muda»: Comunitarios de Bávaro cuestionan la gestión de la gobernadora Daysi de Óleo",
-      "url": "https://bavarodigital.net/sorda-ciega-y-muda-comunitarios-de-bavaro-cuestionan-la-gestion-de-la-gobernadora-daysi-de-oleo/",
-      "source": "Bávaro Digital",
-      "category": "Regionales",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "Bávaro, La Altagracia. – Comunitarios del Polígono 3 de Bávaro expresaron su descontento con la gestión de la gobernadora provincial, Daysi de Óleo, denunciando…",
-      "image": "",
-      "published": "2026-12-29T22:50:25+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Llega al país primer grupo de dominicanos repatriados desde Cuba tras ataques de EE. UU.",
-      "url": "https://noticiassin.com/pais/2026/12/29/primer-grupo-de-dominicanos-regresa-al-pais-desde-cuba-tras-tension-con-ee-uu-2197665/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Primer grupo de dominicanos en Cuba regresó al país en un vuelo gestionado por el Mirex tras la tensión con EE. UU.",
-      "image": "",
-      "published": "2026-12-29T22:49:08+00:00"
-    },
-    {
-      "title": "Hasta RD$1,800 al año: el costo de no mantener el balance mínimo bancario en RD.",
-      "url": "https://noticiassin.com/pais/pais-economia/2026/12/29/costo-de-no-mantener-el-balance-minimo-bancario-en-rd-2197655/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Mantener una cuenta de ahorros por debajo del mínimo puede costar hasta RD$1,800 al año, según tarifas bancarias oficiales.",
-      "image": "",
-      "published": "2026-12-29T22:48:27+00:00"
-    },
-    {
-      "title": "Mujeres sobrevivientes de violencia recibirán apoyo para tener un hogar seguro",
-      "url": "https://eltiempo.com.do/variedades/mujeres-sobrevivientes-de-violencia-recibiran-apoyo-para-tener-un-hogar-seguro/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta cana. Un total de 187 mujeres dominicanas fueron seleccionadas para recibir el Bono Mujer... La entrada Mujeres sobrevivientes de violencia recibirán apoyo…",
-      "image": "",
-      "published": "2026-12-29T22:47:00+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Sociedad Económica de Cuba califica de agresión ataque de EE. UU. y advierte que se defenderá",
-      "url": "https://eldia.com.do/sociedad-economica-de-cuba-califica-de-agresion-ataque-de-ee-uu-y-advierte-que-se-defendera/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. La Sociedad Económica de Amigos del País de Cuba calificó como una agresión contra la soberanía nacional el…",
-      "image": "",
-      "published": "2026-12-29T22:43:37+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Yeni Berenice llama a futuros abogados de EE.UU. a romper esquemas y apostar por la excelencia",
-      "url": "https://hoy.com.do/el-pais/yeni-berenice-llama-futuros-abogados-ee-uu-romper-esquemas-apostar-excelencia_1113099.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El encuentro se centró en los desafíos reales de la administración de justicia en la República Dominicana y en las lecciones de vida que marcaron su ascenso desde…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b34352aa283c.jpeg",
-      "published": "2026-12-29T22:37:49+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Marco Rubio, de hijo de inmigrantes cubanos a figura clave de la política exterior de EEUU",
-      "url": "https://noticiassin.com/mundo/america/2026/12/29/marco-rubio-clave-en-la-politica-exterior-de-ee-uu-hacia-cuba-2197653/",
-      "source": "Noticias SIN",
-      "category": "Política",
-      "regions": [],
-      "preview": "Rubio, hijo de cubanos y secretario de Estado, liderará contactos con La Habana tras el ataque de EEUU.",
-      "image": "",
-      "published": "2026-12-29T22:35:42+00:00"
-    },
-    {
-      "title": "CUBA: Denuncian detención de siete opositores tras ataque EU",
-      "url": "https://almomento.net/cuba-denuncian-detencion-de-siete-opositores-tras-ataque-eu/",
+      "title": "RD fortalece garantías calidad competir mercados mundiales",
+      "url": "https://almomento.net/rd-fortalece-garantias-calidad-competir-mercados-mundiales/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "LA HABANA.– Al menos siete opositores cubanos han sido detenidos desde el lunes en Cuba, tras el ataque militar de Estados Unidos contra instalaciones militares en…",
+      "preview": "SANTO DOMINGO.– La República Dominicana concluye 2026 con mayores capacidades para demostrar la calidad de sus productos y servicios en los mercados…",
       "image": "",
-      "published": "2026-12-29T22:33:48+00:00"
+      "published": "2026-12-30T06:00:16+00:00"
     },
     {
-      "title": "Panamá investiga la salida \"ilícita\" de gemelas registradas falsamente como dominicanas",
-      "url": "https://eldia.com.do/panama-investiga-la-salida-ilicita-de-gemelas-registradas-falsamente-como-dominicanas/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Ciudad de Panamá.- La Fiscalía de Panamá abrió una investigación por la presunta salida no autorizada o ilícita…",
-      "image": "",
-      "published": "2026-12-29T22:31:12+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Un Momento – El balance que nos debemos",
-      "url": "https://diario55.com/un-momento-el-balance-que-nos-debemos/",
-      "source": "Diario 55",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Al acercarse el final del año, todos deberíamos concedernos un momento de silencio y sinceridad para mirar el camino recorrido. Es tiempo de preguntarnos qué…",
-      "image": "",
-      "published": "2026-12-29T22:23:58+00:00"
-    },
-    {
-      "title": "Jurista Negro Veras califica de ilícito e injustificable el ataque de EE. UU. a Cuba",
-      "url": "https://hoy.com.do/el-pais/jurista-negro-veras-califica-ilicito-e-injustificable-ataque-ee-uu-cuba_1113093.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Llamó a América Latina y el Caribe a condenar el ataque militar estadounidense contra la isla.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690b1f45e5db6.jpeg",
-      "published": "2026-12-29T22:21:19+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Victor Wembanyama y Giannis Antetokounmpo, los primeros líderes en la votación para el All-Star",
-      "url": "https://hoy.com.do/deportes/victor-wembanyama-giannis-antetokounmpo-primeros-lideres-votacion-all-star_1113096.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Ambos fueron seleccionados para el equipo «Resto del Mundo» la temporada pasada, aunque Antetokounmpo no pudo jugar debido a una distensión en la pantorrilla.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b342f45e6eed.webp",
-      "published": "2026-12-29T22:09:34+00:00",
-      "translations": {}
-    },
-    {
-      "title": "FAA prolonga prohibición de vuelos estadounidenses a Cuba",
-      "url": "https://almomento.net/faa-prolonga-prohibicion-de-vuelos-estadounidenses-a-cuba/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "WASHINGTON.– La Administración Federal de Aviación de Estados Unidos (FAA) extendió nuevamente las restricciones que prohíben a las aerolíneas y aeronaves civiles…",
-      "image": "",
-      "published": "2026-12-29T22:03:25+00:00"
-    },
-    {
-      "title": "ONU no adopta medidas sobre ataque de los EE.UU. a Cuba",
-      "url": "https://almomento.net/cuba-y-eeuu-protagonizan-fuerte-enfrentamiento-en-la-onu/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "﻿ NUEVA YORK.– El Consejo de Seguridad de las Naciones Unidas concluyó este martes su sesión extraordinaria, convocada para examinar el ataque militar de Estados…",
-      "image": "",
-      "published": "2026-12-29T22:00:25+00:00"
-    },
-    {
-      "title": "El delivery gana terreno entre los pequeños negocios de República Dominicana",
-      "url": "https://eltiempo.com.do/economia/el-delivery-gana-terreno-entre-los-pequenos-negocios-de-republica-dominicana/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Punta Cana. Los pequeños negocios de República Dominicana están llegando cada vez a más clientes... La entrada El delivery gana terreno entre los pequeños negocios…",
-      "image": "",
-      "published": "2026-12-29T22:00:00+00:00",
-      "translations": {}
-    },
-    {
-      "title": "¡Fin de una era! Anthony Davis se va a los Warriors, Draymond Green a los Wizards",
-      "url": "https://hoy.com.do/deportes/anthony-davis-warriors-draymond-green-wizards_1113094.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Davis ha sido seleccionado 10 veces para el All-Star y formó parte del equipo de Los Angeles Lakers que ganó el título de la NBA en 2020. Para los Wizards, el…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b342cfc452a3.webp",
-      "published": "2026-12-29T21:58:53+00:00",
-      "translations": {}
-    },
-    {
-      "title": "México condena abusos contra dos mujeres detenidas por ICE y exige una investigación",
-      "url": "https://eltiempo.com.do/internacionales/mexico-condena-abusos-contra-dos-mujeres-detenidas-por-ice-y-exige-una-investigacion/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "México. La presidenta de México, Claudia Sheinbaum, condenó las agresiones sexuales que, según denuncias, sufrieron... La entrada México condena abusos contra dos…",
-      "image": "",
-      "published": "2026-12-29T21:39:00+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Una tensa sesión de la ONU rechaza el ataque de EE.UU. a Cuba y pide levantar el embargo",
-      "url": "https://eldia.com.do/una-tensa-sesion-de-la-onu-rechaza-el-ataque-de-ee-uu-a-cuba-y-pide-levantar-el-embargo/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Naciones Unidas.- El Consejo de Seguridad de la ONU celebró este martes una tensa sesión sobre los recientes…",
-      "image": "",
-      "published": "2026-12-29T21:37:16+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Accidentes de tránsito provocan pérdidas de RD$8.7 millones al sector eléctrico durante 2026",
-      "url": "https://hoy.com.do/el-pais/provincias/accidentes-transito-provocan-perdidas-rd-8-7-millones-sector-electrico-2026_1113092.html",
-      "source": "Hoy",
-      "category": "Tránsito",
-      "regions": [],
-      "preview": "Como resultado de estos incidentes, se vieron afectados 146 postes, 15 transformadores y 5,410 metros de redes de media y baja tensión, lo que supone una carga…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b34268fe6518.jpeg",
-      "published": "2026-12-29T21:32:08+00:00",
-      "translations": {}
-    },
-    {
-      "title": "CEPM reúne a periodistas y comunicadores del Este en tradicional encuentro navideño",
-      "url": "https://puntacanapost.com/cepm-reune-a-periodistas-del-este-en-tradicional-encuentro-navideno/",
-      "source": "Punta Cana Post",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "“La Navidad también abrió un espacio para estrechar vínculos entre el sector energético y los medios responsables de informar a la región Este”. PUNTA CANA. RD – El…",
-      "image": "",
-      "published": "2026-12-29T21:25:43+00:00"
-    },
-    {
-      "title": "República Dominicana proyecta cerrar el año con tasa de 7.4 homicidios por cada 100 mil habitantes",
-      "url": "https://eldia.com.do/republica-dominicana-proyecta-cerrar-el-ano-con-tasa-de-7-4-homicidios-por-cada-100-mil-habitantes/",
-      "source": "El Día",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. República Dominicana proyecta cerrar el año 2026 con una tasa aproximada de 7.4 homicidios por cada 100,000…",
-      "image": "",
-      "published": "2026-12-29T21:24:00+00:00",
-      "translations": {}
-    },
-    {
-      "title": "DNCD captura a “Jaraca”, prófugo por homicidio, y ocupa más de 13 kilos de drogas en Tamboril y La Vega",
-      "url": "https://eldia.com.do/dncd-captura-a-jaraca-profugo-por-homicidio-y-ocupa-mas-de-13-kilos-de-drogas-en-tamboril-y-la-vega/",
-      "source": "El Día",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. La captura de un hombre prófugo por homicidio, identificado como Jarony Chanel García Hernández…",
-      "image": "",
-      "published": "2026-12-29T21:15:44+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Vladimir Guerrero Jr. disfruta su regreso al béisbol dominicano con los Tigres",
-      "url": "https://eltiempo.com.do/deportes/vladimir-guerrero-jr-disfruta-su-regreso-al-beisbol-dominicano-con-los-tigres/",
-      "source": "El Tiempo",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "Punta Cana. El pelotero dominicano Vladimir Guerrero Jr. está viviendo un momento muy especial al... La entrada Vladimir Guerrero Jr. disfruta su regreso al béisbol…",
-      "image": "",
-      "published": "2026-12-29T21:04:29+00:00",
-      "translations": {}
-    },
-    {
-      "title": "PN decomisa RD$154,600 y equipos electrónicos a hombre acusado de venta ilegal de lotería",
-      "url": "https://hoy.com.do/el-pais/pn-decomisa-rd-154-600-equipos-electronicos-hombre-acusado-venta-ilegal-loteria_1113091.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La intervención se produjo en la calle El Coli, donde los agentes observaron al hombre y, al notar la presencia policial, este habría intentado escapar, siendo…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b341c898cdb0.jpeg",
-      "published": "2026-12-29T21:00:20+00:00",
-      "translations": {}
-    },
-    {
-      "title": "¿Qué le pasó a Lupillo Rivera? Médicos detectan una fuerte inflamación en su intestino",
-      "url": "https://eltiempo.com.do/variedades/que-le-paso-a-lupillo-rivera-medicos-detectan-una-fuerte-inflamacion-en-su-intestino/",
-      "source": "El Tiempo",
-      "category": "Salud",
-      "regions": [],
-      "preview": "México. El cantante mexicano Lupillo Rivera se encuentra hospitalizado desde el pasado domingo debido a... La entrada ¿Qué le pasó a Lupillo Rivera? Médicos…",
-      "image": "",
-      "published": "2026-12-29T20:56:42+00:00",
-      "translations": {}
-    },
-    {
-      "translations": {},
-      "title": "\"El tomógrafo del centro está diseñado para 30 y 35 estudios diarios, pero hace 60\" dice director",
-      "url": "https://hoy.com.do/el-pais/hospital-moscoso-puello-atendio-20-intoxicaciones-alcohol-nochebuena_1113087.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:37+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {},
-      "title": "En memoria de Alfonso \"Alfy\" Fanjul, su familia y Central Romana realizan",
-      "url": "https://hoy.com.do/el-pais/memoria-alfonso-alfy-fanjul-familia-central-romana-realizan_1113088.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:26+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {},
-      "title": "IDPP rechaza amenazas hechas por Tolentino a magistrado de la nación",
-      "url": "https://hoy.com.do/el-pais/idpp-rechaza-amenazas-hechas-tolentino-magistrado-nacion_1113089.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:15+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {},
-      "title": "PN apresa a hombre investigado por supuesta explotación sexual y chantaje contra menor de 15 años",
-      "url": "https://hoy.com.do/el-pais/pn-apresa-hombre-investigado-supuesta-explotacion-sexual-chantaje-menor-15-anos_1113090.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:02+00:00",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "ABA aclara que bancos no pueden retener ahorros por falta de balance mínimo",
-      "url": "https://eldia.com.do/aba-aclara-que-bancos-no-pueden-retener-ahorros-por-falta-de-balance-minimo/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.– La Asociación de Bancos Múltiples de la República Dominicana (ABA) aclaró este martes que los…",
-      "image": "",
-      "published": "2026-12-29T20:33:13+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Deuda pública dominicana: tres gobiernos, un mismo desafío",
-      "url": "https://almomento.net/deuda-publica-dominicana-tres-gobiernos-un-mismo-desafio/",
-      "source": "AlMomento",
-      "category": "Economía",
-      "regions": [],
-      "preview": "RAFAEL RAMIREZ MEDINA Durante las últimas dos décadas, la República Dominicana ha experimentado un importante crecimiento económico, acompañado de un incremento…",
-      "image": "",
-      "published": "2026-12-29T20:30:49+00:00"
-    },
-    {
-      "title": "Warriors adquiere a Anthony Davis y envían a Draymond Green a Wizards",
-      "url": "https://eldia.com.do/warriors-adquiere-a-anthony-davis-y-envian-a-draymond-green-a-wizards/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Los Washington Wizards han traspasado a Anthony Davis —diez veces seleccionado para el All-Star de la NBA— a…",
-      "image": "",
-      "published": "2026-12-29T20:24:52+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Cuba insta a la ONU a \"impedir una nueva agresión\" de Estados Unidos",
-      "url": "https://eldia.com.do/cuba-insta-a-la-onu-a-impedir-una-nueva-agresion-de-estados-unidos/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. El embajador de Cuba ante la ONU instó este martes a la comunidad internacional a \"impedir una nueva agresión\"…",
-      "image": "",
-      "published": "2026-12-29T20:21:38+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Desmantelan presunto centro de bebidas adulteradas en Miches",
-      "url": "https://eltiempo.com.do/en-el-este/desmantelan-presunto-centro-de-bebidas-adulteradas-en-miches/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "MICHES. La Policía Nacional desmanteló un presunto centro de procesamiento de bebidas alcohólicas adulteradas en... La entrada Desmantelan presunto centro de…",
-      "image": "",
-      "published": "2026-12-29T20:20:29+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Darío Contreras reporta menos pacientes críticos en víspera de Año Nuevo",
-      "url": "https://eldia.com.do/dario-contreras-reporta-menos-pacientes-criticos-en-vispera-de-ano-nuevo/",
-      "source": "El Día",
-      "category": "Salud",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El Hospital Traumatológico Doctor Darío Contreras reportó este martes una menor cantidad de…",
-      "image": "",
-      "published": "2026-12-29T20:20:26+00:00",
-      "translations": {}
-    },
-    {
-      "title": "La OEA pide «solución pacífica» a crisis, tras bombardeo a Cuba",
-      "url": "https://almomento.net/tras-bombardeo-a-cuba-la-oea-pide-solucion-pacifica-a-crisis/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "WASHINGTON, 29 Dic. (EUROPA PRESS) -El secretario general de la Organización de los Estados Americanos (OEA), Albert Ramdin, ha hecho un llamamiento a respetar el…",
-      "image": "",
-      "published": "2026-12-29T20:10:39+00:00"
-    },
-    {
-      "title": "Convocan a Rubio al Senado tras el ataque de EE.UU. a Cuba",
-      "url": "https://almomento.net/convocan-a-rubio-al-senado-tras-el-ataque-de-ee-uu-a-cuba/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "WASHINGTON.- El senador demócrata Chris Coons citó al secretario de Estado, Marco Rubio, al Senado para que preste testimonio tras el ataque estadounidense contra…",
-      "image": "",
-      "published": "2026-12-29T20:05:09+00:00"
-    },
-    {
-      "title": "Carolina anuncia séptima edición de Plásticos por Juguetes para el 9 de enero",
-      "url": "https://eldia.com.do/carolina-anuncia-septima-edicion-de-plasticos-por-juguetes-para-el-9-de-enero/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. – La alcaldesa del Distrito Nacional, Carolina Mejía, anunció que la séptima edición de…",
-      "image": "",
-      "published": "2026-12-29T20:04:03+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Simón, Peralta, Liranzo y Borg encabezan premiación LIDOM",
-      "url": "https://almomento.net/simon-peralta-liranzo-y-borg-encabezan-premiacion-lidom/",
+      "title": "Águilas y Estrellas ganan en el Round Robin beisbol de la RD",
+      "url": "https://almomento.net/aguilas-y-estrellas-ganan-en-el-round-robin-beisbol-de-la-rd/",
       "source": "AlMomento",
       "category": "Deportes",
       "regions": [],
-      "preview": "SANTO DOMINGO.– La Asociación de Cronistas Deportivos de Santo Domingo (ACD) seleccionó a Ronny Simón, Wily Peralta, Thayron Liranzo y Héctor Borg como los más…",
+      "preview": "SANTO DOMINGO.- Las Águilas Cibaeñas derrotaron 3-2 a los Leones del Escogido, mientras que las Estrellas Orientales vencieron 8-2 a los Tigres del Licey, en los…",
       "image": "",
-      "published": "2026-12-29T20:00:55+00:00"
+      "published": "2026-12-30T06:00:12+00:00"
     },
     {
-      "title": "PLD rechaza acciones militares de Estados Unidos contra Cuba",
-      "url": "https://almomento.net/pld-rechaza-acciones-militares-de-estados-unidos-contra-cuba/",
+      "title": "FARANDULA: Trilogía revolucionaria en el merengue",
+      "url": "https://almomento.net/farandula-trilogia-revolucionaria-en-el-merengue/",
       "source": "AlMomento",
       "category": "Actualidad",
       "regions": [],
-      "preview": "SANTO DOMINGO.- La Secretaría de Relaciones Internacionales del Partido de la Liberación Dominicana (PLD) rechazó las acciones militares de Estados Unidos contra…",
+      "preview": "El merengue dominicano no se ha mantenido vivo por casualidad. Su permanencia y su capacidad de conquistar generaciones descansan en la creatividad de músicos…",
       "image": "",
-      "published": "2026-12-29T20:00:52+00:00"
+      "published": "2026-12-30T05:00:58+00:00"
     },
     {
-      "translations": {},
-      "title": "Carolina lanza séptima edición de Plásticos por Juguetes para el próximo sábado 09 de enero",
-      "url": "https://hoy.com.do/el-pais/carolina-lanza-septima-edicion-plasticos-juguetes-proximo-sabado-09-enero_1113086.html",
-      "source": "Hoy",
-      "published": "2026-12-29T19:57:22+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "translations": {},
-      "title": "Colmados pierden terreno frente a las grandes cadenas, que rozan el 20% de las ventas, según la FDC",
-      "url": "https://hoy.com.do/economia/colmados-pierden-terreno-frente-grandes-cadenas-rozan-20-ventas-fdc_1113085.html",
-      "source": "Hoy",
-      "published": "2026-12-29T19:57:10+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "Encuentran niño 12 años desaparecido en Downtown Punta Cana; hombre se lo había llevado al encontrarlo solo de noche",
-      "url": "https://puntacanapost.com/encuentran-nino-12-anos-desaparecido-en-downtown-punta-cana-hombre-se-lo-llevo-durante-la-noche/",
-      "source": "Punta Cana Post",
-      "category": "Regionales",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "«Después de ser reportado como desaparecido y pasar la noche lejos de su familia, el menor fue encontrado llorando y sin saber dónde dormir. Un ciudadano lo acogió…",
-      "image": "",
-      "published": "2026-12-29T19:54:07+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Anuncian jornada de fumigación contra el dengue en cinco sectores de La Romana",
-      "url": "https://eltiempo.com.do/en-el-este/anuncian-jornada-de-fumigacion-contra-el-dengue-en-cinco-sectores-de-la-romana/",
-      "source": "El Tiempo",
-      "category": "Salud",
-      "regions": [
-        "La Romana"
-      ],
-      "preview": "La Romana. La Alcaldía de La Romana anunció una jornada de fumigación contra el dengue... La entrada Anuncian jornada de fumigación contra el dengue en cinco…",
-      "image": "",
-      "published": "2026-12-29T19:42:32+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Más de 700 militares Costa de Marfil se incorporan en Haití",
-      "url": "https://almomento.net/mas-de-700-militares-costa-de-marfil-se-incorporan-en-haiti/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "PUERTO PRÍNCIPE.– Más de 700 militares de Costa de Marfil serán desplegados progresivamente en Haití para integrarse a la Fuerza de Represión de las Bandas (FRG)…",
-      "image": "",
-      "published": "2026-12-29T19:40:13+00:00"
-    },
-    {
-      "title": "¿Subirá antes de mayo el salario mínimo? Empresarios y sindicatos difieren sobre revisión en 2027",
-      "url": "https://eldia.com.do/copardom-pide-respetar-plazo-legal-para-revisar-salarios/",
-      "source": "El Día",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- La posibilidad de adelantar la revisión de los salarios mínimos del sector privado no…",
-      "image": "",
-      "published": "2026-12-29T19:38:55+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Barco cubano de Costámbar: remolcadores intentan liberar el Nova Orion tras 42 días encallado",
-      "url": "https://noticia.do/barco-cubano-costambar/",
-      "source": "Noticia.do",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "El Nova Orion encalló el 17 de noviembre. El plan para mover el barco cubano de Costámbar incluye extraer unas 160 toneladas de residuos oleosos.",
-      "image": "",
-      "published": "2026-12-29T19:33:14+00:00"
-    },
-    {
-      "title": "Policía arresta hombre acusado de amenazar y chantajear adolescente para procurar encuentros sexuales",
-      "url": "https://eldia.com.do/policia-arresta-a-hombre-acusado-de-amenazar-y-chantajear-a-adolescente-para-procurar-encuentros-sexuales/",
-      "source": "El Día",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo. La Policía Nacional arrestó a un hombre investigado por presunta explotación sexual de un…",
-      "image": "",
-      "published": "2026-12-29T19:32:28+00:00",
-      "translations": {}
-    },
-    {
-      "title": "COPPPAL llama a EEUU y Cuba resolver diferencias dialogando",
-      "url": "https://almomento.net/copppal-llama-a-eeuu-y-cuba-resolver-diferencias-dialogando/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "CIUDAD DE MÉXICO.– La Conferencia Permanente de Partidos Políticos de América Latina y el Caribe (COPPPAL) exhortó este martes a los gobiernos de Estados Unidos y…",
-      "image": "",
-      "published": "2026-12-29T19:30:55+00:00"
-    },
-    {
-      "title": "El INAIPI, entidad que juega un importante rol social por su protección a la niñez y las familias",
-      "url": "https://eldia.com.do/el-inaipi-entidad-que-juega-un-importante-rol-social-por-su-proteccion-a-la-ninez-y-las-familias-el-inaipi-entidad-que-juega-un-importante-rol-social-por-su-proteccion-a-la-ninez-y-las-familias/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Su labor a favor de la niñez y las familias no se ve percibe a imple vista, pero su impacto…",
-      "image": "",
-      "published": "2026-12-29T19:29:08+00:00",
-      "translations": {}
-    },
-    {
-      "translations": {},
-      "title": "Prestige Modeling Academy celebra su tradicional “Navidad Prestige”",
-      "url": "https://eldia.com.do/prestige-modeling-academy-celebra-navidad-prestige/",
-      "source": "El Día",
-      "published": "2026-12-29T19:26:37+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "Desastres naturales provocan al mundo pérdidas $136 mil MM",
-      "url": "https://almomento.net/desastres-naturales-provocan-al-mundo-perdidas-136-mil-mm/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "LONDRES.– Los diez desastres naturales con mayores consecuencias económicas registrados durante 2026 ocasionaron pérdidas superiores a 136,300 millones de dólares…",
-      "image": "",
-      "published": "2026-12-29T19:25:04+00:00"
-    },
-    {
-      "translations": {},
-      "title": "EE. UU. revoca la ciudadanía a exdiplomático Manuel Rocha condenado por espionaje a favor de Cuba",
-      "url": "https://eldia.com.do/ee-uu-revoca-la-ciudadania-a-exdiplomatico-manuel-rocha-condenado-por-espionaje-a-favor-de-cuba/",
-      "source": "El Día",
-      "published": "2026-12-29T19:24:06+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "Choques contra postes en Santiago le cuestan RD$3.49 millones a Edenorte en 2026",
-      "url": "https://noticia.do/choques-contra-postes-en-santiago/",
-      "source": "Noticia.do",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Los choques contra postes en Santiago sumaron 56 en 2026. Un solo accidente en Puñal costó RD$415 mil y dañó tres transformadores de Edenorte.",
-      "image": "",
-      "published": "2026-12-29T19:22:54+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Un \"sí, acepto\" en lengua de señas sella el amor de dos jóvenes en la JCE",
-      "url": "https://eldia.com.do/un-si-acepto-en-lengua-de-senas-sella-el-amor-de-dos-jovenes-en-la-jce/",
-      "source": "El Día",
-      "published": "2026-12-29T19:22:04+00:00",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "",
-      "image": ""
-    },
-    {
-      "title": "AGROESA destaca el papel de la innovación y las alianzas estratégicas nacionales e internacionales en el desarrollo agropecuario dominicano",
-      "url": "https://bavarodigital.net/agroesa-destaca-el-papel-de-la-innovacion-y-las-alianzas-estrategicas-nacionales-e-internacionales-en-el-desarrollo-agropecuario-dominicano/",
-      "source": "Bávaro Digital",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "Al cumplir 30 años de trayectoria, la empresa dominicana fortalece su portafolio con más de 500 soluciones agrícolas, desarrolla iniciativas de producción…",
-      "image": "",
-      "published": "2026-12-29T19:20:38+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Temporal provoca apagones y cancela cientos vuelos en EEUU",
-      "url": "https://almomento.net/temporal-provoca-apagones-y-cancela-cientos-vuelos-en-eeuu/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "NUEVA YORK.– Un intenso temporal que afecta la costa de Nueva Inglaterra ha provocado interrupciones masivas del servicio eléctrico, complicaciones en el transporte…",
-      "image": "",
-      "published": "2026-12-29T19:20:33+00:00"
-    },
-    {
-      "title": "SNS destaca reducción de atenciones traumatológicas y disponibilidad de camas durante feriado de Navidad",
-      "url": "https://bavarodigital.net/sns-destaca-reduccion-de-atenciones-traumatologicas-y-disponibilidad-de-camas-durante-feriado-de-navidad/",
-      "source": "Bávaro Digital",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "La Red Pública mantuvo un 44.13 % de camas disponibles y varios hospitales registraron menos pacientes por traumas que en 2025 Santo Domingo.– El Servicio Nacional…",
-      "image": "",
-      "published": "2026-12-29T19:18:42+00:00",
-      "translations": {}
-    },
-    {
-      "title": "Colegio Dominicano de Odontólogos culmina con éxito su recorrido navideño nacional con gran celebración en su sede central",
-      "url": "https://bavarodigital.net/colegio-dominicano-de-odontologos-culmina-con-exito-su-recorrido-navideno-nacional-con-gran-celebracion-en-su-sede-central/",
-      "source": "Bávaro Digital",
-      "category": "Educación",
-      "regions": [],
-      "preview": "Santo Domingo, República Dominicana. – El Colegio Dominicano de Odontólogos (CDO) culminó con gran entusiasmo su programa de celebraciones navideñas, desarrollado a…",
-      "image": "",
-      "published": "2026-12-29T19:17:22+00:00",
-      "translations": {}
-    },
-    {
-      "title": "EEUU arresta a un empresario vinculado Gobierno de Maduro",
-      "url": "https://almomento.net/eeuu-arresta-a-un-empresario-vinculado-gobierno-de-maduro/",
+      "title": "Gobierno recibe dominicanos regresaron de Cuba tras ataque EU",
+      "url": "https://almomento.net/gobierno-recibe-dominicanos-regresaron-de-cuba-tras-ataque-eu/",
       "source": "AlMomento",
       "category": "Política",
       "regions": [],
-      "preview": "MIAMI.– El Departamento de Justicia de Estados Unidos anunció este martes la detención del empresario venezolano Walid Badih El Hage, de 38 años, acusado de…",
+      "preview": "SANTO DOMINGO.- El Gobierno dominicano recibió este martes a 18 ciudadanos que regresaron voluntariamente desde Cuba, en medio de la situación de tensión que…",
       "image": "",
-      "published": "2026-12-29T19:16:40+00:00"
+      "published": "2026-12-30T05:00:57+00:00"
+    },
+    {
+      "title": "Cachorros firmaron al relevista dominicano Eduarniel Núñez",
+      "url": "https://almomento.net/cachorros-firmaron-al-relevista-dominicano-eduarniel-nunez/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Chicago, EEUU, 39 dic.- Los Chicago Cubs firmaron al lanzador dominicano Eduarniel Núñez con un contrato de ligas menores, destacan hoy medios especializados. De…",
+      "image": "",
+      "published": "2026-12-30T05:00:56+00:00"
+    },
+    {
+      "title": "Diáspora dominicana, entre reivindicaciones y soluciones realizables (OPINION)",
+      "url": "https://almomento.net/diaspora-dominicana-entre-reivindicaciones-y-soluciones-realizables-opinion/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Por José Álvarez Vallejo Como abogado y líder comunitario, aplaudo la iniciativa de nuestro amigo Pablo Rodríguez, presidente de FUNSEDE, de promover la…",
+      "image": "",
+      "published": "2026-12-30T05:00:53+00:00"
+    },
+    {
+      "title": "Sentido y alcance de la ley que creó el Ministerio de Justicia",
+      "url": "https://almomento.net/sentido-y-alcance-de-la-ley-que-creo-el-ministerio-de-justicia/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "POR NELSON MONTÁS QUEZADA En una reciente entrevista televisada, el ministro de Justicia, Dr. Antoliano Peralta, expuso que las razones que han dado lugar al…",
+      "image": "",
+      "published": "2026-12-30T05:00:53+00:00"
+    },
+    {
+      "title": "PQDC pide a Abinader fijar posición sobre ataque en Cuba",
+      "url": "https://almomento.net/pqdc-pide-a-abinader-fijar-posicion-sobre-ataque-en-cuba/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO. – El Partido Quisqueyano Demócrata Cristiano (PQDC) cuestionó que el presidente Luis Abinader no haya fijado una posición oficial sobre la…",
+      "image": "",
+      "published": "2026-12-30T05:00:42+00:00"
+    },
+    {
+      "title": "Mirex se reúne con familiares de dominicanos combaten en Rusia",
+      "url": "https://almomento.net/mirex-se-reune-con-familiares-de-dominicanos-combaten-en-rusia/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- El viceministro de Asuntos Consulares y Migratorios de República Dominicana, Opinio Díaz, se reunió por tercera ocasión con familiares de…",
+      "image": "",
+      "published": "2026-12-30T05:00:40+00:00"
+    },
+    {
+      "title": "Aclara balances cuentas ahorro no implica retención de fondos",
+      "url": "https://almomento.net/aclara-balances-cuentas-ahorro-no-implica-retencion-de-fondos/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La Asociación de Bancos Múltiples de la República Dominicana (ABA) aclaró que los balances mínimos establecidos en determinadas cuentas de ahorro no…",
+      "image": "",
+      "published": "2026-12-30T05:00:26+00:00"
+    },
+    {
+      "title": "BOSTON: Dominicana se declara culpable de tráfico de cocaína",
+      "url": "https://almomento.net/boston-dominicana-se-declara-culpable-de-trafico-de-cocaina/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "BOSTON, Massachusetts.- Se declaró culpable una dominicana acusada de introducir a Estados Unidos más de siete kilogramos de cocaína ocultos en dos cajas de whisky…",
+      "image": "",
+      "published": "2026-12-30T05:00:24+00:00"
+    },
+    {
+      "title": "EU: ICE arresta dominicano condenado por violación",
+      "url": "https://almomento.net/ice-anuncia-arresto-de-dominicano-condenado-por-violacion-de-un-menor-en-pensilvania/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "WASHINGTON.- El Departamento de Seguridad Nacional de Estados Unidos anunció el arresto de un dominicano condenado por violación de un menor. Dencil Almonte Jiménez…",
+      "image": "",
+      "published": "2026-12-30T05:00:21+00:00"
+    },
+    {
+      "title": "Por qué tapan la cara a los haitianos detenidos en RD? (OPINION)",
+      "url": "https://almomento.net/por-que-tapan-la-cara-a-los-haitianos-detenidos-en-rd-opinion/",
+      "source": "AlMomento",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "Miren la foto con calma. Un agente de la Dirección General de Migración (DGM), con casco, chaleco y la cara descubierta, posa para la cámara. A su lado, siete…",
+      "image": "",
+      "published": "2026-12-30T05:00:13+00:00"
+    },
+    {
+      "title": "Fedotenis anuncia calendario de 100 torneos temporada de 2027",
+      "url": "https://almomento.net/fedotenis-anuncia-calendario-de-100-torneos-temporada-de-2027/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La Federación Dominicana de Tenis (Fedotenis) anunció su calendario oficial de competencias para 2027, que contempla la celebración de 100 torneos…",
+      "image": "",
+      "published": "2026-12-30T05:00:09+00:00"
+    },
+    {
+      "title": "Candidatos alternativos: ¿con o sin cola que les pisen? (OPINION)",
+      "url": "https://almomento.net/candidatos-alternativos-con-o-sin-cola-que-les-pisen-opinion/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La desesperación del pueblo dominicano por encontrar una alternativa a la partidocracia no puede llevarnos a confundir nuevos discursos con nuevos valores, ni…",
+      "image": "",
+      "published": "2026-12-30T05:00:08+00:00"
+    },
+    {
+      "title": "COD garantiza reivindicaciones de los atletas dominicanos",
+      "url": "https://almomento.net/cod-garantiza-reivindicaciones-de-los-atletas-dominicanos/",
+      "source": "AlMomento",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El presidente del Comité Olímpico Dominicano (COD), Luis Chanlatte, garantizó el respaldo de esa institución a las actividades y reivindicaciones de…",
+      "image": "",
+      "published": "2026-12-30T05:00:03+00:00"
+    },
+    {
+      "title": "Gregory Polanco: el regreso de un viejo conocido que vuelve a rugir con los Leones",
+      "url": "https://eldia.com.do/gregory-polanco-ha-vuelto-para-producir-para-leones/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. El regreso de Gregory Polanco (El Coffee) a la Liga de Béisbol Profesional de la República Dominicana (LIDOM)…",
+      "image": "",
+      "published": "2026-12-30T04:22:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Edición impresa 30 de diciembre del 2026",
+      "url": "https://eldia.com.do/edicion-impresa-30-de-diciembre-del-2026/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Edición impresa La publicación Edición impresa 30 de diciembre del 2026 apareció primero en El Día.",
+      "image": "",
+      "published": "2026-12-30T04:21:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Presidentes reunidos con Donald Trump dan apoyo EE. UU. en ataque a Cuba",
+      "url": "https://eldia.com.do/presidentes-reunidos-con-donald-trump-dan-apoyo-ee-uu-en-ataque-a-cuba/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Florida.-Los presidentes de Argentina, Javier Milei, y El Salvador, Nayib Bukele, expresaron ayer su respaldo a…",
+      "image": "",
+      "published": "2026-12-30T04:20:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Mulino corrige a Trump: No lograron el Canal de Panamá pagando 1 dólar, sino negociando",
+      "url": "https://noticiassin.com/mundo/2026/12/30/mulino-corrige-a-trump-panama-obtuvo-el-canal-tras-negociar-2197861/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Mulino negó que Panamá obtuviera el Canal por 1 dólar y afirmó que fue tras un largo proceso de negociación.",
+      "image": "",
+      "published": "2026-12-30T04:19:11+00:00"
+    },
+    {
+      "title": "El doble sueldo, remesas y créditos dinamizan consumo",
+      "url": "https://eldia.com.do/el-doble-sueldo-remesas-y-creditos-dinamizan-consumo/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-El consumo en República Dominicana recibió un impulso durante el cierre de año con la…",
+      "image": "",
+      "published": "2026-12-30T04:19:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Vladimir Guerrero Jr. cumple un sueño jugar con el Licey",
+      "url": "https://eldia.com.do/vladimir-guerrero-jr-cumple-un-sueno-jugar-con-el-licey/",
+      "source": "El Día",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santiago.-Vladimir Guerrero Jr. expresó su satisfacción por vestir el uniforme de los Tigres del Licey y…",
+      "image": "",
+      "published": "2026-12-30T04:18:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Los famosos Reyes Magos tienen su origen en las prácticas de la Epifanía",
+      "url": "https://eldia.com.do/los-famosos-reyes-magos-tienen-su-origen-en-las-practicas-de-la-epifania/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.-El Día de los Santos Reyes Magos, que se celebra cada 6 de enero y se remonta a más de dos mil…",
+      "image": "",
+      "published": "2026-12-30T04:17:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "EE. UU. y Cuba llevan diferencias a la sesión del Consejo de Seguridad",
+      "url": "https://eldia.com.do/ee-uu-y-cuba-llevan-diferencias-a-la-sesion-del-consejo-de-seguridad/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Naciones Unidas.-Un alto diplomático cubano rechazó ayer enérgicamente las afirmaciones de que su país…",
+      "image": "",
+      "published": "2026-12-30T04:16:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Ecuador anuncia toque de queda nocturno en seis provincias por operativos contra el crimen",
+      "url": "https://noticiassin.com/mundo/2026/12/30/ecuador-impone-toque-de-queda-nocturno-en-seis-provincias-2197858/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Ecuador aplicará toque de queda nocturno en seis provincias durante una semana para reforzar operativos contra el crimen organizado.",
+      "image": "",
+      "published": "2026-12-30T04:15:43+00:00"
+    },
+    {
+      "title": "Música latina alista un 2027 de lanzamientos y regresos de alto perfil",
+      "url": "https://eldia.com.do/musica-latina-alista-un-2027-de-lanzamientos-y-regresos-de-alto-perfil/",
+      "source": "El Día",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.-La industria musical en español se prepara para un 2027 de intensa actividad discográfica. El…",
+      "image": "",
+      "published": "2026-12-30T04:15:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Llevan a cárcel de máxima seguridad de Ecuador a alcalde investigado por lavado de dinero",
+      "url": "https://noticiassin.com/mundo/2026/12/30/trasladan-a-vicko-villacis-a-carcel-de-maxima-seguridad-en-ecuador-2197855/",
+      "source": "Noticias SIN",
+      "category": "Política",
+      "regions": [],
+      "preview": "Ecuador trasladó a Vicko Villacís, alcalde investigado por lavado, a la cárcel de máxima seguridad El Encuentro.",
+      "image": "",
+      "published": "2026-12-30T04:12:21+00:00"
+    },
+    {
+      "title": "Por una voz propia",
+      "url": "https://hoy.com.do/opinion/editorial/voz-propia_1113143.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La cercanía con Estados Unidos ha sido una fuente de grandes ventajas para República Dominicana. El comercio, las inversiones y los flujos migratorios han creado…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347ad4ba63b.r_d.600-593-10000.jpeg",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Cuentas viejas y cuentas nuevas",
+      "url": "https://hoy.com.do/opinion/cuentas-viejas-cuentas-nuevas_1113142.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Un pulpero del Cibao se sentía molesto porque un cliente no le pagaba, e insistía en continuar “cogiéndole fiao”. La cuenta iba larga, pero el colmadero temía que…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b3479f098623.jpeg",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "No, Cuba no será otra Gaza",
+      "url": "https://hoy.com.do/opinion/cuba-sera-gaza_1113120.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El incremento del asedio a que la administración de Trump ha sometido al pueblo cubano en los últimos años, constituye una de las acciones más siniestra que un…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/28/6b3316dfeafd7.jpeg",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Adiós 2026",
+      "url": "https://hoy.com.do/opinion/adios-2026_1113119.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El año 2026 será recordado en la República Dominicana por el 29: número utilizado por la Policía Nacional para referirse a los muertos, pero que, en la ola de…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b344f1b8a62f.jpeg",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Casa de China: por una casa propia",
+      "url": "https://hoy.com.do/opinion/casa-china-casa-propia_1113118.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Desde su fundación el 1 de octubre de 2011, Casa de China, bajo el liderazgo del doctor José Rafael Abinader, emprendió las gestiones para lograr un inmueble propio…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/10/27/6ae158385cdd4.webp",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "“Realpolitik” en el Caribe",
+      "url": "https://hoy.com.do/opinion/realpolitik-caribe_1113117.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Por su visión coherente de largo plazo, su apertura al mundo, su régimen democrático y su respeto del imperio de la ley, RD debe capitalizar la “realpolitik”…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b344ce4d96d3.r_d.254-181-23032.jpeg",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "ITLA fabrica prótesis con impresión 3D; proceso toma unas ocho horas",
+      "url": "https://eldia.com.do/itla-fabrica-protesis-con-impresion-3d-proceso-toma-unas-ocho-horas/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. La Caleta, Boca Chica.-Las personas que necesitan una prótesis tras sufrir una amputación suelen acudir a…",
+      "image": "",
+      "published": "2026-12-30T04:05:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Periodista Freddy Tapia gana torneo navideño de boliche",
+      "url": "https://almomento.net/periodista-freddy-tapia-gana-torneo-navideno-de-boliche/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El periodista Freddy Tapia se proclamó campeón del tradicional torneo navideño de boliche organizado por la sección deportiva de Listín Diario, al…",
+      "image": "",
+      "published": "2026-12-30T04:04:16+00:00"
+    },
+    {
+      "title": "A un juez no se le pone el reloj",
+      "url": "https://eldia.com.do/a-un-juez-no-se-le-pone-el-reloj/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. La libertad de expresión y libertad de prensa son derechos constitucionales sagrados. Tan sagrados como la…",
+      "image": "",
+      "published": "2026-12-30T04:02:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Injustificable",
+      "url": "https://eldia.com.do/injustificable-2/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. «Ninguna guerra tiene la honestidadde confesar: \"Yo mato para robar\"».Eduardo Galeano. La agresión de Estados…",
+      "image": "",
+      "published": "2026-12-30T04:02:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Banco Santa Cruz celebra junto a sus clientes la Navidad",
+      "url": "https://eldia.com.do/banco-santa-cruz-celebra-junto-a-sus-clientes-la-navidad/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. SANTO DOMINGO.-Banco Santa Cruz celebró sus tradicionales cocteles navideños en Santo Domingo y Santiago…",
+      "image": "",
+      "published": "2026-12-30T04:02:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "A mi manera",
+      "url": "https://eldia.com.do/a-mi-manera/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Un día como hoy, 30 de diciembre de 1968, se grabó la canción My way (A mi manera) en el estudio Western…",
+      "image": "",
+      "published": "2026-12-30T04:01:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "El carrusel de la vida",
+      "url": "https://eldia.com.do/el-carrusel-de-la-vida-3372/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. El carrusel de la vida La publicación El carrusel de la vida apareció primero en El Día.",
+      "image": "",
+      "published": "2026-12-30T04:01:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "El Caribe agitado",
+      "url": "https://eldia.com.do/el-caribe-agitado/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. El gran Caribe atraviesa un momento de gran agitación políticas y sociales que demanda de sus líderes una…",
+      "image": "",
+      "published": "2026-12-30T04:01:00+00:00",
+      "translations": {}
+    },
+    {
+      "translations": {},
+      "title": "El marbete",
+      "url": "https://eldia.com.do/el-marbete/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "Un juez ante el cadalso",
+      "url": "https://eldia.com.do/un-juez-ante-el-cadalso/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "Pesar por la muerte del periodista Pedro Guzmán",
+      "url": "https://eldia.com.do/pesar-por-la-muerte-del-periodista-pedro-guzman/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "El amor en Navidad",
+      "url": "https://eldia.com.do/el-amor-en-navidad/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "Mayoría de estadounidenses se opone ataque contra Cuba",
+      "url": "https://eldia.com.do/mayoria-de-estadounidenses-se-opone-ataque-contra-cuba/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "Sector de la construcción recupera dinamismo, pero mantiene desafíos",
+      "url": "https://eldia.com.do/sector-de-la-construccion-recupera-dinamismo-pero-mantiene-desafios/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Vivienda",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "translations": {},
+      "title": "Empresas de IA irán en febrero ante el Congreso",
+      "url": "https://eldia.com.do/empresas-de-ia-iran-en-febrero-ante-el-congreso/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00",
+      "category": "Economía",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Inteligencia artificial y justicia",
+      "url": "https://almomento.net/inteligencia-artificial-y-justicia/",
+      "source": "AlMomento",
+      "category": "Gaming y tecnología",
+      "regions": [],
+      "preview": "POR VICTOR MATEO VASQUEZ La sentencia TC/1257/26, dictada el 9 de diciembre de 2026, por el Tribunal Constitucional (TC), ha colocado sobre el debate una discusión…",
+      "image": "",
+      "published": "2026-12-30T04:00:57+00:00"
+    },
+    {
+      "title": "Ve crecimiento económico RD mejora condiciones población",
+      "url": "https://almomento.net/ve-crecimiento-economico-rd-mejora-condiciones-poblacion/",
+      "source": "AlMomento",
+      "category": "Economía",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El ex presidente del Colegio Dominicano de Ingenieros, Arquitectos y Agrimensores (Codia), Teodoro Tejada, afirmó que el crecimiento de la economía…",
+      "image": "",
+      "published": "2026-12-30T04:00:47+00:00"
+    },
+    {
+      "title": "Cuba: opiniones divididas por el ataque de EE.UU.",
+      "url": "https://hoy.com.do/el-pais/cuba-opiniones-divididas-ataque-ee-uu_1113136.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Dominicanos dicen tener buenas expectativas respecto ataque de EE.UU. a Cuba y esperan la isla pueda superar las dificultades que enfrenta",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34736440e33.r_d.315-275-18045.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Sesión de ONU rechaza ataque EE.UU. a Cuba",
+      "url": "https://hoy.com.do/el-mundo/sesion-onu-rechaza-ataque-ee-uu-cuba_1113140.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Rusia, China y Francia fueron los miembros del Consejo de Seguridad de las Naciones Unidas más críticos con el ataque militar estadounidense a La Habana.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b3477a18d7aa.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Mayoría en EE.UU. contra ataque Cuba",
+      "url": "https://hoy.com.do/el-mundo/mayoria-ee-uu-ataque-cuba_1113141.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El 58 % de los 1,019 adultos sondeados dijo estar en contra de la acción militar lanzada por el Gobierno republicano contra un supuesto programa de drones cubano…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b34787fc9043.r_d.235-245-30690.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Más fe y menos violencia: entre los deseos para 2027",
+      "url": "https://hoy.com.do/el-pais/fe-violencia-deseos-2027_1113138.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Con la llegada de un nuevo año también se renuevan anhelos y esperanzas de quienes confían en que los próximos doce meses traigan cambios positivos",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b34753b071bb.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Supérate incorpora 2,149 hogares discapacidad",
+      "url": "https://hoy.com.do/el-pais/superate-incorpora-2-149-hogares-discapacidad_1113127.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La Dirección de Desarrollo Social Supérate incorporó 2,149 nuevos hogares al Fondo Nacional de la Niñez y la Adolescencia con Discapacidad, garantizando un subsidio…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/08/04/6a72816ecb9eb.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "El Deporte registró avances; los atletas deslumbraron",
+      "url": "https://hoy.com.do/deportes/deporte-registro-avances-atletas-deslumbraron_1113108.html",
+      "source": "Hoy",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "En este 2026 el deporte criollo giró con el montaje de los Juegos Centroamericanos; el basket logró boleto al Mundial; dos oro olímpicos juveniles y medallas en…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b3440b4b3bcf.r_d.540-381-14760.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "No se entregan RD$651,182.8 millones a los ayuntamientos",
+      "url": "https://hoy.com.do/economia/entregan-rd-651-182-8-millones-ayuntamientos_1113100.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El Gobierno dejará de transferirle RD$77,217.5 millones durante 2027, pese al anuncio del presidente Luis Abinader de que entregará RD$10 mil millones adicionales",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b3436831fb40.r_d.938-598-7889.webp",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Venta viviendas mantiene tendencia favorable en RD",
+      "url": "https://hoy.com.do/economia/venta-viviendas-mantiene-tendencia-favorable-rd_1113098.html",
+      "source": "Hoy",
+      "category": "Vivienda",
+      "regions": [],
+      "preview": "Diciembre estimula la adquisición de viviendas por el pago del salario de Navidad o doble sueldo, las bonificaciones empresariales y la llegada de la diáspora",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b3433a13da41.r_d.360-301-17621.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Presidente dice a Trump que RD respalda a Estados Unidos",
+      "url": "https://hoy.com.do/el-pais/presidente-dice-trump-rd-respalda-estados-unidos_1113135.html",
+      "source": "Hoy",
+      "category": "Política",
+      "regions": [],
+      "preview": "Luis Abinader participó en cena en La Florida con mandatario EE. UU. y seis presidentes de América Latina en medio de crisis en Cuba",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b3471e4258b5.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "¿Por qué República Dominicana resulta tan importante para la biodiversidad y las migraciones de la fauna en el Continente Americano?",
+      "url": "https://hoy.com.do/opinion/consultorios/republica-dominicana-resulta-importante-biodiversidad-migraciones-fauna-continente-americano_1113137.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Por su condición insular del Trópico de Cáncer en el Neotrópico, su tamaño y características biogeográficas. ¿Qué quiere decir todo esto?",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/11/05/690c12af2c427.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Salud: no hay discrepancia datos dengue",
+      "url": "https://hoy.com.do/el-pais/salud-hay-discrepancia-datos-dengue_1113132.html",
+      "source": "Hoy",
+      "category": "Salud",
+      "regions": [],
+      "preview": "El país tiene un subregistro en la notificación de casos de dengue, igual que en las muertes. El registro al día es obligatorio.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346bd1be85c.r_d.195-282-30690.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "PLD y políticos condenan bombardeo de EE. UU. a Cuba",
+      "url": "https://hoy.com.do/el-pais/pld-politicos-condenan-bombardeo-ee-uu-cuba_1113134.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Advierten Estados Unidos viola derecho internacional, soberanía de Cuba y Trump desvía atención a su situación penal.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346e8c83fff.r_d.334-311-17964.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Entrega pruebas de amenazas y prepara demanda contra Tolentino",
+      "url": "https://hoy.com.do/el-pais/entrega-pruebas-amenazas-prepara-demanda-tolentino_1113130.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Magistrado Raymundo Mejía formalizó la denuncia ante el Poder Judicial con evidencias digitales de las amenazas en su contra y recibió el apoyo de la Procuradora…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346903e3601.r_d.247-139-30769.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "Boxeo de RD apunta a superar en Lima 2027 lo hecho en Santiago de Chile",
+      "url": "https://hoy.com.do/deportes/boxeo-rd-apunta-superar-lima-2027-hecho-santiago-chile_1113107.html",
+      "source": "Hoy",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "El boxeo siempre le ha dado mucha alegría al país cuando compite en eventos internacionales. Es un patrón que se repetirá en los certámenes del 2027.",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b343eb979f34.jpeg",
+      "published": "2026-12-30T04:00:00+00:00",
+      "translations": {}
+    },
+    {
+      "title": "¿De qué dependerá el impacto económico del ataque a Cuba?",
+      "url": "https://hoy.com.do/economia/dependera-impacto-economico-ataque-cuba_1113104.html",
+      "source": "Hoy",
+      "category": "Economía",
+      "regions": [],
+      "preview": "La reacción de los mercados al ataque militar de Estados Unidos a Cuba ha sido limitada, pero su verdadera dimensión dependerá de cómo se gestione la diplomacia",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/29/6b34394919b97.jpeg",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "title": "El 2026 visto desde varios ángulos en el espectáculo",
+      "url": "https://hoy.com.do/vivir/alegria/2026-visto-angulos-espectaculo_1113116.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Los tres eventos más importantes fueron el Festival Presidente, las dos funciones de Juan Luis Guerra en el Estadio Cibao de Santiago, y Ramón Orlando en el Olímpico",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b344a6234749.r_d.493-476-14723.jpeg",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "title": "El obispo de Santiago pide superar las divisiones",
+      "url": "https://hoy.com.do/el-pais/obispo-santiago-pide-superar-divisiones_1113139.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El arzobispo de Santiago, monseñor Héctor Rafael Rodríguez, pidió superar divisiones y tender puentes de entendimiento en el Año Nuevo, así como prestar mayor…",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b347693e5c62.r_d.195-202-30769.jpeg",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "title": "Aconseja cómo debe ser la cena fin de año",
+      "url": "https://hoy.com.do/el-pais/aconseja-debe-cena-ano_1113133.html",
+      "source": "Hoy",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Se debe preservar la salud y evitar exceso de grasas y azúcar. Aconsejan mayor consumo de vegetales y cuidar el alcohol",
+      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/files/fp/uploads/2026/12/29/6b346c79f27ce.r_d.217-114-30690.jpeg",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "title": "Ronny Simón batea cuatro hits y hunde al Licey en su tercer revés consecutivo",
+      "url": "https://noticiassin.com/deportes/beisbol/2026/12/30/ronny-simon-impulsa-triunfo-de-estrellas-y-tercer-reves-del-licey-2197848/",
+      "source": "Noticias SIN",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "Ronny Simón lideró con cuatro hits y un jonrón la victoria 8-2 de las Estrellas sobre el Licey, su tercer tropiezo seguido.",
+      "image": "",
+      "published": "2026-12-30T03:44:07+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Simon conduce a las Estrellas al triunfo sobre los Tigres",
+      "url": "https://eldia.com.do/simon-conduce-a-las-estrellas-al-triunfo-sobre-los-tigres/",
+      "source": "El Día",
+      "published": "2026-12-30T03:21:59+00:00",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "",
+      "image": ""
+    },
+    {
+      "title": "Marco Rubio: «Este escudo es un escudo contra el terrorismo»",
+      "url": "https://noticiassin.com/estados-unidos/2026/12/30/rubio-afirma-que-el-escudo-de-las-americas-combate-el-terrorismo-2197840/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Rubio afirmó que el Escudo de las Américas busca combatir terrorismo y narcotráfico y proteger la seguridad regional.",
+      "image": "",
+      "published": "2026-12-30T03:08:14+00:00"
     }
   ],
   "pilot_archive": [
+    {
+      "translations": {},
+      "title": "Gregory Polanco: el regreso de un viejo conocido que vuelve a rugir con los Leones",
+      "url": "https://eldia.com.do/gregory-polanco-ha-vuelto-para-producir-para-leones/",
+      "source": "El Día",
+      "published": "2026-12-30T04:22:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Edición impresa 30 de diciembre del 2026",
+      "url": "https://eldia.com.do/edicion-impresa-30-de-diciembre-del-2026/",
+      "source": "El Día",
+      "published": "2026-12-30T04:21:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Presidentes reunidos con Donald Trump dan apoyo EE. UU. en ataque a Cuba",
+      "url": "https://eldia.com.do/presidentes-reunidos-con-donald-trump-dan-apoyo-ee-uu-en-ataque-a-cuba/",
+      "source": "El Día",
+      "published": "2026-12-30T04:20:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "El doble sueldo, remesas y créditos dinamizan consumo",
+      "url": "https://eldia.com.do/el-doble-sueldo-remesas-y-creditos-dinamizan-consumo/",
+      "source": "El Día",
+      "published": "2026-12-30T04:19:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Vladimir Guerrero Jr. cumple un sueño jugar con el Licey",
+      "url": "https://eldia.com.do/vladimir-guerrero-jr-cumple-un-sueno-jugar-con-el-licey/",
+      "source": "El Día",
+      "published": "2026-12-30T04:18:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Los famosos Reyes Magos tienen su origen en las prácticas de la Epifanía",
+      "url": "https://eldia.com.do/los-famosos-reyes-magos-tienen-su-origen-en-las-practicas-de-la-epifania/",
+      "source": "El Día",
+      "published": "2026-12-30T04:17:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "EE. UU. y Cuba llevan diferencias a la sesión del Consejo de Seguridad",
+      "url": "https://eldia.com.do/ee-uu-y-cuba-llevan-diferencias-a-la-sesion-del-consejo-de-seguridad/",
+      "source": "El Día",
+      "published": "2026-12-30T04:16:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Música latina alista un 2027 de lanzamientos y regresos de alto perfil",
+      "url": "https://eldia.com.do/musica-latina-alista-un-2027-de-lanzamientos-y-regresos-de-alto-perfil/",
+      "source": "El Día",
+      "published": "2026-12-30T04:15:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "ITLA fabrica prótesis con impresión 3D; proceso toma unas ocho horas",
+      "url": "https://eldia.com.do/itla-fabrica-protesis-con-impresion-3d-proceso-toma-unas-ocho-horas/",
+      "source": "El Día",
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "A un juez no se le pone el reloj",
+      "url": "https://eldia.com.do/a-un-juez-no-se-le-pone-el-reloj/",
+      "source": "El Día",
+      "published": "2026-12-30T04:02:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Injustificable",
+      "url": "https://eldia.com.do/injustificable-2/",
+      "source": "El Día",
+      "published": "2026-12-30T04:02:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Banco Santa Cruz celebra junto a sus clientes la Navidad",
+      "url": "https://eldia.com.do/banco-santa-cruz-celebra-junto-a-sus-clientes-la-navidad/",
+      "source": "El Día",
+      "published": "2026-12-30T04:02:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "A mi manera",
+      "url": "https://eldia.com.do/a-mi-manera/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "El carrusel de la vida",
+      "url": "https://eldia.com.do/el-carrusel-de-la-vida-3372/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "El Caribe agitado",
+      "url": "https://eldia.com.do/el-caribe-agitado/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "El marbete",
+      "url": "https://eldia.com.do/el-marbete/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Un juez ante el cadalso",
+      "url": "https://eldia.com.do/un-juez-ante-el-cadalso/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Pesar por la muerte del periodista Pedro Guzmán",
+      "url": "https://eldia.com.do/pesar-por-la-muerte-del-periodista-pedro-guzman/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "El amor en Navidad",
+      "url": "https://eldia.com.do/el-amor-en-navidad/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Mayoría de estadounidenses se opone ataque contra Cuba",
+      "url": "https://eldia.com.do/mayoria-de-estadounidenses-se-opone-ataque-contra-cuba/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Sector de la construcción recupera dinamismo, pero mantiene desafíos",
+      "url": "https://eldia.com.do/sector-de-la-construccion-recupera-dinamismo-pero-mantiene-desafios/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Empresas de IA irán en febrero ante el Congreso",
+      "url": "https://eldia.com.do/empresas-de-ia-iran-en-febrero-ante-el-congreso/",
+      "source": "El Día",
+      "published": "2026-12-30T04:01:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Simon conduce a las Estrellas al triunfo sobre los Tigres",
+      "url": "https://eldia.com.do/simon-conduce-a-las-estrellas-al-triunfo-sobre-los-tigres/",
+      "source": "El Día",
+      "published": "2026-12-30T03:21:59+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Smeltzer y Moore conducen a las Águilas a empatar en la cima del Round Robin",
+      "url": "https://eldia.com.do/smeltzer-y-moore-conducen-a-las-aguilas-a-empatar-en-la-cima-del-round-robin/",
+      "source": "El Día",
+      "published": "2026-12-30T03:03:22+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Abinader aboga por la libertad del pueblo cubano",
+      "url": "https://eldia.com.do/abinader-aboga-por-la-libertad-del-pueblo-cubano/",
+      "source": "El Día",
+      "published": "2026-12-30T01:53:12+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Trump advierte a Cuba que se reserva todas las opciones con respaldo de aliados regionales",
+      "url": "https://eldia.com.do/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/",
+      "source": "El Día",
+      "published": "2026-12-30T01:27:19+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Llegan al país 18 dominicanos desde de Cuba tras operativo de retorno voluntario del Gobierno",
+      "url": "https://eldia.com.do/llegan-al-pais-18-dominicanos-desde-de-cuba-tras-operativo-de-retorno-voluntario-del-gobierno/",
+      "source": "El Día",
+      "published": "2026-12-30T00:12:46+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Pepca solicita enviar a juicio a Santiago Hazim y otros siete imputados por caso SeNaSa",
+      "url": "https://eldia.com.do/pepca-solicita-enviar-a-juicio-a-santiago-hazim-y-otros-siete-imputados-por-caso-senasa/",
+      "source": "El Día",
+      "published": "2026-12-30T00:04:53+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Recuperación del Patrimonio Público reclamará la devolución de los fondos sustraídos a SeNaSa",
+      "url": "https://eldia.com.do/recuperacion-del-patrimonio-publico-reclamara-la-devolucion-de-los-fondos-sustraidos-a-senasa/",
+      "source": "El Día",
+      "published": "2026-12-29T23:50:22+00:00"
+    },
     {
       "translations": {},
       "title": "Gonzalo Castillo respalda liberación de Cuba y se distancia de postura de Gustavo Sánchez",
@@ -1010,213 +1195,157 @@
     },
     {
       "translations": {},
-      "title": "Darío Contreras reporta menos pacientes críticos en víspera de Año Nuevo",
-      "url": "https://eldia.com.do/dario-contreras-reporta-menos-pacientes-criticos-en-vispera-de-ano-nuevo/",
-      "source": "El Día",
-      "published": "2026-12-29T20:20:26+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Carolina anuncia séptima edición de Plásticos por Juguetes para el 9 de enero",
-      "url": "https://eldia.com.do/carolina-anuncia-septima-edicion-de-plasticos-por-juguetes-para-el-9-de-enero/",
-      "source": "El Día",
-      "published": "2026-12-29T20:04:03+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Subirá antes de mayo el salario mínimo? Empresarios y sindicatos difieren sobre revisión en 2027",
-      "url": "https://eldia.com.do/copardom-pide-respetar-plazo-legal-para-revisar-salarios/",
-      "source": "El Día",
-      "published": "2026-12-29T19:38:55+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Policía arresta hombre acusado de amenazar y chantajear adolescente para procurar encuentros sexuales",
-      "url": "https://eldia.com.do/policia-arresta-a-hombre-acusado-de-amenazar-y-chantajear-a-adolescente-para-procurar-encuentros-sexuales/",
-      "source": "El Día",
-      "published": "2026-12-29T19:32:28+00:00"
-    },
-    {
-      "translations": {},
-      "title": "El INAIPI, entidad que juega un importante rol social por su protección a la niñez y las familias",
-      "url": "https://eldia.com.do/el-inaipi-entidad-que-juega-un-importante-rol-social-por-su-proteccion-a-la-ninez-y-las-familias-el-inaipi-entidad-que-juega-un-importante-rol-social-por-su-proteccion-a-la-ninez-y-las-familias/",
-      "source": "El Día",
-      "published": "2026-12-29T19:29:08+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Prestige Modeling Academy celebra su tradicional “Navidad Prestige”",
-      "url": "https://eldia.com.do/prestige-modeling-academy-celebra-navidad-prestige/",
-      "source": "El Día",
-      "published": "2026-12-29T19:26:37+00:00"
-    },
-    {
-      "translations": {},
-      "title": "EE. UU. revoca la ciudadanía a exdiplomático Manuel Rocha condenado por espionaje a favor de Cuba",
-      "url": "https://eldia.com.do/ee-uu-revoca-la-ciudadania-a-exdiplomatico-manuel-rocha-condenado-por-espionaje-a-favor-de-cuba/",
-      "source": "El Día",
-      "published": "2026-12-29T19:24:06+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Un \"sí, acepto\" en lengua de señas sella el amor de dos jóvenes en la JCE",
-      "url": "https://eldia.com.do/un-si-acepto-en-lengua-de-senas-sella-el-amor-de-dos-jovenes-en-la-jce/",
-      "source": "El Día",
-      "published": "2026-12-29T19:22:04+00:00"
-    },
-    {
-      "translations": {},
-      "title": "AGROESA destaca el papel de la innovación y las alianzas estratégicas nacionales e internacionales en el desarrollo agropecuario dominicano",
-      "url": "https://bavarodigital.net/agroesa-destaca-el-papel-de-la-innovacion-y-las-alianzas-estrategicas-nacionales-e-internacionales-en-el-desarrollo-agropecuario-dominicano/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-29T19:20:38+00:00"
-    },
-    {
-      "translations": {},
-      "title": "SNS destaca reducción de atenciones traumatológicas y disponibilidad de camas durante feriado de Navidad",
-      "url": "https://bavarodigital.net/sns-destaca-reduccion-de-atenciones-traumatologicas-y-disponibilidad-de-camas-durante-feriado-de-navidad/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-29T19:18:42+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Colegio Dominicano de Odontólogos culmina con éxito su recorrido navideño nacional con gran celebración en su sede central",
-      "url": "https://bavarodigital.net/colegio-dominicano-de-odontologos-culmina-con-exito-su-recorrido-navideno-nacional-con-gran-celebracion-en-su-sede-central/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-29T19:17:22+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Adompretur celebra almuerzo de confraternidad",
-      "url": "https://bavarodigital.net/adompretur-celebra-almuerzo-de-confraternidad/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-29T19:14:14+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-      "url": "https://eldia.com.do/las-imagenes-satelitales-que-muestran-el-antes-y-el-despues-del-ataque-de-ee-uu-contra-cuba/",
-      "source": "El Día",
-      "published": "2026-12-29T19:07:48+00:00"
-    },
-    {
-      "translations": {},
-      "title": "(+VIDEO) Residentes de Bávaro y Verón hablan sobre la seguridad ciudadana en sus comunidades",
-      "url": "https://bavarodigital.net/video-residentes-de-bavaro-y-veron-hablan-sobre-la-seguridad-ciudadana-en-sus-comunidades/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-29T19:04:26+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Abinader viaja a Florida para participar en cena del Escudo de las Américas convocada por Trump",
-      "url": "https://eldia.com.do/abinader-viaja-a-florida-para-participar-en-cena-del-escudo-de-las-americas-convocada-por-trump/",
-      "source": "El Día",
-      "published": "2026-12-29T18:59:19+00:00"
-    },
-    {
-      "translations": {},
-      "title": "China \"repudia\" el ataque contra Cuba y acusa a EE.UU. de \"violar la ley internacional\"",
-      "url": "https://eldia.com.do/china-repudia-el-ataque-contra-cuba-y-acusa-a-ee-uu-de-violar-la-ley-internacional/",
-      "source": "El Día",
-      "published": "2026-12-29T18:45:19+00:00"
-    },
-    {
-      "translations": {},
-      "title": "INTRANT restringirá circulación de vehículos pesados desde este miércoles por Año Nuevo",
-      "url": "https://eldia.com.do/intrant-restringira-circulacion-de-vehiculos-pesados-desde-este-miercoles-por-ano-nuevo/",
-      "source": "El Día",
-      "published": "2026-12-29T18:45:16+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cuba espera que siga con España una relación \"de amistad, respeto y beneficio mutuo\"",
-      "url": "https://eldia.com.do/cuba-espera-que-siga-con-espana-una-relacion-de-amistad-respeto-y-beneficio-mutuo/",
-      "source": "El Día",
-      "published": "2026-12-29T18:40:27+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Damian Lillard afirma estar listo para volver a jugar con los Blazers",
-      "url": "https://eldia.com.do/damian-lillard-afirma-estar-listo-para-volver-a-jugar-con-los-blazers/",
-      "source": "El Día",
-      "published": "2026-12-29T18:30:25+00:00"
-    },
-    {
-      "translations": {},
-      "title": "El debate de investidura de Feijóo será los días 12 y 13 de enero",
-      "url": "https://eldia.com.do/el-debate-de-investidura-de-feijoo-sera-los-dias-12-y-13-de-enero/",
-      "source": "El Día",
-      "published": "2026-12-29T18:30:19+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Investigan quiénes suministraron alcohol a los 11 adolescentes intoxicados en Navidad",
-      "url": "https://eldia.com.do/ministerio-publico-investiga-intoxicacion-de-11-adolescentes-con-bebidas-alcoholicas-en-festividad-navidena/",
-      "source": "El Día",
-      "published": "2026-12-29T18:29:01+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Con qué derecho? Quieren las tierras raras de Pedernales",
-      "url": "https://eldia.com.do/con-que-derecho-quieren-las-tierras-raras-de-pedernales/",
-      "source": "El Día",
-      "published": "2026-12-29T18:18:54+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cuba manda al Gobierno colombiano \"al basurero de la historia\" tras justificar el ataque de EE.UU.",
-      "url": "https://eldia.com.do/cuba-manda-al-gobierno-colombiano-al-basurero-de-la-historia-tras-justificar-el-ataque-de-ee-uu/",
-      "source": "El Día",
-      "published": "2026-12-29T18:15:56+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Rusia condena el ataque «ilegal» de EE.UU. a Cuba y promete seguir apoyando a la isla",
-      "url": "https://eldia.com.do/rusia-condena-el-ataque-ilegal-de-ee-uu-a-cuba-y-promete-seguir-apoyando-a-la-isla/",
-      "source": "El Día",
-      "published": "2026-12-29T18:10:50+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Dengue, gripe y diarrea atacan en esta época del año, alerta Colegio Médico",
-      "url": "https://eldia.com.do/dengue-gripe-y-diarrea-atacan-en-esta-epoca-del-ano/",
-      "source": "El Día",
-      "published": "2026-12-29T18:08:42+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Trump dice que Irán \"está desesperado por llegar a un acuerdo\" en plena crisis con Cuba",
-      "url": "https://eldia.com.do/trump-dice-que-iran-esta-desesperado-por-llegar-a-un-acuerdo-en-plena-crisis-con-cuba/",
-      "source": "El Día",
-      "published": "2026-12-29T18:05:55+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Resultados de las principales loterías del martes 29 de diciembre del 2026",
-      "url": "https://eldia.com.do/resultados-de-las-principales-loterias-del-martes-29-de-diciembre-del-2026/",
-      "source": "El Día",
-      "published": "2026-12-29T17:59:40+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Agentes policiales ponen sus vidas en manos de Dios antes de salir a las calles de La Romana",
-      "url": "https://bavarodigital.net/agentes-policiales-ponen-sus-vidas-en-manos-de-dios-antes-de-salir-a-las-calles-de-la-romana/",
-      "source": "Bávaro Digital",
-      "published": "2026-12-29T17:55:05+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cuba no es una amenaza: la soberanía de los pueblos no puede estar sometida a la voluntad de Washington",
-      "url": "https://eldia.com.do/cuba-no-es-una-amenaza-la-soberania-de-los-pueblos-no-puede-estar-sometida-a-la-voluntad-de-washington/",
-      "source": "El Día",
-      "published": "2026-12-29T17:47:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "MP deposita acusación formal contra red de corrupción que sustrajo fondos en perjuicio del SeNaSa",
-      "url": "https://hoy.com.do/el-pais/mp-deposita-acusacion-formal-red-corrupcion-sustrajo-fondos-perjuicio-senasa_1113105.html",
+      "title": "Por una voz propia",
+      "url": "https://hoy.com.do/opinion/editorial/voz-propia_1113143.html",
       "source": "Hoy",
-      "published": "2026-12-29T22:57:51+00:00"
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Cuentas viejas y cuentas nuevas",
+      "url": "https://hoy.com.do/opinion/cuentas-viejas-cuentas-nuevas_1113142.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "No, Cuba no será otra Gaza",
+      "url": "https://hoy.com.do/opinion/cuba-sera-gaza_1113120.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Adiós 2026",
+      "url": "https://hoy.com.do/opinion/adios-2026_1113119.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Casa de China: por una casa propia",
+      "url": "https://hoy.com.do/opinion/casa-china-casa-propia_1113118.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "“Realpolitik” en el Caribe",
+      "url": "https://hoy.com.do/opinion/realpolitik-caribe_1113117.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:05:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Cuba: opiniones divididas por el ataque de EE.UU.",
+      "url": "https://hoy.com.do/el-pais/cuba-opiniones-divididas-ataque-ee-uu_1113136.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Sesión de ONU rechaza ataque EE.UU. a Cuba",
+      "url": "https://hoy.com.do/el-mundo/sesion-onu-rechaza-ataque-ee-uu-cuba_1113140.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Mayoría en EE.UU. contra ataque Cuba",
+      "url": "https://hoy.com.do/el-mundo/mayoria-ee-uu-ataque-cuba_1113141.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Más fe y menos violencia: entre los deseos para 2027",
+      "url": "https://hoy.com.do/el-pais/fe-violencia-deseos-2027_1113138.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Supérate incorpora 2,149 hogares discapacidad",
+      "url": "https://hoy.com.do/el-pais/superate-incorpora-2-149-hogares-discapacidad_1113127.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "El Deporte registró avances; los atletas deslumbraron",
+      "url": "https://hoy.com.do/deportes/deporte-registro-avances-atletas-deslumbraron_1113108.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "No se entregan RD$651,182.8 millones a los ayuntamientos",
+      "url": "https://hoy.com.do/economia/entregan-rd-651-182-8-millones-ayuntamientos_1113100.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Venta viviendas mantiene tendencia favorable en RD",
+      "url": "https://hoy.com.do/economia/venta-viviendas-mantiene-tendencia-favorable-rd_1113098.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Presidente dice a Trump que RD respalda a Estados Unidos",
+      "url": "https://hoy.com.do/el-pais/presidente-dice-trump-rd-respalda-estados-unidos_1113135.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "¿Por qué República Dominicana resulta tan importante para la biodiversidad y las migraciones de la fauna en el Continente Americano?",
+      "url": "https://hoy.com.do/opinion/consultorios/republica-dominicana-resulta-importante-biodiversidad-migraciones-fauna-continente-americano_1113137.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Salud: no hay discrepancia datos dengue",
+      "url": "https://hoy.com.do/el-pais/salud-hay-discrepancia-datos-dengue_1113132.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "PLD y políticos condenan bombardeo de EE. UU. a Cuba",
+      "url": "https://hoy.com.do/el-pais/pld-politicos-condenan-bombardeo-ee-uu-cuba_1113134.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Entrega pruebas de amenazas y prepara demanda contra Tolentino",
+      "url": "https://hoy.com.do/el-pais/entrega-pruebas-amenazas-prepara-demanda-tolentino_1113130.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Boxeo de RD apunta a superar en Lima 2027 lo hecho en Santiago de Chile",
+      "url": "https://hoy.com.do/deportes/boxeo-rd-apunta-superar-lima-2027-hecho-santiago-chile_1113107.html",
+      "source": "Hoy",
+      "published": "2026-12-30T04:00:00+00:00"
+    },
+    {
+      "translations": {},
+      "title": "Vecinos de Lotificación Leo Tavares reportan calles sin asfaltar, agua estancada y falta de iluminación en Higüey",
+      "url": "https://puntacanapost.com/vecinos-de-lotificacion-leo-tavares-reportan-calles-sin-asfaltar-agua-estancada-y-falta-de-iluminacion-en-higuey/",
+      "source": "Punta Cana Post",
+      "published": "2026-12-30T01:26:13+00:00"
+    },
+    {
+      "translations": {},
+      "title": "La lucha contra el dengue comienza en casa: llaman a mantener los patios limpios",
+      "url": "https://eltiempo.com.do/nacionales/la-lucha-contra-el-dengue-comienza-en-casa-llaman-a-mantener-los-patios-limpios/",
+      "source": "El Tiempo",
+      "published": "2026-12-30T00:30:00+00:00"
     },
     {
       "translations": {},
@@ -1227,38 +1356,10 @@
     },
     {
       "translations": {},
-      "title": "Yeni Berenice llama a futuros abogados de EE.UU. a romper esquemas y apostar por la excelencia",
-      "url": "https://hoy.com.do/el-pais/yeni-berenice-llama-futuros-abogados-ee-uu-romper-esquemas-apostar-excelencia_1113099.html",
-      "source": "Hoy",
-      "published": "2026-12-29T22:37:49+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Jurista Negro Veras califica de ilícito e injustificable el ataque de EE. UU. a Cuba",
-      "url": "https://hoy.com.do/el-pais/jurista-negro-veras-califica-ilicito-e-injustificable-ataque-ee-uu-cuba_1113093.html",
-      "source": "Hoy",
-      "published": "2026-12-29T22:21:19+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Victor Wembanyama y Giannis Antetokounmpo, los primeros líderes en la votación para el All-Star",
-      "url": "https://hoy.com.do/deportes/victor-wembanyama-giannis-antetokounmpo-primeros-lideres-votacion-all-star_1113096.html",
-      "source": "Hoy",
-      "published": "2026-12-29T22:09:34+00:00"
-    },
-    {
-      "translations": {},
       "title": "El delivery gana terreno entre los pequeños negocios de República Dominicana",
       "url": "https://eltiempo.com.do/economia/el-delivery-gana-terreno-entre-los-pequenos-negocios-de-republica-dominicana/",
       "source": "El Tiempo",
       "published": "2026-12-29T22:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¡Fin de una era! Anthony Davis se va a los Warriors, Draymond Green a los Wizards",
-      "url": "https://hoy.com.do/deportes/anthony-davis-warriors-draymond-green-wizards_1113094.html",
-      "source": "Hoy",
-      "published": "2026-12-29T21:58:53+00:00"
     },
     {
       "translations": {},
@@ -1269,14 +1370,7 @@
     },
     {
       "translations": {},
-      "title": "Accidentes de tránsito provocan pérdidas de RD$8.7 millones al sector eléctrico durante 2026",
-      "url": "https://hoy.com.do/el-pais/provincias/accidentes-transito-provocan-perdidas-rd-8-7-millones-sector-electrico-2026_1113092.html",
-      "source": "Hoy",
-      "published": "2026-12-29T21:32:08+00:00"
-    },
-    {
-      "translations": {},
-      "title": "CEPM reúne a periodistas del Este en tradicional encuentro navideño",
+      "title": "CEPM reúne a periodistas y comunicadores del Este en tradicional encuentro navideño",
       "url": "https://puntacanapost.com/cepm-reune-a-periodistas-del-este-en-tradicional-encuentro-navideno/",
       "source": "Punta Cana Post",
       "published": "2026-12-29T21:25:43+00:00"
@@ -1290,13 +1384,6 @@
     },
     {
       "translations": {},
-      "title": "PN decomisa RD$154,600 y equipos electrónicos a hombre acusado de venta ilegal de lotería",
-      "url": "https://hoy.com.do/el-pais/pn-decomisa-rd-154-600-equipos-electronicos-hombre-acusado-venta-ilegal-loteria_1113091.html",
-      "source": "Hoy",
-      "published": "2026-12-29T21:00:20+00:00"
-    },
-    {
-      "translations": {},
       "title": "¿Qué le pasó a Lupillo Rivera? Médicos detectan una fuerte inflamación en su intestino",
       "url": "https://eltiempo.com.do/variedades/que-le-paso-a-lupillo-rivera-medicos-detectan-una-fuerte-inflamacion-en-su-intestino/",
       "source": "El Tiempo",
@@ -1304,52 +1391,10 @@
     },
     {
       "translations": {},
-      "title": "\"El tomógrafo del centro está diseñado para 30 y 35 estudios diarios, pero hace 60\" dice director",
-      "url": "https://hoy.com.do/el-pais/hospital-moscoso-puello-atendio-20-intoxicaciones-alcohol-nochebuena_1113087.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:37+00:00"
-    },
-    {
-      "translations": {},
-      "title": "En memoria de Alfonso \"Alfy\" Fanjul, su familia y Central Romana realizan",
-      "url": "https://hoy.com.do/el-pais/memoria-alfonso-alfy-fanjul-familia-central-romana-realizan_1113088.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:26+00:00"
-    },
-    {
-      "translations": {},
-      "title": "IDPP rechaza amenazas hechas por Tolentino a magistrado de la nación",
-      "url": "https://hoy.com.do/el-pais/idpp-rechaza-amenazas-hechas-tolentino-magistrado-nacion_1113089.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:15+00:00"
-    },
-    {
-      "translations": {},
-      "title": "PN apresa a hombre investigado por supuesta explotación sexual y chantaje contra menor de 15 años",
-      "url": "https://hoy.com.do/el-pais/pn-apresa-hombre-investigado-supuesta-explotacion-sexual-chantaje-menor-15-anos_1113090.html",
-      "source": "Hoy",
-      "published": "2026-12-29T20:34:02+00:00"
-    },
-    {
-      "translations": {},
       "title": "Desmantelan presunto centro de bebidas adulteradas en Miches",
       "url": "https://eltiempo.com.do/en-el-este/desmantelan-presunto-centro-de-bebidas-adulteradas-en-miches/",
       "source": "El Tiempo",
       "published": "2026-12-29T20:20:29+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Carolina lanza séptima edición de Plásticos por Juguetes para el próximo sábado 09 de enero",
-      "url": "https://hoy.com.do/el-pais/carolina-lanza-septima-edicion-plasticos-juguetes-proximo-sabado-09-enero_1113086.html",
-      "source": "Hoy",
-      "published": "2026-12-29T19:57:22+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Colmados pierden terreno frente a las grandes cadenas, que rozan el 20% de las ventas, según la FDC",
-      "url": "https://hoy.com.do/economia/colmados-pierden-terreno-frente-grandes-cadenas-rozan-20-ventas-fdc_1113085.html",
-      "source": "Hoy",
-      "published": "2026-12-29T19:57:10+00:00"
     },
     {
       "translations": {},
@@ -1367,52 +1412,10 @@
     },
     {
       "translations": {},
-      "title": "RD cerraría 2026 con una tasa de 7.4 homicidios por cada 100,000 habitantes",
-      "url": "https://hoy.com.do/el-pais/rd-cerraria-2026-tasa-7-4-homicidios-100-000-habitantes_1113084.html",
-      "source": "Hoy",
-      "published": "2026-12-29T18:59:31+00:00"
-    },
-    {
-      "translations": {},
       "title": "Médicos advierten sobre fallas hospitalarias tras aumento de muertes maternas en SPM",
       "url": "https://eltiempo.com.do/en-el-este/medicos-advierten-sobre-fallas-hospitalarias-tras-aumento-de-muertes-maternas-en-spm/",
       "source": "El Tiempo",
       "published": "2026-12-29T18:43:03+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Fallece a los 92 años Dominga de La Rosa, madre del Obispo de Stella Maris Manuel Ruiz",
-      "url": "https://hoy.com.do/el-pais/fallece-dominga-rosa-madre-obispo-stella-maris-manuel-ruiz_1113083.html",
-      "source": "Hoy",
-      "published": "2026-12-29T18:40:18+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cuba rechaza tener armamento para atacar EE.UU. pero advierte su disposición combativa",
-      "url": "https://hoy.com.do/el-mundo/cuba-rechaza-armamento-atacar-ee-uu-advierte-disposicion-combativa_1113082.html",
-      "source": "Hoy",
-      "published": "2026-12-29T18:39:57+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Podría una transición en Cuba afectar el turismo y las inversiones en RD?",
-      "url": "https://hoy.com.do/economia/podria-transicion-cuba-afectar-turismo-inversiones-rd_1113079.html",
-      "source": "Hoy",
-      "published": "2026-12-29T18:30:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cuba: Gonzalo Castillo se aleja de declaraciones de Gustavo Sánchez",
-      "url": "https://www.diariolibre.com/politica/general/2026/12/29/cuba-gonzalo-castillo-se-aleja-de-declaraciones-de-gustavo-sanchez/3761595",
-      "source": "Diario Libre",
-      "published": "2026-12-29T18:28:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Reconocen labor de la magistrada Viviana Mena al frente de la Fiscalía de Jarabacoa",
-      "url": "https://hoy.com.do/el-pais/reconocen-labor-magistrada-viviana-mena-frente-fiscalia-jarabacoa_1113081.html",
-      "source": "Hoy",
-      "published": "2026-12-29T18:19:34+00:00"
     },
     {
       "translations": {},
@@ -1423,73 +1426,10 @@
     },
     {
       "translations": {},
-      "title": "Gobierno remodelará El Huacalito de Santiago",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/gobierno-remodelara-el-huacalito-de-santiago/3761562",
-      "source": "Diario Libre",
-      "published": "2026-12-29T17:48:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Chris Duarte anota 13 para un Baskonia que resbaló ante el Valencia",
-      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/chris-duarte-anota-13-para-un-baskonia-que-resbalo-ante-el-valencia/3761561",
-      "source": "Diario Libre",
-      "published": "2026-12-29T17:38:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Separar el trigo de la paja con el proyecto de ley Mirabal",
-      "url": "https://hoy.com.do/opinion/separar-trigo-paja-proyecto-ley-mirabal_1113080.html",
-      "source": "Hoy",
-      "published": "2026-12-29T17:37:25+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Caminata espacial NASA para reparar sistema de refrigeración",
-      "url": "https://www.diariolibre.com/planeta/ciencia/2026/12/29/caminata-espacial-nasa-para-reparar-sistema-de-refrigeracion/3761547",
-      "source": "Diario Libre",
-      "published": "2026-12-29T17:32:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Santo Domingo Este dispondrá de RD$4,345 millones en 2027",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/29/santo-domingo-este-dispondra-de-rd4345-millones-en-2027/3761479",
-      "source": "Diario Libre",
-      "published": "2026-12-29T17:30:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Dominicana se declara culpable de llevar cocaína de RD a Boston",
-      "url": "https://www.diariolibre.com/usa/actualidad/2026/12/29/dominicana-se-declara-culpable-de-llevar-cocaina-de-rd-a-boston/3761491",
-      "source": "Diario Libre",
-      "published": "2026-12-29T17:22:00+00:00"
-    },
-    {
-      "translations": {},
       "title": "5 Preguntas A… Padre Gregorio Santana",
       "url": "https://eltiempo.com.do/5-preguntas/5-preguntas-a-padre-gregorio-santana/",
       "source": "El Tiempo",
       "published": "2026-12-29T17:12:02+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Julio Landrón anuncia disponibilidad de camas SNS",
-      "url": "https://www.diariolibre.com/actualidad/salud/2026/12/29/julio-landron-anuncia-disponibilidad-de-camas-sns/3761512",
-      "source": "Diario Libre",
-      "published": "2026-12-29T16:58:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Pueden cerrar tu cuenta por no mantener el balance mínimo? Esto dice la ABA",
-      "url": "https://hoy.com.do/economia/cerrar-cuenta-mantener-balance-minimo-esto-dice-aba_1113078.html",
-      "source": "Hoy",
-      "published": "2026-12-29T16:40:11+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Incremento casos dengue anticipa año epidémico",
-      "url": "https://www.diariolibre.com/actualidad/salud/2026/12/29/incremento-casos-dengue-anticipa-ano-epidemico/3761492",
-      "source": "Diario Libre",
-      "published": "2026-12-29T16:35:00+00:00"
     },
     {
       "translations": {},
@@ -1507,38 +1447,10 @@
     },
     {
       "translations": {},
-      "title": "Kiki Meléndez lanzará su productora cinematográfica en Punta Cana",
-      "url": "https://www.diariolibre.com/revista/cine/2026/12/29/kiki-melendez-lanzara-su-productora-cinematografica-en-punta-cana/3761485",
-      "source": "Diario Libre",
-      "published": "2026-12-29T16:21:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Una segunda tormenta invernal en EE. UU. deja tres muertos",
-      "url": "https://www.diariolibre.com/usa/actualidad/2026/12/29/una-segunda-tormenta-invernal-en-ee-uu-deja-tres-muertos/3761481",
-      "source": "Diario Libre",
-      "published": "2026-12-29T16:20:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Sean \"Diddy\" Combs saldrá de prisión el 7 de enero de 2028",
-      "url": "https://www.diariolibre.com/revista/musica/2026/12/29/sean-diddy-combs-saldra-de-prision-el-7-de-enero-de-2028/3761473",
-      "source": "Diario Libre",
-      "published": "2026-12-29T16:14:00+00:00"
-    },
-    {
-      "translations": {},
       "title": "FITUR 2027 prepara una edición sin precedentes…, estas son las novedades",
       "url": "https://puntacanapost.com/fitur-2027-prepara-una-edicion-sin-precedentes-estas-son-las-novedades/",
       "source": "Punta Cana Post",
       "published": "2026-12-29T15:48:41+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Aeropuerto Internacional de Las Américas mantiene vuelos a Cuba",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/29/aeropuerto-internacional-de-las-americas-mantiene-vuelos-a-cuba/3761438",
-      "source": "Diario Libre",
-      "published": "2026-12-29T15:26:00+00:00"
     },
     {
       "translations": {},
@@ -1563,66 +1475,10 @@
     },
     {
       "translations": {},
-      "title": "Plásticos por Juguetes será el 9 de enero en el Distrito Nacional",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/29/plasticos-por-juguetes-sera-el-9-de-enero-en-el-distrito-nacional/3761403",
-      "source": "Diario Libre",
-      "published": "2026-12-29T14:50:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Anthony Davis llega a Warriors y Draymond Green va a Washington",
-      "url": "https://www.diariolibre.com/deportes/baloncesto/2026/12/29/anthony-davis-llega-a-warriors-y-draymond-green-va-a-washington/3761396",
-      "source": "Diario Libre",
-      "published": "2026-12-29T14:47:00+00:00"
-    },
-    {
-      "translations": {},
       "title": "CEPM coloca Punta Cana entre los referentes eléctricos de América Latina con cuatro distinciones",
       "url": "https://puntacanapost.com/cepm-coloca-punta-cana-entre-los-referentes-electricos-de-america-latina-con-cuatro-distinciones/",
       "source": "Punta Cana Post",
       "published": "2026-12-29T14:35:54+00:00"
-    },
-    {
-      "translations": {},
-      "title": "MICM y DGII se interconectan para facilitar oposiciones a vehículos",
-      "url": "https://www.diariolibre.com/economia/negocios/2026/12/29/micm-y-dgii-se-interconectan-para-facilitar-oposiciones-a-vehiculos/3761376",
-      "source": "Diario Libre",
-      "published": "2026-12-29T14:16:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Qué es ser un zaga en dominó?",
-      "url": "https://www.diariolibre.com/revista/cultura/2026/12/29/que-es-ser-un-zaga-en-domino/3761357",
-      "source": "Diario Libre",
-      "published": "2026-12-29T13:58:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "EE. UU. acusa a Walid El Hage de lavado de activos",
-      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/29/ee-uu-acusa-a-walid-el-hage-de-lavado-de-activos/3761350",
-      "source": "Diario Libre",
-      "published": "2026-12-29T13:56:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¿Por qué aumentan los casos de dengue en diciembre en RD?",
-      "url": "https://www.diariolibre.com/actualidad/salud/2026/12/29/por-que-aumentan-los-casos-de-dengue-en-diciembre-en-rd/3761343",
-      "source": "Diario Libre",
-      "published": "2026-12-29T13:47:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Luis Abinader viaja a Florida para reunión con Trump",
-      "url": "https://www.diariolibre.com/politica/gobierno/2026/12/29/luis-abinader-viaja-a-florida-para-reunion-con-trump/3761337",
-      "source": "Diario Libre",
-      "published": "2026-12-29T13:39:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Lluvias en Dajabón y Hato Mayor durante diciembre",
-      "url": "https://www.diariolibre.com/planeta/clima/2026/12/29/lluvias-en-dajabon-y-hato-mayor-durante-diciembre/3761321",
-      "source": "Diario Libre",
-      "published": "2026-12-29T13:22:00+00:00"
     },
     {
       "translations": {},
@@ -1682,13 +1538,6 @@
     },
     {
       "translations": {},
-      "title": "El rio es el vertedero oficial",
-      "url": "https://eltiempo.com.do/opinion/el-rio-es-el-vertedero-oficial/",
-      "source": "El Tiempo",
-      "published": "2026-12-28T20:03:52+00:00"
-    },
-    {
-      "translations": {},
       "title": "¿Una Cuba libre podría afectar turismo en República Dominicana?",
       "url": "https://puntacanapost.com/una-cuba-libre-podria-afectar-turismo-en-republica-dominicana/",
       "source": "Punta Cana Post",
@@ -1707,13 +1556,6 @@
       "url": "https://puntacanapost.com/miches-samana-y-bayahibe-buscan-conquistar-turistas-mas-alla-del-protagonismo-de-punta-cana/",
       "source": "Punta Cana Post",
       "published": "2026-12-28T14:58:02+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Dominicanos INCÓMODOS por control de haitianos en animación de hoteles en Punta Cana Bávaro",
-      "url": "https://puntacanapost.com/dominicanos-incomodos-por-control-de-haitianos-en-animacion-de-hoteles-en-punta-cana-bavaro/",
-      "source": "Punta Cana Post",
-      "published": "2026-12-28T00:41:10+00:00"
     }
   ]
 }
