@@ -1,8 +1,9 @@
 {
-  "updated": "2026-12-31T10:55:42.214216+00:00",
-  "sources_checked": 7,
+  "updated": "2026-12-31T18:45:50.666456+00:00",
+  "sources_checked": 6,
   "sources_configured": 9,
   "failed_feeds": [
+    "https://atardecer.com.do/feed/",
     "https://inapa.gob.do/noticias/feed/",
     "https://www.edesur.com.do/feed/"
   ],
@@ -17,7 +18,7 @@
         "start_date": "2026-12-26",
         "end_date": "2027-01-01",
         "status": "plan_reference_not_live",
-        "checked": "2026-12-31T10:55:42.214216+00:00"
+        "checked": "2026-12-31T18:45:50.666456+00:00"
       }
     ],
     "schedules": [],
@@ -27,22 +28,30 @@
         "error": "NoCurrentDatedPlan"
       },
       {
+        "source": "https://atardecer.com.do/economia/electricidad/",
+        "error": "URLError"
+      },
+      {
+        "source": "https://atardecer.com.do/republica/",
+        "error": "URLError"
+      },
+      {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-viernes-1-enero-2027/",
-        "error": "PressRedirectToHomepage"
+        "error": "URLError"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-jueves-31-diciembre-2026/",
-        "error": "PressRedirectToHomepage"
+        "error": "URLError"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-miercoles-30-diciembre-2026/",
-        "error": "PressRedirectToHomepage"
+        "error": "URLError"
       },
       {
         "source": "https://atardecer.com.do/cortes-luz-edeeste-martes-29-diciembre-2026/",
-        "error": "PressRedirectToHomepage"
+        "error": "URLError"
       }
     ],
-    "checked": "2026-12-31T10:55:42.214216+00:00"
+    "checked": "2026-12-31T18:45:50.666456+00:00"
   }
 }
