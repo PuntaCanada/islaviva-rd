@@ -6,3 +6,6 @@
  const update=()=>{b.hidden=window.scrollY<400};window.addEventListener('scroll',update,{passive:true});window.addEventListener('pageshow',update);update();
  b.addEventListener('click',()=>{const target=document.querySelector('h1')||document.body;if(!target.hasAttribute('tabindex'))target.setAttribute('tabindex','-1');target.focus({preventScroll:true});window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})});
 })();
+
+/* Reuse the annual greetings on guide and other pages without a direct include. */
+(function(){function add(){if(document.querySelector('script[src^="/assets/holiday-greeting.js"]'))return;var s=document.createElement('script');s.src='/assets/holiday-greeting.js?v=1';s.defer=true;document.head.appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();}());
