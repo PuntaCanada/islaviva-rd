@@ -1,63 +1,60 @@
 {
-  "updated": "2027-01-01T00:36:13.209581+00:00",
+  "updated": "2027-01-01T08:19:57.210713+00:00",
   "source_status": "ok",
   "source_diagnostics": {
     "feeds_successful": 18,
     "feeds_configured": 18,
     "publishers": {
       "AlMomento": 20,
-      "Bávaro Digital": 1,
-      "Diario Libre": 5,
+      "Diario 55": 1,
+      "Diario Libre": 15,
       "Diario Norte RD": 1,
-      "El Día": 13,
-      "El Tiempo": 2,
-      "Hoy": 16,
+      "El Día": 12,
+      "El Tiempo": 1,
+      "Hoy": 8,
       "Noticia.do": 4,
       "Noticias SIN": 10
     },
-    "with_image_url": 21,
-    "with_region": 4,
+    "with_image_url": 23,
+    "with_region": 2,
     "by_region": {
-      "Punta Cana": 2,
       "Santo Domingo": 2
     },
     "regional_publishers": {
       "AlMomento": 1,
-      "Bávaro Digital": 1,
-      "Diario Libre": 1,
       "Noticias SIN": 1
     },
     "feeds_reachable": 18,
-    "feeds_with_fresh_headlines": 13
+    "feeds_with_fresh_headlines": 2
   },
   "failed_feeds": [],
   "feed_details": [
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/portada.xml",
-      "usable_items": 35,
-      "newest_published": "2026-12-31T20:01:00+00:00",
-      "status": "fresh"
+      "usable_items": 34,
+      "newest_published": "2027-01-01T00:01:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/actualidad.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-31T18:52:00+00:00",
-      "status": "fresh"
+      "newest_published": "2027-01-01T00:01:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/economia.xml",
-      "usable_items": 15,
-      "newest_published": "2026-12-31T17:24:00+00:00",
+      "usable_items": 16,
+      "newest_published": "2027-01-01T00:01:00+00:00",
       "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/deportes.xml",
-      "usable_items": 29,
-      "newest_published": "2026-12-31T16:50:00+00:00",
+      "usable_items": 27,
+      "newest_published": "2027-01-01T00:00:00+00:00",
       "status": "delayed"
     },
     {
@@ -71,55 +68,55 @@
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/mundo.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-31T19:41:00+00:00",
-      "status": "fresh"
+      "newest_published": "2026-12-31T23:22:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/planeta.xml",
       "usable_items": 6,
-      "newest_published": "2026-12-31T20:01:00+00:00",
-      "status": "fresh"
+      "newest_published": "2027-01-01T00:01:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Diario Libre",
       "url": "https://www.diariolibre.com/rss/revista.xml",
       "usable_items": 30,
-      "newest_published": "2026-12-31T19:15:00+00:00",
-      "status": "fresh"
+      "newest_published": "2027-01-01T00:01:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Hoy",
       "url": "https://hoy.com.do/rss/home.xml",
-      "usable_items": 29,
+      "usable_items": 28,
       "newest_published": "2026-12-31T23:08:45+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "El Día",
       "url": "https://eldia.com.do/feed/",
       "usable_items": 15,
-      "newest_published": "2027-01-01T00:30:00+00:00",
+      "newest_published": "2027-01-01T04:00:00+00:00",
       "status": "fresh"
     },
     {
       "source": "AlMomento",
       "url": "https://almomento.net/feed/",
       "usable_items": 20,
-      "newest_published": "2027-01-01T00:00:30+00:00",
+      "newest_published": "2027-01-01T08:00:03+00:00",
       "status": "fresh"
     },
     {
       "source": "Noticias SIN",
       "url": "https://noticiassin.com/feed/",
       "usable_items": 10,
-      "newest_published": "2027-01-01T00:00:00+00:00",
-      "status": "fresh"
+      "newest_published": "2027-01-01T02:00:00+00:00",
+      "status": "delayed"
     },
     {
       "source": "Punta Cana Post",
       "url": "https://puntacanapost.com/feed/",
-      "usable_items": 8,
+      "usable_items": 7,
       "newest_published": "2026-12-31T15:26:19+00:00",
       "status": "delayed"
     },
@@ -128,20 +125,20 @@
       "url": "https://eltiempo.com.do/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-31T20:06:01+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Bávaro Digital",
       "url": "https://bavarodigital.net/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-31T19:52:08+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario 55",
       "url": "https://diario55.com/feed/",
       "usable_items": 10,
-      "newest_published": "2026-12-31T17:36:09+00:00",
+      "newest_published": "2027-01-01T01:43:49+00:00",
       "status": "delayed"
     },
     {
@@ -149,18 +146,480 @@
       "url": "https://noticia.do/feed/",
       "usable_items": 10,
       "newest_published": "2026-12-31T22:58:51+00:00",
-      "status": "fresh"
+      "status": "delayed"
     },
     {
       "source": "Diario Norte RD",
       "url": "https://diarionorterd.com/feed/",
       "usable_items": 4,
       "newest_published": "2026-12-31T21:09:43+00:00",
-      "status": "fresh"
+      "status": "delayed"
     }
   ],
-  "last_attempt": "2027-01-01T00:36:13.209581+00:00",
+  "last_attempt": "2027-01-01T08:19:57.210713+00:00",
   "items": [
+    {
+      "title": "Menos expedientes tardíos y más control preventivo en el año preelectoral",
+      "url": "https://almomento.net/menos-expedientes-tardios-y-mas-control-preventivo-en-el-ano-preelectoral/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "POR CARLOS SALCEDO Arrancamos el 2027 no solo con un cambio de calendario, sino entrando de lleno en el año preelectoral. En pocos meses –cuando el reloj legal…",
+      "image": "",
+      "published": "2027-01-01T08:00:03+00:00",
+      "translations": {
+        "de": "Weniger späte Fälle und mehr präventive Kontrolle im Vorwahljahr",
+        "en": "Fewer late cases and more preventive control in the pre-election year",
+        "fr": "Moins de cas tardifs et davantage de contrôle préventif durant l’année préélectorale",
+        "ht": "Mwens ka an reta epi plis kontwòl prevantif nan ane anvan eleksyon an"
+      },
+      "preview_translations": {
+        "de": "VON CARLOS SALCEDO Wir starten 2027 nicht nur mit einem Kalenderwechsel, sondern auch mit einem vollständigen Beginn des Vorwahljahres. In ein paar Monaten – wenn die Uhr gültig ist...",
+        "en": "BY CARLOS SALCEDO We start 2027 not only with a calendar change but also fully entering the pre-election year. In a few months – when the clock is legal...",
+        "fr": "PAR CARLOS SALCEDO Nous commençons 2027 non seulement par un changement de calendrier, mais aussi par l’entrée complète de l’année préélectorale. Dans quelques mois – quand l’horloge sera légale...",
+        "ht": "PA CARLOS SALCEDO Nou kòmanse 2027 pa sèlman ak yon chanjman kalandriye men tou antre nèt nan ane pre-eleksyon an. Nan kèk mwa – lè revèy la legal..."
+      }
+    },
+    {
+      "title": "Nuevo año en el duelo y la indiferencia de la justicia",
+      "url": "https://almomento.net/nuevo-ano-en-el-duelo-y-la-indiferencia-de-la-justicia/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Las despedidas son tristes, reza una vieja canción que a su vez toma esa parte de un más antiguo refrán. Lo son y no despedirse es peor. Estos días para tanta gente…",
+      "image": "",
+      "published": "2027-01-01T07:00:31+00:00",
+      "translations": {
+        "de": "Ein neues Jahr voller Trauer und Gleichgültigkeit gegenüber Gerechtigkeit",
+        "en": "A new year in mourning and the indifference of justice",
+        "fr": "Une nouvelle année de deuil et d’indifférence à la justice",
+        "ht": "Yon nouvo ane nan lapenn ak endiferans jistis"
+      },
+      "preview_translations": {
+        "de": "Abschiede sind traurig, sagt ein altes Lied, das wiederum diesen Teil aus einem älteren Sprichwort übernimmt. Das sind sie, und kein Abschied zu sagen ist schlimmer. Heutzutage, für so viele Menschen...",
+        "en": "Farewells are sad, says an old song that in turn takes that part from an older proverb. They are, and not saying goodbye is worse. These days, for so many people...",
+        "fr": "Les adieux sont tristes, dit une vieille chanson qui reprend à son tour cette partie d’un proverbe plus ancien. Ils le sont, et ne pas dire au revoir est pire. De nos jours, pour tant de gens...",
+        "ht": "Orevwa tris, di yon ansyen chante ki pran pati sa a nan yon pwovèb ki pi ansyen. Yo tris, e pa di orevwa pi mal. Jodi a, pou anpil moun..."
+      }
+    },
+    {
+      "title": "Tradiciones que el tiempo se va llevando",
+      "url": "https://almomento.net/1185995-2/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "POR ANA INOA Despedir el año traía consigo una emoción indescriptible. Las felicitaciones, el encuentro de las familias, los abrazos sinceros y las mesas…",
+      "image": "",
+      "published": "2027-01-01T06:00:30+00:00",
+      "translations": {
+        "de": "Traditionen, die die Zeit mit sich trägt",
+        "en": "Traditions that time carries away",
+        "fr": "Des traditions que le temps emporte",
+        "ht": "Tradisyon ke tan pote ale"
+      },
+      "preview_translations": {
+        "de": "VON ANA INOA Der Abschied vom Jahr brachte eine unbeschreibliche Emotion mit sich. Die Glückwünsche, das Zusammenkommen der Familien, aufrichtige Umarmungen und die Tische...",
+        "en": "BY ANA INOA Saying goodbye to the year brought with it an indescribable emotion. The congratulations, the gathering of families, sincere hugs, and the tables...",
+        "fr": "PAR ANA INOA Dire adieu à l’année a apporté avec lui une émotion indescriptible. Les félicitations, le rassemblement des familles, les câlins sincères, et les tables...",
+        "ht": "PA ANA INOA Di orevwa ak ane a te pote yon emosyon ki pa ka dekri. Felisitasyon yo, rasanbleman fanmi yo, anbrase sensè, ak tab yo..."
+      }
+    },
+    {
+      "title": "Boxeo dominicano protagonizó sobresaliente actuación en 2026",
+      "url": "https://almomento.net/boxeo-dominicano-protagonizo-sobresaliente-actuacion-en-2026/",
+      "source": "AlMomento",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El boxeo dominicano protagonizó una de las actuaciones más sobresalientes de los XXV Juegos Centroamericanos y del Caribe Santo Domingo 2026, al…",
+      "image": "",
+      "published": "2027-01-01T05:05:11+00:00",
+      "translations": {
+        "de": "Das dominikanische Boxen lieferte 2026 eine herausragende Leistung ab",
+        "en": "Dominican boxing delivered an outstanding performance in 2026",
+        "fr": "La boxe dominicaine a offert une performance exceptionnelle en 2026",
+        "ht": "Boks Dominiken te bay yon pèfòmans eksepsyonèl an 2026"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Das dominikanische Boxen lieferte eine der herausragendsten Leistungen der XXV Mittelamerikanischen und Karibischen Spiele Santo Domingo 2026 ab, bei...",
+        "en": "SANTO DOMINGO.– Dominican boxing delivered one of the most outstanding performances of the XXV Central American and Caribbean Games Santo Domingo 2026, at...",
+        "fr": "SANTO DOMINGO.– La boxe dominicaine a offert l’une des performances les plus remarquables des XXVe Jeux centraméricains et caribéens de Santo Domingo 2026, à...",
+        "ht": "SANTO DOMINGO.– Boks Dominiken te bay youn nan pèfòmans ki pi remakab nan XXV Jwèt Santral Ameriken ak Karayib Santo Domingo 2026, nan..."
+      }
+    },
+    {
+      "title": "Enfermeras reclaman Gobierno cumplir reivindicaciones 2027",
+      "url": "https://almomento.net/enfermeras-reclaman-gobierno-cumplir-reivindicaciones-2027/",
+      "source": "AlMomento",
+      "category": "Política",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La Unión Nacional de Servicios de Enfermería Dominicana (UNASED) cerró el 2026 con un conjunto de reivindicaciones pendientes y exigió al Gobierno…",
+      "image": "",
+      "published": "2027-01-01T05:00:56+00:00",
+      "translations": {
+        "de": "Pflegekräfte fordern, dass die Regierung ihre Anforderungen aus 2027 erfüllt",
+        "en": "Nurses demand that the Government fulfill its 2027 demands",
+        "fr": "Les infirmières exigent que le gouvernement réponde à ses exigences de 2027",
+        "ht": "Enfimyè yo mande pou Gouvènman an satisfè demann li yo pou 2027"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Die Nationale Union der dominikanischen Pflegedienste (UNASED) beendete das Jahr 2026 mit einer Reihe anhängiger Forderungen und forderte die Regierung...",
+        "en": "SANTO DOMINGO.– The National Union of Dominican Nursing Services (UNASED) closed 2026 with a set of pending demands and demanded that the Government...",
+        "fr": "SANTO DOMINGO.– Le Syndicat National des Services Infirmiers Dominicains (UNASED) a clôturé 2026 avec un ensemble de revendications en suspens et a exigé que le Gouvernement...",
+        "ht": "SANTO DOMINGO.– Sendika Nasyonal Sèvis Enfimyè Dominiken (UNASED) te fèmen ane 2026 ak yon seri demann ki te tann epi li te mande pou Gouvènman an..."
+      }
+    },
+    {
+      "title": "Marileidy Paulino triunfa en encuesta de Prensa Latina",
+      "url": "https://almomento.net/marileidy-paulino-triunfa-en-encuesta-de-prensa-latina/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "La Habana, 31 dic (Prensa Latina) La dominicana Marileidy Paulino, el brasileño Alison dos Santos y la selección masculina venezolana de béisbol resultaron los…",
+      "image": "",
+      "published": "2027-01-01T05:00:40+00:00",
+      "translations": {
+        "de": "Marileidy Paulino gewinnt in der Prensa Latina-Umfrage",
+        "en": "Marileidy Paulino wins in Prensa Latina poll",
+        "fr": "Marileidy Paulino gagne dans un sondage de Prensa Latina",
+        "ht": "Marileidy Paulino genyen nan sondaj Prensa Latina"
+      },
+      "preview_translations": {
+        "de": "Havanna, 31. Dezember (Prensa Latina) Die Dominikanerin Marileidy Paulino, die Brasilianerin Alison dos Santos und die venezolanische Herren-Baseballmannschaft waren die...",
+        "en": "Havana, Dec 31 (Prensa Latina) Dominican Marileidy Paulino, Brazilian Alison dos Santos, and the Venezuelan men's baseball team were the...",
+        "fr": "La Havane, 31 déc. (Prensa Latina) La Dominicaine Marileidy Paulino, la Brésilienne Alison dos Santos et l’équipe masculine de baseball vénézuélienne étaient les...",
+        "ht": "Havana, 31 desanm (Prensa Latina) Dominiken Marileidy Paulino, Brezilyen Alison dos Santos, ak ekip bezbòl gason Venezyelyen an te..."
+      }
+    },
+    {
+      "title": "Un desafío para 2027",
+      "url": "https://almomento.net/un-desafio-para-2027/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Vivir es desafío, pero el 2027 trae uno muy particular. En la noche del 31 o en los días subsiguientes, cuando nos expresemos buenos deseos, convendría reparar en…",
+      "image": "",
+      "published": "2027-01-01T05:00:32+00:00",
+      "translations": {
+        "de": "Eine Herausforderung für 2027",
+        "en": "A challenge for 2027",
+        "fr": "Un défi pour 2027",
+        "ht": "Yon defi pou 2027"
+      },
+      "preview_translations": {
+        "de": "Das Leben ist eine Herausforderung, aber 2027 bringt eine ganz besondere Herausforderung mit sich. In der Nacht des 31. oder in den folgenden Tagen, wenn wir gute Wünsche aussprechen, wäre es klug, auf ... zu achten...",
+        "en": "Living is a challenge, but 2027 brings a very particular one. On the night of the 31st or in the days that follow, when we express good wishes, it would be wise to pay attention to...",
+        "fr": "Vivre est un défi, mais 2027 en apporte un très particulier. La nuit du 31 ou dans les jours qui suivent, lorsque nous exprimons nos vœux de bien, il serait judicieux de prêter attention à...",
+        "ht": "Lavi se yon defi, men ane 2027 pote yon defi trè patikilye. Nan nwit 31 la oswa nan jou kap vini yo, lè nou eksprime bon swè, li ta saj pou nou peye atansyon sou..."
+      }
+    },
+    {
+      "title": "Towns y Lendeborg figuran entre más votados All Star NBA",
+      "url": "https://almomento.net/towns-y-lendeborg-figuran-entre-mas-votados-all-star-nba/",
+      "source": "AlMomento",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "NUEVA YORK.– Los dominicanos Karl-Anthony Towns y Yaxel Lendeborg figuran entre los 20 jugadores más votados de sus respectivas conferencias en el primer boletín de…",
+      "image": "",
+      "published": "2027-01-01T05:00:27+00:00",
+      "translations": {
+        "de": "Towns und Lendeborg gehören zu den meistgewählten NBA All-Star-Spielern",
+        "en": "Towns and Lendeborg are among the most voted NBA All-Star players",
+        "fr": "Towns et Lendeborg comptent parmi les joueurs les plus votés au All-Star de la NBA",
+        "ht": "Towns ak Lendeborg se pami jwè NBA All-Star ki gen plis vot"
+      },
+      "preview_translations": {
+        "de": "NEW YORK.– Die Dominikaner Karl-Anthony Towns und Yaxel Lendeborg gehören zu den 20 meistgewählten Spielern aus ihren jeweiligen Konferenzen im ersten Bulletin von...",
+        "en": "NEW YORK.– Dominicans Karl-Anthony Towns and Yaxel Lendeborg are among the 20 most voted players from their respective conferences in the first bulletin of...",
+        "fr": "NEW YORK.– Les Dominicains Karl-Anthony Towns et Yaxel Lendeborg figurent parmi les 20 joueurs les plus votés de leurs conférences respectives dans le premier bulletin de...",
+        "ht": "NEW YORK.– Dominiken Karl-Anthony Towns ak Yaxel Lendeborg se pami 20 jwè ki gen plis vòt nan konferans yo nan premye bilten an..."
+      }
+    },
+    {
+      "title": "Copa Ajedrez Juan Pablo Duarte 2026 repartirá premios $100 mil",
+      "url": "https://almomento.net/copa-ajedrez-juan-pablo-duarte-2026-repartira-premios-100-mil/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La novena edición de la tradicional Copa de Ajedrez Juan Pablo Duarte 2026 se celebrará en el Centro Olímpico Juan Pablo Duarte, con una bolsa de…",
+      "image": "",
+      "published": "2027-01-01T05:00:25+00:00",
+      "translations": {
+        "de": "Der Juan Pablo Duarte Chess Cup 2026 wird Preise in Höhe von 100.000 US-Dollar vergeben",
+        "en": "Juan Pablo Duarte Chess Cup 2026 will award prizes of $100,000",
+        "fr": "La Coupe d’échecs Juan Pablo Duarte 2026 décernera des prix de 100 000 $",
+        "ht": "Juan Pablo Duarte Chess Cup 2026 ap bay pri $100,000"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Die neunte Ausgabe des traditionellen Juan Pablo Duarte Schachpokal 2026 findet im Juan Pablo Duarte Olympic Center statt, mit einer Tüte von...",
+        "en": "SANTO DOMINGO.– The ninth edition of the traditional Juan Pablo Duarte Chess Cup 2026 will be held at the Juan Pablo Duarte Olympic Center, with a bag of...",
+        "fr": "SANTO DOMINGO.– La neuvième édition de la traditionnelle Coupe d’échecs Juan Pablo Duarte 2026 se tiendra au Centre Olympique Juan Pablo Duarte, avec un sac de...",
+        "ht": "SANTO DOMINGO.– Nevyèm edisyon Koup Echèk tradisyonèl Juan Pablo Duarte 2026 la ap fèt nan Sant Olenpik Juan Pablo Duarte, ak yon sak..."
+      }
+    },
+    {
+      "title": "ANPA califica el 2026 como un año de promesas incumplidas",
+      "url": "https://almomento.net/anpa-califica-el-2026-como-un-ano-de-promesas-incumplidas/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La Asociación Nacional de Profesionales Agropecuarios (ANPA) calificó el 2026 como un año marcado por promesas incumplidas y demandas sin respuesta…",
+      "image": "",
+      "published": "2027-01-01T05:00:24+00:00",
+      "translations": {
+        "de": "ANPA beschreibt 2026 als ein Jahr unerfüllter Versprechen",
+        "en": "ANPA describes 2026 as a year of unfulfilled promises",
+        "fr": "L’ANPA décrit 2026 comme une année de promesses non tenues",
+        "ht": "ANPA dekri ane 2026 kòm yon ane pwomès ki pa reyalize"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Die Nationale Vereinigung landwirtschaftlicher Fachleute (ANPA) beschrieb das Jahr 2026 als ein Jahr, das von unerfüllten Versprechen und unbeantworteten Forderungen geprägt war...",
+        "en": "SANTO DOMINGO.– The National Association of Agricultural Professionals (ANPA) described 2026 as a year marked by unfulfilled promises and unanswered demands...",
+        "fr": "SANTO DOMINGO.– L’Association nationale des professionnels agricoles (ANPA) a décrit 2026 comme une année marquée par des promesses non tenues et des revendications sans réponse...",
+        "ht": "SANTO DOMINGO.– Asosyasyon Nasyonal Pwofesyonèl Agrikòl yo (ANPA) dekri ane 2026 kòm yon ane ki make pa pwomès ki pa reyalize ak demann ki pa jwenn repons..."
+      }
+    },
+    {
+      "title": "Dominicanos reciben el Año Nuevo con esperanza tras meses de retos y esfuerzos",
+      "url": "https://eldia.com.do/dominicanos-reciben-el-ano-nuevo-con-esperanza-tras-meses-de-retos-y-esfuerzos/",
+      "source": "El Día",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Entre las dificultades económicas, los fenómenos atmosféricos y los desafíos sociales que…",
+      "image": "",
+      "published": "2027-01-01T04:00:00+00:00",
+      "translations": {
+        "de": "Die Dominikaner begrüßen das neue Jahr mit Hoffnung nach Monaten voller Herausforderungen und Anstrengungen",
+        "en": "Dominicans welcome the New Year with hope after months of challenges and efforts",
+        "fr": "Les Dominicains accueillent la nouvelle année avec espoir après des mois de défis et d’efforts",
+        "ht": "Dominiken yo akeyi Nouvèl Ane a ak espwa apre plizyè mwa defi ak efò"
+      },
+      "preview_translations": {
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. Santo Domingo. - Mitten in wirtschaftlichen Schwierigkeiten, Wetterphänomenen und sozialen Herausforderungen, die...",
+        "en": "This article was originally published in El Día. Santo Domingo.- Amid economic difficulties, weather phenomena, and social challenges that...",
+        "fr": "Cet article a été initialement publié dans El Día. Santo Domingo. - Au milieu de difficultés économiques, de phénomènes météorologiques et de défis sociaux qui...",
+        "ht": "Atik sa a te pibliye orijinalman nan El Día. Santo Domingo. - Nan mitan difikilte ekonomik, fenomèn metewo, ak defi sosyal ki..."
+      }
+    },
+    {
+      "title": "RD registra reducción 13.3 % en tasa homicidios durante 2026",
+      "url": "https://almomento.net/rd-registra-reduccion-13-3-en-tasa-homicidios-durante-2026/",
+      "source": "AlMomento",
+      "category": "Seguridad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– La República Dominicana cerró diciembre de 2026 con una reducción de 13.3 % en la tasa acumulada de homicidios, que se situó en 7.58 por cada…",
+      "image": "",
+      "published": "2027-01-01T03:00:58+00:00",
+      "translations": {
+        "de": "RD verzeichnet im Jahr 2026 einen Rückgang der Mordrate um 13,3 %",
+        "en": "RD records a 13.3% reduction in homicide rate during 2026",
+        "fr": "RD enregistre une réduction de 13,3 % du taux d’homicides en 2026",
+        "ht": "RD anrejistre yon rediksyon 13.3% nan to omisid pandan ane 2026"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Die Dominikanische Republik schloss im Dezember 2026 mit einer Rückgang der akkumulierten Mordrate um 13,3 % ab, die bei 7,58 pro je ... lag.",
+        "en": "SANTO DOMINGO.– The Dominican Republic closed December 2026 with a 13.3% reduction in the accumulated homicide rate, which stood at 7.58 per each...",
+        "fr": "SANTO DOMINGO.– La République dominicaine a clôturé décembre 2026 avec une réduction de 13,3 % du taux cumulé d’homicides, qui s’élevait à 7,58 par chacun...",
+        "ht": "SANTO DOMINGO.– Repiblik Dominikèn te fèmen Desanm 2026 ak yon rediksyon 13.3% nan to asasinay akimile a, ki te 7.58 pou chak moun..."
+      }
+    },
+    {
+      "title": "RD despide 2026 entre avances económicos y desafíos sociales",
+      "url": "https://almomento.net/rd-despide-2026-entre-avances-economicos-y-desafios-sociales/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– República Dominicana concluye 2026 con resultados económicos favorables, transformaciones institucionales y logros deportivos, pero también con…",
+      "image": "",
+      "published": "2027-01-01T02:00:50+00:00",
+      "translations": {
+        "de": "RD verabschiedet sich vom Jahr 2026 angesichts wirtschaftlicher Fortschritte und sozialer Herausforderungen",
+        "en": "RD bids farewell to 2026 amid economic progress and social challenges",
+        "fr": "RD fait ses adieux à 2026 au milieu du progrès économique et des défis sociaux",
+        "ht": "RD di orevwa ak 2026 nan mitan pwogrè ekonomik ak defi sosyal"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Die Dominikanische Republik beendet das Jahr 2026 mit positiven wirtschaftlichen Ergebnissen, institutionellen Transformationen und sportlichen Erfolgen, aber auch mit...",
+        "en": "SANTO DOMINGO.– The Dominican Republic concludes 2026 with favorable economic results, institutional transformations, and sporting achievements, but also with...",
+        "fr": "SANTO DOMINGO.– La République dominicaine conclut 2026 avec des résultats économiques favorables, des transformations institutionnelles et des réalisations sportives, mais aussi avec...",
+        "ht": "SANTO DOMINGO.– Repiblik Dominikèn fini ane 2026 ak rezilta ekonomik favorab, transfòmasyon enstitisyonèl, ak reyalizasyon espòtif, men tou ak..."
+      }
+    },
+    {
+      "title": "Arrestan a sospechoso de asesinar a colaboradores de alcaldesa de Ciudad de México",
+      "url": "https://noticiassin.com/mundo/2027/01/01/detienen-a-presunto-autor-del-asesinato-de-colaboradores-de-brugada-2198592/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Detienen a un presunto autor material del asesinato de dos colaboradores de Clara Brugada, ocurrido en mayo de 2025.",
+      "image": "",
+      "published": "2027-01-01T02:00:00+00:00",
+      "translations": {
+        "de": "Verdächtiger wegen Mordes an Kollaborateuren des Bürgermeisters von Mexiko-Stadt festgenommen",
+        "en": "Suspect arrested for murdering collaborators of Mexico City mayor",
+        "fr": "Suspect arrêté pour le meurtre de collaborateurs du maire de Mexico",
+        "ht": "Sispèk arete pou asasina kolaboratè majistra vil Meksiko"
+      },
+      "preview_translations": {
+        "de": "Ein mutmaßlicher Täter des Mordes an zwei Kollaborateuren von Clara Brugada, der im Mai 2025 stattfand, wurde festgenommen.",
+        "en": "An alleged material perpetrator of the murder of two collaborators of Clara Brugada, which occurred in May 2025, has been arrested.",
+        "fr": "Un auteur présumé de l’assassinat de deux collaborateurs de Clara Brugada, survenu en mai 2025, a été arrêté.",
+        "ht": "Yon moun ki sispèk ki te komèt asasina de kolaboratè Clara Brugada, ki te fèt nan mwa me 2025, te arete."
+      }
+    },
+    {
+      "title": "Las preguntas que deja el 2026 sin responder en República Dominicana",
+      "url": "https://noticiassin.com/pais/nacional/2027/01/01/los-casos-sin-resolver-que-deja-2026-en-republica-dominicana-2198255/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "2026 cierra con casos judiciales y desapariciones aún sin resolución en República Dominicana.",
+      "image": "",
+      "published": "2027-01-01T02:00:00+00:00",
+      "translations": {
+        "de": "Die Fragen, die bis 2026 in der Dominikanischen Republik unbeantwortet blieben",
+        "en": "The questions left unanswered by 2026 in the Dominican Republic",
+        "fr": "Les questions restées sans réponse en 2026 en République dominicaine",
+        "ht": "Kesyon ki rete san repons pou 2026 nan Repiblik Dominikèn"
+      },
+      "preview_translations": {
+        "de": "Das Jahr 2026 endet mit noch ungelösten Gerichtsverfahren und Verschwindenlosenfällen in der Dominikanischen Republik.",
+        "en": "2026 ends with judicial cases and disappearances still unresolved in the Dominican Republic.",
+        "fr": "L’année 2026 se termine avec des affaires judiciaires et des disparitions toujours non résolues en République dominicaine.",
+        "ht": "Ane 2026 fini ak ka jidisyè ak disparisyon ki poko rezoud nan Repiblik Dominikèn."
+      }
+    },
+    {
+      "title": "Más de 10,000 personas visitaron el Monumento durante año 2026",
+      "url": "https://diario55.com/mas-de-10000-personas-visitaron-el-monumento-durante-ano-2026/",
+      "source": "Diario 55",
+      "category": "Regionales",
+      "regions": [],
+      "preview": "El Monumento a los Héroes de la Restauración cierra el año 2026 con la visita de más de 10,000 personas, según afirmó la directora María Belissa Ramírez de Zaiek…",
+      "image": "",
+      "published": "2027-01-01T01:43:49+00:00",
+      "translations": {
+        "de": "Im Jahr 2026 besuchten mehr als 10.000 Menschen das Denkmal",
+        "en": "More than 10,000 people visited the Monument during 2026",
+        "fr": "Plus de 10 000 personnes ont visité le monument au cours de l’année 2026",
+        "ht": "Plis pase 10,000 moun te vizite Moniman an pandan ane 2026"
+      },
+      "preview_translations": {
+        "de": "Das Denkmal für die Helden der Restaurierung endet das Jahr 2026 mit dem Besuch von mehr als 10.000 Menschen, so Direktorin María Belissa Ramírez de Zaiek...",
+        "en": "The Monument to the Heroes of the Restoration closes the year 2026 with the visit of more than 10,000 people, according to director María Belissa Ramírez de Zaiek...",
+        "fr": "Le Monument aux Héros de la Restauration clôture l’année 2026 avec la visite de plus de 10 000 personnes, selon la directrice María Belissa Ramírez de Zaiek...",
+        "ht": "Moniman Ewo Restorasyon an ap fèmen ane 2026 ak vizit plis pase 10,000 moun, dapre direktè María Belissa Ramírez de Zaiek..."
+      }
+    },
+    {
+      "title": "Diez avances científicos que marcaron el 2026: nuevos tratamientos contra el cáncer, genética y exploración espacial",
+      "url": "https://eldia.com.do/diez-avances-cientificos-que-marcaron-el-2026-nuevos-tratamientos-contra-el-cancer-genetica-y-exploracion-espacial/",
+      "source": "El Día",
+      "category": "Ciencia",
+      "regions": [],
+      "preview": "Este artículo fue publicado originalmente en El Día. El 2026 estuvo marcado por investigaciones que ampliaron las posibilidades de la medicina, la biotecnología y…",
+      "image": "",
+      "published": "2027-01-01T01:30:00+00:00",
+      "translations": {
+        "de": "Zehn wissenschaftliche Fortschritte, die das Jahr 2026 prägten: neue Krebsbehandlungen, Genetik und Weltraumforschung",
+        "en": "Ten scientific advances that marked 2026: new cancer treatments, genetics, and space exploration",
+        "fr": "Dix avancées scientifiques qui ont marqué 2026 : nouveaux traitements contre le cancer, génétique et exploration spatiale",
+        "ht": "Dis pwogrè syantifik ki make 2026: nouvo tretman kansè, jenetik, ak eksplorasyon espas"
+      },
+      "preview_translations": {
+        "de": "Dieser Artikel wurde ursprünglich in El Día veröffentlicht. Das Jahr 2026 war geprägt von Forschung, die die Möglichkeiten der Medizin, Biotechnologie und...",
+        "en": "This article was originally published in El Día. 2026 was marked by research that expanded the possibilities of medicine, biotechnology, and...",
+        "fr": "Cet article a été initialement publié dans El Día. L’année 2026 a été marquée par des recherches qui ont élargi les possibilités de la médecine, de la biotechnologie et...",
+        "ht": "Atik sa a te pibliye orijinalman nan El Día. Ane 2026 te make pa rechèch ki elaji posiblite medsin, biyoteknoloji, ak..."
+      }
+    },
+    {
+      "title": "Declaran en emergencia a provincia ecuatoriana con el mayor número de muertos por El Niño",
+      "url": "https://noticiassin.com/mundo/2027/01/01/manabi-en-emergencia-por-el-nino-tras-34-muertos-en-ecuador-2198589/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Manabí fue declarada en emergencia tras lluvias de El Niño que dejan 34 muertos, la cifra más alta entre las provincias ecuatorianas.",
+      "image": "",
+      "published": "2027-01-01T01:30:00+00:00",
+      "translations": {
+        "de": "Ecuadorianische Provinz mit der höchsten Zahl an Todesfällen aus El Niño zum Notstand erklärt",
+        "en": "Ecuadorian province with the highest number of deaths from El Niño declared in emergency",
+        "fr": "Province équatorienne ayant déclaré l’état d’urgence le plus grand nombre de décès dus à El Niño",
+        "ht": "Pwovens Ekwatoryen ki gen pi gwo kantite lanmò ki soti nan El Niño deklare ijans"
+      },
+      "preview_translations": {
+        "de": "Manabí wurde nach den El-Niño-Regenfällen, die 34 Todesopfer forderten – die höchste Zahl unter den ecuadorianischen Provinzen – zum Notstand erklärt.",
+        "en": "Manabí was declared in emergency after El Niño rains left 34 dead, the highest number among Ecuadorian provinces.",
+        "fr": "Manabí a été déclaré en état d’urgence après que les pluies d’El Niño ont fait 34 morts, le nombre le plus élevé parmi les provinces équatoriennes.",
+        "ht": "Manabí te deklare ijans apre lapli El Niño ki te kite 34 moun mouri, ki se pi gwo kantite nan pwovens Ekwatè yo."
+      }
+    },
+    {
+      "title": "Trump eleva del 25 % al 35 % aranceles a vehículos de Canadá",
+      "url": "https://almomento.net/trump-eleva-del-25-al-35-aranceles-a-vehiculos-de-canada/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "WASHINGTON.– El presidente de Estados Unidos, Donald Trump, firmó una proclamación que eleva del 25 % al 35 % los aranceles aplicados a los vehículos de pasajeros y…",
+      "image": "",
+      "published": "2027-01-01T01:18:01+00:00",
+      "translations": {
+        "de": "Trump erhöht die Zölle auf kanadische Fahrzeuge von 25 % auf 35 %",
+        "en": "Trump raises tariffs on Canadian vehicles from 25% to 35%",
+        "fr": "Trump augmente les tarifs sur les véhicules canadiens de 25 % à 35 %",
+        "ht": "Trump ogmante tarif sou machin Kanadyen soti 25% pou rive 35%"
+      },
+      "preview_translations": {
+        "de": "WASHINGTON.– Der Präsident der Vereinigten Staaten, Donald Trump, unterzeichnete eine Proklamation, die die auf Personenkraftfahrzeuge erhobenen Zölle von 25 % auf 35 % anhob und...",
+        "en": "WASHINGTON.– The President of the United States, Donald Trump, signed a proclamation raising the tariffs applied to passenger vehicles from 25% to 35% and...",
+        "fr": "WASHINGTON.– Le président des États-Unis, Donald Trump, a signé une proclamation portant les tarifs applicables aux véhicules particuliers de 25 % à 35 % et...",
+        "ht": "WASHINGTON.– Prezidan Etazini, Donald Trump, siyen yon pwoklamasyon ki ogmante tarif ki aplike sou machin pasaje soti nan 25% pou rive 35% e..."
+      }
+    },
+    {
+      "title": "RD cierra 2026 con mejoras en medio ambiente, agua y minería",
+      "url": "https://almomento.net/rd-cierra-2026-con-avances-en-medio-ambiente-agua-y-mineria/",
+      "source": "AlMomento",
+      "category": "Medioambiente",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– República Dominicana concluye 2026 con avances en conservación ambiental, reforestación, energías renovables y compromisos frente al cambio…",
+      "image": "",
+      "published": "2027-01-01T01:00:47+00:00",
+      "translations": {
+        "de": "RD schließt 2026 mit Verbesserungen in Umwelt, Wasser und Bergbau ab",
+        "en": "RD closes 2026 with improvements in environment, water, and mining",
+        "fr": "RD clôture 2026 par des améliorations dans les domaines de l’environnement, de l’eau et de l’exploitation minière",
+        "ht": "RD fini ane 2026 ak amelyorasyon nan anviwònman, dlo, ak min"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Die Dominikanische Republik beendet das Jahr 2026 mit Fortschritten in Umweltschutz, Wiederaufforstung, erneuerbaren Energien und Verpflichtungen zum Wandel...",
+        "en": "SANTO DOMINGO.– The Dominican Republic concludes 2026 with progress in environmental conservation, reforestation, renewable energies, and commitments to change...",
+        "fr": "SANTO DOMINGO.– La République dominicaine conclut 2026 avec des progrès en matière de conservation de l’environnement, de reboisement, d’énergies renouvelables et d’engagements en faveur du changement...",
+        "ht": "SANTO DOMINGO.– Repiblik Dominikèn fini ane 2026 ak pwogrè nan konsèvasyon anviwònman, reforestasyon, enèji renouvlab, ak angajman pou chanjman..."
+      }
+    },
+    {
+      "title": "Netanyahu convoca otra protesta antigubernamental este sábado",
+      "url": "https://noticiassin.com/mundo/2027/01/01/netanyahu-convoca-otra-protesta-contra-el-gobierno-en-tel-aviv-2198567/",
+      "source": "Noticias SIN",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "Netanyahu llama a otra protesta en Tel Aviv contra el Gobierno israelí este sábado.",
+      "image": "",
+      "published": "2027-01-01T01:00:00+00:00",
+      "translations": {
+        "de": "Netanyahu ruft an diesem Samstag einen weiteren regierungskritischen Protest aus",
+        "en": "Netanyahu calls another anti-government protest this Saturday",
+        "fr": "Netanyahou convoque une nouvelle manifestation antigouvernementale ce samedi",
+        "ht": "Netanyahu ap rele yon lòt manifestasyon anti-gouvènman samdi sa a"
+      },
+      "preview_translations": {
+        "de": "Netanyahu ruft an diesem Samstag zu einem weiteren Protest gegen die israelische Regierung in Tel Aviv auf.",
+        "en": "Netanyahu calls for another protest in Tel Aviv against the Israeli government this Saturday.",
+        "fr": "Netanyahu appelle à une nouvelle manifestation à Tel-Aviv contre le gouvernement israélien ce samedi.",
+        "ht": "Netanyahu ap rele pou yon lòt manifestasyon nan Tel Aviv kont gouvènman Izrayèl la samdi sa a."
+      }
+    },
     {
       "title": "Qué cambiará en los impuestos a partir de enero de 2027",
       "url": "https://eldia.com.do/que-cambiara-en-los-impuestos-a-partir-de-enero-de-2027/",
@@ -181,6 +640,116 @@
         "en": "This article was originally published in El Día. Santo Domingo.- The start of 2027 will bring changes in the payment of income tax, advances...",
         "fr": "Cet article a été initialement publié dans El Día. Santo Domingo.- Le début de 2027 apportera des changements dans le paiement de l’impôt sur le revenu, les avances...",
         "ht": "Atik sa a te pibliye okòmansman nan El Día. Santo Domingo.- Kòmansman ane 2027 ap pote chanjman nan peman taks sou revni, avans..."
+      }
+    },
+    {
+      "title": "TC confirma reintegro de jueza destituida por comunicarse con abogado",
+      "url": "https://www.diariolibre.com/actualidad/justicia/2027/01/01/tc-confirma-reintegro-de-jueza-destituida-por-comunicarse-con-abogado/3763187",
+      "source": "Diario Libre",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "El Tribunal Constitucional (TC) rechazó un recurso del Consejo del Poder Judicial (CPJ) contra la decisión judicial que ordena el reintegro de una jueza destituida…",
+      "image": "https://resources.diariolibre.com/images/2026/03/31/justicia-dominicana-b3a545a5-focus-0.4-min0.54-400-300.jpg",
+      "published": "2027-01-01T00:01:00+00:00",
+      "translations": {
+        "de": "TC bestätigt die Wiedereinstellung des entlassenen Richters wegen Kontaktaufnahme mit einem Anwalt",
+        "en": "TC confirms reinstatement of dismissed judge for contacting a lawyer",
+        "fr": "TC confirme la réintégration du juge révoqué pour avoir contacté un avocat",
+        "ht": "TC konfime retou jij ki te revoke a paske li te kontakte yon avoka"
+      },
+      "preview_translations": {
+        "de": "Das Verfassungsgericht (TC) wies eine Berufung des Justizrats (CPJ) gegen die gerichtliche Entscheidung zurück, die die Wiedereinsetzung eines entlassenen Richters anordnete...",
+        "en": "The Constitutional Court (TC) rejected an appeal by the Council of the Judiciary (CPJ) against the judicial decision ordering the reinstatement of a dismissed judge...",
+        "fr": "La Cour constitutionnelle (TC) a rejeté un appel du Conseil judiciaire (CPJ) contre la décision judiciaire ordonnant la réintégration d’un juge révoqué...",
+        "ht": "Tribinal Konstitisyonèl (TC) te rejte yon apèl Konsèy Jidisyè a (CPJ) kont desizyon jidisyè ki te bay lòd pou reentegre yon jij ki te revoke..."
+      }
+    },
+    {
+      "title": "Inteligencia artificial 2026 saltó asistente digital a ejecutora",
+      "url": "https://www.diariolibre.com/planeta/tecnologia/2027/01/01/inteligencia-artificial-2026-salto-asistente-digital-a-ejecutora/3763304",
+      "source": "Diario Libre",
+      "category": "Gaming y tecnología",
+      "regions": [],
+      "preview": "Los agentes capaces de ejecutar tareas, los avances en investigación, la programación automatizada y la robótica marcaron la evolución de una tecnología que…",
+      "image": "https://resources.diariolibre.com/images/2026/09/25/ia-cuando-hablen-las-paredes-fcf2ecd3-focus-0-0-400-300.jpg",
+      "published": "2027-01-01T00:01:00+00:00",
+      "translations": {
+        "de": "Künstliche Intelligenz 2026 ist vom digitalen Assistenten zum Vollstrecker aufgestiegen",
+        "en": "Artificial intelligence 2026 jumped from digital assistant to executor",
+        "fr": "L’intelligence artificielle 2026 est passée de l’assistant numérique à l’exécutrice",
+        "ht": "Entèlijans atifisyèl 2026 te sote soti nan asistan dijital pou vin egzekitè"
+      },
+      "preview_translations": {
+        "de": "Agenten, die Aufgaben ausführen können, Fortschritte in der Forschung, automatisierter Programmierung und Robotik markierten die Entwicklung einer Technologie, die...",
+        "en": "Agents capable of performing tasks, advances in research, automated programming, and robotics marked the evolution of a technology that...",
+        "fr": "Des agents capables d’accomplir des tâches, des avancées en recherche, en programmation automatisée et en robotique marquaient l’évolution d’une technologie qui...",
+        "ht": "Ajan ki kapab fè travay, pwogrè nan rechèch, pwogramasyon otomatik, ak robotik te make evolisyon yon teknoloji ki..."
+      }
+    },
+    {
+      "title": "Banreservas y Punta Catalina aportan RD$12,000 MM al Estado",
+      "url": "https://www.diariolibre.com/economia/finanzas/2027/01/01/banreservas-y-punta-catalina-aportan-rd12000-mm-al-estado/3763126",
+      "source": "Diario Libre",
+      "category": "Economía",
+      "regions": [],
+      "preview": "La hacienda dominicana depende de los impuestos sobre los bienes y servicios y los de la renta como principales fuentes de ingresos fiscales. Sin embargo, aunque en…",
+      "image": "https://resources.diariolibre.com/images/2026/03/25/punta-catalina-bff03ed5-focus-0-0-400-300.jpg",
+      "published": "2027-01-01T00:01:00+00:00",
+      "translations": {
+        "de": "Banreservas und Punta Catalina leisten dem Bundesstaat 12.000 Millionen RD$.",
+        "en": "Banreservas and Punta Catalina contribute RD$12,000 MM to the State",
+        "fr": "Banreservas et Punta Catalina contribuent à l’État avec 12 000 millions de dollars RD",
+        "ht": "Banreservas ak Punta Catalina kontribye RD$12,000 MM pou Leta a"
+      },
+      "preview_translations": {
+        "de": "Die dominikanische Staatskasse ist von Steuern auf Waren und Dienstleistungen sowie Einkommensteuern als Hauptquelle der Steuereinnahmen abhängig. Allerdings, obwohl in...",
+        "en": "The Dominican treasury depends on taxes on goods and services and income taxes as the main sources of tax revenue. However, although in...",
+        "fr": "Le trésor dominicain dépend des impôts sur les biens et services ainsi que des impôts sur le revenu comme principales sources de recettes fiscales. Cependant, bien que dans...",
+        "ht": "Trezò Dominiken an depann sou taks sou machandiz ak sèvis ak taks sou revni kòm prensipal sous revni taks. Sepandan, menm si nan..."
+      }
+    },
+    {
+      "title": "20 series para no perdernos en 2027",
+      "url": "https://www.diariolibre.com/revista/cine/2027/01/01/20-series-para-no-perdernos-en-2027/3763248",
+      "source": "Diario Libre",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "En el actual mundo de sobreproducción de series, el 2027 llega también lleno de novedades, con dos ficciones ambientadas en Las Vegas, una de ellas con el sello de…",
+      "image": "https://resources.diariolibre.com/images/2026/12/31/best-friends-watching-streaming-service-together-indoors-b7d83251-focus-0-0-400-300.jpg",
+      "published": "2027-01-01T00:01:00+00:00",
+      "translations": {
+        "de": "20er Serien, die man 2027 nicht verpassen sollte",
+        "en": "20 series not to miss in 2027",
+        "fr": "20 séries à ne pas manquer en 2027",
+        "ht": "20 seri pou pa rate nan 2027"
+      },
+      "preview_translations": {
+        "de": "In der heutigen Welt der Überproduktion von Serien gibt es 2027 ebenfalls voller neuer Filme, mit zwei Fiktionen, die in Las Vegas spielen, von denen eine den Stempel trägt...",
+        "en": "In today's world of series overproduction, 2027 also arrives full of new features, with two fictions set in Las Vegas, one of them bearing the stamp of...",
+        "fr": "Dans le monde actuel de surproduction de séries, 2027 arrive aussi riche en nouveautés, avec deux fictions se déroulant à Las Vegas, dont l’une porte le sigle de...",
+        "ht": "Nan mond jodi a kote gen twòp pwodiksyon seri, ane 2027 ap vini tou plen ak nouvo fim, ak de fiksyon ki pran plas nan Las Vegas, youn nan yo pote mak la..."
+      }
+    },
+    {
+      "title": "Relaciones de pareja: mi esposo cree que soy Fefita La Grande",
+      "url": "https://www.diariolibre.com/revista/columnistas/2027/01/01/relaciones-de-pareja-mi-esposo-cree-que-soy-fefita-la-grande/3762272",
+      "source": "Diario Libre",
+      "category": "Cultura",
+      "regions": [],
+      "preview": "Mi pareja es diez años mayor que yo y tiene una obsesión con Fefita La Grande. Tengo la casa llena de pelucas, vestidos de todos los colores y hasta una careta de…",
+      "image": "https://resources.diariolibre.com/images/2026/12/30/relaciones-de-pareja-mi-esposo-cree-que-soy-fefita-la-grande-4e200283-focus-min0.19-0.34-400-300.jpg",
+      "published": "2027-01-01T00:01:00+00:00",
+      "translations": {
+        "de": "Beziehungen: Mein Mann denkt, ich sei Fefita La Grande",
+        "en": "Relationships: my husband thinks I'm Fefita La Grande",
+        "fr": "Relations : mon mari pense que je suis Fefita La Grande",
+        "ht": "Relasyon: mari m panse mwen se Fefita La Grande"
+      },
+      "preview_translations": {
+        "de": "Mein Partner ist zehn Jahre älter als ich und hat eine Obsession für Fefita La Grande. Mein Haus ist voller Perücken, Kleider aller Farben und sogar einer Maske aus...",
+        "en": "My partner is ten years older than me and has an obsession with Fefita La Grande. My house is full of wigs, dresses of all colors, and even a mask of...",
+        "fr": "Mon partenaire a dix ans de plus que moi et a une obsession pour la Fefita La Grande. Ma maison est pleine de perruques, de robes de toutes couleurs, et même d’un masque de...",
+        "ht": "Patnè mwen gen dis lane plis pase mwen e li gen yon obsèpsyon pou Fefita La Grande. Kay mwen plen ak perik, rad tout koulè, e menm yon mask de..."
       }
     },
     {
@@ -205,6 +774,50 @@
         "en": "SANTO DOMINGO.– Hundreds of people say goodbye to 2026 and welcome 2027 at the Malecón de Santo Domingo, where the traditional New Year's Eve party takes place...",
         "fr": "SANTO DOMINGO.– Des centaines de personnes disent adieu à 2026 et souhaitent la bienvenue à 2027 au Malecón de Santo Domingo, où a lieu la traditionnelle fête du réveillon du Nouvel An...",
         "ht": "SANTO DOMINGO.– Plizyè santèn moun di orevwa ak 2026 epi yo akeyi 2027 nan Malecón de Santo Domingo, kote fèt tradisyonèl nwit Nouvèl Ane a fèt..."
+      }
+    },
+    {
+      "title": "El dolar subió 10 centavos; este jueves era vendido a RD$61.88",
+      "url": "https://almomento.net/el-dolar-subio-10-centavos-y-este-jueves-era-vendido-a-rd61-88/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.- El dólar subió 10 centavos y este jueves era vendido en República Dominicana a RD$61.88. El Banco Central fijó el cambio de la siguiente manera…",
+      "image": "",
+      "published": "2027-01-01T00:00:28+00:00",
+      "translations": {
+        "de": "Der Dollar stieg um 10 Cent; an diesem Donnerstag wurde er zu RD$61,88 verkauft",
+        "en": "The dollar rose 10 cents; this Thursday it was sold at RD$61.88",
+        "fr": "Le dollar a augmenté de 10 cents ; ce jeudi, il a été vendu à 61,88 RD$",
+        "ht": "Dola a te monte 10 santim; jedi sa a li te vann pou RD$61.88"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.- Der Dollar stieg um 10 Cent und wurde an diesem Donnerstag in der Dominikanischen Republik zu RD$61,88 verkauft. Die Zentralbank legte den Wechselkurs wie folgt fest...",
+        "en": "SANTO DOMINGO.- The dollar rose 10 cents and this Thursday was sold in the Dominican Republic at RD$61.88. The Central Bank set the exchange rate as follows...",
+        "fr": "SANTO DOMINGO.- Le dollar a augmenté de 10 cents et ce jeudi a été vendu en République dominicaine à 61,88 RD$. La Banque centrale a fixé le taux de change comme suit...",
+        "ht": "SANTO DOMINGO.- Dola a te monte 10 santim e jedi sa a li te vann nan Repiblik Dominikèn pou RD$61.88. Bank Santral la fikse to echanj la jan sa a..."
+      }
+    },
+    {
+      "title": "Un Licey urgido de victorias marca el regreso del round robin",
+      "url": "https://www.diariolibre.com/deportes/beisbol/2027/01/01/un-licey-urgido-de-victorias-marca-el-regreso-del-round-robin/3763307",
+      "source": "Diario Libre",
+      "category": "Deportes",
+      "regions": [],
+      "preview": "La acción en la pelota invernal dominicana regresa el sábado 2 de enero con las Estrellas Orientales y las Águilas Cibaeñas empatadas en primer lugar del round…",
+      "image": "https://resources.diariolibre.com/images/2026/12/29/el-54--de-planteles-en-lidom-ha-pasado-por-las-grandes-ligas-48887e8f-focus-0.59-0.04-400-300.jpg",
+      "published": "2027-01-01T00:00:00+00:00",
+      "translations": {
+        "de": "Ein Licey, der auf Siege aus ist, markiert die Rückkehr des Rundenturniers",
+        "en": "A Licey eager for victories marks the return of the round robin",
+        "fr": "Un Licey avide de victoires marque le retour de la phase de tournoi à la ronde",
+        "ht": "Yon Licey ki anvi genyen make retou wonn wonn nan"
+      },
+      "preview_translations": {
+        "de": "Der Kampf im dominikanischen Winterfußball kehrt am Samstag, den 2. Januar, zurück, mit den Estrellas Orientales und den Águilas Cibaeñas auf dem geteilten ersten Platz in der Runde...",
+        "en": "Action in Dominican winter football returns on Saturday, January 2, with the Estrellas Orientales and the Águilas Cibaeñas tied for first place in the round...",
+        "fr": "L’action du football hivernal dominicain revient le samedi 2 janvier, avec les Estrellas Orientales et les Águilas Cibaeñas à égalité à la première place du tour...",
+        "ht": "Aksyon nan foutbòl ivè Dominiken ap retounen samdi 2 janvye, ak Estrellas Orientales ak Águilas Cibaeñas ki egal pou premye plas nan wonn nan..."
       }
     },
     {
@@ -296,6 +909,28 @@
       }
     },
     {
+      "title": "Joven muere en accidente de tránsito en Barahona",
+      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/joven-muere-en-accidente-de-transito-en-barahona/3763448",
+      "source": "Diario Libre",
+      "category": "Tránsito",
+      "regions": [],
+      "preview": "Un joven de 22 años falleció la noche de este jueves 31 de diciembre, tras ser impactada la motocicleta que conducía por un vehículo cuyo conductor emprendió la…",
+      "image": "https://resources.diariolibre.com/images/2024/03/04/accidente-de-transito-fatal-en-la-autopista-del-coral-focus-0-0-400-300.jpg",
+      "published": "2026-12-31T23:34:00+00:00",
+      "translations": {
+        "de": "Junger Mann stirbt bei Verkehrsunfall in Barahona",
+        "en": "Young man dies in traffic accident in Barahona",
+        "fr": "Jeune homme meurt dans un accident de la route à Barahona",
+        "ht": "Jèn gason mouri nan yon aksidan trafik nan Barahona"
+      },
+      "preview_translations": {
+        "de": "Ein 22-jähriger Mann starb in der Nacht des Donnerstags, dem 31. Dezember, nachdem das Motorrad, auf dem er fuhr, von einem Fahrzeug erfasst wurde, dessen Fahrer auf den...",
+        "en": "A 22-year-old man died on the night of Thursday, December 31, after the motorcycle he was riding was hit by a vehicle whose driver set off on the...",
+        "fr": "Un homme de 22 ans est décédé dans la nuit du jeudi 31 décembre, après que la moto qu’il conduisait ait été percutée par un véhicule dont le conducteur s’est mis en route sur le...",
+        "ht": "Yon nonm 22 an mouri nan nwit Jedi 31 Desanm, apre motosiklèt li t ap kondwi a te frape pa yon machin kote chofè li te pran wout sou..."
+      }
+    },
+    {
       "title": "MIREX presenta obra sobre los tratados fronterizos isla de SD",
       "url": "https://almomento.net/mirex-presenta-obra-sobre-los-tratados-fronterizos-isla-de-sd/",
       "source": "AlMomento",
@@ -337,6 +972,28 @@
         "en": "The Saudi coalition removed 26 Houthi naval mines adrift in the southern Red Sea.",
         "fr": "La coalition saoudienne a retiré 26 mines navales houthies à la dérive dans le sud de la mer Rouge.",
         "ht": "Koalisyon Sawoudit la te retire 26 min naval Houthi ki te flote nan sid Lanmè Wouj la."
+      }
+    },
+    {
+      "title": "Raúl Castro habla por primera vez tras ataque de EE. UU. a Cuba",
+      "url": "https://www.diariolibre.com/mundo/caribe/2026/12/31/raul-castro-habla-por-primera-vez-tras-ataque-de-ee-uu-a-cuba/3763445",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "El expresidente cubano Raúl Castro (en el poder oficialmente de 2008 a 2018) envió este jueves un mensaje por la noche al pueblo de la isla en el que afirmó…",
+      "image": "https://resources.diariolibre.com/images/2026/05/20/ee-uu-imputa-al-expresidente-cubano-raul-castro-309784be-focus-0-0-400-300.jpg",
+      "published": "2026-12-31T23:22:00+00:00",
+      "translations": {
+        "de": "Raúl Castro spricht zum ersten Mal nach dem US-Angriff auf Kuba",
+        "en": "Raúl Castro speaks for the first time after U.S. attack on Cuba",
+        "fr": "Raúl Castro s’exprime pour la première fois après l’attaque américaine contre Cuba",
+        "ht": "Raúl Castro pale pou premye fwa apre atak Etazini sou Kiba"
+      },
+      "preview_translations": {
+        "de": "Der ehemalige kubanische Präsident Raúl Castro (offiziell von 2008 bis 2018 an der Macht) sandte an diesem Donnerstagabend eine Botschaft an die Inselbevölkerung, in der er erklärte...",
+        "en": "Former Cuban president Raúl Castro (officially in power from 2008 to 2018) sent a message this Thursday night to the island's people in which he stated...",
+        "fr": "L’ancien président cubain Raúl Castro (officiellement au pouvoir de 2008 à 2018) a envoyé un message jeudi soir aux habitants de l’île dans lequel il a déclaré...",
+        "ht": "Ansyen prezidan Kiben Raúl Castro (ofisyèlman nan pouvwa soti 2008 rive 2018) te voye yon mesaj jedi swa sa a bay pèp zile a kote li te deklare..."
       }
     },
     {
@@ -405,6 +1062,72 @@
         "en": "This special edition featured Sixto Gabín, member of the National Committee of the Dominican Association of Teachers (ADP); Dr. Luis René Canaán Rojas...",
         "fr": "Cette édition spéciale mettait en vedette Sixto Gabín, membre du Comité National de l’Association dominicaine des enseignants (ADP) ; Dr Luis René Canaán Rojas...",
         "ht": "Edisyon espesyal sa a te prezante Sixto Gabín, manm Komite Nasyonal Asosyasyon Pwofesè Dominiken (ADP); Doktè Luis René Canaán Rojas..."
+      }
+    },
+    {
+      "title": "Trump dice que los Castro se irán de Cuba",
+      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-dice-que-los-castro-se-iran-de-cuba/3763434",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "El presidente de Estados, Donald Trump, dijo esta nochevieja que \"todas las opciones están abiertas\" con respecto a Cuba y rechazó dar detalles de posibles próximos…",
+      "image": "https://resources.diariolibre.com/images/2026/09/14/trump-irlanda-efe-1b21c275b8a4ae78fb65a1818db1d9dc872756f5w-57bbf599-focus-min0.1-0.66-400-300.jpg",
+      "published": "2026-12-31T23:07:00+00:00",
+      "translations": {
+        "de": "Trump sagt, die Castros werden Kuba verlassen",
+        "en": "Trump says the Castros will leave Cuba",
+        "fr": "Trump affirme que les Castro quitteront Cuba",
+        "ht": "Trump di Castro yo pral kite Kiba"
+      },
+      "preview_translations": {
+        "de": "Der Präsident der Staaten, Donald Trump, sagte an Silvester, dass \"alle Optionen offen sind\" bezüglich Kuba und lehnte es ab, Details zu möglichen bevorstehenden Fällen zu nennen...",
+        "en": "The President of States, Donald Trump, said on New Year's Eve that \"all options are open\" regarding Cuba and declined to give details of possible upcoming ones...",
+        "fr": "Le président des États, Donald Trump, a déclaré la veille du Nouvel An que « toutes les options sont ouvertes » concernant Cuba et a refusé de donner de détails sur les options à venir...",
+        "ht": "Prezidan Eta yo, Donald Trump, te di nan aswè Nouvèl Ane a ke \"tout opsyon ouvè\" konsènan Kiba e li refize bay detay sou posib opsyon kap vini yo..."
+      }
+    },
+    {
+      "title": "EE.UU. en 2027: carrera presidencial, poder demócrata y Cuba",
+      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/eeuu-en-2027-carrera-presidencial-poder-democrata-y-cuba/3763372",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "La llegada de 2027 representa para Estados Unidos el inicio de la carrera por la Casa Blanca para los candidatos demócratas o republicanos llamados a sustituir a…",
+      "image": "https://resources.diariolibre.com/images/2026/12/31/trump-estringe-los-vehiculos-chinos-en-eeuu-durante-quince-anos-d9f13568-focus-0-0-400-300.jpg",
+      "published": "2026-12-31T23:01:00+00:00",
+      "translations": {
+        "de": "USA im Jahr 2027: Präsidentschaftswahl, demokratische Macht und Kuba",
+        "en": "U.S. in 2027: presidential race, Democratic power, and Cuba",
+        "fr": "États-Unis en 2027 : course présidentielle, pouvoir démocrate et Cuba",
+        "ht": "Etazini an 2027: kous prezidansyèl, pouvwa Demokrat, ak Kiba"
+      },
+      "preview_translations": {
+        "de": "Der Beginn des Jahres 2027 markiert den Beginn des Rennens um das Weiße Haus für die demokratischen oder republikanischen Kandidaten, die zur Nachfolge der Vereinigten Staaten berufen werden...",
+        "en": "The arrival of 2027 marks the beginning of the race for the White House for the Democratic or Republican candidates called to replace the United States...",
+        "fr": "L’arrivée de 2027 marque le début de la course à la Maison-Blanche pour les candidats démocrates ou républicains appelés à remplacer les États-Unis...",
+        "ht": "Arive 2027 make kòmansman kous pou La Mezon Blanch pou kandida Demokrat oswa Repibliken ki rele pou ranplase Etazini..."
+      }
+    },
+    {
+      "title": "Papa León XIV aboga por una sociedad humana y solidaria",
+      "url": "https://almomento.net/papa-leon-xiv-despide-2026-con-la-fe-ser-tejedores-de-esperanza/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "CIUDAD DEL VATICANO.– El papa León XIV despidió este jueves 31 de diciembre el año 2026 con un mensaje centrado en la fe, la gratitud y la esperanza, en el que…",
+      "image": "",
+      "published": "2026-12-31T23:00:06+00:00",
+      "translations": {
+        "de": "Papst Leo XIV. setzt sich für eine humane und unterstützende Gesellschaft ein",
+        "en": "Pope Leo XIV advocates for a humane and supportive society",
+        "fr": "Le pape Léon XIV plaide pour une société humaine et solidaire",
+        "ht": "Pap Leò XIV defann yon sosyete imèn ak sipòtè"
+      },
+      "preview_translations": {
+        "de": "VATIKANSTADT.– Papst Leo XIV. verabschiedete sich an diesem Donnerstag, dem 31. Dezember, mit einer Botschaft des Jahres 2026, die sich auf Glauben, Dankbarkeit und Hoffnung konzentriert, in der...",
+        "en": "VATICAN CITY.– Pope Leo XIV bid farewell to the year 2026 this Thursday, December 31, with a message focused on faith, gratitude, and hope, in which...",
+        "fr": "CITÉ DU VATICAN.– Le pape Léon XIV a fait ses adieux à l’année 2026 ce jeudi 31 décembre, avec un message axé sur la foi, la gratitude et l’espoir, dans lequel...",
+        "ht": "VIL VATIKAN.– Pap Leò XIV te di orevwa ak ane 2026 jedi sa a, 31 desanm, ak yon mesaj ki konsantre sou lafwa, rekonesans, ak espwa, kote..."
       }
     },
     {
@@ -518,6 +1241,28 @@
       }
     },
     {
+      "title": "Trump firma memorando de Ley de Control Comunista",
+      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-firma-memorando-de-ley-de-control-comunista/3763365",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "El presidente Donald Trump firmó este viernes un memorando para \"prevenir que las organizaciones extremistas o sediciosas que operan dentro de los Estados Unidos\"…",
+      "image": "https://resources.diariolibre.com/images/2026/12/29/trump-no-da-por-terminado-pulso-con-cuba-e29ddf4a-focus-0-0-400-300.jpg",
+      "published": "2026-12-31T22:40:00+00:00",
+      "translations": {
+        "de": "Trump unterzeichnet ein Memorandum zum Communist Control Act",
+        "en": "Trump signs Communist Control Act memorandum",
+        "fr": "Trump signe le mémorandum sur la loi de contrôle communiste",
+        "ht": "Trump siyen memorandòm Lwa Kontwòl Kominis la"
+      },
+      "preview_translations": {
+        "de": "Präsident Donald Trump unterzeichnete an diesem Freitag ein Memorandum, um \"extremistische oder aufrührerische Organisationen innerhalb der Vereinigten Staaten zu verhindern\"...",
+        "en": "President Donald Trump signed a memorandum this Friday to \"prevent extremist or seditious organizations operating within the United States\"...",
+        "fr": "Le président Donald Trump a signé un mémorandum ce vendredi pour « empêcher les organisations extrémistes ou séditioses d’opérer à l’intérieur des États-Unis »...",
+        "ht": "Prezidan Donald Trump siyen yon memorandòm vandredi sa a pou \"anpeche òganizasyon ekstrèm oswa sedisyè opere Ozetazini\"..."
+      }
+    },
+    {
       "title": "El papa lamenta la atracción del mundo por lo \"poderoso, rico y eficiente\"",
       "url": "https://hoy.com.do/el-mundo/papa-lamenta-atraccion-mundo-poderoso-rico-eficiente_1113268.html",
       "source": "Hoy",
@@ -628,6 +1373,50 @@
       }
     },
     {
+      "title": "El mundo recibe 2027 entre la esperanza e incertidumbre",
+      "url": "https://www.diariolibre.com/mundo/europa/2026/12/31/el-mundo-recibe-2027-entre-la-esperanza-e-incertidumbre/3763297",
+      "source": "Diario Libre",
+      "category": "Mundo",
+      "regions": [],
+      "preview": "El mundo recibe 2027 este viernes, dejando atrás un 2026 marcado por la guerra en Oriente Medio, la inquietud por el desarrollo descontrolado de la inteligencia…",
+      "image": "https://resources.diariolibre.com/images/2026/12/31/el-mundo-recibe-2027-entre-la-esperanza-y-la-incertidumbre-24e0202d-focus-0-0-400-300.jpg",
+      "published": "2026-12-31T22:01:00+00:00",
+      "translations": {
+        "de": "Die Welt begrüßt das Jahr 2027 inmitten von Hoffnung und Unsicherheit",
+        "en": "The world welcomes 2027 amid hope and uncertainty",
+        "fr": "Le monde accueille 2027 dans un climat d’espoir et d’incertitude",
+        "ht": "Lemonn ap akeyi 2027 nan mitan espwa ak ensètitid"
+      },
+      "preview_translations": {
+        "de": "Die Welt begrüßt das Jahr 2027 an diesem Freitag und lässt ein 2026 hinter sich, das von Krieg im Nahen Osten geprägt ist, die Sorge über die unkontrollierte Entwicklung der Nachrichtendienste...",
+        "en": "The world welcomes 2027 this Friday, leaving behind a 2026 marked by war in the Middle East, the concern over the uncontrolled development of intelligence...",
+        "fr": "Le monde accueille 2027 ce vendredi, laissant derrière lui une année 2026 marquée par la guerre au Moyen-Orient, l’inquiétude face au développement incontrôlé du renseignement...",
+        "ht": "Lemonn ap akeyi 2027 vandredi sa a, kite dèyè yon ane 2026 make pa lagè nan Mwayen Oryan, enkyetid sou devlopman entèlijans ki pa kontwole..."
+      }
+    },
+    {
+      "title": "COE reporta dos fallecidos, 36 accidentes y doce intoxicados",
+      "url": "https://almomento.net/coe-reporta-dos-fallecidos-36-accidentes-y-doce-intoxicados/",
+      "source": "AlMomento",
+      "category": "Actualidad",
+      "regions": [],
+      "preview": "SANTO DOMINGO.– El Centro de Operaciones de Emergencias (COE) reportó dos personas fallecidas y 36 accidentes de tránsito durante las primeras horas de la segunda…",
+      "image": "",
+      "published": "2026-12-31T22:00:24+00:00",
+      "translations": {
+        "de": "COE meldet zwei Todesopfer, 36 Unfälle und zwölf Vergiftungen",
+        "en": "COE reports two deaths, 36 accidents, and twelve poisoned",
+        "fr": "Le COE rapporte deux décès, 36 accidents et douze personnes empoisonnées",
+        "ht": "COE rapòte de lanmò, 36 aksidan, ak douz moun ki te anpwazonnen"
+      },
+      "preview_translations": {
+        "de": "SANTO DOMINGO.– Das Notfalloperationszentrum (COE) meldete in den ersten Stunden des zweiten Tages zwei Todesfälle und 36 Verkehrsunfälle",
+        "en": "SANTO DOMINGO.– The Emergency Operations Center (COE) reported two deaths and 36 traffic accidents during the first hours of the second...",
+        "fr": "SANTO DOMINGO.– Le Centre des opérations d’urgence (COE) a signalé deux décès et 36 accidents de la route durant les premières heures de la seconde...",
+        "ht": "SANTO DOMINGO.– Sant Operasyon Ijans (COE) rapòte de lanmò ak 36 aksidan trafik pandan premye èdtan dezyèm lan..."
+      }
+    },
+    {
       "title": "Colombia cierra el año con una ola de violencia que deja cinco militares muertos en dos días",
       "url": "https://eldia.com.do/colombia-cierra-el-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias/",
       "source": "El Día",
@@ -647,28 +1436,6 @@
         "en": "This article was originally published in El Día. Bogotá.- At least two soldiers died and eight more were injured in four new explosive attacks...",
         "fr": "Cet article a été initialement publié dans El Día. Bogotá. - Au moins deux soldats sont morts et huit autres ont été blessés lors de quatre nouvelles attaques explosives...",
         "ht": "Atik sa a te pibliye orijinalman nan El Día. Bogotá.- Omwen de sòlda mouri epi uit lòt te blese nan kat nouvo atak eksplozyon..."
-      }
-    },
-    {
-      "title": "Colombia cierra el año 2026 con al menos 5 militares muertos",
-      "url": "https://almomento.net/colombia-cierra-el-ano-2026-con-al-menos-5-militares-muertos/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "BOGOTÁ.– Colombia despide este jueves el 2026 en medio de una nueva escalada de violencia, luego de que ataques perpetrados por grupos armados ilegales dejaran al…",
-      "image": "",
-      "published": "2026-12-31T21:54:00+00:00",
-      "translations": {
-        "de": "Kolumbien beendet das Jahr 2026 mit mindestens fünf toten Militärangehörigen",
-        "en": "Colombia closes the year 2026 with at least 5 military personnel dead",
-        "fr": "La Colombie clôture l’année 2026 avec au moins 5 militaires morts",
-        "ht": "Kolonbi fini ane 2026 ak omwen 5 sòlda mouri"
-      },
-      "preview_translations": {
-        "de": "BOGOTÁ.– Kolumbien verabschiedet sich an diesem Donnerstag von 2026 angesichts einer neuen Eskalation der Gewalt, nachdem Angriffe von illegalen bewaffneten Gruppen die ...",
-        "en": "BOGOTÁ.– Colombia bids farewell to 2026 this Thursday amid a new escalation of violence, after attacks carried out by illegal armed groups left the...",
-        "fr": "BOGOTÁ.– La Colombie fait ses adieux à 2026 ce jeudi dans un contexte de nouvelle escalade de la violence, après que des attaques menées par des groupes armés illégaux ont laissé le...",
-        "ht": "BOGOTÁ.– Kolonbi ap di orevwa ak ane 2026 jedi sa a nan mitan yon nouvo ogmantasyon vyolans, apre atak ki fèt pa gwoup ame ilegal yo kite..."
       }
     },
     {
@@ -707,38 +1474,12 @@
         "en": "Natanael Gutiérrez calls to boost employment and entrepreneurship in Barahona",
         "fr": "Natanael Gutiérrez appelle à stimuler l’emploi et l’entrepreneuriat à Barahona",
         "ht": "Natanael Gutiérrez ap mande pou ogmante anplwa ak antreprenarya nan Barahona"
-      }
-    },
-    {
-      "title": "Numerosos países del mundo han recibido ya el año 2027",
-      "url": "https://almomento.net/la-remota-isla-navidad-en-kiribati-da-la-bienvenida-a-2027/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "A las 5:20 de la tarde de este jueves 31 de diciembre, hora de República Dominicana, numerosos países habían recibido ya el Año Nuevo 2027, debido a las diferencias…",
-      "image": "",
-      "published": "2026-12-31T21:30:38+00:00",
-      "translations": {
-        "de": "Zahlreiche Länder weltweit haben das Jahr 2027 bereits begrüßt",
-        "en": "Numerous countries around the world have already welcomed the year 2027",
-        "fr": "De nombreux pays à travers le monde ont déjà accueilli l’année 2027",
-        "ht": "Anpil peyi atravè lemond deja akeyi ane 2027 la"
-      }
-    },
-    {
-      "title": "Hogar Crea lleva cena navideña a personas vulnerables en Capotillo",
-      "url": "https://almomento.net/hogar-crea-lleva-cena-navidena-a-personas-vulnerables-en-capotillo/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– Hogar Crea Dominicano realizó una cena navideña en el sector Capotillo, del Distrito Nacional, para compartir alimentos y brindar acompañamiento a…",
-      "image": "",
-      "published": "2026-12-31T21:29:00+00:00",
-      "translations": {
-        "de": "Hogar Crea bringt das Weihnachtsessen zu verletzlichen Menschen in Capotillo",
-        "en": "Hogar Crea brings Christmas dinner to vulnerable people in Capotillo",
-        "fr": "Hogar Crea apporte le dîner de Noël aux personnes vulnérables de Capotillo",
-        "ht": "Hogar Crea pote dine Nwèl bay moun vilnerab nan Capotillo"
+      },
+      "preview_translations": {
+        "de": "Gutiérrez fordert Einheit in Barahona, um Arbeitsplätze zu schaffen, Unternehmer zu fördern und die Lebensbedingungen zu verbessern.",
+        "en": "Gutiérrez calls for unity in Barahona to create jobs, promote entrepreneurs, and improve living conditions.",
+        "fr": "Gutiérrez appelle à l’unité à Barahona pour créer des emplois, promouvoir les entrepreneurs et améliorer les conditions de vie.",
+        "ht": "Gutiérrez mande inite nan Barahona pou kreye djòb, ankouraje antreprenè, epi amelyore kondisyon lavi."
       }
     },
     {
@@ -755,22 +1496,12 @@
         "en": "Peter Walker, one of the first faces of Marlboro Man, dies at 99",
         "fr": "Peter Walker, l’un des premiers visages de Marlboro Man, meurt à 99 ans",
         "ht": "Peter Walker, youn nan premye figi Marlboro Man, mouri a laj 99 an"
-      }
-    },
-    {
-      "title": "Aceleran construcción de aulas y reparación de escuelas en Santiago",
-      "url": "https://noticiassin.com/pais/nacional/2026/12/31/aceleran-construccion-y-reparacion-de-escuelas-en-santiago-2198600/",
-      "source": "Noticias SIN",
-      "category": "Educación",
-      "regions": [],
-      "preview": "Gobierno acelera obras en escuelas de Santiago para ampliar aulas y mejorar las condiciones educativas.",
-      "image": "",
-      "published": "2026-12-31T21:28:20+00:00",
-      "translations": {
-        "de": "Der Bau von Klassenräumen und Schulreparaturen beschleunigten sich in Santiago",
-        "en": "Construction of classrooms and school repairs accelerated in Santiago",
-        "fr": "La construction de salles de classe et les réparations des écoles ont été accélérées à Santiago",
-        "ht": "Konstriksyon sal klas ak reparasyon lekòl yo akselere nan Santiago"
+      },
+      "preview_translations": {
+        "de": "Walker schloss sich der Kampagne nach seiner Rückkehr in die Vereinigten Staaten 1955 an. Seine Figur war in Zeitschriften, auf Rucksäcken und auf einem Zaun am Sunset Boulevard mit Laurel Canyon zu sehen...",
+        "en": "Walker joined the campaign after returning to the United States in 1955. His figure was seen in magazines, on packs, and on a Sunset Boulevard fence with Laurel Canyon...",
+        "fr": "Walker a rejoint la campagne après son retour aux États-Unis en 1955. Sa silhouette fut vue dans des magazines, en meute, et sur une clôture de Sunset Boulevard avec Laurel Canyon...",
+        "ht": "Walker te rantre nan kanpay la apre li te retounen Ozetazini an 1955. Yo te wè figi li nan magazin, sou gwoup, ak sou yon kloti Sunset Boulevard ak Laurel Canyon..."
       }
     },
     {
@@ -787,22 +1518,12 @@
         "en": "Young man from Baitoa dies in Santiago within the first 16 hours of the New Year's operation",
         "fr": "Jeune homme de Baitoa meurt à Santiago dans les 16 premières heures de l’opération du Nouvel An",
         "ht": "Jèn gason ki soti Baitoa mouri nan Santiago nan premye 16 èdtan operasyon Nouvèl Ane a"
-      }
-    },
-    {
-      "title": "Elvis Martínez inaugurará el 2027 con presentación en la Euphoria",
-      "url": "https://almomento.net/elvis-martinez-inaugurara-el-2027-con-presentacion-en-la-euphoria/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El bachatero Elvis Martínez, conocido como “El Jefe”, ofrecerá un espectáculo el viernes 8 de enero en el establecimiento Euphoria, como parte de la…",
-      "image": "",
-      "published": "2026-12-31T21:17:02+00:00",
-      "translations": {
-        "de": "Elvis Martínez wird 2027 mit einem Auftritt bei Euphoria eröffnen",
-        "en": "Elvis Martínez will open 2027 with a performance at Euphoria",
-        "fr": "Elvis Martínez ouvrira 2027 par une performance à Euphoria",
-        "ht": "Elvis Martínez pral ouvè 2027 ak yon pèfòmans nan Euphoria"
+      },
+      "preview_translations": {
+        "de": "Die Neujahrsoperation verzeichnet zwei Todesfälle; einer ereignete sich an der Hispanoamericana Avenue. Das COE meldet 36 Unfälle und 143 Betroffene.",
+        "en": "The New Year's operation records two deaths; one occurred on Hispanoamericana Avenue. The COE reports 36 accidents and 143 affected.",
+        "fr": "L’opération du Nouvel An enregistre deux décès ; l’un est survenu sur l’avenue Hispanoamericana. Le COE rapporte 36 accidents et 143 personnes affectées.",
+        "ht": "Operasyon Nouvèl Ane a anrejistre de lanmò; youn te rive sou Hispanoamericana Avenue. COE rapòte 36 aksidan ak 143 afekte."
       }
     },
     {
@@ -819,6 +1540,12 @@
         "en": "\"What ends today is the year, not life,\" COE director calls for caution",
         "fr": "« Ce qui se termine aujourd’hui, c’est l’année, pas la vie », appelle le directeur du COE à la prudence",
         "ht": "\"Sa k ap fini jodi a se ane a, pa lavi,\" direktè COE a rele pou prekosyon"
+      },
+      "preview_translations": {
+        "de": "In diesem Sinne bekräftigte er, dass das Ende das Jahr ist, nicht das Leben. \"Mit zwei Rädern hinter dem Motor kalibrieren, rot werden, mit hoher Geschwindigkeit fahren, ohne...",
+        "en": "In that sense, he reiterated that what ends is the year, not life. \"Calibrating with two wheels behind on an engine, turning red, driving at high speeds, without...",
+        "fr": "En ce sens, il a réitéré que ce qui se termine est l’année, pas la vie. « Calibrer avec deux roues derrière un moteur, virer au rouge, rouler à grande vitesse, sans...",
+        "ht": "Nan sans sa a, li te repete ke sa ki fini se ane a, pa lavi. \"Kalibre ak de wou dèyè sou yon motè, vire wouj, kondwi ak gwo vitès, san..."
       }
     },
     {
@@ -854,22 +1581,6 @@
       }
     },
     {
-      "title": "Antonio Marte respalda postura de Estados Unidos sobre Cuba",
-      "url": "https://almomento.net/antonio-marte-respalda-postura-de-estados-unidos-sobre-cuba/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El presidente del Partido Primero la Gente (PPG), Antonio Marte, expresó su respaldo a la postura del Gobierno de Estados Unidos sobre Cuba y pidió…",
-      "image": "",
-      "published": "2026-12-31T21:00:34+00:00",
-      "translations": {
-        "de": "Antonio Marte unterstützt die US-Haltung zu Kuba",
-        "en": "Antonio Marte supports U.S. stance on Cuba",
-        "fr": "Antonio Marte soutient la position américaine sur Cuba",
-        "ht": "Antonio Marte sipòte pozisyon Etazini sou Kiba"
-      }
-    },
-    {
       "title": "ANPA califica 2026 como el peor año para los profesionales agropecuarios y evalúa pedir salario mínimo de RD$70,000",
       "url": "https://noticia.do/profesionales-agropecuarios-anpa-salario-minimo/",
       "source": "Noticia.do",
@@ -883,38 +1594,6 @@
         "en": "ANPA classifies 2026 as the worst year for agricultural professionals and considers requesting a minimum wage of RD$70,000",
         "fr": "L’ANPA classe 2026 comme la pire année pour les professionnels agricoles et envisage de demander un salaire minimum de 70 000 RD",
         "ht": "ANPA klase ane 2026 kòm pi move ane pou pwofesyonèl agrikòl yo epi li konsidere mande yon salè minimòm RD$70,000"
-      }
-    },
-    {
-      "title": "Carnes y sancochos marcan la despedida de este fin de año",
-      "url": "https://almomento.net/carnes-y-sancochos-marcan-la-despedida-de-este-fin-de-ano/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– A pocas horas de recibir el Año Nuevo, familias dominicanas afinan los preparativos para despedir 2026 con reuniones en sus hogares y platos…",
-      "image": "",
-      "published": "2026-12-31T21:00:28+00:00",
-      "translations": {
-        "de": "Fleisch und Eintöpfe markieren den Abschied zum Jahresende",
-        "en": "Meats and stews mark the farewell to this year-end",
-        "fr": "Les viandes et les ragoûts marquent l’adieu à cette fin d’année",
-        "ht": "Vyann ak bouyon make orevwa ak fen ane sa a"
-      }
-    },
-    {
-      "title": "Papa León XIV aboga por una sociedad humana y solidaria",
-      "url": "https://almomento.net/papa-leon-xiv-despide-2026-con-la-fe-ser-tejedores-de-esperanza/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "CIUDAD DEL VATICANO.– El papa León XIV despidió este jueves 31 de diciembre el año 2026 con un mensaje centrado en la fe, la gratitud y la esperanza, en el que…",
-      "image": "",
-      "published": "2026-12-31T21:00:06+00:00",
-      "translations": {
-        "de": "Papst Leo XIV. setzt sich für eine humane und unterstützende Gesellschaft ein",
-        "en": "Pope Leo XIV advocates for a humane and supportive society",
-        "fr": "Le pape Léon XIV plaide pour une société humaine et solidaire",
-        "ht": "Pap Leò XIV defann yon sosyete imèn ak sipòtè"
       }
     },
     {
@@ -950,115 +1629,51 @@
       }
     },
     {
-      "title": "DGM deporta a 7,169 haitianos durante última semana de 2026",
-      "url": "https://almomento.net/dgm-deporta-a-7169-haitianos-durante-ultima-semana-de-2026/",
-      "source": "AlMomento",
-      "category": "Actualidad",
+      "title": "Cómo despedir el 2026 con optimismo",
+      "url": "https://www.diariolibre.com/revista/buena-vida/2026/12/31/como-despedir-el-2026-con-optimismo/3760661",
+      "source": "Diario Libre",
+      "category": "Cultura",
       "regions": [],
-      "preview": "SANTO DOMINGO.– La Dirección General de Migración (DGM) deportó a 7,169 extranjeros en condición migratoria irregular durante la última semana de 2026, tras…",
-      "image": "",
-      "published": "2026-12-31T20:42:45+00:00",
+      "preview": "El calendario está a punto de cambiar y, con él, llega una de esas preguntas que suelen acompañar los últimos días de diciembre: ¿qué hicimos con los 12 meses que…",
+      "image": "https://resources.diariolibre.com/images/2026/12/28/como-despedir-el-2026-con-optimismo-0092525a-focus-min0.09-min0.23-400-300.jpg",
+      "published": "2026-12-31T20:32:00+00:00",
       "translations": {
-        "de": "Die Generaldirektorgie deportiert in der letzten Woche des Jahres 2026 7.169 Haitianer",
-        "en": "DGM deports 7,169 Haitians during the last week of 2026",
-        "fr": "Le DGM expulse 7 169 Haïtiens durant la dernière semaine de 2026",
-        "ht": "DGM depòte 7,169 Ayisyen pandan dènye semèn 2026"
+        "de": "Wie man sich mit Optimismus von 2026 verabschiedet",
+        "en": "How to say goodbye to 2026 with optimism",
+        "fr": "Comment dire adieu à 2026 avec optimisme",
+        "ht": "Kijan pou di orevwa ak 2026 ak optimis"
       }
     },
     {
-      "title": "España rescata a 155 inmigrantes de una barcaza a la deriva en el océano Atlántico",
-      "url": "https://noticiassin.com/mundo/2026/12/31/espana-rescata-a-155-inmigrantes-a-la-deriva-cerca-de-el-hierro-2198583/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
+      "title": "Díaz-Canel: \"Contradicciones\" con EE. UU. con Cuba pueden dialogarse",
+      "url": "https://www.diariolibre.com/mundo/caribe/2026/12/31/diaz-canel-contradicciones-con-ee-uu-con-cuba-pueden-dialogarse/3763396",
+      "source": "Diario Libre",
+      "category": "Mundo",
       "regions": [],
-      "preview": "Salvamento rescató a 155 inmigrantes de una barcaza a la deriva cerca de El Hierro por falta de combustible.",
-      "image": "",
-      "published": "2026-12-31T20:42:34+00:00",
+      "preview": "El presidente cubano, Miguel Díaz-Canel, afirmó este jueves que las \"contradicciones\" con Estados Unidos podrían abordarse \"por vía de un diálogo respetuoso, serio…",
+      "image": "https://resources.diariolibre.com/images/2027/01/01/diaz-canel-contradicciones-con-ee-uu-con-cuba-pueden-dialogarse-3d85d84e-focus-0.22-0.33-400-300.jpg",
+      "published": "2026-12-31T20:20:00+00:00",
       "translations": {
-        "de": "Spanien rettet 155 Einwanderer von einer treibenden Barge im Atlantischen Ozean",
-        "en": "Spain rescues 155 immigrants from a drifting barge in the Atlantic Ocean",
-        "fr": "L’Espagne sauve 155 immigrants d’une barge dérivante dans l’océan Atlantique",
-        "ht": "Espay sove 155 imigran sou yon bato k ap flote nan Oseyan Atlantik la"
+        "de": "Díaz-Canel: \"Widersprüche\" mit den USA und Kuba können diskutiert werden",
+        "en": "Díaz-Canel: \"Contradictions\" with the U.S. and Cuba can be discussed",
+        "fr": "Díaz-Canel : Les « contradictions » avec les États-Unis et Cuba peuvent être discutées",
+        "ht": "Díaz-Canel: \"Kontradiksyon\" ak Etazini ak Kiba ka diskite"
       }
     },
     {
-      "title": "Guterres se despide de la ONU: «No me hago ilusiones sobre el estado de nuestro mundo»",
-      "url": "https://noticiassin.com/estados-unidos/2026/12/31/guterres-se-despide-de-la-onu-con-un-mundo-sombrio-2198580/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
+      "title": "Muere el padre Yiyo Sarante y Julián Oro Duro",
+      "url": "https://www.diariolibre.com/revista/musica/2026/12/31/muere-el-padre-yiyo-sarante-y-julian-oro-duro/3763395",
+      "source": "Diario Libre",
+      "category": "Cultura",
       "regions": [],
-      "preview": "Guterres cierra una década en la ONU con un diagnóstico sombrío sobre un mundo dividido y en crisis.",
-      "image": "",
-      "published": "2026-12-31T20:40:02+00:00",
+      "preview": "Murió este jueves Ángel Sarante, padre de los artistas Yiyo Sarante y Julián Oro Duro. La noticia fue dada a conocer por el salsero , quien informó sobre la…",
+      "image": "https://resources.diariolibre.com/images/2027/01/01/699a1b611670brd554-398-3b56886f-focus-min0.09-0.57-400-300.jpg",
+      "published": "2026-12-31T20:18:00+00:00",
       "translations": {
-        "de": "Guterres verabschiedet sich von den UN: \"Ich mache mir keine Illusionen über den Zustand unserer Welt\"",
-        "en": "Guterres bids farewell to the UN: \"I have no illusions about the state of our world\"",
-        "fr": "Guterres fait ses adieux à l’ONU : « Je n’ai aucune illusion sur l’état de notre monde »",
-        "ht": "Guterres di orevwa ak Nasyonzini: \"Mwen pa gen okenn ilizyon sou eta mond nou an\""
-      }
-    },
-    {
-      "title": "Mauritania intercepta una embarcación procedente de Gambia con 196 migrantes",
-      "url": "https://noticiassin.com/mundo/2026/12/31/mauritania-intercepta-cayuco-con-196-migrantes-procedente-de-gambia-2198577/",
-      "source": "Noticias SIN",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Mauritania intercepta un cayuco con 196 migrantes que estuvo 13 días en alta mar.",
-      "image": "",
-      "published": "2026-12-31T20:37:40+00:00",
-      "translations": {
-        "de": "Mauretanien fängt ein Schiff aus Gambia mit 196 Migranten ab",
-        "en": "Mauritania intercepts a vessel from Gambia with 196 migrants",
-        "fr": "La Mauritanie intercepte un navire venant de Gambie avec 196 migrants",
-        "ht": "Mawritani entèsepte yon bato ki soti Gambia ak 196 migran"
-      }
-    },
-    {
-      "title": "COE reporta dos fallecidos, 36 accidentes y doce intoxicados",
-      "url": "https://almomento.net/coe-reporta-dos-fallecidos-36-accidentes-y-doce-intoxicados/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El Centro de Operaciones de Emergencias (COE) reportó dos personas fallecidas y 36 accidentes de tránsito durante las primeras horas de la segunda…",
-      "image": "",
-      "published": "2026-12-31T20:30:24+00:00",
-      "translations": {
-        "de": "COE meldet zwei Todesopfer, 36 Unfälle und zwölf Vergiftungen",
-        "en": "COE reports two deaths, 36 accidents, and twelve poisoned",
-        "fr": "Le COE rapporte deux décès, 36 accidents et douze personnes empoisonnées",
-        "ht": "COE rapòte de lanmò, 36 aksidan, ak douz moun ki te anpwazonnen"
-      }
-    },
-    {
-      "title": "Carolina Mejía cierra 2026 con obras y programas en el DN",
-      "url": "https://almomento.net/carolina-mejia-cierra-2026-con-obras-y-programas-en-el-dn/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– La alcaldesa del Distrito Nacional, Carolina Mejía, concluyó 2026 con una agenda de obras de infraestructura, recuperación de espacios públicos e…",
-      "image": "",
-      "published": "2026-12-31T20:16:06+00:00",
-      "translations": {
-        "de": "Carolina Mejía beendet das Jahr 2026 mit Arbeiten und Programmen im Nationalkrankenhaus",
-        "en": "Carolina Mejía closes 2026 with works and programs at the National Hospital",
-        "fr": "Carolina Mejía clôture 2026 avec des travaux et des programmes à l’Hôpital National",
-        "ht": "Carolina Mejía ap fini ane 2026 ak travay ak pwogram nan Lopital Nasyonal la"
-      }
-    },
-    {
-      "title": "Detienen a siete haitianos ilegales alojados hotel Dajabón",
-      "url": "https://almomento.net/dgm-detiene-a-siete-haitianos-ilegales-alojados-hotel-dajabon/",
-      "source": "AlMomento",
-      "category": "Seguridad",
-      "regions": [],
-      "preview": "DAJABÓN.– Agentes de la Dirección General de Migración (DGM) detuvieron a siete ciudadanos haitianos en condición migratoria irregular durante un operativo…",
-      "image": "",
-      "published": "2026-12-31T20:09:06+00:00",
-      "translations": {
-        "de": "Sieben illegale Haitianer, die im Dajabón Hotel übernachten, werden festgenommen",
-        "en": "Seven illegal Haitians staying at the Dajabón hotel are arrested",
-        "fr": "Sept Haïtiens illégaux séjournant à l’hôtel Dajabón sont arrêtés",
-        "ht": "Sèt ayisyen ilegal k ap rete nan otèl Dajabón yo arete"
+        "de": "Pater Yiyo Sarante und Julián Oro Duro sterben",
+        "en": "Father Yiyo Sarante and Julián Oro Duro die",
+        "fr": "Le père Yiyo Sarante et Julián Oro Duro meurent",
+        "ht": "Pè Yiyo Sarante ak Julián Oro Duro mouri"
       }
     },
     {
@@ -1076,397 +1691,33 @@
         "fr": "Aspects à prendre en compte pour célébrer le Nouvel An en toute sécurité",
         "ht": "Aspè pou konsidere pou selebre Nouvèl Ane a an sekirite"
       }
-    },
-    {
-      "title": "Wander Love cierra 2026 con \"En Tiempo\" y anuncia nuevo álbum para enero",
-      "url": "https://hoy.com.do/vivir/alegria/musica/wander-love-cierra-2026-anuncia-nuevo-album-enero_1113262.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "El cantante también informó que su nuevo álbum, \"Saoco Bellaco II\", saldrá en enero de 2027. Con esta producción aspira a reforzar su identidad musical, afianzar su…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b36b528abd68.jpeg",
-      "published": "2026-12-31T20:04:31+00:00",
-      "translations": {
-        "de": "Wander Love schließt das Jahr 2026 mit \"En Tiempo\" ab und kündigt ein neues Album für Januar an.",
-        "en": "Wander Love closes 2026 with \"En Tiempo\" and announces a new album for January",
-        "fr": "Wander Love clôture 2026 avec « En Tiempo » et annonce un nouvel album pour janvier",
-        "ht": "Wander Love fèmen ane 2026 ak \"En Tiempo\" epi anonse yon nouvo albòm pou mwa janvye"
-      }
-    },
-    {
-      "title": "Clima en RD: lluvias y temperturas marcarán inicio del año 2027",
-      "url": "https://www.diariolibre.com/planeta/clima/2026/12/31/clima-en-rd-lluvias-y-temperturas-marcaran-inicio-del-ano-2027/3763253",
-      "source": "Diario Libre",
-      "category": "Medioambiente",
-      "regions": [],
-      "preview": "El año 2027 comenzará en República Dominicana con lluvias en varias regiones del territorio nacional, debido a la incidencia de un frente frío que provocará…",
-      "image": "https://resources.diariolibre.com/images/2026/04/16/clima-en-rd-se-esperan-lluvias-mas-intensas-desde-el-mediodia-32538ad5-focus-0-0-400-300.jpg",
-      "published": "2026-12-31T20:01:00+00:00",
-      "translations": {
-        "de": "Klima in der DR: Regen und Temperaturen werden den Beginn des Jahres 2027 markieren",
-        "en": "Climate in the DR: rain and temperatures will mark the start of 2027",
-        "fr": "Climat en RD : pluie et températures marqueront le début de 2027",
-        "ht": "Klim nan RD: lapli ak tanperati pral make kòmansman ane 2027"
-      }
-    },
-    {
-      "title": "Partido Patria Para Todos critica postura de Abinader sobre Cuba",
-      "url": "https://almomento.net/partido-patria-para-todos-critica-postura-de-abinader-sobre-cuba/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El Partido Patria para Todos (PPT) cuestionó el respaldo atribuido al presidente Luis Abinader a los bombardeos contra La Habana, ordenados por el…",
-      "image": "",
-      "published": "2026-12-31T20:00:51+00:00",
-      "translations": {
-        "de": "Die Partei Homeland for All kritisiert Abinaders Haltung zu Kuba",
-        "en": "Homeland for All Party criticizes Abinader's stance on Cuba",
-        "fr": "Homeland for All Party critique la position d’Abinader sur Cuba",
-        "ht": "Homeland for All Party kritike pozisyon Abinader sou Kiba"
-      }
-    },
-    {
-      "title": "Irán dice que se prepara ante rumores nuevo ataque de EEUU",
-      "url": "https://almomento.net/iran-dice-que-se-prepara-ante-rumores-nuevo-ataque-de-eeuu/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "TEHERÁN.– El Gobierno de Irán advirtió este jueves que está preparado para afrontar una nueva guerra con Estados Unidos, en medio de las informaciones sobre la…",
-      "image": "",
-      "published": "2026-12-31T20:00:43+00:00",
-      "translations": {
-        "de": "Iran erklärt, es bereite sich auf einen neuen US-Angriff vor, angesichts von Gerüchten",
-        "en": "Iran says it is preparing for a new US attack amid rumors",
-        "fr": "L’Iran affirme se préparer à une nouvelle attaque américaine au milieu de rumeurs",
-        "ht": "Iran di li ap prepare pou yon nouvo atak Etazini nan mitan rimè"
-      }
-    },
-    {
-      "title": "Ministerio de Defensa chino se suma al apoyo a régimen Cuba",
-      "url": "https://almomento.net/china-condena-las-acciones-militares-de-eeuu-contra-cuba/",
-      "source": "AlMomento",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "BEIJING.– El Ministerio de Defensa Nacional de China expresó este jueves su rechazo al uso de la fuerza militar de Estados Unidos contra Cuba y exigió el cese…",
-      "image": "",
-      "published": "2026-12-31T20:00:42+00:00",
-      "translations": {
-        "de": "Das chinesische Verteidigungsministerium schließt sich der Unterstützung des kubanischen Regimes an",
-        "en": "Chinese Ministry of Defense joins support for the Cuban regime",
-        "fr": "Le ministère chinois de la Défense rejoint son soutien au régime cubain",
-        "ht": "Ministè Defans Chinwa a rantre nan sipò pou rejim Kiben an"
-      }
-    },
-    {
-      "title": "Destacan año histórico para el béisbol dominicano en el 2026",
-      "url": "https://almomento.net/destacan-ano-historico-para-el-beisbol-dominicano-en-el-2026/",
-      "source": "AlMomento",
-      "category": "Deportes",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– La Federación Dominicana de Béisbol (FEDOM) calificó el 2026 como un año histórico para la pelota nacional, tras conseguir la clasificación a los…",
-      "image": "",
-      "published": "2026-12-31T20:00:40+00:00",
-      "translations": {
-        "de": "Ein historisches Jahr für den dominikanischen Baseball im Jahr 2026 sticht hervor",
-        "en": "A historic year for Dominican baseball in 2026 stands out",
-        "fr": "Une année historique pour le baseball dominicain en 2026 se démarque",
-        "ht": "Yon ane istorik pou bezbòl Dominiken an 2026 kanpe deyò"
-      }
-    },
-    {
-      "title": "Gobierno dominicano mantiene congelados los combustibles",
-      "url": "https://almomento.net/gobierno-dominicano-mantiene-congelados-los-combustibles/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "SANTO DOMINGO.– El Gobierno dominicano mantendrá sin variación los precios de los principales combustibles durante la semana del 2 al 8 de enero de 2027, con una…",
-      "image": "",
-      "published": "2026-12-31T20:00:32+00:00",
-      "translations": {
-        "de": "Die dominikanische Regierung hält Kraftstoffe eingefroren",
-        "en": "Dominican government keeps fuels frozen",
-        "fr": "Le gouvernement dominicain garde les carburants gelés",
-        "ht": "Gouvènman Dominiken kenbe gaz yo friz"
-      }
-    },
-    {
-      "title": "Presidente RD viajará en enero a Brasil, Ecuador y Panamá",
-      "url": "https://almomento.net/abinader-viajara-en-enero-2027-a-brasil-ecuador-y-panama/",
-      "source": "AlMomento",
-      "category": "Política",
-      "regions": [],
-      "preview": "Santo Domingo.– El presidente Luis Abinader desarrollará en enero de 2027 una agenda internacional que incluye tres viajes oficiales a Brasil, Ecuador y Panamá…",
-      "image": "",
-      "published": "2026-12-31T20:00:04+00:00",
-      "translations": {
-        "de": "RD Präsident wird im Januar nach Brasilien, Ecuador und Panama reisen",
-        "en": "RD President will travel in January to Brazil, Ecuador, and Panama",
-        "fr": "Le président RD voyagera en janvier au Brésil, en Équateur et au Panama",
-        "ht": "Prezidan RD ap vwayaje nan mwa janvye nan Brezil, Ekwatè, ak Panama"
-      }
-    },
-    {
-      "title": "Un 2026 de luto en Bávaro–Verón–Punta Cana con al menos 40 fallecidos reportados por Bávaro Digital",
-      "url": "https://bavarodigital.net/un-2026-de-luto-en-bavaro-veron-punta-cana-con-al-menos-40-fallecidos-reportados-por-bavaro-digital/",
-      "source": "Bávaro Digital",
-      "category": "Regionales",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "BÁVARO, LA ALTAGRACIA. – El 2026 llega a su fin dejando al menos 40 personas fallecidas en diferentes circunstancias, según un recuento preliminar de las…",
-      "image": "",
-      "published": "2026-12-31T19:52:08+00:00",
-      "translations": {
-        "de": "Eine Trauerfeier im Jahr 2026 in Bávaro–Verón–Punta Cana mit mindestens 40 Todesfällen, die von Bávaro Digital gemeldet wurden",
-        "en": "A 2026 of mourning in Bávaro–Verón–Punta Cana with at least 40 deaths reported by Bávaro Digital",
-        "fr": "Un deuil en 2026 à Bávaro–Verón–Punta Cana avec au moins 40 décès signalés par Bávaro Digital",
-        "ht": "Yon 2026 lapenn nan Bávaro–Verón–Punta Cana ak omwen 40 lanmò rapòte pa Bávaro Digital"
-      }
-    },
-    {
-      "title": "Delcy Rodríguez omite a Maduro en su mensaje de fin de año",
-      "url": "https://www.diariolibre.com/mundo/america-latina/2026/12/31/delcy-rodriguez-omite-a-maduro-en-su-mensaje-de-fin-de-ano/3763368",
-      "source": "Diario Libre",
-      "category": "Mundo",
-      "regions": [],
-      "preview": "La presidenta encargada de Venezuela, Delcy Rodríguez, centró su primer mensaje de fin de año en los logros económicos de estos meses, pero sin mencionar a Nicolás…",
-      "image": "https://resources.diariolibre.com/images/2026/12/08/reino-unido-se-desmarca-batalla-judicial-por-retorno-oro-a-venezuela-65e8b370-focus-0.09-0.42-400-300.jpg",
-      "published": "2026-12-31T19:41:00+00:00",
-      "translations": {
-        "de": "Delcy Rodríguez lässt Maduro in ihrer Jahresendbotschaft weg",
-        "en": "Delcy Rodríguez omits Maduro in her year-end message",
-        "fr": "Delcy Rodríguez omet Maduro dans son message de fin d’année",
-        "ht": "Delcy Rodríguez pa mansyone Maduro nan mesaj fen ane li a"
-      }
-    },
-    {
-      "title": "Transportistas, pasajeros y vendedores expresan sus expectativas para este fin de año",
-      "url": "https://eldia.com.do/transportistas-pasajeros-y-vendedores-expresan-sus-expectativas-para-este-fin-de-ano/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- Desde tempranas horas de la mañana, varias personas acudieron a las diferentes paradas de esta…",
-      "image": "",
-      "published": "2026-12-31T19:36:58+00:00",
-      "translations": {
-        "de": "Fluggesellschaften, Passagiere und Verkäufer äußern ihre Erwartungen für dieses Jahresende",
-        "en": "Carriers, passengers, and sellers express their expectations for this year-end",
-        "fr": "Les transporteurs, passagers et vendeurs expriment leurs attentes pour cette fin d’année",
-        "ht": "Konpayi avyon, pasaje, ak vandè yo eksprime atant yo pou fen ane sa a"
-      }
-    },
-    {
-      "title": "Un año después de la captura de Maduro, Venezuela vive un sabor agridulce ante un cambio lento",
-      "url": "https://hoy.com.do/el-mundo/ano-despues-captura-maduro-venezuela-vive-sabor-agridulce-cambio-lento_1113260.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Lo que vino después fue una espiral de cambios políticos hasta ese momento impensables. Delcy Rodríguez asumió el poder, cambió a 70 % del gabinete de gobierno…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/01/27/697965e4655ca.webp",
-      "published": "2026-12-31T19:33:26+00:00",
-      "translations": {
-        "de": "Ein Jahr nach Maduros Festnahme erlebt Venezuela einen bittersüßen Nachgeschmack angesichts langsamer Veränderungen",
-        "en": "One year after Maduro's capture, Venezuela is experiencing bittersweet taste in the face of slow change",
-        "fr": "Un an après la capture de Maduro, le Venezuela connaît un goût doux-amer face à un changement lent",
-        "ht": "Yon ane apre kaptire Maduro, Venezyela ap fè eksperyans yon gou dousman-anmè fas ak chanjman ki pran tan"
-      }
-    },
-    {
-      "title": "Sídney da la bienvenida a 2027 con fuegos artificiales sobre su icónica bahía",
-      "url": "https://hoy.com.do/el-mundo/sidney-da-bienvenida-2027-fuegos-artificiales-sobre-iconica-bahia_1113259.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La celebración incorporó también referencias a las comunidades aborígenes, con una ceremonia de purificación mediante humo de plantas autóctonas y un reconocimiento…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b36aa942a525.jpeg",
-      "published": "2026-12-31T19:33:05+00:00",
-      "translations": {
-        "de": "Sydney begrüßt das Jahr 2027 mit Feuerwerk über seiner ikonischen Bucht",
-        "en": "Sydney welcomes 2027 with fireworks over its iconic bay",
-        "fr": "Sydney accueille 2027 avec des feux d’artifice au-dessus de sa baie emblématique",
-        "ht": "Sydney akeyi 2027 ak dife atifisyèl sou bè ikon li a"
-      }
-    },
-    {
-      "title": "Embajada de EE. UU. en RD alerta sobre posibles repercusiones regionales tras bombardeos en Cuba",
-      "url": "https://eldia.com.do/embajada-de-ee-uu-en-rd-alerta-sobre-posibles-repercusiones-regionales-tras-bombardeos-en-cuba/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- La Embajada de Estados Unidos en el país emitió este jueves una alerta por las posibles…",
-      "image": "",
-      "published": "2026-12-31T19:18:23+00:00",
-      "translations": {
-        "de": "Die US-Botschaft in der DR warnt vor möglichen regionalen Folgen nach Bombenanschlägen in Kuba",
-        "en": "U.S. Embassy in the DR warns about possible regional repercussions after bombings in Cuba",
-        "fr": "L’ambassade des États-Unis en RD met en garde contre les possibles répercussions régionales après les attentats à Cuba",
-        "ht": "Anbasad Etazini nan RD avèti sou posib konsekans rejyonal apre bonbadman nan Kiba"
-      }
-    },
-    {
-      "title": "Tamara Gorro elige Punta Cana para despedir 2026",
-      "url": "https://www.diariolibre.com/revista/farandula/2026/12/31/tamara-gorro-elige-punta-cana-para-despedir-2026/3762639",
-      "source": "Diario Libre",
-      "category": "Cultura",
-      "regions": [
-        "Punta Cana"
-      ],
-      "preview": "La presentadora de televisión española Tamara Gorro eligió las playas de Punta Cana, República Dominicana, para despedir el 2026 y recibir el Año Nuevo junto a sus…",
-      "image": "https://resources.diariolibre.com/images/2026/12/31/tamara-gorro-elige-punta-cana-para-despedir-2026-697f7fd4-focus-0-0-400-300.jpg",
-      "published": "2026-12-31T19:15:00+00:00",
-      "translations": {
-        "de": "Tamara Gorro wählt Punta Cana, um sich von 2026 zu verabschieden",
-        "en": "Tamara Gorro chooses Punta Cana to bid farewell to 2026",
-        "fr": "Tamara Gorro choisit Punta Cana pour dire adieu à 2026",
-        "ht": "Tamara Gorro chwazi Punta Cana pou di orevwa ak 2026"
-      }
-    },
-    {
-      "title": "Contadora advierte que fijar mal los precios es un error frecuente entre quienes emprenden",
-      "url": "https://hoy.com.do/economia/contadora-advierte-fijar-mal-precios-error-frecuente-quienes-emprenden_1113258.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La situación no es exclusiva del país. En América Latina, 99 de cada 100 empresas son micro, pequeñas o medianas, según un estudio de la CEPAL divulgado en 2019…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b36a58cade05.jpeg",
-      "published": "2026-12-31T19:07:35+00:00",
-      "translations": {
-        "de": "Contadora warnt, dass das falsche Festsetzen von Preisen ein häufiger Fehler bei Unternehmern ist",
-        "en": "Contadora warns that setting prices incorrectly is a common mistake among entrepreneurs",
-        "fr": "Contadora avertit que fixer les prix de manière incorrecte est une erreur courante chez les entrepreneurs",
-        "ht": "Contadora avèti ke mete pri mal se yon erè komen pami antreprenè"
-      }
-    },
-    {
-      "title": "Controlan incidente en centro penitenciario de Dajabón en el que un interno resultó herido",
-      "url": "https://hoy.com.do/el-pais/controlan-incidente-centro-penitenciario-dajabon-interno-resulto-herido_1113257.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Según la entidad, el hecho comenzó cuando el privado de libertad José Alberto Núñez Montero, alias Chupeta, amenazó a otro interno, identificado como Juan Díaz…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2025/12/03/69301cbf738b5.jpeg",
-      "published": "2026-12-31T19:07:24+00:00",
-      "translations": {
-        "de": "Der Vorfall im Gefängnis Dajabón, bei dem ein Häftling verletzt wurde, ist unter Kontrolle",
-        "en": "Incident in Dajabón penitentiary in which an inmate was injured is under control",
-        "fr": "L’incident dans la prison de Dajabón où un détenu a été blessé est sous contrôle",
-        "ht": "Ensidan nan prizon Dajabón kote yon prizonye te blese anba kontwòl"
-      }
-    },
-    {
-      "title": "De \"Dame hombro\" a \"Farmear aura\": las frases que definieron el humor y la calle en 2026",
-      "url": "https://eldia.com.do/de-dame-hombro-a-farmear-aura-las-frases-que-definieron-el-humor-y-la-calle-en-2026/",
-      "source": "El Día",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Este artículo fue publicado originalmente en El Día. Santo Domingo.- El 2026 confirmó que el diccionario popular dominicano no espera permisos académicos para…",
-      "image": "",
-      "published": "2026-12-31T19:00:00+00:00",
-      "translations": {
-        "de": "Von \"Dame hombro\" bis \"Farmear Aura\": die Phrasen, die Humor und die Straße im Jahr 2026 definierten",
-        "en": "From \"Dame hombro\" to \"Farmear aura\": the phrases that defined humor and the street in 2026",
-        "fr": "De « Dame hambra » à « Farmear aura » : les expressions qui ont défini l’humour et la rue en 2026",
-        "ht": "Soti nan \"Dame hombro\" rive nan \"Farmear aura\": fraz ki defini imè ak lari nan lane 2026"
-      }
-    },
-    {
-      "title": "Embajada de EE. UU. en RD alerta sobre seguridad en Cuba",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/embajada-de-ee-uu-en-rd-alerta-sobre-seguridad-en-cuba/3763355",
-      "source": "Diario Libre",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La Embajada de Estados Unidos en la República Dominicana advirtió este jueves que el entorno de seguridad en Cuba es \"complejo e impredecible\", con posibles…",
-      "image": "https://resources.diariolibre.com/images/2026/12/31/embajada-de-ee-uu-en-rd-alerta-sobre-seguridad-en-cuba-5fd1c988-focus-0-0-400-300.jpg",
-      "published": "2026-12-31T18:52:00+00:00",
-      "translations": {
-        "de": "Die US-Botschaft in der DR warnt vor der Sicherheit in Kuba",
-        "en": "U.S. Embassy in the DR warns about security in Cuba",
-        "fr": "L’ambassade des États-Unis en RD met en garde contre la sécurité à Cuba",
-        "ht": "Anbasad Etazini nan RD avèti sou sekirite nan Kiba"
-      }
-    },
-    {
-      "title": "Arrestan a dos hermanos por muerte de agente de la DNCD en Ramón Santana",
-      "url": "https://eltiempo.com.do/en-el-este/arrestan-a-dos-hermanos-por-muerte-de-agente-de-la-dncd-en-ramon-santana/",
-      "source": "El Tiempo",
-      "category": "Regionales",
-      "regions": [],
-      "preview": "San Pedro de Macorís.– La Policía Nacional puso a disposición del Ministerio Público a dos... La entrada Arrestan a dos hermanos por muerte de agente de la DNCD en…",
-      "image": "",
-      "published": "2026-12-31T18:42:27+00:00",
-      "translations": {
-        "de": "Zwei Brüder wegen des Todes eines DNCD-Agenten in Ramón Santana festgenommen",
-        "en": "Two brothers arrested for the death of a DNCD agent in Ramón Santana",
-        "fr": "Deux frères arrêtés pour la mort d’un agent du DNCD, Ramón Santana",
-        "ht": "De frè yo te arete pou lanmò yon ajan DNCD nan Ramón Santana"
-      }
-    },
-    {
-      "title": "Guterres dice adiós a la ONU y afirma que no se hace \"ilusiones\" sobre la situación mundial",
-      "url": "https://hoy.com.do/el-mundo/guterres-dice-adios-onu-afirma-ilusiones-sobre-situacion-mundial_1113256.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "Guterres aseguró haber sido también \"testigo del extraordinario poder de la solidaridad humana\" a través de \"jóvenes que marchan por el cambio, trabajadores…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/11/23/6b04fb7bb9a22.jpeg",
-      "published": "2026-12-31T18:36:13+00:00",
-      "translations": {
-        "de": "Guterres verabschiedet sich von den UN und sagt, er habe keine \"Illusionen\" über die globale Lage",
-        "en": "Guterres says goodbye to the UN and says he has no \"illusions\" about the global situation",
-        "fr": "Guterres dit adieu à l’ONU et affirme qu’il n’a aucune « illusion » sur la situation mondiale",
-        "ht": "Guterres di orevwa ak Nasyonzini epi li di li pa gen okenn \"ilizyon\" sou sitiyasyon mondyal la"
-      }
-    },
-    {
-      "title": "Trump designa a Lee Zeldin embajador interino ante la ONU",
-      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-designa-a-lee-zeldin-embajador-interino-ante-la-onu/3763350",
-      "source": "Diario Libre",
-      "category": "Mundo",
-      "regions": [],
-      "preview": "El presidente de Estados Unidos, Donald Trump, anunció este jueves que el administrador de la Agencia de Protección Ambiental (EPA), Lee Zeldin, asumirá de forma…",
-      "image": "https://resources.diariolibre.com/images/2026/12/31/trump-designa-a-lee-zeldin-embajador-interino-ante-la-onu-8efa8852-focus-0-0-400-300.png",
-      "published": "2026-12-31T18:36:00+00:00",
-      "translations": {
-        "de": "Trump ernennt Lee Zeldin zum Interimsbotschafter bei den Vereinten Nationen",
-        "en": "Trump appoints Lee Zeldin as interim ambassador to the UN",
-        "fr": "Trump nomme Lee Zeldin ambassadeur intérimaire auprès de l’ONU",
-        "ht": "Trump nonmen Lee Zeldin kòm anbasadè entèmedyè nan Nasyonzini"
-      }
-    },
-    {
-      "title": "Hogar Crea Dominicano comparte cena navideña con personas en situación de adicción",
-      "url": "https://hoy.com.do/el-pais/hogar-crea-dominicano-comparte-cena-navidena-personas-situacion-adiccion_1113255.html",
-      "source": "Hoy",
-      "category": "Actualidad",
-      "regions": [],
-      "preview": "La jornada fue liderada por el director ejecutivo de la institución, Julio Manuel Díaz Capellán. Durante la actividad, representantes de la organización se sentaron…",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b369d73bacc7.jpeg",
-      "published": "2026-12-31T18:35:18+00:00",
-      "translations": {
-        "de": "Crea Dominicano Home teilt das Weihnachtsessen mit Menschen in Suchtsituationen",
-        "en": "Crea Dominicano Home shares Christmas dinner with people in addiction situations",
-        "fr": "Crea Dominicano Home partage le dîner de Noël avec des personnes en situation de dépendance",
-        "ht": "Crea Dominicano Home pataje dine Nwèl ak moun ki nan sitiyasyon adiksyon"
-      }
-    },
-    {
-      "title": "Gobierno mantiene sin cambios los precios de los principales combustibles",
-      "url": "https://hoy.com.do/economia/gobierno-mantiene-cambios-precios-principales-combustibles_1113254.html",
-      "source": "Hoy",
-      "category": "Economía",
-      "regions": [],
-      "preview": "Para sostener los precios congelados en este período, el Gobierno aportó RD$234.8 millones. En 2026, los subsidios representaron más de RD$47 mil millones.",
-      "image": "https://imagenes.hoy.com.do/files/og_thumbnail/uploads/2026/12/31/6b369a799b97a.jpeg",
-      "published": "2026-12-31T18:35:03+00:00",
-      "translations": {
-        "de": "Die Regierung lässt die Preise der wichtigsten Kraftstoffe unverändert",
-        "en": "Government keeps the prices of the main fuels unchanged",
-        "fr": "Le gouvernement maintient les prix des principaux combustibles inchangés",
-        "ht": "Gouvènman an kenbe pri prensipal gaz yo menm jan"
-      }
     }
   ],
   "pilot_archive": [
+    {
+      "translations": {
+        "de": "Die Dominikaner begrüßen das neue Jahr mit Hoffnung nach Monaten voller Herausforderungen und Anstrengungen",
+        "en": "Dominicans welcome the New Year with hope after months of challenges and efforts",
+        "fr": "Les Dominicains accueillent la nouvelle année avec espoir après des mois de défis et d’efforts",
+        "ht": "Dominiken yo akeyi Nouvèl Ane a ak espwa apre plizyè mwa defi ak efò"
+      },
+      "title": "Dominicanos reciben el Año Nuevo con esperanza tras meses de retos y esfuerzos",
+      "url": "https://eldia.com.do/dominicanos-reciben-el-ano-nuevo-con-esperanza-tras-meses-de-retos-y-esfuerzos/",
+      "source": "El Día",
+      "published": "2027-01-01T04:00:00+00:00"
+    },
+    {
+      "translations": {
+        "de": "Zehn wissenschaftliche Fortschritte, die das Jahr 2026 prägten: neue Krebsbehandlungen, Genetik und Weltraumforschung",
+        "en": "Ten scientific advances that marked 2026: new cancer treatments, genetics, and space exploration",
+        "fr": "Dix avancées scientifiques qui ont marqué 2026 : nouveaux traitements contre le cancer, génétique et exploration spatiale",
+        "ht": "Dis pwogrè syantifik ki make 2026: nouvo tretman kansè, jenetik, ak eksplorasyon espas"
+      },
+      "title": "Diez avances científicos que marcaron el 2026: nuevos tratamientos contra el cáncer, genética y exploración espacial",
+      "url": "https://eldia.com.do/diez-avances-cientificos-que-marcaron-el-2026-nuevos-tratamientos-contra-el-cancer-genetica-y-exploracion-espacial/",
+      "source": "El Día",
+      "published": "2027-01-01T01:30:00+00:00"
+    },
     {
       "translations": {
         "de": "Was wird sich ab Januar 2027 bei den Steuern ändern",
@@ -1540,702 +1791,388 @@
       "published": "2026-12-31T22:31:16+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Wie die Chemie, die Feuerwerkskörpern Farbe verleiht",
+        "en": "How the chemistry that gives color to fireworks works",
+        "fr": "Comment fonctionne la chimie qui donne de la couleur aux feux d’artifice",
+        "ht": "Kijan chimi ki bay koulè dife atifisyèl yo mache"
+      },
       "title": "Cómo funciona la química que da color a los fuegos artificiales",
       "url": "https://eldia.com.do/como-funciona-la-quimica-que-da-color-a-los-fuegos-artificiales/",
       "source": "El Día",
       "published": "2026-12-31T22:14:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Blätter bewegen sich umsonst",
+        "en": "Leaves move for nothing",
+        "fr": "Les feuilles bougent pour rien",
+        "ht": "Fèy yo deplase pou anyen"
+      },
       "title": "No por nada se mueven las hojas",
       "url": "https://eldia.com.do/no-por-nada-se-mueven-las-hojas/",
       "source": "El Día",
       "published": "2026-12-31T22:07:38+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Kolumbien beendet das Jahr mit einer Welle der Gewalt, die innerhalb von zwei Tagen fünf Soldaten das Leben kostet",
+        "en": "Colombia ends the year with a wave of violence that leaves five soldiers dead in two days",
+        "fr": "La Colombie termine l’année par une vague de violence qui fait cinq soldats morts en deux jours",
+        "ht": "Kolonbi fini ane a ak yon vag vyolans ki kite senk sòlda mouri nan de jou"
+      },
       "title": "Colombia cierra el año con una ola de violencia que deja cinco militares muertos en dos días",
       "url": "https://eldia.com.do/colombia-cierra-el-ano-con-una-ola-de-violencia-que-deja-cinco-militares-muertos-en-dos-dias/",
       "source": "El Día",
       "published": "2026-12-31T21:54:39+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Ein erstes Kontingent aus der Elfenbeinküste trifft in Haiti ein, um sich der Anti-Gang-Kraft anzuschließen",
+        "en": "A first contingent from Ivory Coast arrives in Haiti to join the anti-gang force",
+        "fr": "Un premier contingent venu de Côte d’Ivoire arrive en Haïti pour rejoindre la force anti-gangs",
+        "ht": "Yon premye kontenjan soti nan Kòtdivwa rive Ayiti pou rantre nan fòs anti-gang lan"
+      },
       "title": "Un primer contingente de Costa de Marfil llega a Haití para integrar la fuerza antipandillas",
       "url": "https://eldia.com.do/un-primer-contingente-de-costa-de-marfil-llega-a-haiti-para-integrar-la-fuerza-antipandillas/",
       "source": "El Día",
       "published": "2026-12-31T20:44:43+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Eine Trauerfeier im Jahr 2026 in Bávaro–Verón–Punta Cana mit mindestens 40 Todesfällen, die von Bávaro Digital gemeldet wurden",
+        "en": "A 2026 of mourning in Bávaro–Verón–Punta Cana with at least 40 deaths reported by Bávaro Digital",
+        "fr": "Un deuil en 2026 à Bávaro–Verón–Punta Cana avec au moins 40 décès signalés par Bávaro Digital",
+        "ht": "Yon 2026 lapenn nan Bávaro–Verón–Punta Cana ak omwen 40 lanmò rapòte pa Bávaro Digital"
+      },
       "title": "Un 2026 de luto en Bávaro–Verón–Punta Cana con al menos 40 fallecidos reportados por Bávaro Digital",
       "url": "https://bavarodigital.net/un-2026-de-luto-en-bavaro-veron-punta-cana-con-al-menos-40-fallecidos-reportados-por-bavaro-digital/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T19:52:08+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Fluggesellschaften, Passagiere und Verkäufer äußern ihre Erwartungen für dieses Jahresende",
+        "en": "Carriers, passengers, and sellers express their expectations for this year-end",
+        "fr": "Les transporteurs, passagers et vendeurs expriment leurs attentes pour cette fin d’année",
+        "ht": "Konpayi avyon, pasaje, ak vandè yo eksprime atant yo pou fen ane sa a"
+      },
       "title": "Transportistas, pasajeros y vendedores expresan sus expectativas para este fin de año",
       "url": "https://eldia.com.do/transportistas-pasajeros-y-vendedores-expresan-sus-expectativas-para-este-fin-de-ano/",
       "source": "El Día",
       "published": "2026-12-31T19:36:58+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Die US-Botschaft in der DR warnt vor möglichen regionalen Folgen nach Bombenanschlägen in Kuba",
+        "en": "U.S. Embassy in the DR warns about possible regional repercussions after bombings in Cuba",
+        "fr": "L’ambassade des États-Unis en RD met en garde contre les possibles répercussions régionales après les attentats à Cuba",
+        "ht": "Anbasad Etazini nan RD avèti sou posib konsekans rejyonal apre bonbadman nan Kiba"
+      },
       "title": "Embajada de EE. UU. en RD alerta sobre posibles repercusiones regionales tras bombardeos en Cuba",
       "url": "https://eldia.com.do/embajada-de-ee-uu-en-rd-alerta-sobre-posibles-repercusiones-regionales-tras-bombardeos-en-cuba/",
       "source": "El Día",
       "published": "2026-12-31T19:18:23+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Von \"Dame hombro\" bis \"Farmear Aura\": die Phrasen, die Humor und die Straße im Jahr 2026 definierten",
+        "en": "From \"Dame hombro\" to \"Farmear aura\": the phrases that defined humor and the street in 2026",
+        "fr": "De « Dame hambra » à « Farmear aura » : les expressions qui ont défini l’humour et la rue en 2026",
+        "ht": "Soti nan \"Dame hombro\" rive nan \"Farmear aura\": fraz ki defini imè ak lari nan lane 2026"
+      },
       "title": "De \"Dame hombro\" a \"Farmear aura\": las frases que definieron el humor y la calle en 2026",
       "url": "https://eldia.com.do/?p=1999034",
       "source": "El Día",
       "published": "2026-12-31T19:00:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Von \"Dame hombro\" bis \"Farmear Aura\": die Phrasen, die Humor und die Straße im Jahr 2026 definierten",
+        "en": "From \"Dame hombro\" to \"Farmear aura\": the phrases that defined humor and the street in 2026",
+        "fr": "De « Dame hambra » à « Farmear aura » : les expressions qui ont défini l’humour et la rue en 2026",
+        "ht": "Soti nan \"Dame hombro\" rive nan \"Farmear aura\": fraz ki defini imè ak lari nan lane 2026"
+      },
       "title": "De \"Dame hombro\" a \"Farmear aura\": las frases que definieron el humor y la calle en 2026",
       "url": "https://eldia.com.do/de-dame-hombro-a-farmear-aura-las-frases-que-definieron-el-humor-y-la-calle-en-2026/",
       "source": "El Día",
       "published": "2026-12-31T19:00:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Die dominikanische Wirtschaft: Abschluss 2026 und Ausblick 2027",
+        "en": "The Dominican economy: closing 2026 and outlook 2027",
+        "fr": "L’économie dominicaine : clôture 2026 et perspectives 2027",
+        "ht": "Ekonomi Dominikèn nan: fèmen 2026 ak pwospè 2027"
+      },
       "title": "La economía dominicana: cierre 2026 y perspectivas 2027",
       "url": "https://eldia.com.do/la-economia-dominicana-cierre-2026-y-perspectivas-2027/",
       "source": "El Día",
       "published": "2026-12-31T18:33:12+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Greater Santo Domingo und La Altagracia sind für die größte Zahl der 36 vom COE gemeldeten Unfälle verantwortlich",
+        "en": "Greater Santo Domingo and La Altagracia account for the largest number of the 36 accidents reported by the COE",
+        "fr": "La Grande Saint-Domingue et La Altagracia représentent le plus grand nombre des 36 accidents signalés par le COE",
+        "ht": "Gran Santo Domingo ak La Altagracia se pi gwo kantite nan 36 aksidan COE rapòte yo"
+      },
       "title": "Gran Santo Domingo y La Altagracia concentran la mayor cantidad de los 36 accidentes reportados por el COE",
       "url": "https://eldia.com.do/gran-santo-domingo-y-la-altagracia-concentran-la-mayor-cantidad-de-los-36-accidentes-reportados-por-el-coe/",
       "source": "El Día",
       "published": "2026-12-31T18:20:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Neues Jahr, erneuerte Hoffnung: ein Aufruf, menschlicher zu sein",
+        "en": "New year, renewed hope: a call to be more humane",
+        "fr": "Nouvelle année, espoir renouvelé : un appel à être plus humain",
+        "ht": "Nouvo ane, espwa renouvle: yon apèl pou vin pi imèn"
+      },
       "title": "Año nuevo, esperanza renovada: un llamado a ser más humanos",
       "url": "https://eldia.com.do/ano-nuevo-esperanza-renovada-un-llamado-a-ser-mas-humanos/",
       "source": "El Día",
       "published": "2026-12-31T18:00:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Motorradunfälle machen zu Beginn der Neujahrsfeiertage 100 % der Verkehrstoten aus",
+        "en": "Motorcycle accidents account for 100% of road deaths at the start of the New Year's holiday",
+        "fr": "Les accidents de moto représentent 100 % des décès sur la route au début des vacances du Nouvel An",
+        "ht": "Aksidan motosiklèt reprezante 100% lanmò sou wout nan kòmansman fèt Nouvèl Ane a"
+      },
       "title": "Accidentes en motocicletas concentran el 100 % de las muertes viales en el inicio del asueto de Año Nuevo",
       "url": "https://eldia.com.do/accidentes-en-motocicletas-concentran-el-100-de-las-muertes-viales-en-el-inicio-del-asueto-de-ano-nuevo/",
       "source": "El Día",
       "published": "2026-12-31T17:50:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Zwei Jugendliche gehören zu den zwölf, die an Silvester wegen Alkoholvergiftung behandelt werden",
+        "en": "Two teenagers are among the 12 treated for alcohol poisoning on New Year's Eve",
+        "fr": "Deux adolescents font partie des 12 traités pour intoxication alcoolique le soir du Nouvel An",
+        "ht": "De adolesan se pami 12 moun ki te trete pou entoksikasyon alkòl nan nwit Nouvèl Ane a"
+      },
       "title": "Dos adolescentes figuran entre los 12 atendidos por intoxicación alcohólica en la víspera de Año Nuevo",
       "url": "https://eldia.com.do/dos-adolescentes-figuran-entre-los-12-atendidos-por-intoxicacion-alcoholica-en-la-vispera-de-ano-nuevo/",
       "source": "El Día",
       "published": "2026-12-31T17:20:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Das COE meldet 36 Verkehrsunfälle und zwei Todesfälle während der Jahresendfeiertage",
+        "en": "COE reports 36 traffic accidents and two deaths during year-end holidays",
+        "fr": "Le COE rapporte 36 accidents de la circulation et deux décès pendant les vacances de fin d’année",
+        "ht": "COE rapòte 36 aksidan trafik ak de lanmò pandan jou ferye fen ane yo"
+      },
       "title": "COE reporta 36 accidentes de tránsito y dos fallecidos durante festividades de fin de año",
       "url": "https://eldia.com.do/registran-dos-fallecidos-durante-festividades-de-fin-de-ano/",
       "source": "El Día",
       "published": "2026-12-31T16:57:59+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Pepín Corripio erhält den Maximum Solidarity Award 2026 für sein außergewöhnliches Vermächtnis des Dienstes",
+        "en": "Pepín Corripio receives the 2026 Maximum Solidarity Award for his extraordinary legacy of service",
+        "fr": "Pepín Corripio reçoit le Prix de la Solidarité Maximale 2026 pour son héritage extraordinaire de service",
+        "ht": "Pepín Corripio resevwa Prim Solidarite Maksimòm 2026 pou eritaj ekstraòdinè sèvis li"
+      },
       "title": "Pepín Corripio recibe Máximo Galardón a la Solidaridad 2026 por su extraordinario legado de servicio",
       "url": "https://eldia.com.do/maximo-galardon-a-la-solidaridad-2026-es-entregado-a-don-pepin-corripio-por-su-extraordinario-legado-de-servicio/",
       "source": "El Día",
       "published": "2026-12-31T16:07:09+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Junge Menschen aus Bávaro schließen das Jahr 2026 mit dem Stimmen beim \"Juventud Sin Filtro\"-Forum",
+        "en": "Young people from Bávaro close 2026 raising their voices at the \"Juventud Sin Filtro\" forum",
+        "fr": "Les jeunes de Bávaro clôturent 2026 en élevant la voix lors du forum « Juventud Sin Filtro »",
+        "ht": "Jèn ki soti Bávaro ap fèmen ane 2026 ap leve vwa yo nan fowòm \"Juventud Sin Filtro\""
+      },
       "title": "Jóvenes de Bávaro cierran el 2026 alzando sus voces en el foro «Juventud Sin Filtro»",
       "url": "https://bavarodigital.net/jovenes-de-bavaro-cierran-el-2026-alzando-sus-voces-en-el-foro-juventud-sin-filtro/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T16:02:01+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Das Rainieri Kulturzentrum verabschiedet sich vom Jahr 2026 mit Musik, Spielen und familiärer Freude in Punta Cana",
+        "en": "Rainieri Cultural Center bids farewell to 2026 with music, games, and family joy in Punta Cana",
+        "fr": "Le Centre culturel Rainieri fait ses adieux à 2026 avec musique, jeux et joie familiale à Punta Cana",
+        "ht": "Sant Kiltirèl Rainieri di orevwa ak 2026 ak mizik, jwèt, ak lajwa fanmi nan Punta Cana"
+      },
       "title": "Centro Cultural Rainieri despide el 2026 entre música, juegos y alegría familiar en Punta Cana",
       "url": "https://bavarodigital.net/centro-cultural-rainieri-despide-el-2026-entre-musica-juegos-y-alegria-familiar-en-punta-cana/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T15:57:46+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "BÁVARO: Warum kann der Mord an Robin Gabriel De La Rosa nicht ungestraft bleiben?",
+        "en": "BÁVARO: Why can't the murder of Robin Gabriel De La Rosa go unpunished?",
+        "fr": "BÁVARO : Pourquoi le meurtre de Robin Gabriel De La Rosa ne peut-il pas rester impuni ?",
+        "ht": "BÁVARO: Poukisa asasinay Robin Gabriel De La Rosa pa ka rete san pinisyon?"
+      },
       "title": "BÁVARO: ¿Por qué el asesinato de Robin Gabriel De La Rosa no puede quedar impune?",
       "url": "https://bavarodigital.net/bavaro-por-que-el-asesinato-de-robin-gabriel-de-la-rosa-no-puede-quedar-impune/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T15:50:31+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Der Präsident von Codue warnt, dass sich das Wirtschaftswachstum im Jahr 2026 in den Vierteln nicht widerspiegelt, und fordert, Unsicherheit anzugehen",
+        "en": "President of Codue warns that economic growth in 2026 is not reflected in the neighborhoods and calls for addressing insecurity",
+        "fr": "Le président de Codue avertit que la croissance économique en 2026 ne se reflète pas dans les quartiers et appelle à lutter contre l’insécurité",
+        "ht": "Prezidan Codue avèti ke kwasans ekonomik nan 2026 pa reflete nan katye yo epi li mande pou adrese ensekirite"
+      },
       "title": "Presidente del Codue advierte que crecimiento económico de 2026 no se refleja en los barrios y pide abordar la inseguridad",
       "url": "https://eldia.com.do/presidente-del-codue-advierte-que-crecimiento-economico-de-2026-no-se-refleja-en-los-barrios-y-pide-abordar-la-inseguridad/",
       "source": "El Día",
       "published": "2026-12-31T15:33:42+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Ein Mitglied der Bande von Marcos el Haitiano, das mit dem Mord an Robin Gabriel in Bávaro in Verbindung steht, wird verhaftet",
+        "en": "A member of Marcos el Haitiano's gang linked to the murder of Robin Gabriel in Bávaro is arrested",
+        "fr": "Un membre du gang de Marcos el Haitiano, lié au meurtre de Robin Gabriel à Bávaro, est arrêté",
+        "ht": "Yon manm gang Marcos el Haitiano ki gen rapò ak asasina Robin Gabriel nan Bávaro arete"
+      },
       "title": "Cae integrante de la banda de Marcos el Haitiano vinculado al asesinato de Robin Gabriel en Bávaro",
       "url": "https://bavarodigital.net/cae-integrante-de-la-banda-de-marcos-el-haitiano-vinculado-al-asesinato-de-robin-gabriel-en-bavaro/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T15:10:51+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Lidom Round Robin-Wertung, Estrellas und Águilas teilen sich vor 2027 die Spitze",
+        "en": "Lidom Round Robin standings, Estrellas and Águilas tie at the top before 2027",
+        "fr": "Classement du Lidom Round Robin, Estrellas et Águilas sont ex æquo en tête avant 2027",
+        "ht": "Klasman Lidom Round Robin, Estrellas ak Águilas egal nan tèt anvan 2027"
+      },
       "title": "Tabla de posiciones del Round Robin de Lidom, Estrellas y Águilas empatan en la cima antes del 2027",
       "url": "https://eldia.com.do/tabla-de-posiciones-del-round-robin-de-lidom-estrellas-y-aguilas-empatan-en-la-cima-antes-del-2027/",
       "source": "El Día",
       "published": "2026-12-31T15:04:23+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Wander Love verabschiedet sich vom Jahr 2026 mit \"En Tiempo\"",
+        "en": "Wander Love bids farewell to 2026 with \"En Tiempo\"",
+        "fr": "Wander Love fait ses adieux à 2026 avec « En Tiempo »",
+        "ht": "Wander Love di orevwa ak 2026 ak \"En Tiempo\""
+      },
       "title": "Wander Love despide el 2026 con \"En Tiempo\"",
       "url": "https://eldia.com.do/wander-love-despide-el-2026-con-en-tiempo/",
       "source": "El Día",
       "published": "2026-12-31T14:13:04+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Raymond Pozo, Miguel Céspedes, Fausto Mata und Aquiles Correa bringen \"La Esquina 'ta en Candela\" in die Kinos Puerto Ricos",
+        "en": "Raymond Pozo, Miguel Céspedes, Fausto Mata, and Aquiles Correa bring \"La Esquina 'ta en Candela\" to Puerto Rico cinemas",
+        "fr": "Raymond Pozo, Miguel Céspedes, Fausto Mata et Aquiles Correa apportent « La Esquina 'ta en Candela » aux cinémas de Porto Rico",
+        "ht": "Raymond Pozo, Miguel Céspedes, Fausto Mata, ak Aquiles Correa pote \"La Esquina 'ta en Candela\" nan sinema Pòtoriko"
+      },
       "title": "Raymond Pozo, Miguel Céspedes, Fausto Mata y Aquiles Correa llevan “La Esquina ‘ta en Candela” a los cines de Puerto Rico",
       "url": "https://bavarodigital.net/raymond-pozo-miguel-cespedes-fausto-mata-y-aquiles-correa-llevan-la-esquina-ta-en-candela-a-los-cines-de-puerto-rico/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T14:05:58+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Foro DoMadrid wird Agenturen für ethnischen Tourismus in Spanien anerkennen",
+        "en": "Foro DoMadrid will recognize ethnic tourism agencies in Spain",
+        "fr": "Foro DoMadrid reconnaîtra les agences de tourisme ethnique en Espagne",
+        "ht": "Foro DoMadrid pral rekonèt ajans touris etnik nan Espay"
+      },
       "title": "Foro DoMadrid reconocerá a agencias de turismo étnico en España",
       "url": "https://bavarodigital.net/foro-domadrid-reconocera-a-agencias-de-turismo-etnico-en-espana/",
       "source": "Bávaro Digital",
       "published": "2026-12-31T14:04:17+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Der ehemalige Präsident Martinelli, der von Odebrecht in Panama verurteilt wurde, sagt, er sei \"unschuldig\"",
+        "en": "Former president Martinelli, convicted by Odebrecht in Panama, says he is \"innocent\"",
+        "fr": "L’ancien président Martinelli, condamné par Odebrecht au Panama, affirme qu’il est « innocent »",
+        "ht": "Ansyen prezidan Martinelli, kondane pa Odebrecht nan Panama, di li \"inosan\""
+      },
       "title": "El expresidente Martinelli, condenado por Odebrecht en Panamá, dice que es \"inocente\"",
       "url": "https://eldia.com.do/el-expresidente-martinelli-condenado-por-odebrecht-en-panama-dice-que-es-inocente/",
       "source": "El Día",
       "published": "2026-12-31T14:02:55+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Jenseits der roten Kleidung oder des Koffers liegt der wahre Wert von Ritualen, um sich vom Jahr zu verabschieden",
+        "en": "Beyond the red clothes or the suitcase, the real value of rituals to say goodbye to the year",
+        "fr": "Au-delà des vêtements rouges ou de la valise, la véritable valeur des rituels pour dire adieu à l’année",
+        "ht": "Anplis rad wouj oswa valiz la, valè reyèl rityèl pou di orevwa ak ane a"
+      },
       "title": "Más allá de la ropa roja o la maleta, el valor real de los rituales para despedir el año",
       "url": "https://eldia.com.do/mas-alla-de-la-ropa-roja-o-la-maleta-el-valor-real-de-los-rituales-para-despedir-el-ano/",
       "source": "El Día",
       "published": "2026-12-31T14:00:00+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Towns führt das Comeback der Knicks gegen die Jazz an und gewinnt mit 115-111; Lendeborg erzielt 19 Punkte und sieben Rebounds beim Sieg der Warriors",
+        "en": "Towns leads Knicks' comeback against Jazz to win 115-111; Lendeborg scores 19 points and seven rebounds in Warriors win",
+        "fr": "Towns mène la remontée des Knicks contre Jazz pour s’imposer 115-111 ; Lendeborg marque 19 points et sept rebonds dans la victoire des Warriors",
+        "ht": "Towns mennen retou Knicks kont Jazz pou genyen 115-111; Lendeborg make 19 pwen ak sèt rebondisman nan viktwa Warriors yo"
+      },
       "title": "Towns lidera remontada Knicks ante Jazz para imponerse 115-111; Lendeborg anota 19 puntos y siete rebotes en victoria Warriors",
       "url": "https://eldia.com.do/towns-hace-de-todo-en-triunfo-knicks-ante-jazz/",
       "source": "El Día",
       "published": "2026-12-31T13:51:43+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Wie viele Zimmer! Die Millionenflut, die das internationale Kino in der Dominikanischen Republik im Jahr 2026 hinterlassen hat",
+        "en": "How many rooms! The flood of millions left by international cinema in the Dominican Republic in 2026",
+        "fr": "Combien de pièces ! Le flot de millions laissés par le cinéma international en République dominicaine en 2026",
+        "ht": "Konbyen chanm! Inondasyon milyon moun kite pa sinema entènasyonal nan Repiblik Dominikèn an 2026"
+      },
       "title": "¡Cuántos cuartos! La lluvia de millones que dejó el cine internacional en República Dominicana en 2026",
       "url": "https://eldia.com.do/cuantos-cuartos-la-lluvia-de-millones-que-dejo-el-cine-internacional-en-republica-dominicana-en-2026/",
       "source": "El Día",
       "published": "2026-12-31T13:43:41+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Xi hebt in seiner Jahresschlussrede die \"Vitalität und Widerstandskraft\" der chinesischen Wirtschaft hervor",
+        "en": "Xi highlights the \"vitality and resilience\" of the Chinese economy in his year-end speech",
+        "fr": "Xi met en avant la « vitalité et la résilience » de l’économie chinoise dans son discours de fin d’année",
+        "ht": "Xi mete aksan sou \"vitalite ak rezistans\" ekonomi Chinwa a nan diskou fen ane li a"
+      },
       "title": "Xi destaca la \"vitalidad y resiliencia\" de la economía china en su discurso de fin de año",
       "url": "https://eldia.com.do/xi-destaca-la-vitalidad-y-resiliencia-de-la-economia-china-en-su-discurso-de-fin-de-ano/",
       "source": "El Día",
       "published": "2026-12-31T13:38:16+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Neues Jahr 2027, welche Länder es zuerst erhalten haben und welche die letzten",
+        "en": "New Year 2027, which countries are the first to receive it and which are the last",
+        "fr": "Nouvel An 2027, quels pays sont les premiers à le recevoir et lesquels sont les derniers",
+        "ht": "Nouvèl Ane 2027, ki peyi ki premye ki resevwa li ak ki peyi ki dènye yo"
+      },
       "title": "Año Nuevo 2027, cuáles son los primeros países en recibirlo y cuáles los últimos",
       "url": "https://eldia.com.do/ano-nuevo-2027-cuales-son-los-primeros-paises-en-recibirlo-y-cuales-los-ultimos/",
       "source": "El Día",
       "published": "2026-12-31T13:35:21+00:00"
     },
     {
-      "translations": {},
+      "translations": {
+        "de": "Alias \"El Ña\" wird übergeben und zusammen mit \"Champú\" in San Pedro de Macorís wegen Doppelmordes und Schussverletzungen beschuldigt",
+        "en": "Alias \"El Ña\" is handed over, accused along with \"Champú\" of double homicide and gunshot wounds in San Pedro de Macorís",
+        "fr": "Le pseudonyme « El Ña » est remis, accusé avec « Champú » de double homicide et de blessures par balle à San Pedro de Macorís",
+        "ht": "Non \"El Ña\" remèt, akize ansanm ak \"Champú\" pou doub asasinay ak blesi bal nan San Pedro de Macorís"
+      },
       "title": "Se entrega alias “El Ña”, señalado junto al nombrado “Champú” por doble homicidio y heridas de bala en San Pedro de Macorís",
       "url": "https://eldia.com.do/se-entrega-alias-el-na-senalado-junto-al-nombrado-champu-por-doble-homicidio-y-heridas-de-bala-en-san-pedro-de-macoris/",
       "source": "El Día",
       "published": "2026-12-31T13:30:27+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Díaz-Canel felicita 2027 al \"heroico pueblo de Cuba\" que \"no se rinde, no se vende\"",
-      "url": "https://eldia.com.do/diaz-canel-felicita-2027-al-heroico-pueblo-de-cuba-que-no-se-rinde-no-se-vende/",
-      "source": "El Día",
-      "published": "2026-12-31T13:24:30+00:00"
-    },
-    {
-      "translations": {},
-      "title": "¡Año sensacional ¡Boxeo dominicano conquistó 7 medallas de oro y se coronó campeón como disciplina en los JCC 2026",
-      "url": "https://eldia.com.do/boxeo-dominicano-arraso-con-siete-oro-en-los-jcc-2026/",
-      "source": "El Día",
-      "published": "2026-12-31T13:19:09+00:00"
-    },
-    {
-      "translations": {
-        "de": "Meridiano Interactivo verabschiedet sich vom Jahr mit einem besonderen Programm und verschiedenen Gästen",
-        "en": "Meridiano Interactivo bids farewell to the year with a special program and various guests",
-        "fr": "Meridiano Interactivo fait ses adieux à l’année avec un programme spécial et divers invités",
-        "ht": "Meridiano Interactivo di orevwa ak ane a ak yon pwogram espesyal ak plizyè envite"
-      },
-      "title": "Meridiano Interactivo despide el año con una programación especial y diversos invitados",
-      "url": "https://hoy.com.do/el-pais/provincias/meridiano-interactivo-despide-ano-programacion-especial-diversos-invitados_1113270.html",
-      "source": "Hoy",
-      "published": "2026-12-31T23:08:45+00:00"
-    },
-    {
-      "translations": {
-        "de": "Ángel Sarante, Vater von Yiyo Sarante, verstirbt",
-        "en": "Ángel Sarante, father of Yiyo Sarante, passes away",
-        "fr": "Ángel Sarante, père de Yiyo Sarante, décède",
-        "ht": "Ángel Sarante, papa Yiyo Sarante, mouri"
-      },
-      "title": "Fallece Ángel Sarante, padre de Yiyo Sarante",
-      "url": "https://hoy.com.do/vivir/fallece-angel-sarante-padre-yiyo-sarante_1113269.html",
-      "source": "Hoy",
-      "published": "2026-12-31T22:42:48+00:00"
-    },
-    {
-      "translations": {},
-      "title": "El papa lamenta la atracción del mundo por lo \"poderoso, rico y eficiente\"",
-      "url": "https://hoy.com.do/el-mundo/papa-lamenta-atraccion-mundo-poderoso-rico-eficiente_1113268.html",
-      "source": "Hoy",
-      "published": "2026-12-31T22:31:34+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Residentes de Brisas del Mirador denuncian ocho días sin recogida de basura",
-      "url": "https://hoy.com.do/el-pais/residentes-brisas-mirador-denuncian-ocho-dias-recogida-basura_1113267.html",
-      "source": "Hoy",
-      "published": "2026-12-31T22:01:23+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Carga en tránsito por puertos dominicanos sube 11.09 % entre octubre y noviembre",
-      "url": "https://hoy.com.do/el-pais/carga-transito-puertos-dominicanos-sube-11-09-octubre-noviembre_1113266.html",
-      "source": "Hoy",
-      "published": "2026-12-31T21:50:40+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Fallece a los 99 años Peter Walker, uno de los primeros rostros del Hombre Marlboro",
-      "url": "https://hoy.com.do/vivir/fallece-99-anos-peter-walker-primeros-rostros-hombre-marlboro_1113265.html",
-      "source": "Hoy",
-      "published": "2026-12-31T21:28:25+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Fallece a los 99 años Peter Walker, uno de los primeros rostros del Hombre Marlboro",
-      "url": "https://hoy.com.do/el-mundo/fallece-99-anos-peter-walker-primeros-rostros-hombre-marlboro_1113265.html",
-      "source": "Hoy",
-      "published": "2026-12-31T21:28:25+00:00"
-    },
-    {
-      "translations": {},
-      "title": "\"Mamá te sigue buscando\": madre de Brianna le escribe a un año de su ausencia",
-      "url": "https://hoy.com.do/el-pais/mama-te-sigue-buscando-madre-brianna-le-escribe-ano-ausencia_1113264.html",
-      "source": "Hoy",
-      "published": "2026-12-31T21:00:42+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Don Bosco despide el año 2026 con el \"Rally del Borracho\", una tradición nacida en 1970",
-      "url": "https://hoy.com.do/vivir/don-bosco-despide-ano-rally-borracho-tradicion-nacida-1970_1113263.html",
-      "source": "Hoy",
-      "published": "2026-12-31T20:49:07+00:00"
-    },
-    {
-      "translations": {
-        "de": "Aspekte, die man beachten sollte, um das neue Jahr sicher zu feiern",
-        "en": "Aspects to consider to celebrate the New Year safely",
-        "fr": "Aspects à prendre en compte pour célébrer le Nouvel An en toute sécurité",
-        "ht": "Aspè pou konsidere pou selebre Nouvèl Ane a an sekirite"
-      },
-      "title": "Aspectos a tener en cuenta para celebrar el Año Nuevo con seguridad",
-      "url": "https://eltiempo.com.do/variedades/aspectos-a-tener-en-cuenta-para-celebrar-el-ano-nuevo-con-seguridad/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T20:06:01+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Wander Love cierra 2026 con \"En Tiempo\" y anuncia nuevo álbum para enero",
-      "url": "https://hoy.com.do/vivir/alegria/musica/wander-love-cierra-2026-anuncia-nuevo-album-enero_1113262.html",
-      "source": "Hoy",
-      "published": "2026-12-31T20:04:31+00:00"
-    },
-    {
-      "translations": {
-        "de": "Klima in der DR: Regen und Temperaturen werden den Beginn des Jahres 2027 markieren",
-        "en": "Climate in the DR: rain and temperatures will mark the start of 2027",
-        "fr": "Climat en RD : pluie et températures marqueront le début de 2027",
-        "ht": "Klim nan RD: lapli ak tanperati pral make kòmansman ane 2027"
-      },
-      "title": "Clima en RD: lluvias y temperturas marcarán inicio del año 2027",
-      "url": "https://www.diariolibre.com/planeta/clima/2026/12/31/clima-en-rd-lluvias-y-temperturas-marcaran-inicio-del-ano-2027/3763253",
-      "source": "Diario Libre",
-      "published": "2026-12-31T20:01:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Un año después de la captura de Maduro, Venezuela vive un sabor agridulce ante un cambio lento",
-      "url": "https://hoy.com.do/el-mundo/ano-despues-captura-maduro-venezuela-vive-sabor-agridulce-cambio-lento_1113260.html",
-      "source": "Hoy",
-      "published": "2026-12-31T19:33:26+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Sídney da la bienvenida a 2027 con fuegos artificiales sobre su icónica bahía",
-      "url": "https://hoy.com.do/el-mundo/sidney-da-bienvenida-2027-fuegos-artificiales-sobre-iconica-bahia_1113259.html",
-      "source": "Hoy",
-      "published": "2026-12-31T19:33:05+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Contadora advierte que fijar mal los precios es un error frecuente entre quienes emprenden",
-      "url": "https://hoy.com.do/economia/contadora-advierte-fijar-mal-precios-error-frecuente-quienes-emprenden_1113258.html",
-      "source": "Hoy",
-      "published": "2026-12-31T19:07:35+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Controlan incidente en centro penitenciario de Dajabón en el que un interno resultó herido",
-      "url": "https://hoy.com.do/el-pais/controlan-incidente-centro-penitenciario-dajabon-interno-resulto-herido_1113257.html",
-      "source": "Hoy",
-      "published": "2026-12-31T19:07:24+00:00"
-    },
-    {
-      "translations": {
-        "de": "Die US-Botschaft in der DR warnt vor der Sicherheit in Kuba",
-        "en": "U.S. Embassy in the DR warns about security in Cuba",
-        "fr": "L’ambassade des États-Unis en RD met en garde contre la sécurité à Cuba",
-        "ht": "Anbasad Etazini nan RD avèti sou sekirite nan Kiba"
-      },
-      "title": "Embajada de EE. UU. en RD alerta sobre seguridad en Cuba",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/embajada-de-ee-uu-en-rd-alerta-sobre-seguridad-en-cuba/3763355",
-      "source": "Diario Libre",
-      "published": "2026-12-31T18:52:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Zwei Brüder wegen des Todes eines DNCD-Agenten in Ramón Santana festgenommen",
-        "en": "Two brothers arrested for the death of a DNCD agent in Ramón Santana",
-        "fr": "Deux frères arrêtés pour la mort d’un agent du DNCD, Ramón Santana",
-        "ht": "De frè yo te arete pou lanmò yon ajan DNCD nan Ramón Santana"
-      },
-      "title": "Arrestan a dos hermanos por muerte de agente de la DNCD en Ramón Santana",
-      "url": "https://eltiempo.com.do/en-el-este/arrestan-a-dos-hermanos-por-muerte-de-agente-de-la-dncd-en-ramon-santana/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T18:42:27+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Guterres dice adiós a la ONU y afirma que no se hace \"ilusiones\" sobre la situación mundial",
-      "url": "https://hoy.com.do/el-mundo/guterres-dice-adios-onu-afirma-ilusiones-sobre-situacion-mundial_1113256.html",
-      "source": "Hoy",
-      "published": "2026-12-31T18:36:13+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Hogar Crea Dominicano comparte cena navideña con personas en situación de adicción",
-      "url": "https://hoy.com.do/el-pais/hogar-crea-dominicano-comparte-cena-navidena-personas-situacion-adiccion_1113255.html",
-      "source": "Hoy",
-      "published": "2026-12-31T18:35:18+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Gobierno mantiene sin cambios los precios de los principales combustibles",
-      "url": "https://hoy.com.do/economia/gobierno-mantiene-cambios-precios-principales-combustibles_1113254.html",
-      "source": "Hoy",
-      "published": "2026-12-31T18:35:03+00:00"
-    },
-    {
-      "translations": {
-        "de": "Trump sagt, nach dem Angriff auf Kuba arbeite er daran, Amerikaner herauszuholen",
-        "en": "Trump says after attack on Cuba he is working to get Americans out",
-        "fr": "Trump affirme qu’après l’attaque contre Cuba, il travaille à faire sortir les Américains",
-        "ht": "Trump di apre atak sou Kiba li ap travay pou fè Ameriken yo soti"
-      },
-      "title": "Trump dice tras ataque a Cuba trabaja para sacar estadounidenses",
-      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/trump-dice-tras-ataque-a-cuba-trabaja-para-sacar-estadounidenses/3763340",
-      "source": "Diario Libre",
-      "published": "2026-12-31T18:16:00+00:00"
-    },
-    {
-      "translations": {
-        "de": "Der Zivilschutz fügt der Weihnachtsaktion Gefangene hinzu",
-        "en": "Civil Defense adds detainees to the Christmas operation",
-        "fr": "La Défense civile ajoute des détenus à l’opération de Noël",
-        "ht": "Defans Sivil ajoute detni nan operasyon Nwèl la"
-      },
-      "title": "Defensa Civil incorpora privados libertad al operativo navideño",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/defensa-civil-incorpora-privados-libertad-al-operativo-navideno/3763325",
-      "source": "Diario Libre",
-      "published": "2026-12-31T17:41:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Petróleo sube más de 40&#37; en 2026 por guerra en Medio Oriente",
-      "url": "https://www.diariolibre.com/economia/consumo/2026/12/31/petroleo-sube-mas-de-40-en-2026-por-guerra-en-medio-oriente/3763318",
-      "source": "Diario Libre",
-      "published": "2026-12-31T17:24:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Trabajadores que ganen hasta RD$40,000 estarán exentos del ISR en 2027",
-      "url": "https://eltiempo.com.do/economia/trabajadores-que-ganen-hasta-rd40000-estaran-exentos-del-isr-en-2027/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T17:04:18+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Irán dice a EE. UU. que está más preparado que nunca para la guerra",
-      "url": "https://www.diariolibre.com/mundo/medio-oriente/2026/12/31/iran-dice-a-ee-uu-que-esta-mas-preparado-que-nunca-para-la-guerra/3763294",
-      "source": "Diario Libre",
-      "published": "2026-12-31T16:38:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Yiyo Sarante se presentará el próximo 23 de enero de 2027 en Blue Mall",
-      "url": "https://hoy.com.do/vivir/alegria/yiyo-sarante-presentara-proximo-23-enero-2027-blue-mall_1113246.html",
-      "source": "Hoy",
-      "published": "2026-12-31T16:21:35+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Manos elegantes y cuidadas: cuatro claves para recibir el 2027 con estilo",
-      "url": "https://hoy.com.do/vivir/manos-elegantes-cuidadas-cuatro-claves-recibir-2027-estilo_1113235.html",
-      "source": "Hoy",
-      "published": "2026-12-31T16:20:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Dos muertos y 12 intoxicaciones por alcohol marca el primer boletín de la segunda fase del COE",
-      "url": "https://hoy.com.do/el-pais/dos-muertos-12-intoxicaciones-alcohol-marca-primer-boletin-segunda-fase-coe_1113245.html",
-      "source": "Hoy",
-      "published": "2026-12-31T16:12:47+00:00"
-    },
-    {
-      "translations": {},
-      "title": "COE reporta más de 6 mil 500 asistencias viales durante segunda fase del operativo navideño",
-      "url": "https://eltiempo.com.do/nacionales/coe-reporta-mas-de-6-mil-500-asistencias-viales-durante-segunda-fase-del-operativo-navideno/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T16:05:57+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Fuerzas armadas refuerzan seguridad en operativo de año nuevo con apoyo policial",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/fuerzas-armadas-refuerzan-seguridad-en-operativo-de-ano-nuevo-con-apoyo-policial/3763273",
-      "source": "Diario Libre",
-      "published": "2026-12-31T16:02:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Despliegue militar en Cuba en el último día del año",
-      "url": "https://www.diariolibre.com/mundo/caribe/2026/12/31/despliegue-militar-en-cuba-en-el-ultimo-dia-del-ano/3763254",
-      "source": "Diario Libre",
-      "published": "2026-12-31T16:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Los 26 momentos del 2026: Caminero, Sánchez y récords del béisbol",
-      "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/31/los-26-momentos-del-2026-caminero-sanchez-y-records-del-beisbol/3763226",
-      "source": "Diario Libre",
-      "published": "2026-12-31T15:37:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Peajes estarán libres de pago hasta la mañana del 1 de enero de 2027",
-      "url": "https://eltiempo.com.do/nacionales/peajes-estaran-libres-de-pago-hasta-la-manana-del-1-de-enero-de-2027/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T15:16:56+00:00"
-    },
-    {
-      "translations": {},
-      "title": "António Guterres se despide de la ONU",
-      "url": "https://www.diariolibre.com/mundo/estados-unidos/2026/12/31/antonio-guterres-se-despide-de-la-onu/3763239",
-      "source": "Diario Libre",
-      "published": "2026-12-31T15:04:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Foro DoMadrid reconocerá a agencias de viajes por aportes al turismo",
-      "url": "https://www.diariolibre.com/economia/turismo/2026/12/31/foro-domadrid-reconocera-a-agencias-de-viajes-por-aportes-al-turismo/3763231",
-      "source": "Diario Libre",
-      "published": "2026-12-31T14:43:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Gran flujo de personas viaja hacia el interior del país",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/gran-flujo-de-personas-viaja-hacia-el-interior-del-pais/3763218",
-      "source": "Diario Libre",
-      "published": "2026-12-31T14:26:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Intoxicación alcohólica menores en operativo Prevención por la Vida 36",
-      "url": "https://www.diariolibre.com/actualidad/sucesos/2026/12/31/intoxicacion-alcoholica-menores-en-operativo-prevencion-por-la-vida-36/3763146",
-      "source": "Diario Libre",
-      "published": "2026-12-31T14:26:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Celebraciones fin de año en República Dominicana",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/celebraciones-fin-de-ano-en-republica-dominicana/3763139",
-      "source": "Diario Libre",
-      "published": "2026-12-31T14:12:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Pese a recogida, aumentan los vertederos improvisados en la ciudad",
-      "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/31/pese-a-recogida-aumentan-los-vertederos-improvisados-en-la-ciudad/3763208",
-      "source": "Diario Libre",
-      "published": "2026-12-31T14:08:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Los Guloyas mantienen viva la tradición de su baile durante Navidad y Año Nuevo en San Pedro de Macorís",
-      "url": "https://eltiempo.com.do/en-el-este/los-guloyas-mantienen-viva-la-tradicion-de-su-baile-durante-navidad-y-ano-nuevo-en-san-pedro-de-macoris/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T13:10:21+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Gobierno mantiene congelado el precio de los combustibles",
-      "url": "https://www.diariolibre.com/economia/energia/2026/12/31/gobierno-mantiene-congelado-el-precio-de-los-combustibles/3763165",
-      "source": "Diario Libre",
-      "published": "2026-12-31T13:04:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Vaguada frontal provocará aguaceros y tormentas eléctricas durante la Nochevieja",
-      "url": "https://eltiempo.com.do/nacionales/vaguada-frontal-provocara-aguaceros-y-tormentas-electricas-durante-la-nochevieja/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T13:03:54+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Llegan a Haití más de 300 militares de Costa de Marfil",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/llegan-a-haiti-mas-de-300-militares-de-costa-de-marfil/3763158",
-      "source": "Diario Libre",
-      "published": "2026-12-31T12:44:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Llegan a Haití más de 300 militares de Costa de Marfil",
-      "url": "https://www.diariolibre.com/mundo/haiti/2026/12/31/llegan-a-haiti-mas-de-300-militares-de-costa-de-marfil/3763158",
-      "source": "Diario Libre",
-      "published": "2026-12-31T12:44:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Accidentes de tránsito provocan 10 asistencias médicas X hora en 2026",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/accidentes-de-transito-provocan-10-asistencias-medicas-x-hora-en-2026/3763077",
-      "source": "Diario Libre",
-      "published": "2026-12-31T12:10:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "El COE registra 36 accidentes y dos fallecidos en primer boletín",
-      "url": "https://www.diariolibre.com/actualidad/nacional/2026/12/31/el-coe-registra-36-accidentes-y-dos-fallecidos-en-primer-boletin/3763129",
-      "source": "Diario Libre",
-      "published": "2026-12-31T12:08:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Nuevas recomendaciones buscan prevenir enfermedades del corazón desde la infancia",
-      "url": "https://eltiempo.com.do/variedades/nuevas-recomendaciones-buscan-prevenir-enfermedades-del-corazon-desde-la-infancia/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T01:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Las jeepetas encabezan la llegada de vehículos al mercado dominicano",
-      "url": "https://eltiempo.com.do/economia/las-jeepetas-encabezan-la-llegada-de-vehiculos-al-mercado-dominicano/",
-      "source": "El Tiempo",
-      "published": "2026-12-31T00:30:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Inteligencia artificial gana terreno en el sector eléctrico de República Dominicana",
-      "url": "https://eltiempo.com.do/variedades/inteligencia-artificial-gana-terreno-en-el-sector-electrico-de-republica-dominicana/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T23:49:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Abinader realizará tres viajes internacionales durante enero de 2027",
-      "url": "https://eltiempo.com.do/nacionales/abinader-realizara-tres-viajes-internacionales-durante-enero-de-2027/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T23:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Ligas invernales reúnen a 185 jugadores que participaron en MLB durante 2026",
-      "url": "https://eltiempo.com.do/deportes/ligas-invernales-reunen-a-185-jugadores-que-participaron-en-mlb-durante-2026/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T21:32:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Cientos de familias huyen de los enfrentamientos armados en el este de RD Congo",
-      "url": "https://eltiempo.com.do/internacionales/cientos-de-familias-huyen-de-los-enfrentamientos-armados-en-el-este-de-rd-congo/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T21:00:00+00:00"
-    },
-    {
-      "translations": {},
-      "title": "San Pedro suma 59 muertes por accidentes de tránsito en 2026",
-      "url": "https://eltiempo.com.do/en-el-este/san-pedro-suma-59-muertes-por-accidentes-de-transito-en-2026/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T20:35:46+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Autorizan ensayo de terapia celular para pacientes trasplantados",
-      "url": "https://eltiempo.com.do/salud/autorizan-ensayo-de-terapia-celular-para-pacientes-trasplantados/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T19:15:19+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Expertos de la ONU condenan ataques de Estados Unidos contra Cuba",
-      "url": "https://eltiempo.com.do/internacionales/expertos-de-la-onu-condenan-ataques-de-estados-unidos-contra-cuba/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T17:03:24+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Desmantelan depósito clandestino de combustible en Bayahíbe",
-      "url": "https://eltiempo.com.do/en-el-este/desmantelan-deposito-clandestino-de-combustible-en-bayahibe/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T16:13:15+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Intrant inicia segunda fase de restricción a vehículos pesados por Año Nuevo",
-      "url": "https://eltiempo.com.do/nacionales/intrant-inicia-segunda-fase-de-restriccion-a-vehiculos-pesados-por-ano-nuevo/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T14:54:05+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Disminuyen las lluvias durante la mañana; prevén aguaceros aislados en la tarde",
-      "url": "https://eltiempo.com.do/nacionales/disminuyen-las-lluvias-durante-la-manana-preven-aguaceros-aislados-en-la-tarde/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T13:02:55+00:00"
-    },
-    {
-      "translations": {},
-      "title": "Los venezolanos dominicanos que triunfan",
-      "url": "https://eltiempo.com.do/opinion/los-venezolanos-dominicanos-que-triunfan/",
-      "source": "El Tiempo",
-      "published": "2026-12-30T12:21:04+00:00"
     }
   ]
 }
