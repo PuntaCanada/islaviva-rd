@@ -8,4 +8,4 @@
 })();
 
 /* Reuse the annual greetings on guide and other pages without a direct include. */
-(function(){function add(){if(document.querySelector('script[src^="/assets/holiday-greeting.js"]'))return;var s=document.createElement('script');s.src='/assets/holiday-greeting.js?v=1';s.defer=true;document.head.appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();}());
+(function(){function add(){if(document.querySelector('script[src^="/assets/holiday-greeting.js"]'))return;var s=document.createElement('script');s.src='/assets/holiday-greeting.js?v=2';s.defer=true;document.head.appendChild(s);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add();}());

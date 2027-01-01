@@ -77,45 +77,112 @@
   }
   if(typeof module==='object'&&module.exports){module.exports={civilDate:civilDate,easter:easter,lastSunday:lastSunday,eventFor:eventFor,greeting:greeting};return;}
   if(typeof document==='undefined'||typeof window==='undefined')return;
-  var handled=false;
-  function show() {
-    if(handled||document.hidden||!document.body)return;
-    handled=true;
-    try {
-      var date=civilDate(new Date()),id=eventFor(date);
-      if(!id)return;
-      var key='do-holiday-greeting-day',stamp=date.y+'-'+date.m+'-'+date.d,storage;
-      // If neither browser store is usable, skip rather than repeatedly interrupt.
-      try {storage=window.localStorage; if(storage.getItem(key)===stamp)return; storage.setItem(key,stamp);}
-      catch (_) {try{storage=window.sessionStorage;if(storage.getItem(key)===stamp)return;storage.setItem(key,stamp);}catch(_){return;}}
-      var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var maria=location.hostname.indexOf('by-maria-beauty-store')!==-1;
-      var style=document.createElement('style'),card=document.createElement('div'),label=document.createElement('span');
-      style.textContent='.do-holiday-greeting{box-sizing:border-box;position:fixed;z-index:2147483000;left:50%;top:12px;transform:translateX(-50%);width:calc(100% - 24px);max-width:440px;padding:17px 20px;overflow:hidden;text-align:center;border:1px solid #e8c778;border-radius:16px;background:#063c39;color:#fff4d5;box-shadow:0 6px 24px rgba(0,0,0,.24);font:600 19px/1.35 system-ui,-apple-system,Arial,sans-serif;pointer-events:none}.do-holiday-greeting.maria{background:#54263c;color:#fff4e8;font-family:Georgia,serif}.do-holiday-greeting.nation{border-top:4px solid #002d62;border-bottom:4px solid #ce1126;background:#fff;color:#002d62}.do-holiday-greeting.quiet{background:#fffaf0;color:#563f24;border:1px solid #dcbf80}.do-holiday-greeting.love{background:#7a294d;color:#fff3f7}.do-holiday-greeting.blue{background:#173e66;color:#edf6ff}.do-holiday-greeting span{position:relative;z-index:1}.do-holiday-greeting i{position:absolute;font:normal 16px/1 Arial,sans-serif;color:#f5cc73;opacity:0;animation:do-holiday-spark 2.6s ease-out 1 both}.do-holiday-greeting.nation i{color:#ce1126}.do-holiday-greeting.quiet i{color:#c39b54}@keyframes do-holiday-spark{0%{opacity:0;transform:translate(0,18px) scale(.5)}20%{opacity:.8}100%{opacity:0;transform:translate(0,-27px) scale(1.05)}}@media(prefers-reduced-motion:reduce){.do-holiday-greeting i{display:none;animation:none}}';
-      card.className='do-holiday-greeting '+designs[id][0]+(maria?' maria':'');
-      card.setAttribute('role','status');
-      label.textContent=(designs[id][0]==='nation'?'🇩🇴 ':'')+greeting(date,document.documentElement.lang,id);
-      card.appendChild(label);
-      if(!reduced) {
-        var count=designs[id][0]==='quiet'?4:12,fire=id==='newyear'||id==='nye';
-        for(var i=0;i<count;i++){
-          var particle=document.createElement('i');
-          particle.setAttribute('aria-hidden','true');
-          particle.textContent=designs[id][1];
-          particle.style.left=(5+(i*83/(count-1)))+'%';particle.style.top=(22+(i*17%53))+'%';
-          particle.style.animationDelay=(i%3)*0.08+'s';
-          if(fire){particle.style.animationName='do-holiday-burst';particle.style.setProperty('--dx',(i%2===0?-1:1)*(12+i%4*10)+'px');particle.style.setProperty('--dy',((i%3)-1)*24+'px');}
-          card.appendChild(particle);
-        }
-        if(fire)style.textContent+='@keyframes do-holiday-burst{0%{opacity:0;transform:translate(0,0) scale(.2)}24%{opacity:.9}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.8)}}';
-      }
-      document.head.appendChild(style);document.body.appendChild(card);
-      function remove(){if(card.parentNode)card.parentNode.removeChild(card);if(style.parentNode)style.parentNode.removeChild(style);document.removeEventListener('visibilitychange',hide);}
-      function hide(){if(document.hidden)remove();}
-      document.addEventListener('visibilitychange',hide);
-      setTimeout(remove,3000);
-    } catch (_) { /* No holiday greeting is preferable to a broken page. */ }
+  // Each occasion has its own palette, motif and accent. Dark text/light surfaces remain legible.
+  var themes={
+    newyear:['#fff3df','#f7dfb3','#623c16','#b37b24','✦'],
+    kings:['#fff6df','#f1e4ff','#52365f','#a37329','♛'],
+    altagracia:['#eff5ff','#fffaf0','#294a77','#af8741','✧'],
+    duarte:['#eef4fc','#fff','#002d62','#ce1126','✦'],
+    valentine:['#fff0f5','#f8d1de','#7b2447','#b83c6a','♥'],
+    independence:['#e8f1fd','#fff','#002d62','#ce1126','✦'],
+    easter:['#faf4e9','#eee5f6','#544065','#977a47','✧'],
+    labor:['#eaf5ee','#fff5da','#254e3b','#65843f','★'],
+    corpus:['#fffae9','#f1e5c7','#604b2b','#a88039','✧'],
+    mother:['#fff1f4','#f4e3fa','#722f56','#ad5485','✿'],
+    father:['#e5f1f8','#f4f5ff','#25476c','#477b9e','◆'],
+    restoration:['#fdf0ef','#fff','#002d62','#ce1126','✦'],
+    mercedes:['#f5f0ff','#fffaf0','#51406e','#a99155','✧'],
+    constitution:['#eef0f7','#fff','#002d62','#ce1126','◆'],
+    christmas:['#edf5e9','#fff1e0','#295340','#b13d45','✶'],
+    nye:['#f0e9fa','#fff0d6','#4c315f','#b57d2f','✦']
+  };
+  var stampDate=civilDate(new Date()),id=eventFor(stampDate);
+  if(!id)return;
+  var script=document.currentScript;
+  if(!script&&document.scripts&&document.scripts.length){var lastScript=document.scripts[document.scripts.length-1];if(lastScript.getAttribute('data-holiday-placement')==='main')script=lastScript;}
+  var maria=script&&script.getAttribute('data-holiday-site')==='maria'||location.hostname.indexOf('by-maria-beauty-store')!==-1;
+  var national=/^(duarte|independence|restoration|constitution)$/.test(id);
+  var quiet=/^(altagracia|easter|corpus|mercedes)$/.test(id);
+  var t=themes[id], card, label, dateLabel, animated=false, timer, observer;
+  function lang(){return document.documentElement.lang||'es';}
+  function dateText(d,l){
+    try{return new Intl.DateTimeFormat(l,{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'}).format(new Date(Date.UTC(d.y,d.m-1,d.d)));}
+    catch(_){return d.d+'/'+d.m+'/'+d.y;}
   }
-  function ready(){if(document.hidden){document.addEventListener('visibilitychange',function visible(){if(!document.hidden){document.removeEventListener('visibilitychange',visible);show();}});}else show();}
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',ready);else ready();
+  function updateLanguage(){
+    label.textContent=greeting(stampDate,lang(),id);
+    dateLabel.textContent=dateText(stampDate,lang());
+  }
+  function stop(){
+    if(timer){clearTimeout(timer);timer=null;}
+    if(!card)return;
+    card.className=card.className.replace(/ do-holiday-animate/g,'');
+    var sparks=card.querySelectorAll('.do-holiday-spark'),i;
+    for(i=sparks.length-1;i>=0;i--)if(sparks[i].parentNode)sparks[i].parentNode.removeChild(sparks[i]);
+  }
+  function animate(){
+    if(animated||document.hidden||!card)return;
+    animated=true;
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var key='do-holiday-greeting-day',stamp=stampDate.y+'-'+stampDate.m+'-'+stampDate.d;
+    // Keep the daily key shared with the previous version. Storage failure disables motion, not the greeting.
+    try{var storage=window.localStorage;if(storage.getItem(key)===stamp)return;storage.setItem(key,stamp);}
+    catch(_){return;}
+    card.className+=' do-holiday-animate';
+    var count=quiet?4:8,particle,i;
+    for(i=0;i<count;i++){
+      particle=document.createElement('i');
+      particle.className='do-holiday-spark';
+      particle.setAttribute('aria-hidden','true');
+      particle.textContent=t[4];
+      particle.style.left=(7+i*86/(count-1))+'%';
+      particle.style.top=(22+(i*17%53))+'%';
+      particle.style.animationDelay=(i%3)*.10+'s';
+      card.appendChild(particle);
+    }
+    timer=setTimeout(stop,3000);
+  }
+  function visibility(){if(document.hidden)stop();else animate();}
+  function render(){
+    if(card||!document.body)return;
+    try{
+      var style=document.createElement('style');
+      style.textContent=
+        '.do-holiday-greeting{box-sizing:border-box;position:relative;isolation:isolate;overflow:hidden;display:block;margin:0 auto 12px;width:100%;max-width:1280px;padding:20px 70px;text-align:center;border:1px solid '+t[1]+';border-bottom:3px solid '+t[3]+';border-radius:0 0 16px 16px;background:'+t[0]+';background-image:linear-gradient(115deg,'+t[0]+','+t[1]+','+t[0]+');color:'+t[2]+';font:600 24px/1.26 system-ui,-apple-system,Arial,sans-serif;overflow-wrap:break-word}'+
+        '.do-holiday-greeting.maria{max-width:1120px;font-family:Georgia,serif;border-radius:0 0 20px 20px;letter-spacing:.015em}'+
+        '.do-holiday-greeting.nation{border-top:5px solid #002d62;border-bottom:5px solid #ce1126;border-left:1px solid #d5ddea;border-right:1px solid #d5ddea}'+
+        '.do-holiday-greeting .do-holiday-title{display:block;position:relative;z-index:1;font-size:inherit;font-weight:700;color:inherit;margin:0;line-height:1.26}'+
+        '.do-holiday-greeting .do-holiday-date{display:block;position:relative;z-index:1;font:500 13px/1.4 Arial,sans-serif;color:inherit;margin:6px 0 0}'+
+        '.do-holiday-greeting .do-holiday-motif{position:absolute;top:50%;margin-top:-18px;color:'+t[3]+';font:normal 36px/1 Georgia,serif;pointer-events:none;opacity:.8}'+
+        '.do-holiday-greeting .do-holiday-left{left:23px}.do-holiday-greeting .do-holiday-right{right:23px}'+
+        '.do-holiday-greeting.nation .do-holiday-motif{font-size:29px;opacity:1}'+
+        '.do-holiday-greeting .do-holiday-spark{pointer-events:none;z-index:0;position:absolute;color:'+t[3]+';opacity:0;font:normal 19px/1 Arial,sans-serif;animation:do-holiday-spark 2.6s ease-out 1 both}'+
+        '@keyframes do-holiday-spark{0%{opacity:0;transform:translateY(14px) scale(.5)}22%{opacity:.75}100%{opacity:0;transform:translateY(-28px) scale(1.05)}}'+
+        '@media(max-width:600px){.do-holiday-greeting{padding:16px 38px;margin-bottom:8px;font-size:20px;border-radius:0 0 12px 12px}.do-holiday-greeting.maria{border-radius:0 0 12px 12px}.do-holiday-greeting .do-holiday-motif{font-size:23px;margin-top:-12px}.do-holiday-greeting.nation .do-holiday-motif{font-size:20px}.do-holiday-greeting .do-holiday-left{left:9px}.do-holiday-greeting .do-holiday-right{right:9px}.do-holiday-greeting .do-holiday-date{font-size:12px}}'+
+        '@media(prefers-reduced-motion:reduce){.do-holiday-greeting .do-holiday-spark{display:none;animation:none}}';
+      card=document.createElement('section');
+      card.className='do-holiday-greeting do-holiday-'+id+(maria?' maria':'')+(national?' nation':'')+(quiet?' quiet':'');
+      card.setAttribute('aria-label',greeting(stampDate,lang(),id));
+      label=document.createElement('span');label.className='do-holiday-title';
+      dateLabel=document.createElement('span');dateLabel.className='do-holiday-date';
+      var left=document.createElement('span'),right=document.createElement('span');
+      left.className='do-holiday-motif do-holiday-left';right.className='do-holiday-motif do-holiday-right';
+      left.setAttribute('aria-hidden','true');right.setAttribute('aria-hidden','true');
+      left.textContent=right.textContent=national?'🇩🇴':t[4];
+      card.appendChild(label);card.appendChild(dateLabel);card.appendChild(left);card.appendChild(right);
+      updateLanguage();
+      document.head.appendChild(style);
+      // Parser-blocking include inside main: reserve the banner before content below exists.
+      // Shared late-loading guide pages get a normal-flow footer greeting instead of shifting existing content.
+      if(script&&script.getAttribute('data-holiday-placement')==='main'&&script.parentNode)script.parentNode.insertBefore(card,script);
+      else document.body.appendChild(card);
+      if(window.MutationObserver){
+        observer=new window.MutationObserver(function(){updateLanguage();card.setAttribute('aria-label',label.textContent);});
+        observer.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+      }
+      document.addEventListener('visibilitychange',visibility);
+      animate();
+    }catch(_){if(card&&card.parentNode)card.parentNode.removeChild(card);}
+  }
+  if(document.body)render();else document.addEventListener('DOMContentLoaded',render);
 }());
