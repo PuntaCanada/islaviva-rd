@@ -2,8 +2,9 @@ import datetime as dt
 import pathlib
 import sys
 import unittest
+from unittest.mock import patch
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[1]/"scripts"))
-from update_fuel_prices import parse_notice, window, refresh_snapshot, valid_snapshot
+from update_fuel_prices import parse_notice, window, refresh_snapshot, valid_snapshot, candidates
 
 # Representative layout based on the 12–18 Dec 2026 MICM notice;
 # synthetic pdftotext-style spacing, not a live PDF extraction.
@@ -31,6 +32,23 @@ class FuelUpdaterTests(unittest.TestCase):
     def test_week_boundaries(self):
         self.assertEqual(window(self.end),(self.start,self.end))
         self.assertEqual(window(self.end+dt.timedelta(days=1)),(self.start+dt.timedelta(days=7),self.end+dt.timedelta(days=7)))
+
+class FuelDiscoveryTests(unittest.TestCase):
+    def test_january_notice_in_december_uploads(self):
+        start,end=dt.date(2027,1,2),dt.date(2027,1,8)
+        exact="https://micm.gob.do/wp-content/uploads/2026/12/AVISO-PRE.-SEM.CORTE-02-08-ENERO-2027.pdf"
+        different="https://micm.gob.do/wp-content/uploads/2026/12/AVISO-02-08-ENE-2027-revised.pdf"
+        html=f'<a href="{exact}">notice</a><a href="{different}">revised</a><a href="https://other.example/wp-content/uploads/2026/12/AVISO.pdf">foreign</a>'
+        with patch("update_fuel_prices.read",return_value=(html.encode(),"https://micm.gob.do/")):
+            urls=list(candidates(start,end))
+        self.assertEqual(urls[1],exact)
+        self.assertEqual(urls.count(exact),1)
+        self.assertIn(different,urls[:4])
+        self.assertTrue(all(u.startswith("https://micm.gob.do/") for u in urls))
+    def test_ordinary_week_not_guessed_in_previous_month(self):
+        with patch("update_fuel_prices.read",return_value=(b"","https://micm.gob.do/")):
+            urls=list(candidates(dt.date(2027,1,9),dt.date(2027,1,15)))
+        self.assertEqual(len(urls),1)
 
 class FuelRefreshTests(unittest.TestCase):
     start=dt.date(2026,12,12)

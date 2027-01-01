@@ -63,6 +63,17 @@ def candidates(start,end):
     name=f"AVISO-PRE.-SEM.CORTE-{start.day:02d}-{end.day:02d}-{ABBR[end.month-1]}-DE-{end.year}.pdf"
     direct=f"https://micm.gob.do/wp-content/uploads/{start.year}/{start.month:02d}/{name}"
     yield direct
+    seen={direct}
+    folders={(start.year,start.month),(end.year,end.month)}
+    # The next week's announcement can be uploaded before the month begins.
+    # Keep the existing primary URL and bounded retrieval; try the observed
+    # full-month convention only for an early same-month validity window.
+    if start.day<=7 and start.month==end.month:
+        previous=start.replace(day=1)-dt.timedelta(days=1)
+        folders.add((previous.year,previous.month))
+        alternate=f"https://micm.gob.do/wp-content/uploads/{previous.year}/{previous.month:02d}/AVISO-PRE.-SEM.CORTE-{start.day:02d}-{end.day:02d}-{MONTHS[end.month-1].upper()}-{end.year}.pdf"
+        seen.add(alternate)
+        yield alternate
     try:
         raw,_=read(INDEX,2_000_000)
         p=Links()
@@ -70,7 +81,8 @@ def candidates(start,end):
         # Bounded candidates for changed names and month/year transitions.
         for url in dict.fromkeys(p.links):
             path=normalize(urllib.parse.unquote(urllib.parse.urlsplit(url).path))
-            if url != direct and re.search(r"aviso|combustible",path) and (f"/{start.year}/{start.month:02d}/" in path or f"/{end.year}/{end.month:02d}/" in path):
+            if url not in seen and re.search(r"aviso|combustible",path) and any(f"/{year}/{month:02d}/" in path for year,month in folders):
+                seen.add(url)
                 yield url
     except (OSError,ValueError) as exc:
         print("MICM index unavailable:",type(exc).__name__)
